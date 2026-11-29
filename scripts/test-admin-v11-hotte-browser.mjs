@@ -1,4 +1,4 @@
-(async function runHotteBrowserSmoke() {
+await (async function runHotteBrowserSmoke() {
   // Deterministic fixture: no real backend, emails, payment or site requests.
   const fs = await import("node:fs");
   const assert = (await import("node:assert/strict")).default;
@@ -94,3 +94,5 @@
     await browser.close();
   }
 })().catch(error => { console.error(error); process.exitCode = 1; });
+
+if (!process.exitCode) await import("./test-admin-v11-hotte-widget-public-browser.mjs");
