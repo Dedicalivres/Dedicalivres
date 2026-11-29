@@ -90,3 +90,8 @@
  .v11-hotte-float-head strong { font-size:17px; }
  .v11-hotte-float-expanded { padding:16px; }
 }
+
+/* HOTTE-WIDGET-02 settings, scoped to existing pane. */
+#hotte-widget-settings .v11-hotte-settings-form{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
+#hotte-widget-settings label{display:grid;gap:6px;min-width:0}#hotte-widget-settings label:has(input[type=checkbox]){display:flex;align-items:center;gap:10px}
+#hotte-widget-settings input:not([type=checkbox]),#hotte-widget-settings textarea,#hotte-widget-settings select{width:100%;min-width:0;padding:9px;border-radius:8px;background:#102633;color:#e5eff1;border:1px solid #426264;font:inherit}

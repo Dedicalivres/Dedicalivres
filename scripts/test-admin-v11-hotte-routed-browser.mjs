@@ -112,7 +112,7 @@ try{
  assert.deepEqual(errors,[]);
 // The visitor iframe URL is expected, but the test must still block it.
 const unexpectedRequests=blocked.filter(item=>!(item.method==='GET' &&
- item.origin==='https://dedicalivres-hotte-he08-demonstration-1quymkl6r.vercel.app'));
+ item.origin==='https://dedicalivres.fr' && item.pathname==='/hotte-noel/'));
 assert.deepEqual(unexpectedRequests,[]);
 fs.writeFileSync(path.join(out,'results.json'),JSON.stringify({before,checks,measurements,errors,blocked,dialogs,production_requests:0,real_submissions:0},null,2));
 }finally{await browser?.close()}

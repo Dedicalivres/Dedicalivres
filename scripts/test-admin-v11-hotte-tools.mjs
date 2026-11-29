@@ -73,3 +73,5 @@ check(auth.includes('client.auth.getUser()') && auth.includes('.from("admin_user
   "Existing administrator authorization checks remain present");
 
 console.log("PASS: " + checks.length + " static isolation / consistency checks");
+
+await import("./test-admin-v11-hotte-widget-runtime.mjs");

@@ -82,10 +82,10 @@
       await page.locator('[data-v11-hotte-tab="visiteur"]').click();
       const frame = page.locator("#v11-hotte-visitor-iframe");
       assert.equal(await frame.getAttribute("sandbox"), "allow-scripts");
-      assert((await frame.getAttribute("src")).startsWith("https://dedicalivres-hotte-he08-demonstration-"));
+      assert((await frame.getAttribute("src")).startsWith("https://dedicalivres.fr/hotte-noel/"));
       assert(await page.locator("#v11-hotte-visiteur").isVisible());
       assert.equal(errors.length, 0, "No browser JS errors: " + errors.join("; "));
-      assert(external.every(url => url.startsWith("https://dedicalivres-hotte-he08-demonstration-")),
+      assert(external.every(url => url.startsWith("https://dedicalivres.fr/hotte-noel/")),
         "No production, payment or third-party network requests");
       console.log("PASS isolated Hotte/Widgets " + browserEngine + " " + width);
       await context.close();
