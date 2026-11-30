@@ -26,8 +26,8 @@ for (const [label, html] of [["admin.html", index], ["admin-v11.html", mirror]])
   check(occurrences(html, 'data-tool-open="hotte"') === 1, label + ": exactly one new Hotte card");
   check(occurrences(html, 'id="v11-hotte-panel"') === 1, label + ": exactly one Hotte workspace slot");
   check(occurrences(html, 'id="v11-partner-widget-panel"') === 1, label + ": partner slot untouched");
-  check(occurrences(html, 'admin-v11-hotte-tools.js?v=hotte-widget-02') === 1, label + ": lab script loaded once");
-  check(occurrences(html, 'admin-v11-hotte-tools.css?v=hotte-widget-02') === 1, label + ": scoped CSS loaded once");
+  check(occurrences(html, 'admin-v11-hotte-tools.js?v=hotte-cadeaux-01') === 1, label + ": lab script loaded once");
+  check(occurrences(html, 'admin-v11-hotte-tools.css?v=hotte-cadeaux-01') === 1, label + ": scoped CSS loaded once");
   check(html.includes('id="v11-session-pending"') && html.includes('id="v11-auth-gate"'),
     label + ": existing authentication markup retained");
   check(html.includes('data-tool-open="nfc"') &&
@@ -75,3 +75,5 @@ check(auth.includes('client.auth.getUser()') && auth.includes('.from("admin_user
 console.log("PASS: " + checks.length + " static isolation / consistency checks");
 
 await import("./test-admin-v11-hotte-widget-runtime.mjs");
+
+await import("./test-admin-v11-hotte-offers.mjs");

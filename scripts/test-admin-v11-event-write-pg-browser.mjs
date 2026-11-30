@@ -243,3 +243,5 @@ try{
 
 // Reuse the same disposable fixture only after its original event tests completed.
 await import("./test-admin-v11-hotte-widget-rls-pg.mjs");
+
+await import("./test-admin-v11-hotte-offers-rls-pg.mjs");

@@ -7,6 +7,7 @@ await (async function runHotteBrowserSmoke() {
   const driver = browserEngine === "webkit" ? webkit : chromium;
   const js = fs.readFileSync("admin-v11-hotte-tools.js", "utf8");
   const css = fs.readFileSync("admin-v11-hotte-tools.css", "utf8");
+  const offers = fs.readFileSync("admin-v11-hotte-offers.js","utf8");
   const mainCss = fs.readFileSync("admin-v11.css", "utf8");
   const fixture = `<!doctype html><html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -15,7 +16,7 @@ await (async function runHotteBrowserSmoke() {
 <div id="v11-partner-widget-panel"><section class="v11-partner-widget-shell">PARTNER-ORIGINAL-INVARIANT</section></div>
 <div id="v11-hotte-panel"></div></div></section></main></div>
 <script>window.__adminState={authenticated:false,status:"loading"};window.DEDICALIVRES_ADMIN_CONTEXT={getState(){return window.__adminState;}};</script>
-<script src="/admin-v11-hotte-tools.js"></script></body></html>`;
+<script>window.getDedicalivresSupabaseClient=()=>({from(){const q={select(){return q},order(){return q},range(){return Promise.resolve({data:[],count:0,error:null})}};return q}})</script><script src="/admin-v11-hotte-offers.js"></script><script src="/admin-v11-hotte-tools.js"></script></body></html>`;
 
   const browser = await driver.launch({ headless: true, executablePath: browserEngine === "chromium" ? (process.env.CHROMIUM_EXECUTABLE || undefined) : undefined });
   try {
@@ -32,6 +33,7 @@ await (async function runHotteBrowserSmoke() {
           return route.abort();
         }
         if (url.pathname === "/admin.html") return route.fulfill({ contentType: "text/html", body: fixture });
+        if (url.pathname === "/admin-v11-hotte-offers.js") return route.fulfill({ contentType:"text/javascript",body:offers });
         if (url.pathname === "/admin-v11-hotte-tools.js") return route.fulfill({ contentType: "text/javascript", body: js });
         if (url.pathname === "/admin-v11-hotte-tools.css") return route.fulfill({ contentType: "text/css", body: css });
         if (url.pathname === "/admin-v11.css") return route.fulfill({ contentType: "text/css", body: mainCss });
@@ -67,18 +69,11 @@ await (async function runHotteBrowserSmoke() {
         document.getElementById("v11-partner-widget-panel").hidden = true;
         window.DEDICALIVRES_V11_HOTTE_TOOLS.openHotte();
       });
-      assert.equal((await page.locator("#v11-hotte-total-lots").innerText()).trim(), "4");
-      await page.screenshot({ path: "hotte-browser-evidence/" + browserEngine + "-gestion-" + width + ".png", fullPage: true });
-      assert.equal((await page.locator("#v11-hotte-accepted-lots").innerText()).trim(), "3");
-      assert((await page.locator("#v11-hotte-total-value").innerText()).includes("60,30"));
-      await page.locator('#v11-hotte-lot-form [name="title"]').fill("Nouveau livre fictif");
-      await page.locator('#v11-hotte-lot-form [name="author"]').fill("Auteure fictive");
-      await page.locator('#v11-hotte-lot-form [name="price"]').fill("15.50");
-      await page.locator('#v11-hotte-lot-form button[type="submit"]').click();
-      assert.equal((await page.locator("#v11-hotte-total-lots").innerText()).trim(), "5");
-      assert.equal((await page.locator("#v11-hotte-accepted-lots").innerText()).trim(), "3");
-      await page.locator("#v11-hotte-reset").click();
-      assert.equal((await page.locator("#v11-hotte-total-lots").innerText()).trim(), "4");
+      await page.locator("#hotte-offers-real [data-private]").waitFor({state:"visible"});
+      assert.equal((await page.locator("#v11-hotte-total-lots").innerText()).trim(),"0");
+      assert.equal((await page.locator("#v11-hotte-accepted-lots").innerText()).trim(),"0");
+      assert(await page.locator("#hotte-offers-real [data-receive]").isVisible());
+      await page.screenshot({path:"hotte-browser-evidence/"+browserEngine+"-gestion-"+width+".png",fullPage:true});
       await page.locator('[data-v11-hotte-tab="visiteur"]').click();
       const frame = page.locator("#v11-hotte-visitor-iframe");
       assert.equal(await frame.getAttribute("sandbox"), "allow-scripts");
