@@ -1,0 +1,7 @@
+# HOTTE-CADEAUX-01 — candidat non déployé
+Reprise des états et invariants du candidat privé transmis le 30 novembre : propositions.py, service.py, interface ADMIN. Recette source Python 4/4 rejouée. Le moteur SQLite et son transport fictif demeurent intacts.
+- Adaptateur Supabase dédié à la collecte des propositions réelles, pas au concours. RLS admin seulement, pas d'accès anonyme, aucun e-mail en public. Création des unités et journal dans la transaction de validation. Référence unique, révision optimiste, validation irréversible dans ce premier lot (correction avant validation). Un maximum de 100 exemplaires par proposition. Au-delà de 1000 lignes par registre, le chargement refuse de présenter un résultat tronqué : pagination à prévoir.
+- Les frais à charge du gagnant sont saisissables en remarque privée, pas validables en l'état du droit. Pour la validation, remise gratuite ou numérique autorisé, comme le laboratoire. Couverture facultative, URL privée, vérification humaine avant validation.
+- Pas de projection publique ni import automatique dans SQLite : prochains lots, à qualifier séparément. Pas de publication, inscription, tirage ou envoi réel.
+- SQL proposé dans docs, non appliqué. Tests CI historiques adaptés pour remplacer l'inventaire fictif par un registre vide, et recette PostgreSQL jetable. Vérifier navigateur natif et session personnelle en environnement isolé avant toute fusion.
+- Retour arrière : revert du code, ne pas effacer de données collectées. Le module de widget et les autres outils restent inchangés.

@@ -16,7 +16,7 @@ try{
   const context=await browser.newContext({viewport:{width,height:900}}),page=await context.newPage();
   page.on('pageerror',e=>errors.push(e.message));page.on('dialog',async d=>{dialogs.push({type:d.type(),answer:'dismiss'});await d.dismiss()});
   let releaseScripts;const gate=new Promise(r=>releaseScripts=r);
-  const scripts=['admin-context.js','admin-shell.js','admin-canary-evidence.js','admin-canary-direct.js',...(!before?['admin-ux-quickfix.js','admin-v11-partner-widget.js','admin-v11-hotte-tools.js']:[])];
+  const scripts=['admin-context.js','admin-shell.js','admin-canary-evidence.js','admin-canary-direct.js',...(!before?['admin-ux-quickfix.js','admin-v11-partner-widget.js','admin-v11-hotte-offers.js','admin-v11-hotte-tools.js']:[])];
   let html=asset(pageName).replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,'').replace(/<link\b[^>]*>/gi,'');
   html=html.replace('</head>',`<style>${asset('admin-v11.css')}${before?'':asset('admin-v11-hotte-tools.css')}</style></head>`).replace('</body>',scripts.map(s=>`<script defer src="/${s}"></script>`).join('')+'</body>');
   await page.addInitScript(({event})=>{
@@ -82,7 +82,7 @@ try{
    assert(await page.locator('.v11-partner-widget-shell').isVisible());
    await page.locator('[data-tool-open="hotte"]').first().click();
    assert(await page.locator('#v11-hotte-gestion').isVisible());
-   assert.equal((await page.locator('#v11-hotte-total-lots').innerText()).trim(),'4');
+   await page.locator('#hotte-offers-real [data-private]').waitFor({state:'visible'});assert.equal((await page.locator('#v11-hotte-total-lots').innerText()).trim(),'0');
    await page.locator('[data-v11-hotte-tab="visiteur"]').click();
    assert(await page.locator('#v11-hotte-visiteur').isVisible());
    assert.equal(await page.locator('#v11-hotte-visitor-iframe').getAttribute('sandbox'),'allow-scripts');
