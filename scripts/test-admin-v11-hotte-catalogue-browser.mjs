@@ -1,0 +1,20 @@
+import assert from "node:assert/strict";import fs from "node:fs";
+const {chromium,webkit}=await import(process.env.PLAYWRIGHT_MODULE||"playwright");
+const engine=process.env.BROWSER_ENGINE==="webkit"?webkit:chromium;
+const browser=await engine.launch({headless:true,executablePath:engine===chromium?(process.env.CHROMIUM_EXECUTABLE||undefined):undefined});
+const js=fs.readFileSync("hotte-noel/catalogue.js","utf8"),css=fs.readFileSync("hotte-noel/catalogue.css","utf8"),admin=fs.readFileSync("admin-v11-hotte-catalogue.js","utf8");
+const fixture={title:"<img src=x onerror=alert(1)>",author:"Auteur fictif",medium:"numerique",quantity:2,condition_code:"numerique",file_format:"EPUB",cover_url:""};
+try{for(const width of [1440,390]){
+ const context=await browser.newContext({viewport:{width,height:844}});const page=await context.newPage();await page.route("**/*",route=>route.abort());const errors=[];page.on("pageerror",e=>errors.push(e.message));
+ await page.setContent('<style>'+css+'</style><p id="hotte-catalogue-status"></p><div id="hotte-catalogue-public" hidden></div><div id="hotte-catalogue-empty">Vide</div><div id="admin"></div><script>'+js+'</script><script>'+admin+'</script>');
+ await page.evaluate(row=>{window.DEDICALIVRES_CONFIG={supabaseUrl:"https://fake.example.test",supabaseAnonKey:"fake"};window.__rows=[row];window.__failed=false;window.__url="";window.fetch=async(u)=>{window.__url=String(u);if(window.__failed)throw Error("offline");return new Response(JSON.stringify(window.__rows),{headers:{"Content-Range":"0-0/"+window.__rows.length}})}},fixture);
+ await page.evaluate(()=>window.DEDICALIVRES_HOTTE_CATALOGUE_PUBLIC.start());assert.equal(await page.locator(".hotte-public-gift").count(),1);assert.equal(await page.locator(".hotte-public-gift h3").innerText(),fixture.title);assert.equal(await page.locator(".hotte-public-gift img").count(),0);
+ assert((await page.evaluate(()=>window.__url)).includes("visible=eq.true"));assert(!(await page.evaluate(()=>window.__url)).includes("email"));
+ const bounds=await page.locator(".hotte-public-gift").boundingBox();assert(bounds.x>=0&&bounds.x+bounds.width<=width);
+ await page.evaluate(()=>{window.__rows=[];return window.DEDICALIVRES_HOTTE_CATALOGUE_PUBLIC.start()});assert(await page.locator("#hotte-catalogue-empty").isVisible());
+ await page.evaluate(()=>{window.__failed=true;return window.DEDICALIVRES_HOTTE_CATALOGUE_PUBLIC.start()});assert((await page.locator("#hotte-catalogue-status").innerText()).includes("indisponible"));
+ await page.evaluate(()=>{window.__published=[];window.__auth=true;window.DEDICALIVRES_ADMIN_CONTEXT={getState:()=>({authenticated:window.__auth,status:"ready"})};window.getDedicalivresSupabaseClient=()=>({from(){let payload=null;const q={select(){return q},order(){return q},range(){return Promise.resolve({data:window.__published,count:window.__published.length})},insert(p){payload=p;return q},update(p){payload=p;return q},eq(){return q},maybeSingle(){window.__published=[{offer_id:1,revision:1,...payload}];return Promise.resolve({data:window.__published[0]})}};return q}});window.confirm=()=>true;window.DEDICALIVRES_HOTTE_CATALOGUE_ADMIN.mount(document.getElementById("admin"),[{id:1,status:"valide",title:"Titre",author:"Auteur",medium:"numerique",quantity:2,state_text:"EPUB",cover_url:"",visual_ok:false},{id:2,status:"a_revoir"}])});
+ await page.getByRole("button",{name:"Autoriser la publication"}).waitFor();await page.locator("#admin select").selectOption("numerique");await page.getByRole("button",{name:"Autoriser la publication"}).click();await page.getByRole("button",{name:"Masquer la fiche"}).waitFor();assert.equal(await page.evaluate(()=>window.__published[0].visible),true);
+ await page.getByRole("button",{name:"Masquer la fiche"}).click();await page.getByRole("button",{name:"Autoriser la publication"}).waitFor();assert.equal(await page.evaluate(()=>window.__published[0].visible),false);assert.deepEqual(errors,[]);
+ console.log("PASS Hotte catalogue browser "+width);await context.close();
+}}finally{await browser.close()}
