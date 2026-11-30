@@ -47,7 +47,8 @@ await (async function runHotteBrowserSmoke() {
       document.body.classList.add("v11-is-authorized");
         window.DEDICALIVRES_V11_HOTTE_TOOLS.openWidgets();
       });
-      assert.equal(await page.locator("[data-v11-widget-tab]").count(), 3);
+      assert.equal(await page.locator("[data-v11-widget-tab]").count(), 4);
+      assert.deepEqual(await page.locator("[data-v11-widget-tab]").evaluateAll(nodes=>nodes.map(n=>n.dataset.v11WidgetTab)),["agenda","hotte","helloasso","external"]);
       assert(await page.locator(".v11-partner-widget-shell").isVisible());
       assert.equal(await page.locator(".v11-partner-widget-shell").innerText(), "PARTNER-ORIGINAL-INVARIANT");
       await page.locator('[data-v11-widget-tab="hotte"]').click();
