@@ -93,3 +93,5 @@ await (async function runHotteBrowserSmoke() {
 if (!process.exitCode) await import("./test-admin-v11-hotte-widget-public-browser.mjs");
 
 if (!process.exitCode) await import("./test-admin-v11-hotte-catalogue-browser.mjs");
+
+if (!process.exitCode) await import("./test-admin-v11-partner-campaigns-browser.mjs");

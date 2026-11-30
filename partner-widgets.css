@@ -19,3 +19,5 @@
 [data-dpw-slot="featured"] .dpw-image,.dpw-banner .dpw-image{height:100%;max-height:300px}
 @media(max-width:600px){[data-dpw-slot]{margin:18px auto 24px}.dpw-grid{grid-template-columns:1fr}[data-dpw-slot="featured"] .dpw-card,.dpw-banner{grid-template-columns:1fr}.dpw-image{height:170px}.dpw-copy{padding:16px}}
 @media(prefers-reduced-motion:reduce){.dpw-card *{transition:none!important}}
+
+[data-dpw-slot="directory-link"]{margin:0;max-width:none}

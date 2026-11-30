@@ -9,9 +9,9 @@ CREATE TABLE public.partner_widgets (
  author text NOT NULL CHECK(char_length(btrim(author)) BETWEEN 1 AND 100),
  description text NOT NULL CHECK(char_length(btrim(description)) BETWEEN 1 AND 450),
  kind text NOT NULL CHECK(kind IN ('ulule','card','banner')),
- campaign_url text NOT NULL CHECK(char_length(campaign_url)<=500 AND campaign_url ~ '^https://[a-zA-Z0-9.-]+(/[^[:space:]<>]*|$)' AND campaign_url !~ '[@?#]' AND campaign_url !~ '[[:space:]<>]'),
+ campaign_url text NOT NULL CHECK(char_length(campaign_url)<=500 AND campaign_url ~ '^https://[a-zA-Z0-9.-]+(/[^[:space:]<>]*|$)' AND campaign_url !~ '[@?#%]' AND position(chr(92) in campaign_url)=0 AND campaign_url !~ '[[:space:]<>]'),
  embed_url text NOT NULL DEFAULT '' CHECK(embed_url='' OR (char_length(embed_url)<=500 AND embed_url ~ '^https://((fr|www|en|es|de|it)[.])?ulule[.]com/([a-zA-Z0-9_-]+/)*widget(/[a-zA-Z0-9_-]+)*/?$')),
- image_url text NOT NULL DEFAULT '' CHECK(image_url='' OR (char_length(image_url)<=500 AND image_url ~ '^https://(dedicalivres[.]fr|pub-45a59368068e48578d3b1a1bb519c543[.]r2[.]dev)/[a-zA-Z0-9_./%-]+$' AND image_url !~ '[.][.]')),
+ image_url text NOT NULL DEFAULT '' CHECK(image_url='' OR (char_length(image_url)<=500 AND image_url ~ '^https://(dedicalivres[.]fr|pub-45a59368068e48578d3b1a1bb519c543[.]r2[.]dev)/[a-zA-Z0-9_./%-]+$' AND image_url !~ '[.][.]' AND image_url !~* '%(2e|2f|5c)')),
  voluntary boolean NOT NULL DEFAULT true,
  enabled boolean NOT NULL DEFAULT false,
  featured boolean NOT NULL DEFAULT false,
@@ -19,6 +19,7 @@ CREATE TABLE public.partner_widgets (
  priority integer NOT NULL DEFAULT 0 CHECK(priority BETWEEN 0 AND 100),
  starts_on date NOT NULL, ends_on date NOT NULL CHECK(ends_on>=starts_on),
  revision integer NOT NULL DEFAULT 1 CHECK(revision>=1),
+ CHECK(NOT enabled OR voluntary),
  CHECK(kind='ulule' OR embed_url=''),
  CHECK(kind<>'ulule' OR campaign_url ~ '^https://((fr|www|en|es|de|it)[.])?ulule[.]com/[a-zA-Z0-9_-]+/?$')
 );

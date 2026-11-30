@@ -247,3 +247,5 @@ await import("./test-admin-v11-hotte-widget-rls-pg.mjs");
 await import("./test-admin-v11-hotte-offers-rls-pg.mjs");
 
 await import("./test-admin-v11-hotte-catalogue-rls-pg.mjs");
+
+await import("./test-admin-v11-partner-campaigns-rls-pg.mjs");
