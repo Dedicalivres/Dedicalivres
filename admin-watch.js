@@ -3631,7 +3631,7 @@
         </div>
 
         <div class="watch-result-actions">
-          ${isActiveWorkflow && (!isServerOnly || (workflowState === "ready" && hasDurableContent)) ? `<button class="cyber-btn-primary" data-watch-examine="${index}" aria-controls="watch-candidate-detail-${index}" aria-expanded="false" type="button">Examiner</button>` : ""}
+          ${isActiveWorkflow && hasDurableContent ? `<button class="cyber-btn-primary" data-watch-examine="${index}" aria-controls="watch-candidate-detail-${index}" aria-expanded="false" type="button">Examiner</button>` : ""}
           <a class="cyber-btn-secondary" href="${escapeAttr(sourceHref)}" target="_blank" rel="noopener noreferrer">Ouvrir la source</a>
           ${officialHref && officialHref !== sourceHref ? `<a class="cyber-btn-secondary" href="${escapeAttr(officialHref)}" target="_blank" rel="noopener noreferrer">Site officiel</a>` : ""}
           ${canMarkHandled || canReject ? `
@@ -3655,7 +3655,7 @@
                 : "Élément écarté"
         )}</p>` : ""}
 
-        ${isActiveWorkflow && (!isServerOnly || (workflowState === "ready" && hasDurableContent)) ? `
+        ${isActiveWorkflow && hasDurableContent ? `
           <section id="watch-candidate-detail-${index}" class="watch-candidate-detail" data-watch-candidate-detail="${index}" hidden aria-label="Détails du candidat">
             <h5 tabindex="-1">Examiner la fiche</h5>
             <div class="watch-detail-signals">
@@ -3676,7 +3676,8 @@
             ${renderWatchCandidateEditor(result, index)}
             ${renderWatchSubmissionPreview(result, index)}
             <div class="watch-result-actions watch-detail-actions">
-              <button class="cyber-btn-primary" data-watch-submit="${index}" type="button">Envoyer en soumission</button>
+              <button class="cyber-btn-primary" data-watch-submit="${index}" type="button"${workflowState === "ready" ? "" : " disabled"}>Envoyer en soumission</button>
+              ${workflowState === "review" ? `<p class="watch-status">Relis et complète la fiche, puis enregistre-la via « Modifier la fiche » avant de l’envoyer en soumission.</p>` : ""}
               <button class="cyber-btn-primary" data-watch-copy="${index}" type="button">Copier la fiche</button>
             </div>
           </section>
