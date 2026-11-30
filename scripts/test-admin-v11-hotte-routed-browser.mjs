@@ -71,8 +71,9 @@ try{
    // Real admin.html + real shell/context under mocked authorized session.
    await page.locator('[data-view="tools"]:visible').first().click();
    await page.locator('[data-tool-open="partners"]').first().click();
-   await page.waitForFunction(()=>document.querySelectorAll('[data-v11-widget-tab]').length===3);
+   await page.waitForFunction(()=>document.querySelectorAll('[data-v11-widget-tab]').length===4);
    assert(await page.locator('[data-v11-widget-tab="agenda"]').isVisible());
+      assert(await page.locator('[data-v11-widget-tab="external"]').isVisible());
    assert(await page.locator('.v11-partner-widget-shell').isVisible());
    await page.locator('[data-v11-widget-tab="hotte"]').click();
    assert(await page.locator('#v11-widget-hotte').isVisible());

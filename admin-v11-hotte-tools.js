@@ -24,6 +24,7 @@
           <button type="button" data-v11-widget-tab="agenda" aria-selected="true">Agenda · partenaires</button>
           <button type="button" data-v11-widget-tab="hotte" aria-selected="false">Hotte de Noël</button>
           <button type="button" data-v11-widget-tab="helloasso" aria-selected="false">HelloAsso · dons</button>
+          <button type="button" data-v11-widget-tab="external" aria-selected="false">Widgets externes</button>
         </nav>
       `);
 
@@ -56,6 +57,7 @@
           <div class="v11-hotte-lock">La visibilité du widget est indépendante du concours : aucun effet sur les inscriptions, les lots ou le tirage.</div>
         </section>
 
+        <section class="v11-hotte-addon" id="v11-widget-external" hidden aria-label="Widgets externes"></section>
         <section class="v11-hotte-addon" id="v11-widget-helloasso" hidden aria-label="Widget HelloAsso">
           <div class="v11-hotte-intro">
             <div><p class="v11-section-label">SOUTIEN À L'ASSOCIATION</p><h3>Widget HelloAsso</h3>
@@ -101,9 +103,9 @@
     });
     const agenda = panel.querySelector(".v11-partner-widget-shell");
     if (agenda) agenda.hidden = name !== "agenda";
-    for (const value of ["hotte", "helloasso"]) {
+    for (const value of ["hotte", "helloasso", "external"]) {
       const block = document.getElementById("v11-widget-" + value);
-      if (block) { block.hidden = value !== name; if(value === "hotte" && name === "hotte") window.DEDICALIVRES_HOTTE_WIDGET?.openAdmin(block); }
+      if (block) { block.hidden = value !== name; if(value === "hotte" && name === "hotte") window.DEDICALIVRES_HOTTE_WIDGET?.openAdmin(block); if(value === "external" && name === "external") window.DPW_ADMIN?.mount(block); }
     }
   }
 
