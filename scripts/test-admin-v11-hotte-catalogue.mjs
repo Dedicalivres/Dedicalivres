@@ -1,0 +1,10 @@
+import assert from "node:assert/strict";import fs from "node:fs";import vm from "node:vm";
+const w={};vm.runInNewContext(fs.readFileSync("hotte-noel/catalogue.js","utf8"),{window:w,document:{currentScript:null},URL});
+const p=w.DEDICALIVRES_HOTTE_CATALOGUE_PUBLIC;
+const row={title:"Livre fictif",author:"Auteur fictif",medium:"papier",condition_code:"neuf",quantity:2,cover_url:""};
+assert(p.valid(row));assert(!p.valid({...row,quantity:0}));assert(!p.valid({...row,medium:"numerique"}));assert(!p.valid({...row,condition_code:"__proto__"}));assert(!p.valid({...row,cover_url:"javascript:alert(1)"}));assert(!p.cover("https://example.test/cover?token=secret"));assert(p.cover("https://example.test/cover.jpg"));
+vm.runInNewContext(fs.readFileSync("admin-v11-hotte-catalogue.js","utf8"),{window:w});
+const a=w.DEDICALIVRES_HOTTE_CATALOGUE_ADMIN;assert.equal(a.allowed({medium:"numerique"}).join(","),"numerique");assert.equal(a.allowed({medium:"papier"}).length,6);assert(!a.safeCover("https://user@example.test/a.jpg"));assert(!a.safeCover("https://example.test/a.jpg?secret=1"));
+const sql=fs.readFileSync("docs/HOTTE_CATALOGUE_01_SCHEMA_PROPOSE.sql","utf8");assert.match(sql,/ENABLE ROW LEVEL SECURITY/);assert.match(sql,/status='valide'/);assert.match(sql,/DATE '2026-12-01'/);assert.doesNotMatch(sql.slice(sql.indexOf("CREATE TABLE"),sql.indexOf("ALTER TABLE")),/email|proposed_delivery|state_text|reason|ref text/);
+const html=fs.readFileSync("hotte-noel/index.html","utf8");assert.match(html,/INSCRIPTIONS LECTEURS NON OUVERTES/);assert.match(html,/Tirage non ouvert/);assert.doesNotMatch(html,/<form\b/i);assert.equal((html.match(/<img[^>]+images\.unsplash\.com/gi)||[]).length,5);
+console.log("PASS Hotte catalogue: projection, public rendering guards, date and closed contest");

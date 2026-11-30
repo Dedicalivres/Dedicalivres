@@ -1,0 +1,8 @@
+# HOTTE-CATALOGUE-01 — candidat non déployé
+Projection publique sans adresse e-mail, référence de message, état libre ou modalité privée. RLS public: uniquement visible=true à partir du 1 décembre Paris. Les administrateurs lisent les fiches masquées. Pas de publication automatique.
+ADMIN: sélectionner l'état exact, choisir la couverture publique vérifiée (facultative, HTTPS sans paramètres/jetons), confirmer le titre, le nom public et la quantité. Une action explicite après validation privée est indispensable. Masquer une fiche n'annule pas les exemplaires ni l'engagement de l'auteur : annulation de lot et gel du tirage à qualifier séparément.
+Le serveur copie les seuls champs publics depuis une proposition validée et journalise publication/retrait dans l'historique privé. Aucune écriture directe des champs copiés. Révision optimiste.
+Vitrine: cartes responsive, fallback sans couverture, catalogue vide si aucun cadeau. Erreur réseau distincte. Lecture REST avec clé publiable, sans session, aucune requête au registre privé. Limite 1000 ouvrages (refus des résultats tronqués).
+SQL proposé, non appliqué. Tests navigateur Chromium/WebKit, logique statique, PostgreSQL jetable; après CI et accord appliquer la migration, contrôler RLS/0 lignes puis fusionner et recetter sur Safari/iPhone.
+PR #301 appel auteurs touche une autre section de la même page; préserver les deux modifications. Ne pas modifier inscriptions, tirage, noindex ou collecte HelloAsso.
+Retour arrière: masquer les fiches, revert du code; conserver les données privées et la projection masquée. Aucun cadeau fictif en production.

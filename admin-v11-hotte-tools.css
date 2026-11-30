@@ -98,3 +98,6 @@
 
 /* Private offer registry */
 .hotte-offer-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin:12px 0}.hotte-offer-fields h4{grid-column:1/-1}.hotte-offer-fields label{display:grid;gap:6px;min-width:0}.hotte-offer-fields input:not([type=checkbox]),.hotte-offer-fields select,.hotte-offer-fields textarea{width:100%;min-width:0;background:#102633;color:#e5eff1;border:1px solid #426264;border-radius:8px;padding:10px;font:inherit}#hotte-offers-real [data-list] p{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}#hotte-offers-real [hidden]{display:none!important}
+
+/* Public catalogue controls inside the private registry. */
+#hotte-offers-real [data-catalogue]{margin-top:24px}#hotte-offers-real [data-catalogue] article{margin:12px 0;display:grid;gap:12px}#hotte-offers-real [data-catalogue] label{display:flex;flex-wrap:wrap;gap:8px;align-items:center}#hotte-offers-real [data-catalogue] select{background:#102633;color:#e5eff1;border:1px solid #426264;border-radius:8px;padding:8px;max-width:100%}
