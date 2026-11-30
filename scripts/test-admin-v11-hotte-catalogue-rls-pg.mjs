@@ -6,14 +6,16 @@ async function role(name,uid){await c.query("RESET ROLE");await c.query("SELECT 
 async function deny(sql,params,code){await c.query("SAVEPOINT denied");await assert.rejects(c.query(sql,params),{code});await c.query("ROLLBACK TO denied")}
 try{
  await c.query(fs.readFileSync("docs/HOTTE_CATALOGUE_01_SCHEMA_PROPOSE.sql","utf8"));await c.query("BEGIN");await role("authenticated",admin);
- const id=(await c.query("INSERT INTO public.hotte_author_offers(ref,author,email,title,quantity,medium,state_text,cover_url,proposed_delivery) VALUES('CAT-FIXTURE','Auteur fictif','private@example.test','Livre fictif',2,'papier','Neuf','https://example.test/cover.jpg','PRIVATE REMARK') RETURNING id")).rows[0].id;
+ await deny("INSERT INTO public.hotte_author_offers(ref,author,email,title,quantity,medium,state_text) VALUES('PAPER-REJECT','Auteur de recette','a@example.test','Papier interdit',1,'papier','Neuf')",[],"23514");
+ const id=(await c.query("INSERT INTO public.hotte_author_offers(ref,author,email,title,quantity,medium,state_text,cover_url,proposed_delivery) VALUES('CAT-FIXTURE','Auteur fictif','private@example.test','Livre fictif',2,'numerique','EPUB','https://example.test/cover.jpg','PRIVATE REMARK') RETURNING id")).rows[0].id;
+ await deny("INSERT INTO public.hotte_catalogue(offer_id,visible,condition_code) VALUES($1,true,'numerique')",[id],"23514");
+ await c.query("UPDATE public.hotte_author_offers SET status='valide',reason='Vérifié',delivery='numerique_autorise',rights_ok=true,visual_ok=true WHERE id=$1",[id]);
+ await role("anon",null);await deny("INSERT INTO public.hotte_catalogue(offer_id,visible,condition_code) VALUES($1,true,'numerique')",[id],"42501");assert.equal((await c.query("SELECT * FROM public.hotte_catalogue")).rowCount,0);
+ await role("authenticated",other);await deny("INSERT INTO public.hotte_catalogue(offer_id,visible,condition_code) VALUES($1,true,'numerique')",[id],"42501");
+ await role("authenticated",admin);await deny("INSERT INTO public.hotte_catalogue(offer_id,visible,condition_code,title) VALUES($1,true,'numerique','Forged')",[id],"42501");
  await deny("INSERT INTO public.hotte_catalogue(offer_id,visible,condition_code) VALUES($1,true,'neuf')",[id],"23514");
- await c.query("UPDATE public.hotte_author_offers SET status='valide',reason='Vérifié',delivery='papier_port_offert',visual_ok=true WHERE id=$1",[id]);
- await role("anon",null);await deny("INSERT INTO public.hotte_catalogue(offer_id,visible,condition_code) VALUES($1,true,'neuf')",[id],"42501");assert.equal((await c.query("SELECT * FROM public.hotte_catalogue")).rowCount,0);
- await role("authenticated",other);await deny("INSERT INTO public.hotte_catalogue(offer_id,visible,condition_code) VALUES($1,true,'neuf')",[id],"42501");
- await role("authenticated",admin);await deny("INSERT INTO public.hotte_catalogue(offer_id,visible,condition_code,title) VALUES($1,true,'neuf','Forged')",[id],"42501");
- await c.query("INSERT INTO public.hotte_catalogue(offer_id,visible,condition_code,include_cover) VALUES($1,true,'neuf',true)",[id]);
- const cat=(await c.query("SELECT * FROM public.hotte_catalogue WHERE offer_id=$1",[id])).rows[0];assert.equal(cat.title,"Livre fictif");assert.equal(cat.quantity,2);assert.equal(cat.cover_url,"https://example.test/cover.jpg");assert(!JSON.stringify(cat).includes("PRIVATE REMARK"));assert(!JSON.stringify(cat).includes("private@example.test"));
+ await c.query("INSERT INTO public.hotte_catalogue(offer_id,visible,condition_code,include_cover) VALUES($1,true,'numerique',true)",[id]);
+ const cat=(await c.query("SELECT * FROM public.hotte_catalogue WHERE offer_id=$1",[id])).rows[0];assert.equal(cat.title,"Livre fictif");assert.equal(cat.quantity,2);assert.equal(cat.file_format,"EPUB");assert.equal(cat.cover_url,"https://example.test/cover.jpg");assert(!JSON.stringify(cat).includes("PRIVATE REMARK"));assert(!JSON.stringify(cat).includes("private@example.test"));
  await role("anon",null);const afterStart=(await c.query("SELECT (now() AT TIME ZONE 'Europe/Paris')::date >= DATE '2026-12-01' AS allowed")).rows[0].allowed;
  assert.equal((await c.query("SELECT * FROM public.hotte_catalogue")).rowCount,afterStart?1:0);await deny("SELECT * FROM public.hotte_author_offers",[],"42501");
  await role("authenticated",other);assert.equal((await c.query("UPDATE public.hotte_catalogue SET visible=false WHERE offer_id=$1",[id])).rowCount,0);

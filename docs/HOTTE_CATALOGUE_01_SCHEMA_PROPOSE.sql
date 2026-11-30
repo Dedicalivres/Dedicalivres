@@ -1,12 +1,15 @@
 -- HOTTE-CATALOGUE-01: migration candidate, no seeded gifts.
 BEGIN;
+-- Exclusively digital; refuse migration if incompatible offers already exist.
+ALTER TABLE public.hotte_author_offers ADD CONSTRAINT hotte_offers_digital_only CHECK(medium='numerique' AND delivery IN ('','numerique_autorise') AND state_text IN ('EPUB','PDF','EPUB et PDF','Autre format numérique'));
 CREATE TABLE public.hotte_catalogue (
  offer_id bigint PRIMARY KEY REFERENCES public.hotte_author_offers(id),
  visible boolean NOT NULL DEFAULT false,
- condition_code text NOT NULL CHECK(condition_code IN ('neuf','neuf_dedicace','occasion','occasion_dedicace','abime','abime_dedicace','numerique')),
+ condition_code text NOT NULL CHECK(condition_code='numerique'),
  include_cover boolean NOT NULL DEFAULT false,
- title text NOT NULL, author text NOT NULL, medium text NOT NULL CHECK(medium IN ('papier','numerique')),
+ title text NOT NULL, author text NOT NULL, medium text NOT NULL CHECK(medium='numerique'),
  quantity integer NOT NULL CHECK(quantity BETWEEN 1 AND 100),
+ file_format text NOT NULL CHECK(file_format IN ('EPUB','PDF','EPUB et PDF','Autre format numérique')),
  cover_url text NOT NULL DEFAULT '' CHECK(cover_url='' OR (char_length(cover_url)<=1000 AND cover_url ~ '^https://[^/@?#[:space:]]+(/[^@?#[:space:]]*)?$')),
  revision integer NOT NULL DEFAULT 1 CHECK(revision>=1),
  published_at timestamptz, updated_at timestamptz NOT NULL DEFAULT now(),
@@ -27,9 +30,9 @@ CREATE FUNCTION private.hotte_catalogue_guard() RETURNS trigger LANGUAGE plpgsql
 DECLARE src public.hotte_author_offers%ROWTYPE;
 BEGIN
  IF NOT private.is_admin() OR auth.uid() IS NULL THEN RAISE EXCEPTION 'ADMIN requis' USING ERRCODE='42501'; END IF;
- SELECT * INTO src FROM public.hotte_author_offers WHERE id=NEW.offer_id AND status='valide';
+ SELECT * INTO src FROM public.hotte_author_offers WHERE id=NEW.offer_id AND status='valide' AND medium='numerique' AND rights_ok AND delivery='numerique_autorise';
  IF NOT FOUND THEN RAISE EXCEPTION 'Proposition non validée' USING ERRCODE='23514'; END IF;
- NEW.title:=src.title; NEW.author:=src.author; NEW.medium:=src.medium; NEW.quantity:=src.quantity;
+ NEW.title:=src.title; NEW.author:=src.author; NEW.medium:=src.medium; NEW.quantity:=src.quantity; NEW.file_format:=src.state_text;
  IF NEW.include_cover THEN
    IF NOT src.visual_ok OR src.cover_url='' OR src.cover_url !~ '^https://[^/@?#[:space:]]+(/[^@?#[:space:]]*)?$' THEN
       RAISE EXCEPTION 'Couverture publique non qualifiée' USING ERRCODE='23514';
