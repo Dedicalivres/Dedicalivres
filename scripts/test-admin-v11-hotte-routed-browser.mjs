@@ -59,7 +59,7 @@ try{
    const visible=id=>{const e=document.querySelector(id);return !!e&&getComputedStyle(e).display!=='none'&&e.getClientRects().length>0};
    function sample(){if(document.getElementById('v11-login-form'))frames.push({t:performance.now(),login:visible('#v11-login-form'),auth:visible('#v11-auth-gate'),app:visible('.v11-app'),pending:visible('#v11-session-pending')});requestAnimationFrame(sample)}requestAnimationFrame(sample);
   },{event});
-  await context.route('**/*',async route=>{const req=route.request(),u=new URL(req.url());if(req.method()!=='GET'||u.origin!=='http://ux-fixture.test'){blocked.push({method:req.method(),origin:u.origin});return route.abort()}if(u.pathname==='/'+pageName)return route.fulfill({contentType:'text/html',body:html});if(u.pathname==='/assets/brand/logo-dedicalivres-sombre.webp')return route.fulfill({contentType:'image/webp',body:fs.readFileSync(root+u.pathname)});if(scripts.includes(u.pathname.slice(1))){await gate;return route.fulfill({contentType:'text/javascript',body:asset(u.pathname.slice(1))})}return route.fulfill({status:404,body:''})});
+  await context.route('**/*',async route=>{const req=route.request(),u=new URL(req.url());if(req.method()!=='GET'||u.origin!=='http://ux-fixture.test'){blocked.push({method:req.method(),origin:u.origin,pathname:u.pathname});return route.abort()}if(u.pathname==='/'+pageName)return route.fulfill({contentType:'text/html',body:html});if(u.pathname==='/assets/brand/logo-dedicalivres-sombre.webp')return route.fulfill({contentType:'image/webp',body:fs.readFileSync(root+u.pathname)});if(scripts.includes(u.pathname.slice(1))){await gate;return route.fulfill({contentType:'text/javascript',body:asset(u.pathname.slice(1))})}return route.fulfill({status:404,body:''})});
   await page.goto('http://ux-fixture.test/'+pageName,{waitUntil:'commit'});await page.locator('#v11-login-form').waitFor({state:'attached'});await page.waitForTimeout(80);
   assert.equal(await page.locator('.v11-app').isVisible(),false);assert.equal(await page.locator('#v11-login-form').isVisible(),before);
   await page.screenshot({path:path.join(out,`${pageName}-${width}-boot.png`)});releaseScripts();await page.waitForFunction(()=>window.__lab.calls.some(x=>x.name==='getSession'));
@@ -112,7 +112,7 @@ try{
  assert.deepEqual(errors,[]);
 // The visitor iframe URL is expected, but the test must still block it.
 const unexpectedRequests=blocked.filter(item=>!(item.method==='GET' &&
- item.origin==='https://dedicalivres-hotte-he08-demonstration-1quymkl6r.vercel.app'));
+ item.origin==='https://dedicalivres.fr' && item.pathname==='/hotte-noel/'));
 assert.deepEqual(unexpectedRequests,[]);
 fs.writeFileSync(path.join(out,'results.json'),JSON.stringify({before,checks,measurements,errors,blocked,dialogs,production_requests:0,real_submissions:0},null,2));
 }finally{await browser?.close()}

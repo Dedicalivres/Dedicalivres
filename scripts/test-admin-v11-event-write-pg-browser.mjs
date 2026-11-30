@@ -240,3 +240,6 @@ try{
  if(server)await new Promise(resolve=>server.close(resolve));
  await pool.end();
 }
+
+// Reuse the same disposable fixture only after its original event tests completed.
+await import("./test-admin-v11-hotte-widget-rls-pg.mjs");

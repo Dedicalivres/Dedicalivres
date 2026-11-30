@@ -3,7 +3,7 @@
   "use strict";
 
   // H-E08 laboratory only. No Supabase calls, writes, payments, or mail dispatches.
-  const PUBLIC_PREVIEW = "https://dedicalivres-hotte-he08-demonstration-1quymkl6r.vercel.app/";
+  const PUBLIC_PREVIEW = "https://dedicalivres.fr/hotte-noel/";
   const FLOATING_PREVIEW = "https://dedicalivres-hotte-he08-demonstration-25tphmydc.vercel.app/site-widgets.html";
 
   const initialLots = Object.freeze([
@@ -38,8 +38,8 @@
         <section class="v11-hotte-addon" id="v11-widget-hotte" hidden aria-label="Widget Hotte de Noël">
           <div class="v11-hotte-intro">
             <div><p class="v11-section-label">ÉVÉNEMENT · NOËL 2026</p><h3>Widget flottant de la Hotte</h3>
-              <p>Design approuvé : ouverture déployée, réduction au logo, réouverture au clic. Démonstration sans activation sur le site.</p></div>
-            <span class="v11-chip neutral">LABORATOIRE</span>
+              <p>Design approuvé : ouverture déployée, réduction au logo, réouverture au clic. Réglages distincts de la gestion du concours.</p></div>
+            <span class="v11-chip neutral">WIDGET</span>
           </div>
           <div class="v11-hotte-widget-stage" aria-label="Aperçu fictif du widget flottant">
             <div class="v11-hotte-stage-site"><strong>Dédicalivres</strong><p>Accueil du site · Aperçu de placement</p></div>
@@ -50,7 +50,7 @@
                   <div><strong>La communauté des auteurs de Dédicalivres prend part à l’aventure !</strong>
                     <p>Des auteurs partagent leurs histoires et offrent des livres aux lecteurs.</p></div>
                 </div>
-                <span class="v11-hotte-float-link">Découvrir la Hotte</span>
+                <a class="v11-hotte-float-link" href="${PUBLIC_PREVIEW}" target="_blank" rel="noopener noreferrer">Découvrir la Hotte</a>
               </div>
               <button type="button" class="v11-hotte-float-reduced" id="v11-hotte-expand" aria-label="Déployer le widget Hotte" hidden>
                 <span class="v11-hotte-seal" aria-hidden="true"><small>LA HOTTE</small><strong>NOËL</strong><em>2026</em></span>
@@ -58,9 +58,9 @@
             </div>
           </div>
           <p class="v11-hotte-note">Emplacement prévu : accueil Dédicalivres, en bas à droite. Les commandes ci-dessus ne changent que cet aperçu.</p>
-          <p class="v11-hotte-links"><a href="${FLOATING_PREVIEW}" target="_blank" rel="noopener noreferrer">Voir la simulation complète du widget</a>
+          <p class="v11-hotte-links"><a href="${FLOATING_PREVIEW}" target="_blank" rel="noopener noreferrer">Voir la simulation historique du widget</a>
             <a href="${PUBLIC_PREVIEW}" target="_blank" rel="noopener noreferrer">Voir la Hotte côté visiteur</a></p>
-          <div class="v11-hotte-lock">Publication désactivée : aucune date d'ouverture validée, aucune inscription réelle et aucun widget ajouté à dedicalivres.fr.</div>
+          <div class="v11-hotte-lock">La visibilité du widget est indépendante du concours : aucun effet sur les inscriptions, les lots ou le tirage.</div>
         </section>
 
         <section class="v11-hotte-addon" id="v11-widget-helloasso" hidden aria-label="Widget HelloAsso">
@@ -110,7 +110,7 @@
     if (agenda) agenda.hidden = name !== "agenda";
     for (const value of ["hotte", "helloasso"]) {
       const block = document.getElementById("v11-widget-" + value);
-      if (block) block.hidden = value !== name;
+      if (block) { block.hidden = value !== name; if(value === "hotte" && name === "hotte") window.DEDICALIVRES_HOTTE_WIDGET?.openAdmin(block); }
     }
   }
 
@@ -170,11 +170,11 @@
           </div>
           <section class="v11-hotte-section" id="v11-hotte-visiteur" hidden>
             <div class="v11-hotte-visitor-head"><div><h4>Visiteur : prévisualisation de la Hotte</h4>
-              <p>Page fictive isolée du navigateur administrateur. Aucune donnée personnelle ni clé Supabase ne lui est transmise.</p></div>
+              <p>Vitrine publique isolée du navigateur administrateur. Aucune donnée personnelle ni clé Supabase ne lui est transmise.</p></div>
               <a href="${PUBLIC_PREVIEW}" target="_blank" rel="noopener noreferrer">Ouvrir dans un onglet séparé</a>
             </div>
             <div class="v11-hotte-preview-frame">
-              <iframe id="v11-hotte-visitor-iframe" title="Aperçu fictif du site visiteur de la Hotte de Noël"
+              <iframe id="v11-hotte-visitor-iframe" title="Aperçu public de la Hotte de Noël"
                 sandbox="allow-scripts" referrerpolicy="no-referrer" loading="lazy"></iframe>
             </div>
             <p class="v11-hotte-note">Si le navigateur bloque l'aperçu intégré, utilisez le lien ci-dessus. Ce cadre ne doit jamais charger une page de gestion authentifiée.</p>
