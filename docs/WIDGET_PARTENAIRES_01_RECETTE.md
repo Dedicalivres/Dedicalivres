@@ -4,3 +4,5 @@ Emplacements : une vedette après la présentation associative, quatre autres pr
 SQL proposé uniquement. CI statique, navigateur et PostgreSQL jetable à qualifier. Avant fusion : vérifier Safari/iPhone, consentement et URL officielle Ulule. Ne pas activer automatiquement. Aucun projet réel/fictif en production. Annulation : couper interrupteur et revert des fichiers sans effacer le registre. 
 
 Le serveur refuse aussi les campagnes non bénévoles activées. Le lien de pied de page vers l’annuaire ne s’affiche que si des campagnes sont actives. Tests navigateur : 20 projets, aucune iframe avant consentement, formulaire/aperçu, activation générale simulée, mobile et état vide. PostgreSQL jetable : rejet domaine trompeur, dates, refus publication non bénévole, RLS et révision.
+
+Recette du 30/11 : l'ancien test imposait trois onglets. Adaptation explicite à quatre (conservation Agenda, Hotte et HelloAsso). Ne pas confondre succès SQL et validation navigateur. Le code officiel d'Ulule pour une campagne réelle et le consentement aux traceurs restent à contrôler avant activation de l'iframe.
