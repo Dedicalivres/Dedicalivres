@@ -12,6 +12,8 @@ on:
       - 'tests/admin-origin.test.cjs'
       - 'admin-v11-hotte-tools.js'
       - 'admin-v11-hotte-tools.css'
+      - 'hotte-noel/**'
+      - 'scripts/test-hotte-2026-calendar.mjs'
       - 'scripts/test-admin-v11-hotte-*.mjs'
       - 'partner-widgets.js'
       - 'partner-widgets.css'
@@ -48,6 +50,8 @@ jobs:
           node --test tests/admin-origin.test.cjs
           node --check scripts/test-admin-v11-hotte-browser.mjs
           node scripts/test-admin-v11-hotte-tools.mjs
+          node scripts/test-admin-v11-hotte-catalogue.mjs
+          node scripts/test-hotte-2026-calendar.mjs
           node --check partner-widgets.js
           node --check admin-v11-partner-campaigns.js
           node scripts/test-admin-v11-partner-campaigns.mjs

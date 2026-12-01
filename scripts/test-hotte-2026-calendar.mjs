@@ -1,0 +1,10 @@
+import assert from "node:assert/strict";
+import fs from "node:fs";
+const html=fs.readFileSync("hotte-noel/index.html","utf8");
+assert.match(html,/12 décembre 2026[\s\S]*24 décembre 2026 \(23 h 59, heure de Paris\)/);
+assert.match(html,/25 décembre 2026 à 8 h, heure de Paris/);
+assert.match(html,/INSCRIPTIONS LECTEURS NON OUVERTES/);
+assert.match(html,/Tirage non ouvert/);
+assert.deepEqual([...html.matchAll(/<form\b[^>]*>/gi)].map(m=>m[0].match(/id="([^"]+)"/)?.[1]),["hotte-author-form"]);
+assert.match(html,/ne détient, ne collecte, ni ne stocke les fichiers des ouvrages/);
+console.log("PASS calendrier Hotte 2026, fermeture lecteurs et tirage, remise directe préservée");
