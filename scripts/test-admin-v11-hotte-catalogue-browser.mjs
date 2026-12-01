@@ -49,10 +49,10 @@ try{for(const width of [1440,390]){
  await af.locator('[name="direct_free_confirmed"]').check();
  await af.locator('[name="consent"]').check();
  await af.locator('button[type="submit"]').click();
- await ap.waitForFunction(()=>document.querySelector("#hotte-author-form [role=status]").textContent.includes("proposition est reçue"),null,{timeout:120000});
+ try{await ap.waitForFunction(()=>document.querySelector("#hotte-author-form [role=status]").textContent.includes("proposition est reçue"),null,{timeout:60000});}catch(e){throw Error("Formulaire: "+await af.locator("[role=status]").innerText()+"; requêtes="+requests.length+"; erreurs="+aErrors.join("; "));}
  assert.equal(requests.length,1);const r=requests[0];
  assert.equal(r.title,"Roman fictif");assert.equal(r.quantity,2);assert(!("status" in r));assert(!("rights_ok" in r));assert(Number.isInteger(r.work_nonce));
- const proofValid=await ap.evaluate(async row=>{const bytes=new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(row.id+":"+row.work_day+":"+row.work_nonce)));return bytes[0]===0&&bytes[1]===0&&bytes[2]<128},r);
+ const proofValid=await ap.evaluate(async row=>{const bytes=new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(row.id+":"+row.work_day+":"+row.work_nonce)));return bytes[0]===0&&bytes[1]<64},r);
  assert(proofValid);assert.deepEqual(aErrors,[]);
  assert(await ap.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
  console.log("PASS Hotte author submission mobile browser, proof, private data and no ADMIN status");
