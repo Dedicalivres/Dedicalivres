@@ -30,7 +30,7 @@
   for(let start=0;start<16777216;start+=128){
    if(start%2048===0)status.textContent="Vérification anti-robot en cours…";
    const hashes=await Promise.all(Array.from({length:128},(_,i)=>crypto.subtle.digest("SHA-256",enc.encode(prefix+(start+i)))));
-   const hit=hashes.findIndex(h=>{const b=new Uint8Array(h);return b[0]===0&&b[1]<64;});
+   const hit=hashes.findIndex(h=>{const b=new Uint8Array(h);return b[0]===0&&b[1]<4;});
    if(hit>=0){proof={id:ref,work_day:day,work_nonce:start+hit};return proof;}
   }
   throw Error("Vérification anti-robot non aboutie. Réessaie.");
