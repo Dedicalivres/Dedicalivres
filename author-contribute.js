@@ -187,9 +187,20 @@
 
   function renderPreview(url, alt = "") {
     if (!preview) return;
-    preview.innerHTML = url
-      ? `<img src="${escapeAttribute(url)}" alt="${escapeAttribute(alt)}" />`
-      : "";
+    preview.innerHTML = "";
+    preview.classList.toggle("is-visible", Boolean(url));
+    if (!url) return;
+    const image = document.createElement("img");
+    image.alt = alt;
+    image.addEventListener("error", () => {
+      if (!preview.contains(image)) return;
+      preview.classList.remove("is-visible");
+      if (previewObjectUrl && url === previewObjectUrl) {
+        setFeedback("Aperçu du portrait indisponible. Vous pouvez choisir une autre photo ou retirer le portrait pour envoyer sans photo.", "error");
+      }
+    });
+    image.src = url;
+    preview.appendChild(image);
   }
 
   async function submitContribution(event) {
