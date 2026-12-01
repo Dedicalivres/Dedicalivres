@@ -3,7 +3,7 @@
  const form=document.getElementById("hotte-author-form"), button=document.getElementById("hotte-author-open");
  if(!form||!button)return;
  const status=form.querySelector("[role=status]"), submit=form.querySelector('[type=submit]');
- let id=null,busy=false;
+ let id=null,busy=false,proof=null;
  button.disabled=false;
  button.addEventListener("click",()=>{form.hidden=false;button.setAttribute("aria-expanded","true");form.elements.author.focus();form.scrollIntoView({block:"start",behavior:"auto"});});
  const trim=(f,k)=>String(f.get(k)||"").trim();
@@ -22,6 +22,19 @@
    throw Error("La couverture reste trop volumineuse. Choisis une image plus légère.");
   }finally{URL.revokeObjectURL(url);}
  }
+ async function work(ref){
+  if(!globalThis.crypto?.subtle)throw Error("La vérification nécessite une connexion HTTPS sécurisée.");
+  const day=new Date().toISOString().slice(0,10);
+  if(proof?.id===ref&&proof.work_day===day)return proof;
+  const enc=new TextEncoder(),prefix=ref+":"+day+":";
+  for(let start=0;start<16777216;start+=128){
+   if(start%8192===0)status.textContent="Vérification anti-robot en cours…";
+   const hashes=await Promise.all(Array.from({length:128},(_,i)=>crypto.subtle.digest("SHA-256",enc.encode(prefix+(start+i)))));
+   const hit=hashes.findIndex(h=>{const b=new Uint8Array(h);return b[0]===0&&b[1]===0&&b[2]<128;});
+   if(hit>=0){proof={id:ref,work_day:day,work_nonce:start+hit};return proof;}
+  }
+  throw Error("Vérification anti-robot non aboutie. Réessaie.");
+ }
  form.addEventListener("submit",async e=>{
   e.preventDefault();if(busy||!form.reportValidity())return;
   const f=new FormData(form);
@@ -33,12 +46,13 @@
   try{
    const c=window.DEDICALIVRES_CONFIG;
    if(!c?.supabaseUrl||!c?.supabaseAnonKey)throw Error("Le service de participation est momentanément indisponible.");
-   const payload={id:id||(id=crypto.randomUUID()),author:trim(f,"author"),email:trim(f,"email").toLowerCase(),title:trim(f,"title"),quantity:Number(f.get("quantity")),file_format:trim(f,"file_format"),territories:trim(f,"territories"),delivery_details:trim(f,"delivery_details"),protection:trim(f,"protection"),book_url:book,cover_url:cover,cover_jpeg:await jpeg(file),rights_confirmed:f.get("rights_confirmed")==="on",direct_free_confirmed:f.get("direct_free_confirmed")==="on",consent:f.get("consent")==="on"};
+   const ref=id||(id=crypto.randomUUID());const verification=await work(ref);status.textContent="Transmission en cours…";
+   const payload={...verification,author:trim(f,"author"),email:trim(f,"email").toLowerCase(),title:trim(f,"title"),quantity:Number(f.get("quantity")),file_format:trim(f,"file_format"),territories:trim(f,"territories"),delivery_details:trim(f,"delivery_details"),protection:trim(f,"protection"),book_url:book,cover_url:cover,cover_jpeg:await jpeg(file),rights_confirmed:f.get("rights_confirmed")==="on",direct_free_confirmed:f.get("direct_free_confirmed")==="on",consent:f.get("consent")==="on"};
    const url=new URL("/rest/v1/hotte_author_intake",c.supabaseUrl);
    const res=await fetch(url,{method:"POST",headers:{apikey:c.supabaseAnonKey,Authorization:"Bearer "+c.supabaseAnonKey,"Content-Type":"application/json",Prefer:"return=minimal"},body:JSON.stringify(payload),credentials:"omit",cache:"no-store",referrerPolicy:"no-referrer"});
    if(res.status===409){status.textContent="Cette référence existe déjà. Ne renvoie pas la proposition sans nous contacter : "+id;return;}
    if(!res.ok)throw Error("La réception n’a pas pu être confirmée. Réessaie plus tard sans fermer cette page.");
-   const ref=id;id=null;form.reset();status.textContent="Merci ! Ta proposition est reçue et sera examinée avant toute publication. Référence : "+ref;
+   const confirmedRef=id;id=null;proof=null;form.reset();status.textContent="Merci ! Ta proposition est reçue et sera examinée avant toute publication. Référence : "+confirmedRef;
   }catch(err){status.textContent=err instanceof Error?err.message:"Réception non confirmée.";}
   finally{busy=false;submit.disabled=false;}
  });
