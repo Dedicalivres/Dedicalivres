@@ -16,7 +16,7 @@ await (async function runHotteBrowserSmoke() {
 <div id="v11-partner-widget-panel"><section class="v11-partner-widget-shell">PARTNER-ORIGINAL-INVARIANT</section></div>
 <div id="v11-hotte-panel"></div></div></section></main></div>
 <script>window.__adminState={authenticated:false,status:"loading"};window.DEDICALIVRES_ADMIN_CONTEXT={getState(){return window.__adminState;}};</script>
-<script>window.getDedicalivresSupabaseClient=()=>({from(){const q={select(){return q},order(){return q},range(){return Promise.resolve({data:[],count:0,error:null})}};return q}})</script><script src="/admin-v11-hotte-offers.js"></script><script src="/admin-v11-hotte-tools.js"></script></body></html>`;
+<script>window.getDedicalivresSupabaseClient=()=>({from(){const q={select(){return q},is(){return q},order(){return q},range(){return Promise.resolve({data:[],count:0,error:null})}};return q}})</script><script src="/admin-v11-hotte-offers.js"></script><script src="/admin-v11-hotte-tools.js"></script></body></html>`;
 
   const browser = await driver.launch({ headless: true, executablePath: browserEngine === "chromium" ? (process.env.CHROMIUM_EXECUTABLE || undefined) : undefined });
   try {
@@ -71,9 +71,14 @@ await (async function runHotteBrowserSmoke() {
         window.DEDICALIVRES_V11_HOTTE_TOOLS.openHotte();
       });
       await page.locator("#hotte-offers-real [data-private]").waitFor({state:"visible"});
+      await page.getByText("Registre à jour.",{exact:true}).waitFor();
       assert.equal((await page.locator("#v11-hotte-total-lots").innerText()).trim(),"0");
       assert.equal((await page.locator("#v11-hotte-accepted-lots").innerText()).trim(),"0");
+      assert.equal((await page.locator("#v11-hotte-pending-intake").innerText()).trim(),"0");
+      assert(!(await page.locator("#hotte-offers-real [data-receive]").isVisible()));
+      await page.locator("#hotte-offers-real [data-manual] summary").click();
       assert(await page.locator("#hotte-offers-real [data-receive]").isVisible());
+      await page.locator("#hotte-offers-real [data-manual] summary").click();
       await page.screenshot({path:"hotte-browser-evidence/"+browserEngine+"-gestion-"+width+".png",fullPage:true});
       await page.locator('[data-v11-hotte-tab="visiteur"]').click();
       const frame = page.locator("#v11-hotte-visitor-iframe");
