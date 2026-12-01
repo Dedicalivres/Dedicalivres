@@ -39,6 +39,8 @@
   e.preventDefault();if(busy||!form.reportValidity())return;
   const f=new FormData(form);
   if(trim(f,"website")){status.textContent="Envoi non confirmé.";return;}
+  const territories=trim(f,"territories"), protection=trim(f,"protection");
+  if(!["France métropolitaine","Tous les territoires francophones"].includes(territories)||!["Oui","Non"].includes(protection)){status.textContent="Choisis un territoire et indique si ton livre comporte une protection.";return;}
   const cover=trim(f,"cover_url"), book=trim(f,"book_url"), file=f.get("cover");
   if(!validUrl(cover)||!validUrl(book)){status.textContent="Utilise des liens HTTPS valides.";return;}
   if(cover&&file&&file.size){status.textContent="Choisis un fichier de couverture ou un lien, pas les deux.";return;}
@@ -47,7 +49,7 @@
    const c=window.DEDICALIVRES_CONFIG;
    if(!c?.supabaseUrl||!c?.supabaseAnonKey)throw Error("Le service de participation est momentanément indisponible.");
    const ref=id||(id=crypto.randomUUID());const verification=await work(ref);status.textContent="Transmission en cours…";
-   const payload={...verification,author:trim(f,"author"),email:trim(f,"email").toLowerCase(),title:trim(f,"title"),quantity:Number(f.get("quantity")),file_format:trim(f,"file_format"),territories:trim(f,"territories"),delivery_details:trim(f,"delivery_details"),protection:trim(f,"protection"),book_url:book,cover_url:cover,cover_jpeg:await jpeg(file),rights_confirmed:f.get("rights_confirmed")==="on",direct_free_confirmed:f.get("direct_free_confirmed")==="on",consent:f.get("consent")==="on"};
+   const payload={...verification,author:trim(f,"author"),email:trim(f,"email").toLowerCase(),title:trim(f,"title"),quantity:Number(f.get("quantity")),file_format:trim(f,"file_format"),territories,delivery_details:"Envoi direct et gratuit par e-mail au gagnant",protection,book_url:book,cover_url:cover,cover_jpeg:await jpeg(file),rights_confirmed:f.get("rights_confirmed")==="on",direct_free_confirmed:f.get("direct_free_confirmed")==="on",consent:f.get("consent")==="on"};
    const url=new URL("/rest/v1/hotte_author_intake",c.supabaseUrl);
    const res=await fetch(url,{method:"POST",headers:{apikey:c.supabaseAnonKey,Authorization:"Bearer "+c.supabaseAnonKey,"Content-Type":"application/json",Prefer:"return=minimal"},body:JSON.stringify(payload),credentials:"omit",cache:"no-store",referrerPolicy:"no-referrer"});
    if(res.status===409){status.textContent="Cette référence existe déjà. Ne renvoie pas la proposition sans nous contacter : "+id;return;}

@@ -43,17 +43,35 @@ try{for(const width of [1440,390]){
  await af.locator('[name="title"]').fill("Roman fictif");
  await af.locator('[name="quantity"]').fill("2");
  await af.locator('[name="file_format"]').selectOption("EPUB");
- await af.locator('[name="territories"]').fill("France");
- await af.locator('[name="delivery_details"]').fill("Envoi direct gratuit");
+ const territory=af.locator('select[name="territories"]'), protection=af.locator('select[name="protection"]');
+ assert.deepEqual(await territory.locator("option").evaluateAll(opts=>opts.map(o=>o.value)),["","France métropolitaine","Tous les territoires francophones"]);
+ assert.deepEqual(await protection.locator("option").evaluateAll(opts=>opts.map(o=>o.value)),["","Oui","Non"]);
+ assert.equal(await af.locator('[name="delivery_details"]').count(),0);
+ assert.equal(await territory.evaluate(el=>el.checkValidity()),false);
+ assert.equal(await protection.evaluate(el=>el.checkValidity()),false);
+ await territory.selectOption("France métropolitaine");
+ await protection.selectOption("Oui");
+ await territory.selectOption("Tous les territoires francophones");
+ await protection.selectOption("Non");
  await af.locator('[name="rights_confirmed"]').check();
  await af.locator('[name="direct_free_confirmed"]').check();
  await af.locator('[name="consent"]').check();
  await af.locator('button[type="submit"]').click();
  try{await ap.waitForFunction(()=>document.querySelector("#hotte-author-form [role=status]").textContent.includes("proposition est reçue"),null,{timeout:60000});}catch(e){throw Error("Formulaire: "+await af.locator("[role=status]").innerText()+"; requêtes="+requests.length+"; erreurs="+aErrors.join("; "));}
  assert.equal(requests.length,1);const r=requests[0];
- assert.equal(r.title,"Roman fictif");assert.equal(r.quantity,2);assert(!("status" in r));assert(!("rights_ok" in r));assert(Number.isInteger(r.work_nonce));
+ assert.equal(r.title,"Roman fictif");assert.equal(r.quantity,2);assert.equal(r.territories,"Tous les territoires francophones");assert.equal(r.delivery_details,"Envoi direct et gratuit par e-mail au gagnant");assert.equal(r.protection,"Non");assert(!("status" in r));assert(!("rights_ok" in r));assert(Number.isInteger(r.work_nonce));
  const proofValid=await ap.evaluate(async row=>{const bytes=new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(row.id+":"+row.work_day+":"+row.work_nonce)));return bytes[0]===0&&bytes[1]<4},r);
  assert(proofValid);assert.deepEqual(aErrors,[]);
+ assert.equal(await territory.inputValue(),"");assert.equal(await protection.inputValue(),"");
+ await af.locator('[name="author"]').fill("Auteur recette");
+ await af.locator('[name="email"]').fill("recette@example.test");
+ await af.locator('[name="title"]').fill("Second roman fictif");
+ await af.locator('[name="file_format"]').selectOption("PDF");
+ await territory.selectOption("France métropolitaine");await protection.selectOption("Oui");
+ await af.locator('[name="rights_confirmed"]').check();await af.locator('[name="direct_free_confirmed"]').check();await af.locator('[name="consent"]').check();
+ await af.locator('button[type="submit"]').click();
+ await ap.waitForFunction(()=>document.querySelector("#hotte-author-form [role=status]").textContent.includes("proposition est reçue"),null,{timeout:60000});
+ assert.equal(requests.length,2);assert.equal(requests[1].territories,"France métropolitaine");assert.equal(requests[1].protection,"Oui");assert.equal(requests[1].delivery_details,r.delivery_details);assert.notEqual(requests[1].id,r.id);assert.deepEqual(aErrors,[]);
  assert(await ap.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
  console.log("PASS Hotte author submission mobile browser, proof, private data and no ADMIN status");
  }finally{await acontext.close()}
