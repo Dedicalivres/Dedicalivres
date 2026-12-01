@@ -23,4 +23,38 @@ try{
  assert.equal((await c.query("SELECT * FROM public.hotte_gift_units WHERE offer_id=$1",[id])).rowCount,2);assert.equal((await c.query("SELECT * FROM public.hotte_offer_history WHERE offer_id=$1 AND action IN ('catalogue_publication','catalogue_retrait')",[id])).rowCount,2);
  await role("anon",null);assert.equal((await c.query("SELECT * FROM public.hotte_catalogue")).rowCount,0);await c.query("ROLLBACK");assert.equal((await c.query("SELECT * FROM public.hotte_catalogue")).rowCount,0);
  console.log("PASS Hotte catalogue RLS: validation, anonymous projection/date guard, private fields absent, manual withdrawal, audit, rollback");
+
+ await c.query(fs.readFileSync("docs/HOTTE_FORMULAIRE_AUTEURS_01_SCHEMA_PROPOSE.sql","utf8"));await c.query("BEGIN");
+ await role("anon",null);
+ await deny("SELECT * FROM public.hotte_author_intake",[],"42501");
+ await deny("UPDATE public.hotte_author_intake SET imported_at=now()",[],"42501");
+ await deny("DELETE FROM public.hotte_author_intake",[],"42501");
+ await deny("SELECT public.hotte_import_intake('11111111-1111-4111-8111-111111111111','')",[],"42501");
+ const idWeb="11111111-1111-4111-8111-111111111111";
+ const intake="INSERT INTO public.hotte_author_intake(id,author,email,title,quantity,file_format,territories,delivery_details,rights_confirmed,direct_free_confirmed,consent) VALUES($1,'Auteur recette','recette@example.test','Roman recette',2,'EPUB','France','Remise gratuite',true,true,true)";
+ const open=(await c.query("SELECT (now() AT TIME ZONE 'Europe/Paris')::date between DATE '2026-12-01' and DATE '2026-12-24' AS allowed")).rows[0].allowed;
+ if(open){
+  await c.query(intake,[idWeb]);
+  await deny(intake,[idWeb],"23505");
+  await deny(intake.replace("2,'EPUB'","101,'EPUB'"),["11111111-1111-4111-8111-111111111112"],"23514");
+  await deny(intake.replace("true,true,true","false,true,true"),["11111111-1111-4111-8111-111111111113"],"23514");
+  await deny("INSERT INTO public.hotte_author_intake(id,imported_at) VALUES($1,now())",["11111111-1111-4111-8111-111111111114"],"42501");
+  await role("authenticated",other);
+  assert.equal((await c.query("SELECT * FROM public.hotte_author_intake")).rowCount,0);
+  await deny("SELECT public.hotte_import_intake($1,'')",[idWeb],"42501");
+  await role("authenticated",admin);
+  assert.equal((await c.query("SELECT * FROM public.hotte_author_intake WHERE id=$1",[idWeb])).rowCount,1);
+  await deny("SELECT public.hotte_import_intake($1,'https://unexpected.example.test/cover.jpg')",[idWeb],"P0001");
+  const offer=(await c.query("SELECT public.hotte_import_intake($1,'') AS id",[idWeb])).rows[0].id;
+  assert.equal((await c.query("SELECT public.hotte_import_intake($1,'') AS id",[idWeb])).rows[0].id,offer);
+  const received=(await c.query("SELECT * FROM public.hotte_author_offers WHERE id=$1",[offer])).rows[0];
+  assert.equal(received.status,"a_revoir");assert.equal(received.quantity,2);assert.equal(received.rights_ok,false);assert.equal(received.visual_ok,false);
+  assert.equal((await c.query("SELECT * FROM public.hotte_gift_units WHERE offer_id=$1",[offer])).rowCount,0);
+  assert.equal((await c.query("SELECT * FROM public.hotte_catalogue WHERE offer_id=$1",[offer])).rowCount,0);
+  assert.equal((await c.query("SELECT * FROM public.hotte_offer_history WHERE offer_id=$1 AND action='reception'",[offer])).rowCount,1);
+ }else{await deny(intake,[idWeb],"42501");}
+ await c.query("ROLLBACK");
+ assert.equal((await c.query("SELECT * FROM public.hotte_author_intake")).rowCount,0);
+ console.log("PASS Hotte intake RLS: write-only, privacy, restrictions, human import idempotence, no publication, rollback; open-window="+open);
+
 }finally{await c.query("ROLLBACK");c.release();await pool.end()}
