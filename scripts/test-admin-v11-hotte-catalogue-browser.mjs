@@ -19,6 +19,39 @@ try{for(const width of [1440,390]){
  console.log("PASS Hotte catalogue browser "+width);await context.close();
 }
 
+ // Unified ADMIN inbox: all data mocked, no live database or storage.
+ const ucontext=await browser.newContext({viewport:{width:390,height:844}});
+ try{
+  const up=await ucontext.newPage();await up.route("**/*",r=>r.abort());
+  const offersJs=fs.readFileSync("admin-v11-hotte-offers.js","utf8");
+  await up.setContent('<div id="v11-hotte-dashboard"></div><script>'+offersJs+'</script>');
+  await up.evaluate(()=>{
+   window.__pending=["Test ancien","Test nouveau"].map((title,i)=>({id:"test-"+i,title,author:"Auteur fictif",email:"fixture@example.test",quantity:1,file_format:"EPUB",territories:"France",delivery_details:"E-mail",protection:"Oui",rights_confirmed:true,direct_free_confirmed:true,consent:true}));
+   window.__offers=[];window.__fail=false;window.__rpc=0;window.__auth=true;
+   window.DEDICALIVRES_ADMIN_CONTEXT={getState:()=>({authenticated:window.__auth,status:"ready"})};
+   window.getDedicalivresSupabaseClient=()=>({from(table){const q={select(){return q},is(){return q},order(){return q},eq(){return q},maybeSingle(){return Promise.resolve({data:{cover_jpeg:""}})},range(){const data=table==="hotte_author_intake"?window.__pending:table==="hotte_author_offers"?window.__offers:[];return Promise.resolve(window.__fail&&table==="hotte_author_intake"?{error:"fixture failure"}:{data,count:data.length})}};return q},rpc(name,{p_id}){window.__rpc++;const r=window.__pending.find(x=>x.id===p_id);window.__pending=window.__pending.filter(x=>x.id!==p_id);window.__offers.push({...r,id:1,ref:"WEB-"+p_id,status:"a_revoir"});return Promise.resolve({data:1})}});
+   window.confirm=()=>true;
+   window.DEDICALIVRES_HOTTE_OFFERS.mount(document.getElementById("v11-hotte-dashboard"));
+  });
+  await up.getByText("Registre à jour.",{exact:true}).waitFor();
+  const total=up.locator("#v11-hotte-total-lots"),pending=up.locator("#v11-hotte-pending-intake"),confirmed=up.locator("#v11-hotte-accepted-lots");
+  assert.equal(await total.innerText(),"2");assert.equal(await pending.innerText(),"2");assert.equal(await confirmed.innerText(),"0");
+  assert.equal(await up.locator("[data-manual]").evaluate(e=>e.open),false);
+  assert.equal(await up.getByRole("button",{name:"Ouvrir le dossier"}).count(),2);
+  assert.equal(await up.evaluate(()=>window.__rpc),0);
+  await up.getByRole("button",{name:"Ouvrir le dossier"}).first().click();
+  await up.getByText("Action enregistrée.",{exact:true}).waitFor();
+  assert.equal(await total.innerText(),"2");assert.equal(await pending.innerText(),"1");assert.equal(await confirmed.innerText(),"0");
+  assert.equal(await up.evaluate(()=>window.__rpc),1);
+  await up.evaluate(()=>{window.__fail=true});
+  await up.getByRole("button",{name:"Actualiser",exact:true}).click();
+  await up.getByText("Réception en ligne à actualiser.",{exact:true}).waitFor();
+  assert.equal(await total.innerText(),"—");assert.equal(await pending.innerText(),"—");
+  await up.evaluate(()=>{window.__auth=false;window.dispatchEvent(new CustomEvent("dedicalivres:v11-state",{detail:{authenticated:false}}))});
+  assert.equal(await up.locator("#v11-hotte-dashboard").count(),0);
+  console.log("PASS Hotte unified ADMIN inbox, counts, explicit transfer, failure and session guards");
+ }finally{await ucontext.close()}
+
  // Author-only submission in a secure isolated browser; no live database access.
  const acontext=await browser.newContext({viewport:{width:390,height:844}});
  try{
