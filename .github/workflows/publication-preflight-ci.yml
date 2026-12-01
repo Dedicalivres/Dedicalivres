@@ -24,6 +24,13 @@ jobs:
           TEST_OUTPUT: calendar-startup-evidence
         run: node scripts/test-calendar-startup.mjs
 
+      - name: Test contribution resilience and city race offline
+        run: |
+          node --check app.js
+          node --check author-contribute.js
+          node scripts/test-contribution-resilience.mjs
+          node scripts/test-author-profile-contributions.mjs
+
       - name: Test public participation submission offline
         run: npm run test:public-presence
 
