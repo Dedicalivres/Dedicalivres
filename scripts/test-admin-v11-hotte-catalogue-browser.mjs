@@ -17,4 +17,45 @@ try{for(const width of [1440,390]){
  await page.getByRole("button",{name:"Autoriser la publication"}).waitFor();await page.locator("#admin select").selectOption("numerique");await page.getByRole("button",{name:"Autoriser la publication"}).click();await page.getByRole("button",{name:"Masquer la fiche"}).waitFor();assert.equal(await page.evaluate(()=>window.__published[0].visible),true);
  await page.getByRole("button",{name:"Masquer la fiche"}).click();await page.getByRole("button",{name:"Autoriser la publication"}).waitFor();assert.equal(await page.evaluate(()=>window.__published[0].visible),false);assert.deepEqual(errors,[]);
  console.log("PASS Hotte catalogue browser "+width);await context.close();
-}}finally{await browser.close()}
+}
+
+ // Author-only submission in a secure isolated browser; no live database access.
+ const acontext=await browser.newContext({viewport:{width:390,height:844}});
+ try{
+ const ap=await acontext.newPage(),aErrors=[],requests=[];
+ ap.on("pageerror",e=>aErrors.push(e.message));
+ const formHtml=fs.readFileSync("hotte-noel/index.html","utf8").match(/<button[^>]+id="hotte-author-open"[\s\S]*?<\/form>/)?.[0];
+ assert(formHtml);
+ const ajs=fs.readFileSync("hotte-noel/author-intake.js","utf8"),acss=fs.readFileSync("hotte-noel/author-intake.css","utf8");
+ await acontext.route("**/*",async route=>{
+   const req=route.request(),u=new URL(req.url());
+   if(u.origin==="https://hotte-fixture.test"&&u.pathname==="/")return route.fulfill({contentType:"text/html",body:'<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{font:16px Arial;margin:8px}'+acss+'</style>'+formHtml+'<script>window.DEDICALIVRES_CONFIG={supabaseUrl:"https://hotte-fixture.test",supabaseAnonKey:"fixture"};</script><script>'+ajs+'</script>'});
+   if(u.origin==="https://hotte-fixture.test"&&u.pathname==="/rest/v1/hotte_author_intake"&&req.method()==="POST"){requests.push(req.postDataJSON());return route.fulfill({status:201,body:""});}
+   return route.abort();
+ });
+ await ap.goto("https://hotte-fixture.test/");
+ assert(!(await ap.locator("#hotte-author-form").isVisible()));
+ await ap.locator("#hotte-author-open").click();
+ const af=ap.locator("#hotte-author-form");
+ assert(await af.isVisible());
+ await af.locator('[name="author"]').fill("Auteur recette");
+ await af.locator('[name="email"]').fill("recette@example.test");
+ await af.locator('[name="title"]').fill("Roman fictif");
+ await af.locator('[name="quantity"]').fill("2");
+ await af.locator('[name="file_format"]').selectOption("EPUB");
+ await af.locator('[name="territories"]').fill("France");
+ await af.locator('[name="delivery_details"]').fill("Envoi direct gratuit");
+ await af.locator('[name="rights_confirmed"]').check();
+ await af.locator('[name="direct_free_confirmed"]').check();
+ await af.locator('[name="consent"]').check();
+ await af.locator('button[type="submit"]').click();
+ await ap.waitForFunction(()=>document.querySelector("#hotte-author-form [role=status]").textContent.includes("proposition est reçue"),null,{timeout:120000});
+ assert.equal(requests.length,1);const r=requests[0];
+ assert.equal(r.title,"Roman fictif");assert.equal(r.quantity,2);assert(!("status" in r));assert(!("rights_ok" in r));assert(Number.isInteger(r.work_nonce));
+ const proofValid=await ap.evaluate(async row=>{const bytes=new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(row.id+":"+row.work_day+":"+row.work_nonce)));return bytes[0]===0&&bytes[1]===0&&bytes[2]<128},r);
+ assert(proofValid);assert.deepEqual(aErrors,[]);
+ assert(await ap.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+ console.log("PASS Hotte author submission mobile browser, proof, private data and no ADMIN status");
+ }finally{await acontext.close()}
+
+}finally{await browser.close()}
