@@ -29,7 +29,7 @@ try{for(const width of [1440,390]){
  const ajs=fs.readFileSync("hotte-noel/author-intake.js","utf8"),acss=fs.readFileSync("hotte-noel/author-intake.css","utf8");
  await acontext.route("**/*",async route=>{
    const req=route.request(),u=new URL(req.url());
-   if(u.origin==="https://hotte-fixture.test"&&u.pathname==="/")return route.fulfill({contentType:"text/html",body:'<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{font:16px Arial;margin:8px}'+acss+'</style>'+formHtml+'<script>window.DEDICALIVRES_CONFIG={supabaseUrl:"https://hotte-fixture.test",supabaseAnonKey:"fixture"};</script><script>'+ajs+'</script>'});
+   if(u.origin==="https://hotte-fixture.test"&&u.pathname==="/")return route.fulfill({contentType:"text/html; charset=utf-8",body:'<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{font:16px Arial;margin:8px}'+acss+'</style>'+formHtml+'<script>window.DEDICALIVRES_CONFIG={supabaseUrl:"https://hotte-fixture.test",supabaseAnonKey:"fixture"};</script><script>'+ajs+'</script>'});
    if(u.origin==="https://hotte-fixture.test"&&u.pathname==="/rest/v1/hotte_author_intake"&&req.method()==="POST"){requests.push(req.postDataJSON());return route.fulfill({status:201,body:""});}
    return route.abort();
  });
