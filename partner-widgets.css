@@ -45,3 +45,16 @@
   .dpw-link{width:100%;box-sizing:border-box}
 }
 @media(prefers-reduced-motion:reduce){.dpw-card,.dpw-media .dpw-image{transition:none}}
+
+/* Compact home campaign zone: no duplication, no crop or automatic rotation. */
+.dpw-promotion{margin:14px auto 22px}
+.dpw-promotion-heading{display:flex;justify-content:space-between;align-items:baseline;gap:8px 16px;flex-wrap:wrap;margin-bottom:8px}
+.dpw-promotion-heading h2{margin:0;font:700 clamp(1rem,1.8vw,1.25rem)/1.3 "Playfair Display",Georgia,serif}
+.dpw-promotion-heading a{font-size:.875rem}
+.dpw-promotion-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;min-width:0}
+.dpw-promotion-grid>:only-child{grid-column:1/-1;width:100%;max-width:584px;justify-self:center;box-sizing:border-box}
+.dpw-promotion-link{display:block;aspect-ratio:16/9;min-width:0;overflow:hidden;border-radius:12px;background:#ece5d9;color:#253342;text-decoration:none;box-shadow:0 3px 12px #172a3d12}
+.dpw-promotion-link:focus-visible{outline:3px solid #815d22;outline-offset:3px}
+.dpw-promotion-image{display:block;width:100%;height:100%;object-fit:contain}
+.dpw-promotion-fallback{display:grid;height:100%;box-sizing:border-box;place-items:center;padding:12px;text-align:center;overflow-wrap:anywhere;font-weight:650}
+@media(max-width:680px){.dpw-promotion-grid{grid-template-columns:1fr;gap:10px}.dpw-promotion{margin:12px auto 18px}}
