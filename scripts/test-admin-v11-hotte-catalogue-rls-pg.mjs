@@ -1,4 +1,4 @@
-import assert from "node:assert/strict";import fs from "node:fs";import pg from "pg";
+import {createHash} from "node:crypto";import assert from "node:assert/strict";import fs from "node:fs";import pg from "pg";
 if(process.env.PR278_DISPOSABLE_PG!=="YES"||process.env.PGHOST!=="127.0.0.1"||process.env.PGPORT!=="55432"||process.env.PGDATABASE!=="postgres")throw Error("Disposable only");
 const pool=new pg.Pool({host:"127.0.0.1",port:55432,database:"postgres",user:"postgres",password:"disposable-test-only",max:1});
 const admin="22222222-2222-4222-8222-222222222222",other="33333333-3333-4333-8333-333333333333",c=await pool.connect();
@@ -31,13 +31,16 @@ try{
  await deny("DELETE FROM public.hotte_author_intake",[],"42501");
  await deny("SELECT public.hotte_import_intake('11111111-1111-4111-8111-111111111111','')",[],"42501");
  const idWeb="11111111-1111-4111-8111-111111111111";
- const intake="INSERT INTO public.hotte_author_intake(id,author,email,title,quantity,file_format,territories,delivery_details,rights_confirmed,direct_free_confirmed,consent) VALUES($1,'Auteur recette','recette@example.test','Roman recette',2,'EPUB','France','Remise gratuite',true,true,true)";
+ const day=(await c.query("SELECT (now() at time zone 'UTC')::date::text AS day")).rows[0].day;
+ function proof(id){for(let i=0;i<16777216;i++){const b=createHash("sha256").update(id+":"+day+":"+i).digest();if(b[0]===0&&b[1]===0&&b[2]<128)return [id,i,day];}throw Error("Proof fixture not found");}
+ const intake="INSERT INTO public.hotte_author_intake(id,work_nonce,work_day,author,email,title,quantity,file_format,territories,delivery_details,rights_confirmed,direct_free_confirmed,consent) VALUES($1,$2,$3,'Auteur recette','recette@example.test','Roman recette',2,'EPUB','France','Remise gratuite',true,true,true)";
  const open=(await c.query("SELECT (now() AT TIME ZONE 'Europe/Paris')::date between DATE '2026-12-01' and DATE '2026-12-24' AS allowed")).rows[0].allowed;
  if(open){
-  await c.query(intake,[idWeb]);
-  await deny(intake,[idWeb],"23505");
-  await deny(intake.replace("2,'EPUB'","101,'EPUB'"),["11111111-1111-4111-8111-111111111112"],"23514");
-  await deny(intake.replace("true,true,true","false,true,true"),["11111111-1111-4111-8111-111111111113"],"23514");
+  await deny(intake,[idWeb,proof(idWeb)[1], "2020-01-01"],"23514");
+  await c.query(intake,proof(idWeb));
+  await deny(intake,proof(idWeb),"23505");
+  await deny(intake.replace("2,'EPUB'","101,'EPUB'"),proof("11111111-1111-4111-8111-111111111112"),"23514");
+  await deny(intake.replace("true,true,true","false,true,true"),proof("11111111-1111-4111-8111-111111111113"),"23514");
   await deny("INSERT INTO public.hotte_author_intake(id,imported_at) VALUES($1,now())",["11111111-1111-4111-8111-111111111114"],"42501");
   await role("authenticated",other);
   assert.equal((await c.query("SELECT * FROM public.hotte_author_intake")).rowCount,0);
@@ -52,7 +55,7 @@ try{
   assert.equal((await c.query("SELECT * FROM public.hotte_gift_units WHERE offer_id=$1",[offer])).rowCount,0);
   assert.equal((await c.query("SELECT * FROM public.hotte_catalogue WHERE offer_id=$1",[offer])).rowCount,0);
   assert.equal((await c.query("SELECT * FROM public.hotte_offer_history WHERE offer_id=$1 AND action='reception'",[offer])).rowCount,1);
- }else{await deny(intake,[idWeb],"42501");}
+ }else{await deny(intake,proof(idWeb),"42501");}
  await c.query("ROLLBACK");
  assert.equal((await c.query("SELECT * FROM public.hotte_author_intake")).rowCount,0);
  console.log("PASS Hotte intake RLS: write-only, privacy, restrictions, human import idempotence, no publication, rollback; open-window="+open);
