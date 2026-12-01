@@ -334,7 +334,24 @@ body.holiday-wishes-dismissed .holiday-wishes{display:none}
 
 </style>
   
-<style id="phase2-vitrine-css">.phase2-card{max-width:680px;margin:0 auto;padding:clamp(20px,4vw,36px);background:#fffdf6;color:#253f33;border:1px solid #d5c9ad;border-radius:14px;line-height:1.65}.phase2-card h3{margin-top:0;font:600 1.65rem Georgia,serif}.phase2-card .button{display:inline-flex;margin-top:12px;white-space:normal;overflow-wrap:anywhere}.phase2-card a:not(.button){text-decoration:underline;overflow-wrap:anywhere}.phase2-card p{margin:0 0 12px}.draw-section .phase2-card{margin-top:24px}.phase2-card ul{padding-left:1.25em}.phase2-card li{margin-bottom:.4em}.low-motion *, .low-motion *::before,.low-motion *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}</style><link rel="stylesheet" href="/hotte-noel/catalogue.css?v=hotte-catalogue-01-numerique"></head>
+<style id="phase2-vitrine-css">.phase2-card{max-width:680px;margin:0 auto;padding:clamp(20px,4vw,36px);background:#fffdf6;color:#253f33;border:1px solid #d5c9ad;border-radius:14px;line-height:1.65}.phase2-card h3{margin-top:0;font:600 1.65rem Georgia,serif}.phase2-card .button{display:inline-flex;margin-top:12px;white-space:normal;overflow-wrap:anywhere}.phase2-card a:not(.button){text-decoration:underline;overflow-wrap:anywhere}.phase2-card p{margin:0 0 12px}.draw-section .phase2-card{margin-top:24px}.phase2-card ul{padding-left:1.25em}.phase2-card li{margin-bottom:.4em}.low-motion *, .low-motion *::before,.low-motion *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}</style><link rel="stylesheet" href="/hotte-noel/catalogue.css?v=hotte-catalogue-01-numerique"><style id="hotte-navigation-v1">
+/* Vues exclusives ; les ancres restent utilisables sans JavaScript. */
+html.hotte-vues main#contenu > section[hidden],html.hotte-vues .credits-photos[hidden]{display:none!important}
+html.hotte-vues .site-header{height:auto;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 20px;padding:15px clamp(18px,5vw,84px) 12px;align-items:center}
+html.hotte-vues .site-header .brand.hotte-brand{grid-column:1;min-width:0;justify-content:flex-start;flex-wrap:wrap;white-space:normal;gap:10px 18px}
+html.hotte-vues .site-header .header-season{grid-column:2;grid-row:1;display:block}
+html.hotte-vues .site-header .main-nav{grid-column:1/-1;grid-row:2;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px;min-width:0;width:100%;padding:0;overflow:visible}
+html.hotte-vues .main-nav a{min-width:0;min-height:44px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 6px;border:1px solid #e4d7e8;border-radius:8px;background:#fffefa;color:#522079;font-size:clamp(11px,1.05vw,14px);line-height:1.25;font-weight:740;white-space:normal;overflow-wrap:anywhere;letter-spacing:0;text-decoration:none}
+html.hotte-vues .main-nav a:hover{background:#f7f0fb;border-color:#522079;color:#522079}
+html.hotte-vues .main-nav a[aria-current="page"]{background:#522079;color:#fffefa;border-color:#522079;box-shadow:inset 0 -3px 0 #f47a23}
+html.hotte-vues .main-nav a:focus-visible{outline:3px solid #e66c19;outline-offset:2px}
+html.hotte-vues main#contenu{min-height:clamp(360px,57vh,780px)}
+html.hotte-vues main#contenu > section:not([hidden]){scroll-margin-top:var(--hotte-navigation-hauteur,140px)}
+html.hotte-vues main#contenu h1:focus,html.hotte-vues main#contenu h2:focus{outline:none}
+@media(max-width:850px){html.hotte-vues .site-header .main-nav{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}html.hotte-vues .site-header{gap:9px 10px;padding:11px 18px 10px}html.hotte-vues .site-header .header-season{display:none}html.hotte-vues .site-header .brand.hotte-brand{grid-column:1/-1;justify-content:space-between}html.hotte-vues .main-nav a{font-size:12px;min-height:44px;padding:6px 4px}}
+@media(max-width:350px){html.hotte-vues .site-header .main-nav{grid-template-columns:repeat(3,minmax(0,1fr))}html.hotte-vues .site-header .brand.hotte-brand{justify-content:flex-start}html.hotte-vues .site-header{padding:9px 12px}}
+</style>
+</head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
   <div class="lab-ribbon" role="status"><span class="ribbon-dot"></span> LA HOTTE SE PRÉPARE <span class="ribbon-sep">✦</span> INSCRIPTIONS LECTEURS NON OUVERTES</div>
@@ -342,7 +359,7 @@ body.holiday-wishes-dismissed .holiday-wishes{display:none}
   <div class="page-shell">
     <header class="site-header">
       <div class="brand hotte-brand"><a href="https://dedicalivres.fr/" class="brand-parent" target="_blank" rel="noopener noreferrer" aria-label="Accéder au site Dédicalivres">← Retour à Dédicalivres</a><span class="brand-divider" aria-hidden="true"></span><a href="#accueil" class="hotte-page-name">La Hotte <em>de Noël</em></a></div>
-      <nav aria-label="Navigation de la page" class="main-nav"><a href="#auteurs">Pour les auteurs</a><a href="#cadeaux">Les cadeaux</a><a href="#inscription">Inscriptions à venir</a><a href="#tirage">Le tirage</a><a href="#droits-auteur">Droit d’auteur</a><a href="#soutenir">Soutenir</a></nav>
+      <nav aria-label="Navigation de la page" class="main-nav"><a href="#accueil">Accueil</a><a href="#auteurs">Pour les auteurs</a><a href="#cadeaux">Les cadeaux</a><a href="#inscription">Inscriptions à venir</a><a href="#tirage">Le tirage</a><a href="#droits-auteur">Droit d’auteur</a><a href="#soutenir">Soutenir</a></nav>
       <span class="header-season"><span aria-hidden="true">✦</span> ÉDITION 2026 · AVANT-PREMIÈRE</span>
     </header>
 
@@ -403,15 +420,14 @@ body.holiday-wishes-dismissed .holiday-wishes{display:none}
       <section class="registration-section" id="inscription" aria-labelledby="registration-title"><div class="reg-columns"><div class="reg-editorial"><h2 id="registration-title">Un e-mail.<br><em>Un numéro. Une chance.</em></h2></div><div class="phase2-card"><h3>Inscriptions à venir</h3><p>Il n’est pas encore possible de participer ni de transmettre une adresse e-mail sur cette page.</p><p>Le concours prévu sera gratuit et s’adressera aux lecteurs francophones du monde entier, âgés d’au moins 18 ans et majeurs selon la loi de leur lieu de résidence, sous réserve de l’autorisation du concours et des droits de diffusion sur leur territoire. Un numéro sera attribué par inscription validée et un seul lot pourra être gagné par personne. Les territoires éligibles, les dates et le règlement définitif seront annoncés avant l’ouverture. La remise numérique sera sans frais.</p></div></div></section>
 
       <section class="support-section" id="soutenir" aria-labelledby="support-title">
-        <div class="support-copy"><p class="section-kicker">DÉDICALIVRES · UNE ASSOCIATION À SOUTENIR</p>
+        <div class="support-copy"><p class="section-kicker">DÉDICALIVRES · LE SOUTIEN BIENTÔT DISPONIBLE</p>
           <h2 id="support-title">La lecture se partage.<br><em>Le soutien reste libre.</em></h2>
-          <p>Rechercher les salons, vérifier les informations, mettre les auteurs et les lecteurs en relation : ces services gratuits demandent du temps et de l’engagement. Si vous appréciez ce travail, vous pouvez soutenir Dédicalivres à votre rythme.</p>
-          <p class="support-principle"><strong>Participer à la Hotte est gratuit.</strong> Donner ne procure aucune chance supplémentaire, aucun accès privilégié, et ne pas donner n’entraîne aucune conséquence.</p>
+          <p>En cette période de fêtes, la priorité reste vos achats de Noël et les cadeaux à vos proches. Le soutien à notre association pourra attendre. Profitez des fêtes et des moments de lecture qui les accompagnent.</p>
+          <p class="support-principle"><strong>Participer à la Hotte est gratuit.</strong> Le soutien éventuel ne donnera aucune chance supplémentaire ni aucun accès privilégié.</p>
         </div>
-        <div class="support-aside"><span class="support-icon" aria-hidden="true">✦</span><strong>Un geste pour faire vivre les rencontres littéraires</strong><p>La collecte de soutien est distincte du concours. L’accès à la fiche de l’association est facultatif.</p>
-          
-          <small>Un soutien éventuel reste indépendant de l'inscription et du tirage. <a href="https://www.helloasso.com/associations/dedicalivres" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Fiche associative HelloAsso</a>.</small>
-          <a class="support-skip" href="#cadeaux">Continuer sans faire de don</a>
+        <div class="support-aside"><span class="support-icon" aria-hidden="true">✦</span><strong>Le soutien sera bientôt disponible</strong><p>Nous préparons notre espace de soutien sur HelloAsso. Le lien de collecte sera communiqué lorsqu’il sera opérationnel. Aucun don n’est demandé pour le moment.</p>
+          <small>Un soutien éventuel restera entièrement libre et indépendant de l’inscription et du tirage.</small>
+          <a class="support-skip" href="#cadeaux">Découvrir les cadeaux de la Hotte</a>
         </div>
       </section>
       <section class="gifts-section" id="cadeaux" aria-labelledby="gifts-title"><div class="section-heading"><div><p class="section-kicker">LES LIVRES NUMÉRIQUES À VENIR</p><h2 id="gifts-title">Les présents numériques <em>de la hotte.</em></h2></div></div><p id="hotte-catalogue-status" role="status" aria-live="polite"></p><div id="hotte-catalogue-public" hidden></div><div class="phase2-card" id="hotte-catalogue-empty"><h3>La hotte se remplit</h3><p>Le catalogue des livres numériques se remplira progressivement. Aucun ouvrage ne sera annoncé avant confirmation de sa disponibilité, de ses droits de diffusion et de sa remise électronique gratuite.</p><a href="#auteurs">Vous êtes auteur ? Découvrez le projet.</a></div></section>
@@ -442,5 +458,52 @@ body.holiday-wishes-dismissed .holiday-wishes{display:none}
     <button class="holiday-wishes-close" id="holiday-wishes-close" type="button" aria-label="Masquer le message de bonnes fêtes" title="Masquer les vœux">×</button>
   </aside>
 
-<script id="phase2-vitrine-display">(()=>{const t=document.getElementById('motion-toggle');if(t)t.addEventListener('click',()=>{const r=document.body.classList.toggle('low-motion');t.setAttribute('aria-pressed',String(r));t.textContent=r?'Réactiver les animations':'Réduire les animations';});document.querySelectorAll('.mosaique-photo img').forEach(img=>{const f=img.closest('figure');const fail=()=>f.classList.add('photo-indisponible');img.addEventListener('error',fail);img.addEventListener('load',()=>f.classList.remove('photo-indisponible'));if(img.complete&&!img.naturalWidth)fail();});const b=document.getElementById('holiday-wishes-close');if(b)b.addEventListener('click',()=>document.body.classList.add('holiday-wishes-dismissed'));})();</script><script src="/config.js?v=hotte-catalogue-01-numerique" defer></script><script src="/hotte-noel/catalogue.js?v=hotte-catalogue-01-numerique" defer data-hotte-catalogue></script></body>
+<script id="phase2-vitrine-display">(()=>{const t=document.getElementById('motion-toggle');if(t)t.addEventListener('click',()=>{const r=document.body.classList.toggle('low-motion');t.setAttribute('aria-pressed',String(r));t.textContent=r?'Réactiver les animations':'Réduire les animations';});document.querySelectorAll('.mosaique-photo img').forEach(img=>{const f=img.closest('figure');const fail=()=>f.classList.add('photo-indisponible');img.addEventListener('error',fail);img.addEventListener('load',()=>f.classList.remove('photo-indisponible'));if(img.complete&&!img.naturalWidth)fail();});const b=document.getElementById('holiday-wishes-close');if(b)b.addEventListener('click',()=>document.body.classList.add('holiday-wishes-dismissed'));})();</script><script src="/config.js?v=hotte-catalogue-01-numerique" defer></script><script src="/hotte-noel/catalogue.js?v=hotte-catalogue-01-numerique" defer data-hotte-catalogue></script><script id="hotte-navigation-v1-script">
+(()=>{
+  const main=document.getElementById('contenu'), nav=document.querySelector('.main-nav'), header=document.querySelector('.site-header');
+  if(!main||!nav||!header)return;
+  const routes=['accueil','auteurs','cadeaux','inscription','tirage','droits-auteur','soutenir'];
+  const sections=[...main.children].filter(e=>e.tagName==='SECTION');
+  const byRoute=new Map(routes.map(id=>[id,sections.find(e=>e.id===id)]));
+  if(routes.some(id=>!byRoute.get(id)))return;
+  const group=e=>routes.includes(e.id)?e.id:'accueil';
+  const links=[...nav.querySelectorAll('a[href^="#"]')];
+  const credits=document.querySelector('.credits-photos');
+  const originalTitle=document.title;
+  let current=null;
+  function updateHeader(){document.documentElement.style.setProperty('--hotte-navigation-hauteur',`${Math.ceil(header.getBoundingClientRect().height)+8}px`);}
+  function render(id,move){
+    if(!routes.includes(id))id='accueil';
+    sections.forEach(e=>{e.hidden=group(e)!==id;});
+    if(credits)credits.hidden=id!=='accueil';
+    links.forEach(a=>{if(a.hash==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
+    current=id;
+    document.documentElement.classList.add('hotte-vues');updateHeader();
+    const active=links.find(a=>a.hash==='#'+id);
+    document.title=id==='accueil'?originalTitle:`${active.textContent} — La Hotte de Noël · Dédicalivres`;
+    if(move){
+      const heading=byRoute.get(id).querySelector('h1,h2');
+      if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true});}
+      // Pas de défilement animé : la nouvelle vue commence immédiatement en haut.
+      window.scrollTo({top:0,left:0,behavior:'instant'});
+    }
+  }
+  function routeFromHash(){return routes.includes(location.hash.slice(1))?location.hash.slice(1):null;}
+  document.addEventListener('click',e=>{
+    const a=e.target.closest('a[href^="#"]');
+    if(!a||e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||a.target||a.hasAttribute('download'))return;
+    const id=a.getAttribute('href').slice(1);
+    if(!routes.includes(id))return;
+    e.preventDefault();
+    if(location.hash!=='#'+id)history.pushState(null,'','#'+id);
+    render(id,true);
+  });
+  function onLocation(){const id=routeFromHash()||(!location.hash?'accueil':null);if(id&&id!==current)render(id,true);}
+  window.addEventListener('hashchange',onLocation);window.addEventListener('popstate',onLocation);
+  if('ResizeObserver' in window)new ResizeObserver(updateHeader).observe(header);else window.addEventListener('resize',updateHeader);
+  render(routeFromHash()||'accueil',false);
+  if(routeFromHash())requestAnimationFrame(()=>window.scrollTo({top:0,left:0,behavior:'instant'}));
+})();
+</script>
+</body>
 </html>
