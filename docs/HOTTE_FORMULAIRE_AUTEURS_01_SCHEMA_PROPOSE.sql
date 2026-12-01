@@ -42,8 +42,7 @@ create function private.hotte_intake_quota() returns trigger language plpgsql se
 begin
   if new.work_day <> (now() at time zone 'UTC')::date
     or pg_catalog.get_byte(pg_catalog.sha256(pg_catalog.convert_to(new.id::text || ':' || new.work_day::text || ':' || new.work_nonce::text,'UTF8')),0) <> 0
-    or pg_catalog.get_byte(pg_catalog.sha256(pg_catalog.convert_to(new.id::text || ':' || new.work_day::text || ':' || new.work_nonce::text,'UTF8')),1) <> 0
-    or pg_catalog.get_byte(pg_catalog.sha256(pg_catalog.convert_to(new.id::text || ':' || new.work_day::text || ':' || new.work_nonce::text,'UTF8')),2) >= 128 then
+    or pg_catalog.get_byte(pg_catalog.sha256(pg_catalog.convert_to(new.id::text || ':' || new.work_day::text || ':' || new.work_nonce::text,'UTF8')),1) >= 64 then
     raise exception 'Vérification de réception invalide' using errcode='23514';
   end if;
   perform pg_catalog.pg_advisory_xact_lock(20261201, 81);
