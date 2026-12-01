@@ -32,7 +32,7 @@ try{
  await deny("SELECT public.hotte_import_intake('11111111-1111-4111-8111-111111111111','')",[],"42501");
  const idWeb="11111111-1111-4111-8111-111111111111";
  const day=(await c.query("SELECT (now() at time zone 'UTC')::date::text AS day")).rows[0].day;
- function proof(id){for(let i=0;i<16777216;i++){const b=createHash("sha256").update(id+":"+day+":"+i).digest();if(b[0]===0&&b[1]===0&&b[2]<128)return [id,i,day];}throw Error("Proof fixture not found");}
+ function proof(id){for(let i=0;i<16777216;i++){const b=createHash("sha256").update(id+":"+day+":"+i).digest();if(b[0]===0&&b[1]<64)return [id,i,day];}throw Error("Proof fixture not found");}
  const intake="INSERT INTO public.hotte_author_intake(id,work_nonce,work_day,author,email,title,quantity,file_format,territories,delivery_details,rights_confirmed,direct_free_confirmed,consent) VALUES($1,$2,$3,'Auteur recette','recette@example.test','Roman recette',2,'EPUB','France','Remise gratuite',true,true,true)";
  const open=(await c.query("SELECT (now() AT TIME ZONE 'Europe/Paris')::date between DATE '2026-12-01' and DATE '2026-12-24' AS allowed")).rows[0].allowed;
  if(open){
