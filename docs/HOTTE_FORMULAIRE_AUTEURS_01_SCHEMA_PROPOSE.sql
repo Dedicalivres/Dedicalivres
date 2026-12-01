@@ -3,6 +3,8 @@
 begin;
 create table public.hotte_author_intake (
   id uuid primary key,
+  work_nonce integer not null check (work_nonce between 0 and 16777215),
+  work_day date not null,
   author text not null check (author=btrim(author) and char_length(author) between 2 and 100 and position('@' in author)=0),
   email text not null check (email=lower(btrim(email)) and char_length(email)<=254 and email ~ '^[^[:space:]@]+@[^[:space:]@]+[.][^[:space:]@]+$' and email !~ '[.]invalid$'),
   title text not null check (title=btrim(title) and char_length(title) between 3 and 120 and position('@' in title)=0),
@@ -27,7 +29,7 @@ create index hotte_intake_received_idx on public.hotte_author_intake(received_at
 create index hotte_intake_email_received_idx on public.hotte_author_intake(email,received_at);
 alter table public.hotte_author_intake enable row level security;
 revoke all on public.hotte_author_intake from public, anon, authenticated;
-grant insert (id,author,email,title,quantity,file_format,territories,delivery_details,protection,book_url,cover_url,cover_jpeg,rights_confirmed,direct_free_confirmed,consent) on public.hotte_author_intake to anon, authenticated;
+grant insert (id,work_nonce,work_day,author,email,title,quantity,file_format,territories,delivery_details,protection,book_url,cover_url,cover_jpeg,rights_confirmed,direct_free_confirmed,consent) on public.hotte_author_intake to anon, authenticated;
 grant select, delete on public.hotte_author_intake to authenticated;
 grant update (imported_at,imported_offer_id,cover_jpeg) on public.hotte_author_intake to authenticated;
 create policy hotte_intake_receive on public.hotte_author_intake for insert to anon,authenticated
@@ -35,12 +37,19 @@ with check (imported_at is null and imported_offer_id is null and (now() at time
 create policy hotte_intake_admin_read on public.hotte_author_intake for select to authenticated using ((select private.is_admin()));
 create policy hotte_intake_admin_update on public.hotte_author_intake for update to authenticated using ((select private.is_admin())) with check ((select private.is_admin()));
 create policy hotte_intake_admin_delete on public.hotte_author_intake for delete to authenticated using ((select private.is_admin()));
--- Borne de charge, pas une preuve d'identité ni un CAPTCHA. Pas de lecture publique.
+-- Preuve de travail datée, quotas et budget de stockage. Pas de preuve d’identité ni de CAPTCHA. Pas de lecture publique.
 create function private.hotte_intake_quota() returns trigger language plpgsql security definer set search_path='' as $$
 begin
+  if new.work_day <> (now() at time zone 'UTC')::date
+    or pg_catalog.get_byte(pg_catalog.sha256(pg_catalog.convert_to(new.id::text || ':' || new.work_day::text || ':' || new.work_nonce::text,'UTF8')),0) <> 0
+    or pg_catalog.get_byte(pg_catalog.sha256(pg_catalog.convert_to(new.id::text || ':' || new.work_day::text || ':' || new.work_nonce::text,'UTF8')),1) <> 0
+    or pg_catalog.get_byte(pg_catalog.sha256(pg_catalog.convert_to(new.id::text || ':' || new.work_day::text || ':' || new.work_nonce::text,'UTF8')),2) >= 128 then
+    raise exception 'Vérification de réception invalide' using errcode='23514';
+  end if;
   perform pg_catalog.pg_advisory_xact_lock(20261201, 81);
   if (select count(*) from public.hotte_author_intake where received_at > now()-interval '24 hours') >= 250
-    or (select count(*) from public.hotte_author_intake where email=new.email and received_at > now()-interval '24 hours') >= 8 then
+    or (select count(*) from public.hotte_author_intake where email=new.email and received_at > now()-interval '24 hours') >= 8
+    or (select coalesce(sum(pg_catalog.octet_length(cover_jpeg)),0) from public.hotte_author_intake where imported_at is null) + pg_catalog.octet_length(new.cover_jpeg) > 16000000 then
     raise exception 'Réception temporairement limitée' using errcode='23514';
   end if;
   return new;
