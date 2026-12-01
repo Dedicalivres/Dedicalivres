@@ -42,6 +42,10 @@
   });
   form.addEventListener("submit", submitContribution);
   loadSelectedButton?.addEventListener("click", loadSelectedAuthorExplicitly);
+  document.getElementById("remove-author-portrait")?.addEventListener("click", () => {
+    photoInput.value = "";
+    previewSelectedPhoto();
+  });
 
   async function loadAuthors() {
     const response = await client
@@ -160,7 +164,7 @@
     try {
       const file = photoInput.files?.[0];
       if (!validatePhoto(file)) {
-        applySelectedAuthor();
+        restorePortraitPreview();
         return;
       }
       if (previewObjectUrl) URL.revokeObjectURL(previewObjectUrl);
@@ -169,22 +173,41 @@
       setFeedback("Aperçu local : la photo publique reste inchangée.", "");
     } catch (error) {
       photoInput.value = "";
-      applySelectedAuthor();
+      restorePortraitPreview();
       setFeedback(error.message, "error");
     }
   }
 
+  function restorePortraitPreview() {
+    if (previewObjectUrl) URL.revokeObjectURL(previewObjectUrl);
+    previewObjectUrl = "";
+    const author = currentMode() === "modify" ? selectedAuthor() : null;
+    renderPreview(author?.avatar_url || "", author ? "Photo publiée" : "");
+  }
+
   function renderPreview(url, alt = "") {
     if (!preview) return;
-    preview.innerHTML = url
-      ? `<img src="${escapeAttribute(url)}" alt="${escapeAttribute(alt)}" />`
-      : "";
+    preview.innerHTML = "";
+    preview.classList.toggle("is-visible", Boolean(url));
+    if (!url) return;
+    const image = document.createElement("img");
+    image.alt = alt;
+    image.addEventListener("error", () => {
+      if (!preview.contains(image)) return;
+      preview.classList.remove("is-visible");
+      if (previewObjectUrl && url === previewObjectUrl) {
+        setFeedback("Aperçu du portrait indisponible. Vous pouvez choisir une autre photo ou retirer le portrait pour envoyer sans photo.", "error");
+      }
+    });
+    image.src = url;
+    preview.appendChild(image);
   }
 
   async function submitContribution(event) {
     event.preventDefault();
     const button = form.querySelector('button[type="submit"]');
     const formData = new FormData(form);
+    let stage = "validation";
 
     try {
       if (formData.get("legal_accept") !== "on") {
@@ -224,10 +247,12 @@
       button.textContent = "Envoi…";
       setFeedback("Envoi de la proposition…", "");
 
+      stage = "portrait";
       const proposedAvatarUrl = hasPhoto
         ? await uploadPortrait(file, core.slugify(input.pseudo))
         : "";
       const submission = core.buildSubmission({ mode, input, currentAuthor, proposedAvatarUrl });
+      stage = "transmission";
       const response = await client.from("author_profile_submissions").insert([submission]);
       if (response.error) throw response.error;
 
@@ -237,11 +262,18 @@
       syncMode();
       setFeedback("Proposition enregistrée. Elle sera comparée puis traitée par l’administration.", "success");
     } catch (error) {
-      setFeedback(error.message || "Impossible d’envoyer la proposition.", "error");
+      setFeedback(authorFailureMessage(error, stage), "error");
     } finally {
       button.disabled = false;
       button.textContent = "Envoyer la proposition";
     }
+  }
+
+  function authorFailureMessage(error, stage) {
+    if (!/failed to fetch|networkerror|network request failed|load failed|fetch failed|network error|aborterror|timeout/i.test(String(error?.message || error || ""))) return error?.message || "Impossible d’envoyer la proposition. Votre saisie est conservée.";
+    return stage === "portrait"
+      ? "Connexion au service de portraits impossible. Votre saisie est conservée. Vous pouvez retirer le portrait et envoyer votre fiche sans photo."
+      : "Transmission de votre fiche non confirmée (connexion). Votre saisie est conservée. Avant de renvoyer, contactez dedicalivres@gmail.com pour éviter un doublon.";
   }
 
   async function uploadPortrait(file, identityKey) {

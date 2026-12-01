@@ -124,7 +124,8 @@ try{
  }
  if(!ref){
   assert.equal(staleScriptRequests,0,'updated HTML never requests the stale cached URL');
-  for(const file of ['index.html','soumettre.html'])assert.match((await read(file)).toString(),/app\.js\?v=calendar-startup-1/);
+  assert.match((await read('index.html')).toString(),/app\.js\?v=calendar-startup-1/);
+  assert.match((await read('soumettre.html')).toString(),/app\.js\?v=contribution-resilience-01/);
  }
  assert.equal(writes,0);await fs.writeFile(path.join(output,'results.json'),JSON.stringify({ref:ref||'working-tree',results,writes},null,2));
  console.log('PASS real browser calendar startup:',JSON.stringify(results));

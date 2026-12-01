@@ -94,6 +94,7 @@
   let markerByEventId = {};
   let mapFloatingPanel = null;
   let cityAutocompleteTimer = null;
+  let cityLookupRevision = 0;
   let citySuggestionCache = new Map();
   let userPosition = null;
   let locationRadiusKm = Number(locationRadiusSelect?.value) || DEFAULT_LOCATION_RADIUS_KM;
@@ -501,6 +502,11 @@
 
     if (!input || !preview) return;
 
+    document.getElementById("remove-event-image")?.addEventListener("click", () => clearEventImageSelection(input, preview));
+    document.getElementById("remove-event-portrait")?.addEventListener("click", () => {
+      const portrait = form?.querySelector('[name="author_portrait"]');
+      if (portrait) { portrait.value = ""; portrait.dispatchEvent(new Event("change", { bubbles: true })); }
+    });
     input.addEventListener("change", (event) => {
       const file = event.target.files?.[0];
       eventImageUploadCache.clear();
@@ -523,7 +529,13 @@
 
       const reader = new FileReader();
 
+      reader.onerror = () => {
+        if (selectedPreviewImage !== file) return;
+        clearEventImageSelection(input, preview);
+        setFormFeedback("Lecture du visuel impossible. Vous pouvez choisir une autre image ou envoyer sans visuel.", "error");
+      };
       reader.onload = (e) => {
+        if (selectedPreviewImage !== file) return;
         const previewUrl = escapeAttribute(e.target.result);
         const previewName = escapeHtml(file.name);
 
@@ -1984,6 +1996,7 @@
       submitButton.textContent = "Envoi en cours…";
     }
 
+    let submissionStage = "validation";
     setFormFeedback("Envoi en cours...", "");
 
     const formData = new FormData(form);
@@ -2041,6 +2054,7 @@
       if (!mayContinue) return;
 
       if (!Number.isFinite(lat) || !Number.isFinite(lng)) {
+        submissionStage = "commune";
         const coords = await geocodeMunicipality(formData.get("city"));
 
         if (!coords) {
@@ -2059,15 +2073,18 @@
       const imageFile = selectedPreviewImage || formData.get("image");
 
       if (imageFile instanceof File && imageFile.size > 0) {
+        submissionStage = "visuel";
         payload.image_url = await uploadImage(imageFile);
       }
 
+      submissionStage = "portrait";
       const authorPresencePayload = await buildSubmittedAuthorPresencePayload(formData, payload);
 
       const atomicSubmissionPayload = authorPresencePayload
         ? { ...payload, author_presence: authorPresencePayload }
         : payload;
 
+      submissionStage = "transmission";
       const { error } = await supabaseClient.rpc("submit_event_with_contact", {
         p_event: atomicSubmissionPayload,
         p_submitter_name: submitterName || null,
@@ -2076,7 +2093,8 @@
 
       if (error) {
         console.error("Soumission atomique refusée :", error);
-        throw new Error("La soumission complète n’a pas pu être enregistrée. Aucun événement ni contact n’a été conservé. Réessayez plus tard.");
+        if (isSubmissionNetworkError(error)) throw error;
+        throw new Error("La soumission complète a été refusée. Vos informations restent dans le formulaire. Contactez Dédicalivres si nécessaire.");
       }
 
       if (keepFieldsForNextEvent) {
@@ -2093,7 +2111,7 @@
       console.error(error);
 
       setFormFeedback(
-        error.message || "Erreur pendant l’envoi.",
+        submissionFailureMessage(error, submissionStage),
         "error"
       );
     } finally {
@@ -2121,6 +2139,8 @@
 
   function resetSubmissionForm() {
     form?.reset();
+    clearSelectedCity();
+    clearCitySuggestions();
     selectedPreviewImage = null;
     eventImageUploadCache.clear();
     authorPortraitUploadCache.clear();
@@ -2462,10 +2482,14 @@
   }
 
   async function compressImage(file) {
-    return new Promise((resolve) => {
+    return new Promise((resolve, reject) => {
       const img = new Image();
+      const objectUrl = URL.createObjectURL(file);
+      img.onerror = () => { URL.revokeObjectURL(objectUrl); reject(new Error("Visuel illisible. Retirez-le ou choisissez une autre image.")); };
 
       img.onload = () => {
+        URL.revokeObjectURL(objectUrl);
+        try {
         const canvas = document.createElement("canvas");
         const maxWidth = 1600;
         const ratio = Math.min(1, maxWidth / img.width);
@@ -2493,9 +2517,10 @@
           "image/jpeg",
           0.86
         );
+        } catch (_) { reject(new Error("Compression du visuel impossible. Vous pouvez envoyer sans visuel.")); }
       };
 
-      img.src = URL.createObjectURL(file);
+      img.src = objectUrl;
     });
   }
 
@@ -2964,6 +2989,13 @@
     }
   }
 
+  function invalidateCityLookup() {
+    clearTimeout(cityAutocompleteTimer);
+    cityLookupRevision += 1;
+    cityInput?.classList.remove("loading");
+    return cityLookupRevision;
+  }
+
   function bindCityAutocomplete() {
     if (!cityInput) return;
 
@@ -2973,7 +3005,12 @@
       if (cityLatInput) cityLatInput.value = "";
       if (cityLngInput) cityLngInput.value = "";
 
-      clearTimeout(cityAutocompleteTimer);
+      const revision = invalidateCityLookup();
+      const exact = findCitySuggestion(value);
+      if (exact) {
+        applySelectedCity(exact);
+        return;
+      }
 
       if (!citySuggestions || value.length < 3) {
         clearCitySuggestions();
@@ -2998,6 +3035,7 @@
 
       cityAutocompleteTimer = setTimeout(async () => {
         const suggestions = await fetchCitySuggestions(value, 8);
+        if (revision !== cityLookupRevision || cityInput.value.trim() !== value) return;
 
         renderCitySuggestions(suggestions);
 
@@ -3019,6 +3057,11 @@
 
     cityInput.addEventListener("change", async () => {
       const value = cityInput.value.trim();
+      if (cityLatInput?.value && cityLngInput?.value) {
+        invalidateCityLookup();
+        return;
+      }
+      const revision = invalidateCityLookup();
 
       if (!value) {
         clearSelectedCity();
@@ -3028,6 +3071,8 @@
       const selected =
         findCitySuggestion(value) ||
         (await geocodeMunicipality(value));
+
+      if (revision !== cityLookupRevision || cityInput.value.trim() !== value) return;
 
       if (!selected) {
         clearSelectedCity();
@@ -3096,7 +3141,8 @@
   }
 
   function applySelectedCity(selected) {
-    if (!selected) return;
+    if (!selected || !Number.isFinite(selected.lat) || !Number.isFinite(selected.lng)) return;
+    invalidateCityLookup();
 
     cityInput.value = selected.city || selected.label || cityInput.value;
 
@@ -3126,6 +3172,7 @@
   }
 
   function clearSelectedCity() {
+    invalidateCityLookup();
     if (cityLatInput) cityLatInput.value = "";
     if (cityLngInput) cityLngInput.value = "";
 
@@ -3463,6 +3510,17 @@
         ${escapeHtml(message)}
       </article>
     `;
+  }
+
+  function isSubmissionNetworkError(error) {
+    return /failed to fetch|networkerror|network request failed|load failed|fetch failed|network error|aborterror|timeout/i.test(String(error?.message || error || ""));
+  }
+
+  function submissionFailureMessage(error, stage) {
+    if (!isSubmissionNetworkError(error)) return error?.message || "Erreur pendant l’envoi. Votre saisie est conservée.";
+    if (stage === "transmission") return "Transmission de votre événement non confirmée (connexion). Votre saisie est conservée. Avant de renvoyer, contactez dedicalivres@gmail.com pour éviter un doublon.";
+    if (stage === "visuel" || stage === "portrait") return "Connexion au service d’images impossible (" + stage + "). Votre saisie est conservée. Vous pouvez retirer la photo concernée et envoyer votre proposition sans elle.";
+    return "Connexion momentanément indisponible. Votre saisie est conservée. Vous pouvez réessayer ou contacter dedicalivres@gmail.com.";
   }
 
   function setFormFeedback(message, type) {
