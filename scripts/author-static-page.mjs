@@ -38,7 +38,7 @@ export function eventCanonicalHref(event) {
 }
 
 export function seoDescription(author, eventCount = 0) {
-  const name = clean(author?.pseudo || "Auteur");
+  const name = clean(author?.pseudo || "Profil littéraire");
   const bio = clean(author?.bio);
   if (bio) {
     const prefix = `${name} — `;
@@ -108,7 +108,7 @@ function renderEventSection(id, heading, label, events) {
 }
 
 export function renderAuthorStaticPage({ baseHtml, author, events, generatedAt }) {
-  const name = clean(author.pseudo || "Auteur");
+  const name = clean(author.pseudo || "Profil littéraire");
   const slug = clean(author.slug);
   const canonical = canonicalUrl(slug);
   const groups = classifyEvents(events, generatedAt);
@@ -133,18 +133,18 @@ export function renderAuthorStaticPage({ baseHtml, author, events, generatedAt }
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Accueil", item: `${SITE_URL}/` },
-      { "@type": "ListItem", position: 2, name: "Auteurs", item: authorIndexUrl() },
+      { "@type": "ListItem", position: 2, name: "Autrices et auteurs", item: authorIndexUrl() },
       { "@type": "ListItem", position: 3, name, item: canonical }
     ]
   };
   const initials = name.split(/\s+/).slice(0, 2).map((part) => part[0] || "").join("").toUpperCase();
   const profileLabel = {
-    author: "Auteur",
-    artist_author: "Artiste-auteur",
+    author: "Autrice ou auteur",
+    artist_author: "Artiste-autrice ou artiste-auteur",
     hybrid: "Profil hybride"
-  }[clean(author.profile_type)] || "Auteur";
+  }[clean(author.profile_type)] || "Profil littéraire";
   const main = `<main class="container section" data-generated-author-page="true" data-author-slug="${escapeHtml(slug)}">
-    <nav class="detail-back-link" aria-label="Fil d’Ariane"><a href="/">Accueil</a><span aria-hidden="true"> › </span><a href="/auteurs/">Auteurs</a><span aria-hidden="true"> › </span><span>${escapeHtml(name)}</span></nav>
+    <nav class="detail-back-link" aria-label="Fil d’Ariane"><a href="/">Accueil</a><span aria-hidden="true"> › </span><a href="/auteurs/">Autrices et auteurs</a><span aria-hidden="true"> › </span><span>${escapeHtml(name)}</span></nav>
     <article class="author-profile"><div class="author-profile-inner">
       <div class="author-visual">${author.avatar_url ? `<img class="author-avatar" src="${escapeHtml(author.avatar_url)}" alt="${escapeHtml(name)}" />` : `<div class="author-avatar-placeholder">${escapeHtml(initials)}</div>`}<div class="author-visual-wash" aria-hidden="true"></div></div>
       <div class="author-profile-content"><div class="author-editorial-heading"><p class="author-kicker">${escapeHtml(profileLabel)}</p><h1 class="author-title">${escapeHtml(name)}</h1>${author.location ? `<p class="author-location">📍 ${escapeHtml(author.location)}</p>` : ""}</div>
@@ -182,20 +182,20 @@ export function renderAuthorStaticPage({ baseHtml, author, events, generatedAt }
 
 export function renderAuthorIndexPage({ baseHtml, authors }) {
   const canonical = authorIndexUrl();
-  const title = "Auteurs publiés — Dédicalivres";
-  const description = "Découvrez les auteurs publiés sur Dédicalivres et les événements littéraires auxquels ils sont associés.";
+  const title = "Autrices et auteurs publiés — Dédicalivres";
+  const description = "Découvrez les autrices et auteurs répertoriés sur Dédicalivres et retrouvez leurs rendez-vous littéraires.";
   const publishedAuthors = (Array.isArray(authors) ? authors : [])
     .filter((author) => author?.validated === true && author?.published === true && !author?.merged_into && clean(author?.slug))
     .sort((a, b) => clean(a.pseudo).localeCompare(clean(b.pseudo), "fr", { sensitivity: "base" }));
   const cards = publishedAuthors.map((author) => {
-    const name = clean(author.pseudo || "Auteur");
+    const name = clean(author.pseudo || "Profil littéraire");
     const initials = name.split(/\s+/).slice(0, 2).map((part) => part[0] || "").join("").toUpperCase();
     return `<article class="event-card author-index-card">
       ${author.avatar_url ? `<img class="card-image" src="${escapeHtml(author.avatar_url)}" alt="Portrait de ${escapeHtml(name)}" loading="lazy" />` : `<div class="card-image author-avatar-placeholder" aria-hidden="true">${escapeHtml(initials)}</div>`}
       <div class="card-body">
         <h2 class="card-title">${escapeHtml(name)}</h2>
         ${clean(author.location) ? `<div class="card-meta"><span>📍 ${escapeHtml(author.location)}</span></div>` : ""}
-        <div class="card-footer"><a class="card-link" href="${canonicalUrl(author.slug)}">Voir la fiche auteur</a></div>
+        <div class="card-footer"><a class="card-link" href="${canonicalUrl(author.slug)}">Voir la fiche</a></div>
       </div>
     </article>`;
   }).join("\n");
@@ -204,13 +204,13 @@ export function renderAuthorIndexPage({ baseHtml, authors }) {
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Accueil", item: `${SITE_URL}/` },
-      { "@type": "ListItem", position: 2, name: "Auteurs", item: canonical }
+      { "@type": "ListItem", position: 2, name: "Autrices et auteurs", item: canonical }
     ]
   };
   const main = `<main class="container section" data-generated-author-index="true">
-    <nav class="detail-back-link" aria-label="Fil d’Ariane"><a href="/">Accueil</a><span aria-hidden="true"> › </span><span>Auteurs</span></nav>
-    <section class="seo-hero"><p class="category-kicker">Auteurs Dédicalivres</p><h1>Auteurs publiés</h1><p>${escapeHtml(description)}</p><a class="btn-secondary registration-cta" href="/author-contribute.html">Créer ou proposer ma fiche</a></section>
-    <section class="section" aria-labelledby="author-index-title"><h2 id="author-index-title">Explorer les auteurs</h2><div class="events-grid">${cards || `<article class="empty-state"><p>Aucune fiche auteur publiée pour le moment.</p></article>`}</div></section>
+    <nav class="detail-back-link" aria-label="Fil d’Ariane"><a href="/">Accueil</a><span aria-hidden="true"> › </span><span>Autrices et auteurs</span></nav>
+    <section class="seo-hero"><p class="category-kicker">Autrices et auteurs Dédicalivres</p><h1>Autrices et auteurs publiés</h1><p>${escapeHtml(description)}</p><a class="btn-secondary registration-cta" href="/author-contribute.html">Créer ou proposer ma fiche</a></section>
+    <section class="section" aria-labelledby="author-index-title"><h2 id="author-index-title">Explorer les profils</h2><div class="events-grid">${cards || `<article class="empty-state"><p>Aucune fiche publiée pour le moment.</p></article>`}</div></section>
   </main>`;
   const html = baseHtml
     .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(title)}</title>`)

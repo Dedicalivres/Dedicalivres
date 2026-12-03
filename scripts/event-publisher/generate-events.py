@@ -510,7 +510,7 @@ def page_event(ev, base_url, *, progressive=False):
         if ev['adresse']:
             parts.append(f'<p data-static-detail="address"><strong>Adresse :</strong> {esc(ev["adresse"])}{(", " + esc(ev["code_postal"]) if ev["code_postal"] else "")}</p>')
         if ev['auteurs']:
-            parts.append(f'<p data-static-detail="authors"><strong>Auteurs :</strong> {esc(ev["auteurs"])}</p>')
+            parts.append(f'<p data-static-detail="authors"><strong>Autrices et auteurs :</strong> {esc(ev["auteurs"])}</p>')
         parts.append('</div>')
         if ev['description']:
             parts.append(f'<div class="detail-description">{esc(ev["description"])}</div>')
@@ -539,7 +539,7 @@ def page_event(ev, base_url, *, progressive=False):
         if ev['pays']:
             parts.append(f"<div><b>Pays</b> {esc(ev['pays'])}</div>")
         if ev['auteurs']:
-            parts.append(f"<div><b>Auteurs</b> {esc(ev['auteurs'])}</div>")
+            parts.append(f"<div><b>Autrices et auteurs</b> {esc(ev['auteurs'])}</div>")
         parts.append('</div>')
         if ev['affiche']:
             parts.append(f'''<img class="affiche" src="{esc(ev['affiche'])}" alt="Affiche : {esc(ev['titre'])}" loading="lazy">''')

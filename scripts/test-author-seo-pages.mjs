@@ -82,7 +82,7 @@ for (const eventId of ["ongoing", "future", "past"]) {
   assert.ok(initialHtml.includes("Événement " + eventId));
 }
 assert.doesNotMatch(initialHtml, /data-event-id="(?:private|rejected)"/);
-assert.match(rendered.html, /href="\/auteurs\/">Auteurs<\/a>/);
+assert.match(rendered.html, /href="\/auteurs\/">Autrices et auteurs<\/a>/);
 assert.equal(rendered.breadcrumb.itemListElement[1].item, authorIndexUrl());
 
 const indexPage = renderAuthorIndexPage({
@@ -99,7 +99,7 @@ assert.deepEqual(indexPage.authors.map((row) => row.slug), ["aline-exemple", "zo
 assert.equal((indexPage.html.match(/<h1\b/g) || []).length, 1);
 assert.match(indexPage.html, /<meta name="robots" content="index,follow"/);
 assert.match(indexPage.html, /rel="canonical" href="https:\/\/dedicalivres\.fr\/auteurs\/"/);
-assert.match(indexPage.html, /name="twitter:title" content="Auteurs publiés — Dédicalivres"/);
+assert.match(indexPage.html, /name="twitter:title" content="Autrices et auteurs publiés — Dédicalivres"/);
 assert.match(indexPage.html, /href="https:\/\/dedicalivres\.fr\/auteurs\/aline-exemple\/"/);
 assert.doesNotMatch(indexPage.html, /Invisible/);
 assert.doesNotMatch(indexPage.html, /supabase-js|config\.js|author\.js/);
@@ -167,11 +167,11 @@ const presenceSource = fs.readFileSync("authors-presence.js", "utf8");
 assert.match(presenceSource, /`\/auteurs\/\$\{encodeURIComponent\(participant\.public_author_slug\)\}\/`/);
 assert.doesNotMatch(presenceSource, /`author\.html\?slug=\$\{encodeURIComponent\(participant\.public_author_slug\)\}`/);
 const home = fs.readFileSync("index.html", "utf8");
-assert.match(home, /href="\/auteurs\/"[\s\S]*?<span>Auteurs<\/span>/);
+assert.match(home, /href="\/auteurs\/"[\s\S]*?<span>Autrices et auteurs<\/span>/);
 assert.match(home, /mascot-guide\.js\?v=guide-7/);
 const guide = fs.readFileSync("mascot-guide.js", "utf8");
-assert.match(guide, /label: "Créer ou proposer ma fiche auteur"[\s\S]*?goTo\("author-contribute\.html"\)/);
-assert.match(guide, /label: "Consulter l’annuaire des auteurs"[\s\S]*?goTo\("\/auteurs\/"\)/);
+assert.match(guide, /label: "Créer ou proposer ma fiche"[\s\S]*?goTo\("author-contribute\.html"\)/);
+assert.match(guide, /label: "Consulter l’annuaire des autrices et auteurs"[\s\S]*?goTo\("\/auteurs\/"\)/);
 assert.match(guide, /label: "Je participe à un événement déjà inscrit"/);
 assert.match(guide, /label: "Proposer mon événement"/);
 assert.match(guide, /label: "Voir les dédicaces"/);

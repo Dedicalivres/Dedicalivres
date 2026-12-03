@@ -48,7 +48,7 @@
     const input = document.createElement("input");
     input.id = "author-filter";
     input.type = "search";
-    input.placeholder = "Rechercher un auteur signalé…";
+    input.placeholder = "Rechercher une autrice ou un auteur…";
     input.setAttribute("list", "author-suggestions");
     input.setAttribute("autocomplete", "off");
 
@@ -184,7 +184,7 @@
     if (resultsCount) {
       resultsCount.textContent =
         visibleCount === 0
-          ? "Aucun événement trouvé pour cet auteur"
+          ? "Aucun événement trouvé pour ce profil"
           : `${visibleCount} événement${visibleCount > 1 ? "s" : ""} affiché${visibleCount > 1 ? "s" : ""}`;
     }
   }

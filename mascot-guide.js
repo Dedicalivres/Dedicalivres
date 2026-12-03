@@ -47,19 +47,19 @@
       ]
     },
     author: {
-      label: "Je suis auteur",
+      label: "Je suis autrice ou auteur",
       subtitle: "Rendre visible mes dédicaces",
-      title: "Bienvenue, auteur.",
+      title: "Bienvenue !",
       message:
         "Créez ou complétez votre fiche Dédicalivres pour la relier aux événements auxquels vous participez.",
       actions: [
         {
-          label: "Créer ou proposer ma fiche auteur",
-          hint: "Ouvrir le formulaire auteur",
+          label: "Créer ou proposer ma fiche",
+          hint: "Ouvrir le formulaire de contribution",
           run: () => goTo("author-contribute.html")
         },
         {
-          label: "Consulter l’annuaire des auteurs",
+          label: "Consulter l’annuaire des autrices et auteurs",
           hint: "Voir les fiches publiées",
           run: () => goTo("/auteurs/")
         },
@@ -83,7 +83,7 @@
         },
         {
           label: "Lire les témoignages",
-          hint: "Découvrir les retours lecteurs/auteurs",
+          hint: "Découvrir les retours du public, des autrices et auteurs",
           run: () => goTo("temoignages.html")
         }
       ]
@@ -323,7 +323,7 @@ body.querySelector(".mascot-guide-back")?.addEventListener("click", renderHome);
         </article>
       </div>
 
-      <button class="mascot-guide-back" type="button">Retour auteur</button>
+      <button class="mascot-guide-back" type="button">Retour à mon profil</button>
     `;
 
     const input = body.querySelector("#mascot-event-search");

@@ -99,16 +99,16 @@
           <label>
             <span>Vous participez en tant que</span>
             <select id="participant-type" name="participant_type" required>
-              <option value="author">Auteur</option>
-              <option value="artist_author">Artiste-auteur</option>
-              <option value="hybrid">Auteur et artiste-auteur</option>
+              <option value="author">Autrice ou auteur</option>
+              <option value="artist_author">Artiste-autrice ou artiste-auteur</option>
+              <option value="hybrid">Profil hybride</option>
               <option value="publisher">Maison d’édition</option>
             </select>
           </label>
 
           <label class="participant-author-field">
-            <span>Nom, prénom ou pseudo d’auteur</span>
-            <input name="pseudo" type="text" placeholder="Nom d’auteur, prénom nom ou pseudonyme" minlength="2" maxlength="120" required />
+            <span>Nom, prénom ou pseudonyme</span>
+            <input name="pseudo" type="text" placeholder="Prénom et nom, ou pseudonyme" minlength="2" maxlength="120" required />
           </label>
 
           <label class="participant-author-field">
@@ -122,12 +122,12 @@
           </label>
 
           <label class="participant-author-field">
-            <span>Lien auteur / réseau social</span>
-            <input name="author_profile_url" type="text" inputmode="url" autocomplete="url" placeholder="Site auteur, Instagram, Facebook, Linktree…" />
+            <span>Lien vers un profil ou un réseau social</span>
+            <input name="author_profile_url" type="text" inputmode="url" autocomplete="url" placeholder="Site personnel, Instagram, Facebook, Linktree…" />
           </label>
 
           <label class="participant-author-field">
-            <span>Type de lien auteur</span>
+            <span>Type de lien</span>
             <select name="author_profile_url_type">
               <option value="site_officiel">Site officiel</option>
               <option value="instagram">Instagram</option>
@@ -139,7 +139,7 @@
 
           <label class="participant-author-field">
             <span>Lien livre / boutique / maison d’édition</span>
-            <input name="book_or_publisher_url" type="text" inputmode="url" autocomplete="url" placeholder="Page du livre, boutique auteur, éditeur, librairie…" />
+            <input name="book_or_publisher_url" type="text" inputmode="url" autocomplete="url" placeholder="Page du livre, boutique en ligne, éditeur, librairie…" />
           </label>
 
           <label class="participant-author-field">
@@ -147,7 +147,7 @@
             <select name="book_or_publisher_url_type">
               <option value="page_livre">Page du livre</option>
               <option value="maison_edition">Maison d’édition</option>
-              <option value="boutique_auteur">Boutique auteur</option>
+              <option value="boutique_auteur">Boutique en ligne</option>
               <option value="librairie">Librairie</option>
               <option value="amazon">Amazon</option>
               <option value="autre">Autre</option>
@@ -160,10 +160,10 @@
           </label>
 
           <label class="author-presence-field-wide author-portrait-field participant-author-field">
-            <span>Portrait auteur optionnel</span>
+            <span>Portrait (facultatif)</span>
             <input id="author-portrait-input" name="author_portrait" type="file" accept="image/*" />
             <small>
-              Photo facultative, utile pour préparer votre future fiche auteur Dédicalivres V2.
+              Photo facultative, utile pour préparer votre future fiche Dédicalivres.
               JPG, PNG ou WEBP — moins de 4 Mo.
             </small>
           </label>
@@ -242,7 +242,7 @@
 
         const authorProfileUrl = normalizePresenceLink(
           isPublisher ? formData.get("organization_website") : formData.get("author_profile_url"),
-          isPublisher ? "le site de la maison d’édition" : "le lien auteur"
+          isPublisher ? "le site de la maison d’édition" : "le lien vers le profil"
         );
         const authorProfileUrlType = cleanSelectValue(formData.get("author_profile_url_type"), ["site_officiel", "instagram", "facebook", "linktree", "autre"], "autre");
 
@@ -322,7 +322,7 @@
           if (legacyError) throw legacyError;
         } else if (error) {
           if (isPublisher && isMissingColumnError(error)) {
-            throw new Error("La déclaration d’une maison d’édition nécessite la migration de schéma prévue. Aucune présence auteur n’a été créée à sa place.");
+            throw new Error("La déclaration d’une maison d’édition nécessite la migration de schéma prévue. Aucune présence individuelle n’a été créée à sa place.");
           }
           throw error;
         }
@@ -619,8 +619,8 @@
 
   function buildParticipantCountText(participants) {
     const labels = {
-      author: ["auteur", "auteurs"],
-      artist_author: ["artiste-auteur", "artistes-auteurs"],
+      author: ["profil littéraire", "profils littéraires"],
+      artist_author: ["profil artistique", "profils artistiques"],
       hybrid: ["profil hybride", "profils hybrides"],
       publisher: ["maison d’édition", "maisons d’édition"]
     };
@@ -638,11 +638,11 @@
 
   function getParticipantTypeLabel(type) {
     return {
-      author: "Auteur",
-      artist_author: "Artiste-auteur",
-      hybrid: "Auteur et artiste-auteur",
+      author: "Autrice ou auteur",
+      artist_author: "Artiste-autrice ou artiste-auteur",
+      hybrid: "Profil hybride",
       publisher: "Maison d’édition"
-    }[type] || "Auteur";
+    }[type] || "Profil littéraire";
   }
 
   function injectAuthorsPresenceSchema(event, participants) {
@@ -846,15 +846,15 @@
   function getAuthorLinkLabel(value) {
     switch (value) {
       case "instagram":
-        return "Instagram de l’auteur";
+        return "Profil Instagram";
       case "facebook":
-        return "Facebook de l’auteur";
+        return "Profil Facebook";
       case "linktree":
-        return "Liens de l’auteur";
+        return "Liens du profil";
       case "site_officiel":
-        return "Site officiel de l’auteur";
+        return "Site officiel";
       default:
-        return "Site / réseau de l’auteur";
+        return "Site ou réseau social";
     }
   }
 
@@ -862,7 +862,7 @@
     const suffix = publisherName ? ` — ${publisherName}` : "";
     switch (value) {
       case "boutique_auteur":
-        return `Boutique auteur${suffix}`;
+        return `Boutique en ligne${suffix}`;
       case "maison_edition":
         return `Maison d’édition${suffix}`;
       case "librairie":

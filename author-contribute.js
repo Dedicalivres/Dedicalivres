@@ -54,7 +54,7 @@
       .order("pseudo", { ascending: true });
 
     if (response.error) {
-      setFeedback("Impossible de charger les fiches auteurs publiées.", "error");
+      setFeedback("Impossible de charger les fiches publiées.", "error");
       return;
     }
 
@@ -123,7 +123,7 @@
   async function loadSelectedAuthorExplicitly() {
     await authorsPromise;
     if (!authorsLoaded || !selectedAuthor()) {
-      setFeedback("Sélectionnez une fiche auteur publiée.", "error");
+      setFeedback("Sélectionnez une fiche publiée.", "error");
       return;
     }
     const hasInput = ["pseudo", "bio", "location", "website", "shop_url"]
@@ -146,7 +146,7 @@
       const field = form.elements.namedItem(name);
       if (field) field.value = author[name] || (name === "profile_type" ? "author" : "");
     });
-    renderPreview(author.avatar_url || "", `Photo publiée de ${author.pseudo || "l’auteur"}`);
+    renderPreview(author.avatar_url || "", author.pseudo ? `Photo publiée de ${author.pseudo}` : "Photo du profil publié");
   }
 
   function validatePhoto(file) {
@@ -217,7 +217,7 @@
       const mode = currentMode();
       const currentAuthor = mode === "modify" ? selectedAuthor() : null;
       if (mode === "modify" && !currentAuthor) {
-        throw new Error("Sélectionnez une fiche auteur existante.");
+        throw new Error("Sélectionnez une fiche existante.");
       }
       if (mode === "modify" && selectedLoadedId !== String(currentAuthor.id)) {
         throw new Error("Récupérez d’abord les données publiques de la fiche sélectionnée.");

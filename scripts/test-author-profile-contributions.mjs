@@ -143,7 +143,7 @@ const rejectFunction = migration.match(/create or replace function public\.rejec
 assert.ok(rejectFunction);
 assert.doesNotMatch(rejectFunction, /update public\.authors/);
 
-assert.match(publicPage, /Créer ou mettre à jour ma fiche auteur/);
+assert.match(publicPage, /Créer ou mettre à jour ma fiche/);
 assert.match(publicPage, /1 · Ma fiche|<span>1<\/span> Ma fiche/);
 assert.match(publicPage, /2 · Mon portrait|<span>2<\/span> Mon portrait/);
 assert.match(publicPage, /3 · Vérification et envoi|<span>3<\/span> Vérification et envoi/);
@@ -185,7 +185,7 @@ for (const page of [adminHtml, adminV11Html]) {
 }
 assert.match(localDraft, /#author-profile-submission-form/);
 assert.match(localDraft, /form\.id === "author-profile-submission-form"/);
-assert.match(localDraft, /Mes informations auteur sur cet appareil/);
+assert.match(localDraft, /Mes informations de profil sur cet appareil/);
 assert.match(localDraft, /Réutiliser mes informations/);
 assert.match(localDraft, /Continuer sans récupération/);
 assert.match(localDraft, /Effacer les informations sauvegardées/);

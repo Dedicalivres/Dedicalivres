@@ -157,10 +157,10 @@
     form.dataset.localDraft = "v2";
     const box = document.createElement("fieldset");
     box.className = `local-author-draft${form.id === "author-profile-submission-form" ? " local-author-draft-compact" : ""}`;
-    box.innerHTML = `<legend>Mes informations auteur sur cet appareil</legend>
+    box.innerHTML = `<legend>Mes informations de profil sur cet appareil</legend>
       <label><input type="checkbox" data-author-memory-consent> Conserver mes informations réutilisables dans ce navigateur</label>
       <p>Appareil personnel uniquement. Aucun fichier, consentement légal, contact privé, token ou donnée propre à un événement n’est mémorisé.</p>
-      <div class="local-author-draft-actions" hidden><button type="button" data-author-reuse="author">Réutiliser mes informations auteur</button><button type="button" data-author-reuse="publisher" hidden>Réutiliser mes informations éditeur</button><button type="button" data-author-skip>Continuer sans récupération</button></div>
+      <div class="local-author-draft-actions" hidden><button type="button" data-author-reuse="author">Réutiliser mes informations de profil</button><button type="button" data-author-reuse="publisher" hidden>Réutiliser mes informations éditeur</button><button type="button" data-author-skip>Continuer sans récupération</button></div>
       <button type="button" data-author-forget>Effacer les informations sauvegardées</button><p data-author-memory-feedback role="status"></p>`;
     const intro = form.id === "submission-form" ? form.querySelector("#dedicace-author-fields .submission-author-intro") : null;
     if (intro) intro.insertAdjacentElement("afterend", box); else form.prepend(box);

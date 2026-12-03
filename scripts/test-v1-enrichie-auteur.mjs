@@ -246,7 +246,7 @@ assert.match(
   lockedPublicAuthorGate.nodes[
     "author-profile"
   ].innerHTML,
-  /Fiche auteur indisponible/,
+  /Fiche indisponible/,
   "20I.2 : l’Espace Auteur désactivé reste indisponible publiquement"
 );
 
@@ -267,7 +267,7 @@ assert.match(
   enabledPublicAuthorGate.nodes[
     "author-profile"
   ].innerHTML,
-  /Fiche auteur indisponible/,
+  /Fiche indisponible/,
   "20I.2 : une fiche absente ou non publiée reste indisponible même après activation du service"
 );
 
