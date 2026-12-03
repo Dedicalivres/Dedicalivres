@@ -19,6 +19,30 @@ try{for(const width of [1440,390]){
  console.log("PASS Hotte catalogue browser "+width);await context.close();
 }
 
+ // HOTTE-VISUELS-01: isolated browser, no production requests.
+ const visualContext=await browser.newContext({viewport:{width:390,height:844}});
+ try{
+  const vp=await visualContext.newPage();await vp.route("**/*",r=>r.abort());
+  await vp.setContent('<div id="admin"></div><script>'+admin+'</script>');
+  await vp.evaluate(()=>{
+   const row={status:"valide",author:"Auteur fictif",medium:"numerique",quantity:2,state_text:"EPUB",cover_url:"https://fixture.test/cover.jpg",visual_ok:true};
+   window.__published=[{offer_id:2,revision:1,visible:true,condition_code:"numerique",include_cover:false}];window.__writes=[];
+   window.DEDICALIVRES_ADMIN_CONTEXT={getState:()=>({authenticated:true,status:"ready"})};
+   window.getDedicalivresSupabaseClient=()=>({from(){let payload,id,revision;const q={select(){return q},order(){return q},range(){return Promise.resolve({data:window.__published,count:window.__published.length})},update(p){payload=p;return q},eq(k,v){if(k==="offer_id")id=v;else if(k==="revision")revision=v;return q},maybeSingle(){const r=window.__published.find(x=>x.offer_id===id&&x.revision===revision);if(!r)return Promise.resolve({data:null});window.__writes.push(payload);Object.assign(r,payload,{revision:revision+1});return Promise.resolve({data:r})}};return q}});
+   window.confirm=()=>true;
+   window.DEDICALIVRES_HOTTE_CATALOGUE_ADMIN.mount(document.getElementById("admin"),[{...row,id:1,title:"Nouveau"},{...row,id:2,title:"Exclusion existante"},{...row,id:3,title:"Sans couverture",visual_ok:false,cover_url:""}]);
+  });
+  const checks=vp.locator('#admin input[type="checkbox"]');await checks.first().waitFor();
+  assert(await checks.nth(0).isChecked());assert(!(await checks.nth(1).isChecked()));assert(await checks.nth(2).isDisabled());
+  assert.equal(await vp.evaluate(()=>window.__writes.length),0);
+  await checks.nth(0).uncheck();assert(!(await checks.nth(0).isChecked()));
+  await vp.getByRole("button",{name:"Réintégrer les couvertures validées (1)",exact:true}).click();
+  await vp.getByText("1 couverture(s) réintégrée(s).",{exact:true}).waitFor();
+  assert.deepEqual(await vp.evaluate(()=>window.__writes),[{include_cover:true}]);
+  assert(await checks.nth(1).isChecked());assert(await checks.nth(2).isDisabled());
+  console.log("PASS Hotte visual defaults, manual exclusions and recovery");
+ }finally{await visualContext.close();}
+
  // Unified ADMIN inbox: all data mocked, no live database or storage.
  const ucontext=await browser.newContext({viewport:{width:390,height:844}});
  try{
