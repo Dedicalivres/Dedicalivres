@@ -324,12 +324,12 @@
         <h2>${escapeHtml(regionName)} attend ses prochaines rencontres littéraires</h2>
 
         <p>
-          Aucun salon du livre, festival littéraire, rencontre d’auteur ou séance de dédicace
+          Aucun salon du livre, festival littéraire, rencontre avec une autrice ou un auteur ou séance de dédicace
           n’est encore référencé pour ${escapeHtml(regionName)}.
         </p>
 
         <p>
-          Dédicalivres avance grâce aux lecteurs, auteurs, librairies, médiathèques,
+          Dédicalivres avance grâce aux lecteurs, aux autrices et auteurs, aux librairies, médiathèques,
           associations et organisateurs qui partagent les rendez-vous autour du livre.
           Si vous connaissez un événement littéraire dans ce territoire, votre contribution
           peut aider à faire vivre l’agenda local et à équilibrer la visibilité entre les territoires.

@@ -2333,11 +2333,11 @@
     if (!pseudo && !authorProfileUrl && !hasPortrait) return null;
 
     if (pseudo.length < 2) {
-      throw new Error("Pour associer un portrait ou un lien auteur, merci d’indiquer le nom ou pseudo de l’auteur.");
+      throw new Error("Pour associer un portrait ou un lien vers un profil, indiquez le nom ou le pseudonyme.");
     }
 
     if (authorProfileUrl && !isValidUrl(authorProfileUrl)) {
-      throw new Error("Le lien auteur semble invalide. Vous pouvez le corriger ou laisser ce champ vide.");
+      throw new Error("Le lien vers le profil semble invalide. Vous pouvez le corriger ou laisser ce champ vide.");
     }
 
     validateAuthorPortraitFile(portraitFile);
@@ -2399,11 +2399,11 @@
     if (!(file instanceof File) || !file.size) return;
 
     if (!file.type.startsWith("image/")) {
-      throw new Error("Le portrait auteur doit être une image.");
+      throw new Error("Le portrait doit être une image.");
     }
 
     if (file.size > MAX_AUTHOR_PORTRAIT_SIZE) {
-      throw new Error("Le portrait auteur est trop lourd. Merci d’utiliser une image de moins de 4 Mo.");
+      throw new Error("Le portrait est trop lourd. Merci d’utiliser une image de moins de 4 Mo.");
     }
   }
 
@@ -2414,7 +2414,7 @@
     }
 
     if (!shouldUseR2Upload()) {
-      throw new Error("L’upload du portrait auteur n’est pas disponible pour le moment.");
+      throw new Error("L’upload du portrait n’est pas disponible pour le moment.");
     }
 
     const compressed = await compressAuthorPortrait(file, authorIdentityKey);
@@ -2529,7 +2529,7 @@
       const img = new Image();
       const reader = new FileReader();
 
-      reader.onerror = () => reject(new Error("Lecture du portrait auteur impossible."));
+      reader.onerror = () => reject(new Error("Lecture du portrait impossible."));
       reader.onload = (event) => {
         img.onload = () => {
           const maxWidth = 900;
@@ -2545,7 +2545,7 @@
           canvas.toBlob(
             (blob) => {
               if (!blob) {
-                reject(new Error("Compression du portrait auteur impossible."));
+                reject(new Error("Compression du portrait impossible."));
                 return;
               }
 
@@ -2558,7 +2558,7 @@
           );
         };
 
-        img.onerror = () => reject(new Error("Portrait auteur invalide."));
+        img.onerror = () => reject(new Error("Portrait invalide."));
         img.src = event.target.result;
       };
 

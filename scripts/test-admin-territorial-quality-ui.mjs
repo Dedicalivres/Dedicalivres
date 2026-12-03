@@ -1,6 +1,10 @@
 // Offline UI smoke test: fake DOM, real quality module and JSON fixtures, no network or mutations.
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import {mock} from 'node:test';
+
+// The two test events on 2 December must be upcoming/ongoing regardless of CI date.
+mock.timers.enable({apis:['Date'],now:new Date('2026-12-02T12:00:00Z')});
 
 const files=['docs/territoires/referentiel.json','docs/territoires/signalements.json'];
 const events=[
@@ -8,6 +12,8 @@ const events=[
   city:'Toulon',start_date:'2026-12-02',end_date:'2026-12-02',validated:true,rejected:false},
  {id:'event-bad-region',title:'Salon expérimental',country_code:'FR',region:'Région inconnue',
   city:'Nantes',start_date:'2026-12-02',end_date:'2026-12-02',validated:true,rejected:false},
+ {id:'event-past-region',title:'Salon archivé',country_code:'FR',region:'Région inconnue',
+  city:'Nantes',start_date:'2026-12-01',end_date:'2026-12-01',validated:true,rejected:false},
  {id:'event-valid',title:'Autre rencontre',country_code:'FR',region:'Bretagne',
   city:'Rennes',start_date:'2026-12-04',end_date:'2026-12-04',validated:true,rejected:false}
 ];
@@ -61,6 +67,7 @@ assert.match(markup,/Contrôles qualité/);
 assert.match(markup,/Géographie \(1\)/);
 assert.doesNotMatch(markup,/event-paca<\/h4>/,'The typographic alias is not a new geography error');
 assert.match(markup,/event-bad-region/);
+assert.doesNotMatch(markup,/event-past-region/);
 assert(!/plafonné à 1 000/.test(markup));
 assert.equal(typeof listeners.toggle,'function');
 
@@ -78,10 +85,13 @@ assert.equal(listeners.focusedTag,true,'Keyboard focus must be restored to selec
 listeners.change({target:{value:'all'}});
 assert.equal(detailsOpen,true);
 assert.match(markup,/option value='all' selected/);
+assert.match(markup,/event-past-region/);
+assert.match(markup,/Géographie \(2\)/);
 assert.equal(listeners.focusedSelect,true);
 
 // No user action here may write to the DB or call a publication endpoint.
 assert.deepEqual(seen,files);
+mock.timers.reset();
 console.log('PASS offline Admin V11 quality panel: collapsed by default, categories, focus, rerenders, alias and no external writes');
 
 function matchKind(kind){return Object.hasOwn(listeners.tags||{},kind);}

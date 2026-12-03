@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <title>Soumettre un événement littéraire — Dédicalivres</title>
-  <meta name="description" content="Proposez gratuitement un salon du livre, festival littéraire, séance de dédicace ou rencontre d’auteur sur Dédicalivres." />
+  <meta name="description" content="Proposez gratuitement un salon du livre, festival littéraire, séance de dédicace ou rencontre avec une autrice ou un auteur sur Dédicalivres." />
   <link rel="canonical" href="https://dedicalivres.fr/soumettre" />
   <meta name="theme-color" content="#3A1C71" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
@@ -51,7 +51,7 @@
       </a>
       <a href="/auteurs/">
         <svg class="nav-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3"/><path d="M6 20c.6-4 2.6-6 6-6s5.4 2 6 6" stroke-linecap="round"/></svg>
-        <span>Auteurs</span>
+        <span>Autrices et auteurs</span>
       </a>
       <a href="temoignages.html">
         <svg class="nav-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h11a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H9l-4 3v-3H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1z" stroke-linejoin="round"/><path d="M20 9v6a2 2 0 0 1-2 2" stroke-linecap="round"/></svg>
@@ -78,11 +78,11 @@
   <section class="seo-hero submit-hero">
     <p class="category-kicker">Contribuer à l’agenda associatif</p>
     <h1>Proposer un événement littéraire</h1>
-    <p><a class="btn-secondary" href="author-contribute.html">Créer ou mettre à jour ma fiche auteur</a></p>
+    <p><a class="btn-secondary" href="author-contribute.html">Créer ou mettre à jour ma fiche</a></p>
   </section>
 
   <section class="submit-page-layout submit-page-layout-compact" aria-labelledby="submission-form-title">
-    <p class="community-invitation"><strong>Ensemble, faisons vivre les rencontres littéraires !</strong><br />Organisateurs, auteurs, éditeurs, libraires, associations et lecteurs : chaque événement partagé contribue à faire découvrir la richesse de la vie littéraire francophone.<br />Merci d’avance de participer à cette aventure collective et de donner de la visibilité à celles et ceux qui font vivre les livres !</p>
+    <p class="community-invitation"><strong>Ensemble, faisons vivre les rencontres littéraires !</strong><br />Organisateurs, autrices, auteurs, éditeurs, libraires, associations et lecteurs : chaque événement partagé contribue à faire découvrir la richesse de la vie littéraire francophone.<br />Merci d’avance de participer à cette aventure collective et de donner de la visibilité à celles et ceux qui font vivre les livres !</p>
     <form id="submission-form" class="submission-form-card">
       <h2 id="submission-form-title">Informations de l’événement</h2>
       <p class="submission-moderation-note">
@@ -183,7 +183,7 @@
 
       <label>
         <span>Description</span>
-        <textarea name="description" rows="5" placeholder="Présentez le rendez-vous, le lieu, les auteurs invités ou les informations pratiques."></textarea>
+        <textarea name="description" rows="5" placeholder="Présentez le rendez-vous, le lieu, les autrices et auteurs invités ou les informations pratiques."></textarea>
       </label>
 
       <section id="registration-submit-fields" class="submission-registration-panel" hidden>
@@ -233,8 +233,8 @@
           <fieldset class="registration-audience-fieldset">
             <legend>Profils pouvant s’inscrire</legend>
             <div class="registration-audience-options">
-              <label><input name="registration_audience" type="checkbox" value="author" /> Auteur</label>
-              <label class="participant-option-artist"><input name="registration_audience" type="checkbox" value="artist_author" /> Artiste-auteur</label>
+              <label><input name="registration_audience" type="checkbox" value="author" /> Autrice ou auteur</label>
+              <label class="participant-option-artist"><input name="registration_audience" type="checkbox" value="artist_author" /> Artiste-autrice ou artiste-auteur</label>
               <label><input name="registration_audience" type="checkbox" value="hybrid" /> Profil hybride</label>
               <label><input name="registration_audience" type="checkbox" value="publisher" /> Maison d’édition</label>
             </div>
@@ -249,18 +249,18 @@
 
       <section id="dedicace-author-fields" class="submission-author-panel" hidden>
         <div class="submission-author-intro">
-          <p class="category-kicker">Auteur de la dédicace</p>
-          <h3>Associer l’auteur à cet événement</h3>
+          <p class="category-kicker">Autrice ou auteur de la dédicace</p>
+          <h3>Associer une autrice ou un auteur à cet événement</h3>
         </div>
 
         <div class="form-grid-2">
           <label>
-            <span>Nom / pseudo d’auteur</span>
-            <input name="author_pseudo" type="text" placeholder="Nom d’auteur, prénom nom ou pseudonyme" maxlength="120" />
+            <span>Nom ou pseudonyme</span>
+            <input name="author_pseudo" type="text" placeholder="Prénom et nom, ou pseudonyme" maxlength="120" />
           </label>
 
           <label>
-            <span>Lien auteur facultatif</span>
+            <span>Lien vers le profil (facultatif)</span>
             <input name="author_profile_url" type="url" placeholder="Site, Instagram, Linktree…" />
           </label>
         </div>
@@ -268,7 +268,7 @@
         <label class="upload-box author-portrait-upload-box">
           <input id="submitted-author-portrait-input" name="author_portrait" type="file" accept="image/*" />
           <span class="upload-icon">Portrait</span>
-          <strong>Ajouter le portrait de l’auteur</strong>
+          <strong>Ajouter un portrait</strong>
           <small>JPG, PNG ou WEBP — recommandé : moins de 4 Mo</small>
         </label>
         <button type="button" class="btn-secondary" id="remove-event-portrait">Retirer le portrait (facultatif)</button>

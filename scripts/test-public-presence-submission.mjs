@@ -78,7 +78,7 @@ assert.equal(writes[1].book_or_publisher_url,'https://www.example.org/livre');
 await send({author_profile_url:'javascript:alert(1)'});
 assert.equal(writes.length,2);
 assert.equal(feedback.className,'error');
-assert.match(feedback.textContent,/lien auteur/);
+assert.match(feedback.textContent,/lien vers le profil/);
 await send({legal_accept:null});
 assert.equal(writes.length,2);
 assert.match(feedback.textContent,/autorisation/);

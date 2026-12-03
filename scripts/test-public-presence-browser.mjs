@@ -50,7 +50,7 @@ try {
   assert.equal(rows[0].validated,false);
   await fillAuthor('Auteur test','javascript:alert(1)');
   await send();
-  assert.match(await feedback.textContent(),/vérifier le lien auteur/);
+  assert.match(await feedback.textContent(),/vérifier le lien vers le profil/);
   assert.equal(await page.evaluate(()=>window.__writes.length),1);
   await fillAuthor('Auteur test','example.org');
   await form.locator('[name=author_portrait]').setInputFiles({name:'portrait.jpg',mimeType:'image/jpeg',buffer:Buffer.from('test')});

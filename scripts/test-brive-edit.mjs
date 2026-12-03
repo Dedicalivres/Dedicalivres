@@ -6,7 +6,7 @@ import path from 'node:path';
 import {execFileSync,spawnSync} from 'node:child_process';
 import {pathToFileURL} from 'node:url';
 import {ID,JOB,PAGE,proof,digest,authorize,assertEvidence,renderPage,readEvidence,manualContext} from './brive-edit-policy.mjs';
-import {draftAuthorization,project,verifyWorkspace} from './project-brive-edit.mjs';
+import {draftAuthorization,verifyWorkspace} from './project-brive-edit.mjs';
 import {historicalBriveFixture,BEFORE_BRIVE,PUBLISHED_BRIVE} from './fixtures/brive-edit.mjs';
 const root=process.cwd(),tmp=fs.mkdtempSync(path.join(fs.realpathSync(os.tmpdir()),'brive-test-'));
 const git=(dir,...args)=>execFileSync('git',args,{cwd:dir,stdio:['ignore','pipe','pipe']});
@@ -26,6 +26,9 @@ const fail=async fn=>{await assert.rejects(fn,/STOP|date|référence/i);checks++
 try{
  // This scenario describes PENDING/0 before publication, independently of HEAD.
  const fixture=historicalBriveFixture(root,path.join(tmp,'repo'),BEFORE_BRIVE);
+ // The projector copies its own scripts into the projection directory. Load it
+ // from the fixture so the sealed editorial input travels with the current guards.
+ const {project}=await import(pathToFileURL(path.join(fixture,'scripts/project-brive-edit.mjs')).href);
  const catalogue=JSON.parse(fs.readFileSync(path.join(fixture,'docs/territoires/catalogue-public.json')));
  const known=JSON.parse(fs.readFileSync('scripts/event-publisher/lorient-test-retirement-preview.json')).known_source_drift;
  const source=catalogue.events.map(row=>({...row,...Object.fromEntries(Object.entries(known[row.id]||{}).map(([k,v])=>[k,v.source]))}));
@@ -93,7 +96,7 @@ try{
   process.chdir(fixture);global.fetch=mock;console.log=(...v)=>logs.push(v.join(' '));
   Object.assign(process.env,{SUPABASE_URL:'https://pwyetrqyiaxpzjrafpvb.supabase.co',SUPABASE_SECRET_KEY:'offline-test',PUBLICATION_AUTOMATION_ENABLED:'false',PUBLICATION_MANUAL_MODE:'preview',PUBLICATION_MANUAL_JOB_IDS:JOB,PUBLICATION_BRIVE_EDIT_AUTHORIZATION:JSON.stringify(a),PUBLICATION_PREACTIVATION_TEST:'false',PUBLICATION_P0_RECOVERY:'false',PUBLICATION_DOUAI_MANUAL:'false'});
   delete process.env.PUBLICATION_TEST_UNPUBLISH_AUTHORIZATION;delete process.env.GITHUB_OUTPUT;
-  const invoke=async command=>{process.argv=[process.execPath,path.join(root,'scripts/publication-jobs.mjs'),command];await import(pathToFileURL(path.join(root,'scripts/publication-jobs.mjs')).href+'?brive='+ ++imports);};
+  const invoke=async command=>{process.argv=[process.execPath,path.join(fixture,'scripts/publication-jobs.mjs'),command];await import(pathToFileURL(path.join(fixture,'scripts/publication-jobs.mjs')).href+'?brive='+ ++imports);};
   const sealed=process.env.PUBLICATION_BRIVE_EDIT_AUTHORIZATION;delete process.env.PUBLICATION_BRIVE_EDIT_AUTHORIZATION;await fail(()=>invoke('preview-selected'));assert.ok(calls.every(c=>c.method==='GET'));process.env.PUBLICATION_BRIVE_EDIT_AUTHORIZATION=sealed;
   await invoke('preview-selected');checks++;assert.ok(calls.every(c=>c.method==='GET'));
   const fingerprint=logs.join('\n').match(/Empreinte PREVIEW : ([0-9a-f]{64})/)[1];

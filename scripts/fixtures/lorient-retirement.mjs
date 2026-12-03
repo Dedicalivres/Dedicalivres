@@ -13,11 +13,12 @@ export function historicalLorientFixture(currentRoot) {
  try{
   execFileSync('git',['clone','--quiet','--no-hardlinks',currentRoot,root]);
   const registry=JSON.parse(fs.readFileSync(path.join(root,'scripts/event-publisher/lorient-test-retirement-preview.json')));
-  // Keep today's code and guards; restore only the verified, historical public fixture.
-  const publicFile=p=>p.endsWith('.html')||/^sitemap[^/]*\.xml$/.test(p)
+  // Keep today's generator and guards. Pin the editorial input along with the
+  // historical public pages, otherwise their regeneration mixes two versions.
+  const fixtureFile=p=>p.endsWith('.html')||/^sitemap[^/]*\.xml$/.test(p)
     ||['docs/territoires/catalogue-public.json','docs/territoires/event-canonical-map.json',
-       'docs/territoires/audit.json','event-canonical.js'].includes(p);
-  const listed=ref=>git('ls-tree','-r','--name-only',ref).toString().trim().split('\n').filter(publicFile);
+       'docs/territoires/audit.json','event-canonical.js','scripts/territorial-directory.mjs'].includes(p);
+  const listed=ref=>git('ls-tree','-r','--name-only',ref).toString().trim().split('\n').filter(fixtureFile);
   const before=listed('HEAD'),historical=listed(registry.base),wanted=new Set(historical);
   for(const p of before)if(!wanted.has(p))fs.unlinkSync(path.join(root,p));
   for(const p of historical){

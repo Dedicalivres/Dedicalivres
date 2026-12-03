@@ -287,15 +287,15 @@
 
   function renderAuthor(draft, { adminPreview = false } = {}) {
     document.title = adminPreview
-      ? `Aperçu interne — ${draft.identity || "Auteur"} — Dédicalivres`
-      : `${draft.identity || "Auteur"} — Dédicalivres`;
+      ? `Aperçu interne — ${draft.identity || "Profil littéraire"} — Dédicalivres`
+      : `${draft.identity || "Profil littéraire"} — Dédicalivres`;
 
     const avatarUrl = resolveImageUrl(draft.photo);
     const bioParts = splitAuthorBio(draft.bio);
     const bioLead = bioParts[0] || "";
     const bioRest = bioParts.slice(1).join("\n\n");
     const initials = getAuthorInitials(draft.identity);
-    if (breadcrumbName) breadcrumbName.textContent = draft.identity || "Auteur";
+    if (breadcrumbName) breadcrumbName.textContent = draft.identity || "Profil littéraire";
 
     profile.innerHTML = `
       ${
@@ -609,7 +609,7 @@
   }
 
   function configurePublicMetadata(draft) {
-    const identity = cleanText(draft?.identity || "Auteur");
+    const identity = cleanText(draft?.identity || "Profil littéraire");
     const description = buildSeoDescription(draft);
     const publicUrl = `${window.location.origin}/auteurs/${encodeURIComponent(slug)}/`;
     const imageUrl =
@@ -678,15 +678,15 @@
       "@type": "BreadcrumbList",
       "itemListElement": [
         { "@type": "ListItem", position: 1, name: "Accueil", item: `${window.location.origin}/` },
-        { "@type": "ListItem", position: 2, name: "Auteurs", item: `${window.location.origin}/auteurs/` },
-        { "@type": "ListItem", position: 3, name: cleanText(draft?.identity || "Auteur"), item: publicUrl }
+        { "@type": "ListItem", position: 2, name: "Autrices et auteurs", item: `${window.location.origin}/auteurs/` },
+        { "@type": "ListItem", position: 3, name: cleanText(draft?.identity || "Profil littéraire"), item: publicUrl }
       ]
     });
     document.head.appendChild(script);
   }
 
   function buildSeoDescription(draft) {
-    const identity = cleanText(draft?.identity || "Auteur");
+    const identity = cleanText(draft?.identity || "Profil littéraire");
     const bio = cleanText(draft?.bio || "");
     if (bio) {
       const prefix = `${identity} — `;
@@ -722,11 +722,11 @@
 
   function renderPublicNotFound() {
     lockIndexing();
-    document.title = "Fiche auteur indisponible — Dédicalivres";
+    document.title = "Fiche indisponible — Dédicalivres";
 
     profile.innerHTML = `
       <div class="empty-state">
-        <h1>Fiche auteur indisponible</h1>
+        <h1>Fiche indisponible</h1>
         <p>Cette fiche n’est pas publiée ou n’est plus disponible.</p>
         <a class="btn-secondary" href="index.html">Retour à Dédicalivres</a>
       </div>
@@ -738,16 +738,16 @@
   }
 
   function renderLocked(message) {
-    document.title = "Fiche auteur non publiée — Dédicalivres";
-    profile.innerHTML = `<div class="empty-state"><h1>Fiche auteur non publiée</h1><p>${escapeHtml(message)}</p><a class="btn-secondary" href="admin.html">Accès administration</a></div>`;
+    document.title = "Fiche non publiée — Dédicalivres";
+    profile.innerHTML = `<div class="empty-state"><h1>Fiche non publiée</h1><p>${escapeHtml(message)}</p><a class="btn-secondary" href="admin.html">Accès administration</a></div>`;
     upcomingSection.hidden = true;
     if (ongoingSection) ongoingSection.hidden = true;
     pastSection.hidden = true;
   }
 
   function renderNotFound() {
-    document.title = "Aperçu auteur introuvable — Dédicalivres";
-    profile.innerHTML = `<div class="empty-state"><p>Aucune fiche ou présence ne correspond à cet auteur.</p></div>`;
+    document.title = "Aperçu du profil introuvable — Dédicalivres";
+    profile.innerHTML = `<div class="empty-state"><p>Aucune fiche ou présence ne correspond à ce profil.</p></div>`;
     upcomingSection.hidden = true;
     if (ongoingSection) ongoingSection.hidden = true;
     pastSection.hidden = true;
