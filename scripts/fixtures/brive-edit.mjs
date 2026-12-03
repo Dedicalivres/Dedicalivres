@@ -17,7 +17,7 @@ const hashes={
 const canonicalHash='28f09de01ce7261d743232a68b82e956ec9ed8e77e4a201accf1222ca2526ab0';
 const publicFile=p=>p.endsWith('.html')||/^sitemap[^/]*\.xml$/.test(p)
  ||['docs/territoires/catalogue-public.json','docs/territoires/event-canonical-map.json',
-    'docs/territoires/audit.json','event-canonical.js'].includes(p);
+    'docs/territoires/audit.json','event-canonical.js','scripts/territorial-directory.mjs'].includes(p);
 
 export function historicalBriveFixture(currentRoot,destination,reference=BEFORE_BRIVE) {
  assert(hashes[reference],'unknown historical Brive reference');
@@ -26,7 +26,8 @@ export function historicalBriveFixture(currentRoot,destination,reference=BEFORE_
  const git=(...args)=>execFileSync('git',args,{cwd:destination,stdio:['ignore','pipe','pipe']});
  execFileSync('git',['clone','--quiet','--no-hardlinks',currentRoot,destination]);
  // Keep all candidate scripts, including uncommitted test changes. Only the
- // public corpus is restored; no guard, proof or production fingerprint changes.
+ // historical corpus and its editorial input are restored; no guard, proof
+ // or production fingerprint changes.
  fs.cpSync(path.join(currentRoot,'scripts'),path.join(destination,'scripts'),{recursive:true});
  const historical=new Set(git('ls-tree','-r','--name-only',reference).toString().trim().split('\n').filter(publicFile));
  // Disable Git rename detection: both the removed historical path and its new path
