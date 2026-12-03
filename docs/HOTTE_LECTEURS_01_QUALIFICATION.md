@@ -1,0 +1,16 @@
+# HOTTE-LECTEURS-01 — qualification avant ouverture
+État : préparation, aucune ouverture ni tirage officiel. Les dates validées sont : inscriptions du 12 au 24 décembre 2026 inclus, fin de fenêtre à 00:00 le 25 décembre heure Europe/Paris (24 à 23 h 59 inclus), tirage le 25 à 08:00 Paris. L'ouverture reste soumise au GO explicite et au règlement final.
+## Parcours à raccorder
+1. Formulaire minimal : courriel, résidence (liste de territoires approuvée), attestation 18 ans et majorité locale, acceptation du règlement versionné et information confidentialité. Aucun pseudonyme, aucun don requis.
+2. Inscription en attente, vérification de l'adresse par jeton à durée limitée, puis numéro unique aléatoire. Détection doublons : e-mail normalisé, rapprochements suspects soumis à revue humaine. Pas de garantie d'identité sur le seul courriel.
+3. Gel de l'inventaire des lots validés, des inscriptions vérifiées et admises et de leurs règles d'éligibilité. La fenêtre de vérification et le traitement des propositions auteurs de dernière minute doivent être arrêtés avant ouverture.
+4. Réutiliser le moteur privé V0.3.8, sans importer son registre de recette, ses adresses .invalid ou son transport simulé en production. Son modèle historique France métropolitaine/papier ne doit pas servir de règlement 2026.
+5. Les offres numériques ont des droits territoriaux distincts : France métropolitaine ou tous territoires francophones. Définir les territoires effectivement admis et conserver cette autorisation jusqu'à l'unité de lot, y compris les saisies ADMIN. Aucun lot sans territoire confirmé. Règle proposée à valider avant le gel : traiter les lots restreints en premier puis les lots à diffusion large, dans l'ordre stable convenu ; choisir dans un classement vérifiable les personnes compatibles non gagnantes. Ne pas attribuer un lot hors droits. Appliquer le même contrôle aux suppléants, sans nouveau tirage arbitraire.
+6. Conserver l'aléa indépendant, les empreintes du registre figé, l'ordre de lots, la preuve et l'interdiction de deux gains. Une vérification indépendante des restrictions doit être prévue sans exposer la résidence ni le courriel des lecteurs au public.
+7. Réclamation sous 14 jours, consentement préalable à la mise en relation, remise gratuite directe par l'auteur. Aucun ebook collecté par l'association. Réexamen humain si notification incertaine.
+## Verrous avant ouverture
+- Règlement et notice adaptés, liste des pays/territoires éligibles, dates et heure de confirmation limite, durées de conservation, règle de suppléance et traitement des lots non attribuables.
+- Registre lecteurs privé avec RLS, répartition des droits, transactions idempotentes, horloge serveur, verrou d'ouverture et capacité de messagerie réelle vérifiée. Aucune inscription anonyme directement lisible.
+- Contrôler que tous les lots disposent de droits territoriaux normalisés et que la projection publique n'expose aucun contact.
+- Tests fictifs : inscriptions avant/après la fenêtre, mineur, doublon, jeton expiré, panne de messagerie, lot restreint, international, nombres de lots supérieurs/inférieurs au nombre de lecteurs, relance et suppléance, preuve altérée, résultat privé/public, redémarrage et verrou du tirage.
+- Aucune mise en production des inscriptions ou tirage sans recette dédiée et GO humain.
