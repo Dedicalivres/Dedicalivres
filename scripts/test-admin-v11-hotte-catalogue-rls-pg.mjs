@@ -60,4 +60,36 @@ try{
  assert.equal((await c.query("SELECT * FROM public.hotte_author_intake")).rowCount,0);
  console.log("PASS Hotte intake RLS: write-only, privacy, restrictions, human import idempotence, no publication, rollback; open-window="+open);
 
+
+ // HOTTE-VISUELS-02: mock storage metadata in disposable PostgreSQL only.
+ await c.query("RESET ROLE; CREATE SCHEMA IF NOT EXISTS storage; CREATE TABLE IF NOT EXISTS storage.objects(bucket_id text,name text,metadata jsonb); GRANT USAGE ON SCHEMA storage TO authenticated; GRANT SELECT ON storage.objects TO authenticated");
+ await c.query(fs.readFileSync("docs/HOTTE_VISUELS_02_SCHEMA_PROPOSE.sql","utf8"));
+ await c.query("BEGIN");await role("authenticated",admin);
+ const vId=(await c.query("INSERT INTO public.hotte_author_offers(ref,author,email,title,quantity,medium,state_text,cover_url) VALUES('VISUAL-FIXTURE','Auteur fictif','visual@example.test','Roman visuel',2,'numerique','EPUB','https://example.test/old.jpg') RETURNING id")).rows[0].id;
+ const pId=(await c.query("INSERT INTO public.hotte_author_offers(ref,author,email,title,quantity,medium,state_text) VALUES('VISUAL-PENDING','Auteur fictif','pending@example.test','Roman au choix',1,'numerique','EPUB') RETURNING id")).rows[0].id;
+ await c.query("UPDATE public.hotte_author_offers SET status='valide',reason='Vérifié',delivery='numerique_autorise',rights_ok=true,visual_ok=true WHERE id=$1",[vId]);
+ await c.query("UPDATE public.hotte_author_offers SET status='complement',reason='Droits à confirmer' WHERE id=$1",[pId]);
+ await c.query("INSERT INTO public.hotte_catalogue(offer_id,visible,condition_code,include_cover) VALUES($1,true,'numerique',true)",[vId]);
+ const key=id=>"hotte-replacements/"+id+"/11111111-1111-4111-8111-111111111111.jpg",url=id=>"https://pwyetrqyiaxpzjrafpvb.supabase.co/storage/v1/object/public/event-images/"+key(id);
+ await deny("UPDATE public.hotte_author_offers SET cover_url=$2,visual_ok=true WHERE id=$1",[vId,url(vId)],"23514");
+ await c.query("RESET ROLE");
+ await c.query("INSERT INTO storage.objects(bucket_id,name,metadata) VALUES('event-images',$1,'{\"mimetype\":\"image/jpeg\"}'),('event-images',$2,'{\"mimetype\":\"image/jpeg\"}')",[key(vId),key(pId)]);
+ await role("authenticated",admin);
+ await deny("UPDATE public.hotte_author_offers SET cover_url=$2,visual_ok=true,quantity=3 WHERE id=$1",[vId,url(vId)],"23514");
+ await deny("UPDATE public.hotte_author_offers SET cover_url=$2,visual_ok=true WHERE id=$1",[vId,url(pId)],"23514");
+ await role("authenticated",other);assert.equal((await c.query("UPDATE public.hotte_author_offers SET cover_url=$2,visual_ok=true WHERE id=$1",[vId,url(vId)])).rowCount,0);
+ await role("authenticated",admin);
+ const before=(await c.query("SELECT * FROM public.hotte_author_offers WHERE id=$1",[vId])).rows[0];
+ await c.query("UPDATE public.hotte_author_offers SET cover_url=$2,visual_ok=true WHERE id=$1",[vId,url(vId)]);
+ const after=(await c.query("SELECT * FROM public.hotte_author_offers WHERE id=$1",[vId])).rows[0];
+ assert.deepEqual(after,{...before,cover_url:url(vId),revision:before.revision+1});
+ assert.equal((await c.query("SELECT cover_url FROM public.hotte_catalogue WHERE offer_id=$1",[vId])).rows[0].cover_url,url(vId));
+ assert.equal((await c.query("SELECT * FROM public.hotte_gift_units WHERE offer_id=$1",[vId])).rowCount,2);
+ assert.equal((await c.query("SELECT * FROM public.hotte_offer_history WHERE offer_id=$1 AND action='cover_replacement'",[vId])).rowCount,1);
+ await c.query("UPDATE public.hotte_author_offers SET cover_url=$2,visual_ok=true WHERE id=$1",[pId,url(pId)]);
+ assert.equal((await c.query("SELECT status FROM public.hotte_author_offers WHERE id=$1",[pId])).rows[0].status,"complement");
+ assert.equal((await c.query("SELECT * FROM public.hotte_catalogue WHERE offer_id=$1",[pId])).rowCount,0);
+ assert.equal((await c.query("SELECT * FROM public.hotte_gift_units WHERE offer_id=$1",[pId])).rowCount,0);
+ await c.query("ROLLBACK");console.log("PASS Hotte replacement: immutable decisions, audit, storage, catalogue refresh, no duplicate gifts");
+
 }finally{await c.query("ROLLBACK");c.release();await pool.end()}
