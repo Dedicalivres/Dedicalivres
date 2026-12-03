@@ -7,6 +7,19 @@
  const fields=["author","email","title","quantity","medium","state_text","cover_url","proposed_delivery"];
  function normalize(v){return {ref:String(v.ref||"").trim(),author:String(v.author||"").trim(),email:String(v.email||"").trim().toLowerCase(),title:String(v.title||"").trim(),quantity:Number(v.quantity),medium:String(v.medium||""),state_text:String(v.state_text||"").trim(),cover_url:String(v.cover_url||"").trim(),proposed_delivery:String(v.proposed_delivery||"").trim()}}
  function eligible(row,decision){if(!["complement","refuse","valide"].includes(decision.status)||!decision.reason.trim())return false;if(decision.status!=="valide")return true;return row.medium==="numerique"&&(!row.cover_url||decision.visual_ok)&&decision.rights_ok&&decision.delivery==="numerique_autorise"}
+ function replacementPath(id,uuid){if(!/^[1-9][0-9]*$/.test(String(id))||!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(uuid))throw Error("Identifiant invalide");return "hotte-replacements/"+id+"/"+uuid+".jpg"}
+ async function replacementImage(file){
+  if(!file||!["image/jpeg","image/png","image/webp"].includes(file.type)||file.size>12*1024*1024)throw Error("Image JPEG, PNG ou WebP de 12 Mo maximum");
+  const url=URL.createObjectURL(file);
+  try{
+   const img=new Image();await new Promise((ok,ko)=>{img.onload=ok;img.onerror=ko;img.src=url});
+   if(!img.naturalWidth||!img.naturalHeight||img.naturalWidth*img.naturalHeight>50000000)throw Error("Dimensions invalides");
+   const scale=Math.min(1,1600/Math.max(img.naturalWidth,img.naturalHeight)),canvas=document.createElement("canvas");
+   canvas.width=Math.max(1,Math.round(img.naturalWidth*scale));canvas.height=Math.max(1,Math.round(img.naturalHeight*scale));
+   const ctx=canvas.getContext("2d");ctx.fillStyle="#ffffff";ctx.fillRect(0,0,canvas.width,canvas.height);ctx.drawImage(img,0,0,canvas.width,canvas.height);
+   const blob=await new Promise(ok=>canvas.toBlob(ok,"image/jpeg",.92));if(!blob)throw Error("Conversion impossible");return blob;
+  }finally{URL.revokeObjectURL(url)}
+ }
  function mount(panel){
   if(!active()||!panel)return;
   panel.innerHTML='<section id="hotte-offers-real" class="v11-hotte-box"><h4>Registre privé des propositions auteurs</h4><p>Hotte exclusivement numérique. Inscriptions lecteurs et tirage fermés. Une validation crée les exemplaires dans le registre privé, sans publication automatique.</p><p role="status" aria-live="polite">Chargement…</p><button type="button" class="v11-button secondary" data-refresh>Actualiser</button><div data-private hidden><div class="v11-hotte-kpis"><article><span>Propositions reçues (total)</span><strong id="v11-hotte-total-lots">—</strong></article><article><span>Nouvelles à examiner</span><strong id="v11-hotte-pending-intake">—</strong></article><article><span>Exemplaires confirmés</span><strong id="v11-hotte-accepted-lots">0</strong></article></div><h4>Toutes les propositions</h4><p>Les demandes du site apparaissent directement ici. Examinez leur couverture et ouvrez leur dossier avant de prendre une décision.</p><div data-intake-list role="status" aria-live="polite">Chargement…</div><div data-list></div><details data-manual><summary>Enregistrer manuellement ou compléter une proposition</summary><form data-receive class="hotte-offer-fields"><h4>Enregistrer ou compléter</h4><label>Référence unique (courriel/DM)<input name="ref" maxlength="160" required></label><label>Nom d’auteur<input name="author" minlength="2" maxlength="100" required></label><label>Contact privé<input type="email" name="email" maxlength="254" required></label><label>Titre<input name="title" minlength="3" maxlength="120" required></label><label>Quantité<input name="quantity" type="number" min="1" max="100" step="1" value="1" required></label><input type="hidden" name="medium" value="numerique"><label>Format du livre numérique<select name="state_text" required><option value="EPUB">EPUB</option><option value="PDF">PDF</option><option value="EPUB et PDF">EPUB et PDF</option><option value="Autre format numérique">Autre format numérique</option></select></label><label>Lien HTTPS de couverture (facultatif)<input name="cover_url" type="url" maxlength="1000"></label><label>Remise électronique gratuite, territoires et protection éventuelle (privés)<textarea name="proposed_delivery" maxlength="400"></textarea></label><button type="submit" class="v11-button secondary">Enregistrer la proposition</button><button type="button" data-cancel class="v11-button secondary">Nouvelle proposition</button></form></details><form data-review class="hotte-offer-fields"><h4>Décision humaine</h4><label>Proposition<select name="id" required></select></label><label>Décision<select name="status"><option value="complement">Demander un complément</option><option value="refuse">Refuser</option><option value="valide">Valider</option></select></label><label>Motif<textarea name="reason" maxlength="400" required></textarea></label><label>Remise confirmée<select name="delivery"><option value="">À préciser</option><option value="numerique_autorise">Remise numérique gratuite confirmée</option></select></label><label><input type="checkbox" name="rights_ok"> Droits de diffusion numérique et territoires confirmés</label><label><input type="checkbox" name="visual_ok"> Visuel vérifié</label><button type="submit" class="v11-button secondary">Enregistrer la décision</button></form><h4>Exemplaires confirmés (ordre privé)</h4><ol data-units></ol><section data-catalogue></section></div></section>';
@@ -19,7 +32,23 @@
   function render(){
     root.querySelector("#v11-hotte-total-lots").textContent="—";root.querySelector("#v11-hotte-pending-intake").textContent="—";root.querySelector("#v11-hotte-accepted-lots").textContent=String(units.length);
     const list=root.querySelector("[data-list]");list.replaceChildren();
-    for(const row of rows){const p=document.createElement("p");const t=document.createElement("span");t.textContent=row.title+" · "+row.author+" · "+row.quantity+" ex. · "+STATUS[row.status];p.append(t);if(["a_revoir","complement"].includes(row.status)){const b=document.createElement("button");b.type="button";b.className="v11-button secondary";b.textContent="Compléter";b.addEventListener("click",()=>{if(!alive()||busy)return;editing=row;root.querySelector("[data-manual]").open=true;for(const k of ["ref",...fields])receive.elements[k].value=row[k];receive.elements.ref.readOnly=true;receive.elements.title.focus()});p.append(b)}list.append(p)}
+    for(const row of rows){const p=document.createElement("p");const t=document.createElement("span");t.textContent=row.title+" · "+row.author+" · "+row.quantity+" ex. · "+STATUS[row.status];p.append(t);if(["a_revoir","complement"].includes(row.status)){const b=document.createElement("button");b.type="button";b.className="v11-button secondary";b.textContent="Compléter";b.addEventListener("click",()=>{if(!alive()||busy)return;editing=row;root.querySelector("[data-manual]").open=true;for(const k of ["ref",...fields])receive.elements[k].value=row[k];receive.elements.ref.readOnly=true;receive.elements.title.focus()});p.append(b)}
+    if(row.status!=="refuse"){
+     const choose=document.createElement("button");choose.type="button";choose.className="v11-button secondary";choose.textContent=row.cover_url?"Remplacer le visuel":"Ajouter un visuel";
+     const input=document.createElement("input");input.type="file";input.accept="image/jpeg,image/png,image/webp";input.hidden=true;
+     choose.addEventListener("click",()=>{if(alive()&&!busy){input.value="";input.click()}});
+     input.addEventListener("change",()=>{const file=input.files?.[0];if(!file||!alive()||busy)return;
+      if(!window.confirm("Confirmer le visuel "+file.name+" pour « "+row.title+" » ? Vérifiez que vous êtes autorisé à le diffuser. Le fichier image sera accessible par son URL technique ; aucune validation de lot ni nouvelle publication ne sera créée."))return;
+      void run(async()=>{
+       const blob=await replacementImage(file);if(!alive())throw Error("Session expirée");
+       const path=replacementPath(row.id,crypto.randomUUID()),bucket=db().storage.from("event-images");
+       const uploaded=await bucket.upload(path,blob,{contentType:"image/jpeg",upsert:false});if(uploaded.error||!alive())throw Error("Image non transférée");
+       const cover=bucket.getPublicUrl(path).data.publicUrl;if(!cover||!alive())throw Error("Lien absent");
+       await write(db().from(TABLE).update({cover_url:cover,visual_ok:true}).eq("id",row.id).eq("revision",row.revision));
+      });
+     });p.append(choose,input);
+    }
+    list.append(p)}
     if(!rows.length)list.textContent="";
     review.elements.id.replaceChildren(...rows.filter(r=>["a_revoir","complement"].includes(r.status)).map(r=>{const e=document.createElement("option");e.value=String(r.id);e.textContent=r.title+" · "+r.author;return e}));
     const ol=root.querySelector("[data-units]");ol.replaceChildren(...units.map(u=>{const e=document.createElement("li"),row=rows.find(r=>r.id===u.offer_id);e.textContent="#"+u.position+" · "+(row?row.title+" · "+row.author:"Proposition à rapprocher")+" · exemplaire "+u.unit;return e}));
@@ -117,6 +146,6 @@
   root.querySelector("[data-refresh]").addEventListener("click",()=>{reset();void run()});root.querySelector("[data-cancel]").addEventListener("click",reset);
   void run();
  }
- window.DEDICALIVRES_HOTTE_OFFERS=Object.freeze({mount,normalize,eligible});
+ window.DEDICALIVRES_HOTTE_OFFERS=Object.freeze({mount,normalize,eligible,replacementPath});
  window.addEventListener("dedicalivres:v11-state",event=>{if(!event.detail?.authenticated)document.getElementById("v11-hotte-dashboard")?.remove()});
 })();
