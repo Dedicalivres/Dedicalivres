@@ -18,6 +18,16 @@ const validPublicUrl = (value) => {
   }
 };
 
+// Only render the supplied replacement while the known older asset remains
+// in the public record. A subsequent editorial replacement takes precedence.
+const previousNorbertPortrait = "https://pub-45a59368068e48578d3b1a1bb519c543.r2.dev/author-portraits/2026/10/1793005416066-75952d3e-4c45-4607-88b8-dd63664e05f3.jpg";
+function publicPortrait(author) {
+  if (author.slug === "norbert-lafond-kempf" && author.avatar_url === previousNorbertPortrait) {
+    return `${SITE_URL}/images/author-portraits/norbert-lafond-kempf.png`;
+  }
+  return author.avatar_url;
+}
+
 export function canonicalUrl(slug) {
   return `${SITE_URL}/auteurs/${encodeURIComponent(clean(slug))}/`;
 }
@@ -115,7 +125,8 @@ export function renderAuthorStaticPage({ baseHtml, author, events, generatedAt }
   const eventCount = groups.ongoing.length + groups.upcoming.length + groups.past.length;
   const description = seoDescription(author, eventCount);
   const title = `${name} — dédicaces, salons et rencontres | Dédicalivres`;
-  const image = validPublicUrl(author.avatar_url) ? author.avatar_url : `${SITE_URL}/logo.png`;
+  const portrait = publicPortrait(author);
+  const image = validPublicUrl(portrait) ? portrait : `${SITE_URL}/logo.png`;
   const sameAs = [...new Set([author.website, author.shop_url].filter(validPublicUrl))];
   const person = {
     "@context": "https://schema.org",
@@ -146,7 +157,7 @@ export function renderAuthorStaticPage({ baseHtml, author, events, generatedAt }
   const main = `<main class="container section" data-generated-author-page="true" data-author-slug="${escapeHtml(slug)}">
     <nav class="detail-back-link" aria-label="Fil d’Ariane"><a href="/">Accueil</a><span aria-hidden="true"> › </span><a href="/auteurs/">Autrices et auteurs</a><span aria-hidden="true"> › </span><span>${escapeHtml(name)}</span></nav>
     <article class="author-profile"><div class="author-profile-inner">
-      <div class="author-visual">${author.avatar_url ? `<img class="author-avatar" src="${escapeHtml(author.avatar_url)}" alt="${escapeHtml(name)}" />` : `<div class="author-avatar-placeholder">${escapeHtml(initials)}</div>`}<div class="author-visual-wash" aria-hidden="true"></div></div>
+      <div class="author-visual">${portrait ? `<img class="author-avatar" src="${escapeHtml(portrait)}" alt="${escapeHtml(name)}" />` : `<div class="author-avatar-placeholder">${escapeHtml(initials)}</div>`}<div class="author-visual-wash" aria-hidden="true"></div></div>
       <div class="author-profile-content"><div class="author-editorial-heading"><p class="author-kicker">${escapeHtml(profileLabel)}</p><h1 class="author-title">${escapeHtml(name)}</h1>${author.location ? `<p class="author-location">📍 ${escapeHtml(author.location)}</p>` : ""}</div>
       <div class="author-bio">${author.bio ? `<p>${escapeHtml(author.bio)}</p>` : `<p>Biographie à enrichir.</p>`}</div>
       <div class="author-actions">${sameAs.map((url, index) => `<a class="${index ? "btn-secondary" : "btn-primary author-action-primary"}" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${index ? "Boutique / précommande" : "Vitrine / profil"}</a>`).join("")}<a class="btn-secondary" href="/#agenda">Voir l’agenda</a></div>
@@ -188,10 +199,11 @@ export function renderAuthorIndexPage({ baseHtml, authors }) {
     .filter((author) => author?.validated === true && author?.published === true && !author?.merged_into && clean(author?.slug))
     .sort((a, b) => clean(a.pseudo).localeCompare(clean(b.pseudo), "fr", { sensitivity: "base" }));
   const cards = publishedAuthors.map((author) => {
+    const portrait = publicPortrait(author);
     const name = clean(author.pseudo || "Profil littéraire");
     const initials = name.split(/\s+/).slice(0, 2).map((part) => part[0] || "").join("").toUpperCase();
     return `<article class="event-card author-index-card">
-      ${author.avatar_url ? `<img class="card-image" src="${escapeHtml(author.avatar_url)}" alt="Portrait de ${escapeHtml(name)}" loading="lazy" />` : `<div class="card-image author-avatar-placeholder" aria-hidden="true">${escapeHtml(initials)}</div>`}
+      ${portrait ? `<img class="card-image" src="${escapeHtml(portrait)}" alt="Portrait de ${escapeHtml(name)}" loading="lazy" />` : `<div class="card-image author-avatar-placeholder" aria-hidden="true">${escapeHtml(initials)}</div>`}
       <div class="card-body">
         <h2 class="card-title">${escapeHtml(name)}</h2>
         ${clean(author.location) ? `<div class="card-meta"><span>📍 ${escapeHtml(author.location)}</span></div>` : ""}

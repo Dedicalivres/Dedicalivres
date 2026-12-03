@@ -18,6 +18,20 @@ const author = {
   published: true,
   merged_into: null
 };
+const norbert = {
+  ...author,
+  slug: "norbert-lafond-kempf",
+  avatar_url: "https://pub-45a59368068e48578d3b1a1bb519c543.r2.dev/author-portraits/2026/10/1793005416066-75952d3e-4c45-4607-88b8-dd63664e05f3.jpg"
+};
+const suppliedPortrait = "https://dedicalivres.fr/images/author-portraits/norbert-lafond-kempf.png";
+for (const fixture of [norbert, { ...norbert, avatar_url: "https://images.example/new.jpg" }]) {
+  const expected = fixture === norbert ? suppliedPortrait : fixture.avatar_url;
+  const profile = renderAuthorStaticPage({ baseHtml, author: fixture, events: [], generatedAt: "2026-12-03T00:00:00Z" });
+  assert.ok(profile.html.includes(`class="author-avatar" src="${expected}"`));
+  assert.ok(profile.html.includes(`property="og:image" content="${expected}"`));
+  assert.ok(renderAuthorIndexPage({ baseHtml, authors: [fixture] }).html.includes(`class="card-image" src="${expected}"`));
+}
+
 const event = (id, start_date, end_date = start_date) => ({
   id, title: `Événement ${id}`, city: "Rennes", region: "Bretagne", country_code: "FR",
   start_date, end_date, type: "Dédicace", image_url: "", validated: true, rejected: false
