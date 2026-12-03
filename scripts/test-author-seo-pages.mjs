@@ -167,7 +167,11 @@ const presenceSource = fs.readFileSync("authors-presence.js", "utf8");
 assert.match(presenceSource, /`\/auteurs\/\$\{encodeURIComponent\(participant\.public_author_slug\)\}\/`/);
 assert.doesNotMatch(presenceSource, /`author\.html\?slug=\$\{encodeURIComponent\(participant\.public_author_slug\)\}`/);
 const home = fs.readFileSync("index.html", "utf8");
-assert.match(home, /href="\/auteurs\/"[\s\S]*?<span>Autrices et auteurs<\/span>/);
+// This route contract also runs against the pinned historical publication
+// fixture. The current visible label is checked by test-inclusive-public-labels.
+const homeDirectoryLink = home.match(/<a\b[^>]*\bhref="\/auteurs\/"[^>]*>([\s\S]*?)<\/a>/);
+assert.ok(homeDirectoryLink, "L’accueil conserve un accès à l’annuaire.");
+assert.match(homeDirectoryLink[1], /<span>\s*[^<\s][^<]*<\/span>/, "Le lien est libellé.");
 assert.match(home, /mascot-guide\.js\?v=guide-7/);
 const guide = fs.readFileSync("mascot-guide.js", "utf8");
 assert.match(guide, /label: "Créer ou proposer ma fiche"[\s\S]*?goTo\("author-contribute\.html"\)/);
