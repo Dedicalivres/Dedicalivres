@@ -4,6 +4,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
+import { assertAuthorPagination } from "./test-admin-author-pagination.mjs";
 
 const root = process.cwd();
 const configSource = fs.readFileSync(path.join(root, "config.js"), "utf8");
@@ -1581,11 +1582,7 @@ console.log("V1 enrichie auteur + back-office : contrôles fonctionnels et de s�
     "20K.1 : seules les présences planifiées sont reliées"
   );
 
-  assert.match(
-    v11ContextSource,
-    /\.limit\(500\)/,
-    "20K.1 : le cockpit charge suffisamment de fiches auteurs"
-  );
+  await assertAuthorPagination(v11ContextSource);
 }
 
 
