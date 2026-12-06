@@ -38,7 +38,7 @@ function page(r){
 <meta property="og:site_name" content="Dédicalivres"><meta property="og:title" content="${title}"><meta property="og:description" content="${desc}"><meta property="og:image" content="${image}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.ico?v=table-02" sizes="any"><link rel="icon" type="image/svg+xml" href="/assets/brand/favicon-table-rencontres.svg"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=table-02">
 <link rel="stylesheet" href="/style.css?v=site-ux-01"><link rel="stylesheet" href="/partner-widgets.css?v=partners-ulule-01">
-<script src="/config.js" defer></script><script src="/partner-widgets.js?v=partners-ulule-01" defer></script><script src="/partenaires/campagne.js?v=1" defer></script></head>
+<script src="/partenaires/campagnes-config.js" defer></script><script src="/partner-widgets.js?v=partners-ulule-01" defer></script><script src="/partenaires/campagne.js?v=1" defer></script></head>
 <body><main class="dpw-campaign-page"><nav aria-label="Retour"><a href="/partenaires/">Retour aux projets partenaires</a></nav>
 <p data-dpw-status role="status">Vérification de la disponibilité de la campagne…</p>
 <article data-dpw-campaign="${r.id}" data-revision="${r.revision}" hidden>
@@ -61,7 +61,7 @@ export function generate(rows,now=new Date()){
  out.set("sitemap-partenaires.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+[SITE+"/partenaires/",...active.map(r=>location(r.id))].map(u=>"  <url><loc>"+u+"</loc></url>").join("\n")+"\n</urlset>\n");
  return out;
 }
-export async function anonymousRows(root, network=fetch) {
+export async function anonymousConfig(root) {
  const text=await readFile(path.join(root,"config.js"),"utf8");
  const context=vm.createContext({window:{}});vm.runInContext(text,context,{timeout:1000});
  const cfg=context.window.DEDICALIVRES_CONFIG;
@@ -70,6 +70,10 @@ export async function anonymousRows(root, network=fetch) {
   const payload=JSON.parse(Buffer.from(cfg.supabaseAnonKey.split(".")[1]??"","base64url").toString("utf8"));
   if(payload.role!=="anon"||payload.ref!=="pwyetrqyiaxpzjrafpvb")throw Error("Seule la clé publique anonyme de ce projet est autorisée.");
  }
+ return {supabaseUrl:cfg.supabaseUrl,supabaseAnonKey:cfg.supabaseAnonKey};
+}
+export async function anonymousRows(root, network=fetch) {
+ const cfg=await anonymousConfig(root);
  const u=new URL("/rest/v1/partner_widgets",SOURCE);
  u.search=new URLSearchParams({select:keys,kind:"eq.ulule",order:"id.asc",limit:"21",enabled:"eq.true",voluntary:"eq.true"}).toString();
  const r=await network(u,{headers:{apikey:cfg.supabaseAnonKey,Prefer:"count=exact"},redirect:"error",cache:"no-store",signal:AbortSignal.timeout(8000)});
@@ -77,6 +81,13 @@ export async function anonymousRows(root, network=fetch) {
  const rows=await r.json();
  if(!Array.isArray(rows)||r.headers.get("content-range")?.split("/").pop()!==String(rows.length))throw Error("Registre public incomplet ; aucun changement.");
  return rows;
+}
+async function projection(root){
+ const out=generate(await anonymousRows(root));
+ // Do not change robots exclusion of the site's shared config. Crawlers only need these two public fields.
+ const cfg=await anonymousConfig(root);
+ out.set("partenaires/campagnes-config.js","window.DEDICALIVRES_CONFIG = Object.freeze("+JSON.stringify(cfg)+");\n");
+ return out;
 }
 async function managedPaths(root, out){
  const old=[];
@@ -107,9 +118,9 @@ export async function reconcile(root,out,check=false,confirm=async()=>{}){
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
  const root=path.resolve(new URL("../",import.meta.url).pathname);
  try{
-  const first=generate(await anonymousRows(root));
+  const first=await projection(root);
   const result=await reconcile(root,first,process.argv.includes("--verify-live"),async()=>{
-   const fresh=generate(await anonymousRows(root));
+   const fresh=await projection(root);
    if(JSON.stringify([...first])!==JSON.stringify([...fresh]))throw Error("Le registre public a changé entre les deux lectures.");
   });
   if(result===false)throw Error("La projection ne correspond plus au registre public.");

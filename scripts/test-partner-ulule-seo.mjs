@@ -4,7 +4,7 @@ import {mkdtemp,mkdir,readFile,writeFile,rm,access} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import path from 'node:path';
 import {createGauge,gaugePayload} from '../supabase/functions/partner-ulule-gauge/gauge.mjs';
-import {generate,reconcile} from './refresh-partner-seo.mjs';
+import {generate,reconcile,anonymousConfig} from './refresh-partner-seo.mjs';
 
 const now = new Date('2026-12-06T21:00:00Z');
 const approved = {id:1,revision:7, title:'Test <roman> & suite',author:'Porteuse',description:'Un projet de roman.',kind:'ulule', campaign_url:'https://fr.ulule.com/un-roman/',image_url:'',enabled:true,voluntary:true,starts_on:'2026-12-06',ends_on:'2026-12-07'};
@@ -14,6 +14,7 @@ test('une seule page canonique, OG statiques, preuve de révision et contenu éc
  const out=generate([approved,{...approved,id:2,enabled:false}],now);
  assert.match(out.get(target),/<link rel="canonical" href="https:\/\/dedicalivres\.fr\/partenaires\/campagne-1\/"\s*>/);
  assert.match(out.get(target),/og:image/);
+ assert.match(out.get(target),/campagnes-config\.js/);
  assert.match(out.get(target),/Test &lt;roman&gt; &amp; suite/);
  assert.match(out.get(target),/data-dpw-campaign="1" data-revision="7" hidden/);
  assert.deepEqual(JSON.parse(out.get('partenaires/campagnes-index.json')),{'1':7});
@@ -75,4 +76,15 @@ test('jauge : identité et version strictes, cache 30 min, retrait immédiat, ca
  row={...approved,revision:8};assert.equal((await f(req())).status,404);
  row=null;assert.equal((await f(req())).status,404);
  row=approved;t+=1800001;failed=true;assert.equal(await (await f(req())).json(),null);assert.equal(calls,2);
+});
+
+test("la configuration crawlable ne contient que les deux champs publics",async()=>{
+ const root=await mkdtemp(path.join(tmpdir(),"dd-partners-crawl-"));
+ try{
+  const supabaseUrl="https://pwyetrqyiaxpzjrafpvb.supabase.co";
+  await writeFile(path.join(root,"config.js"),"window.DEDICALIVRES_CONFIG = "+JSON.stringify({supabaseUrl,supabaseAnonKey:"sb_publishable_fake",unrelated:"intrus"}));
+  assert.deepEqual(await anonymousConfig(root),{supabaseUrl,supabaseAnonKey:"sb_publishable_fake"});
+  await writeFile(path.join(root,"config.js"),"window.DEDICALIVRES_CONFIG = "+JSON.stringify({supabaseUrl,supabaseAnonKey:"sb_secret_wrong"}));
+  await assert.rejects(anonymousConfig(root));
+ }finally{await rm(root,{recursive:true,force:true})}
 });

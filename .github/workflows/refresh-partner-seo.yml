@@ -56,8 +56,8 @@ jobs:
           git diff --cached --check
           git diff --quiet
           test -z "$(git ls-files --others --exclude-standard)"
-          git diff --cached --name-only | awk '!/^partenaires\/campagne-[0-9]+\/index\.html$/ && !/^partenaires\/campagnes-index\.json$/ && !/^sitemap-partenaires\.xml$/ {exit 1}'
-          test "$(git diff --cached --name-only | wc -l)" -le 42
+          git diff --cached --name-only | awk '!/^partenaires\/campagne-[0-9]+\/index\.html$/ && !/^partenaires\/campagnes-index\.json$/ && !/^partenaires\/campagnes-config\.js$/ && !/^sitemap-partenaires\.xml$/ {exit 1}'
+          test "$(git diff --cached --name-only | wc -l)" -le 43
           if git diff --cached --quiet; then exit 0; fi
           node scripts/refresh-partner-seo.mjs --verify-live
           gh api "repos/$GITHUB_REPOSITORY/pages" --jq '.build_type == "legacy" and .source.branch == "main" and .source.path == "/"' | grep -qx true
