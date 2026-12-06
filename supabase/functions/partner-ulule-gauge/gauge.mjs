@@ -2,7 +2,7 @@ const TTL = 30 * 60 * 1000;
 const allowed = new Set(["https://dedicalivres.fr", "https://www.dedicalivres.fr"]);
 const ululeSlug = /^https:\/\/(?:(?:fr|www|en|es|de|it)\.)?ulule\.com\/([a-z0-9_-]{1,120})\/?$/i;
 export function gaugePayload(d, slug) {
-  if (!d || d.slug !== slug || d.is_online !== true || d.is_cancelled !== false || d.finished !== false || d.visible === false ||
+  if (!d || typeof d.slug !== "string" || d.slug.replace(/-+/g,"-") !== slug.replace(/-+/g,"-") || d.is_online !== true || d.is_cancelled !== false || d.finished !== false || d.visible === false ||
       !Number.isSafeInteger(d.percent) || d.percent < 0 || d.percent > 100000 || !Number.isFinite(d.goal) || d.goal <= 0) return null;
   return { percent: d.percent };
 }

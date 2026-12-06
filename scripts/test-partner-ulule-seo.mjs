@@ -25,7 +25,7 @@ test('bascule horaire Paris, retrait, non bénévole et début futur',()=>{
  assert(!generate([{...approved,ends_on:'2026-12-06'}],new Date('2026-12-06T23:00:00Z')).has(target));
 });
 test('identités, doublons, liens externes et volume bornés',()=>{
- assert.throws(()=>generate([approved,{...approved,id:2}],now),/doublon/);
+ assert.throws(()=>generate([approved,{...approved,id:2,campaign_url:'https://fr.ulule.com/un--roman/'}],now),/doublon/);
  assert.throws(()=>generate([approved,approved],now));
  assert.throws(()=>generate([{...approved,campaign_url:'https://fr.ulule.com.evil.test/titre/'}],now));
  assert.throws(()=>generate(Array.from({length:21},(_,i)=>({...approved,id:i+1})),now));
@@ -56,6 +56,7 @@ test('si le registre évolue pendant l’exécution, aucun fichier ne change',as
 });
 test('progression fidèle au-dessus de 100 %, aucune jauge pour un projet clos ou incohérent',()=>{
  assert.deepEqual(gaugePayload(flags,'un-roman'),{percent:125});
+ assert.deepEqual(gaugePayload(flags,'un--roman'),{percent:125});
  for(const d of [{...flags,visible:false},{...flags,finished:true},{...flags,is_cancelled:true},{...flags,percent:'125'},{...flags,goal:0},{...flags,slug:'autre'}])assert.equal(gaugePayload(d,'un-roman'),null);
 });
 test('jauge : identité et version strictes, cache 30 min, retrait immédiat, cas d’erreur',async()=>{

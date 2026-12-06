@@ -53,7 +53,7 @@ ${r.image_url?`<img class="dpw-image" src="${image}" alt="" decoding="async" ref
 export function generate(rows,now=new Date()){
  if(!Array.isArray(rows)||rows.length>20||!rows.every(valid)||new Set(rows.map(r=>r.id)).size!==rows.length)throw Error("Registre incohérent ou au-delà de 20 campagnes ; aucun changement.");
  const active=rows.filter(r=>r.enabled&&r.voluntary&&r.starts_on<=parisDate(now)&&r.ends_on>=parisDate(now)).sort((a,b)=>a.id-b.id);
- const slugs=active.map(r=>URL_RE.exec(r.campaign_url)[1].toLowerCase());
+ const slugs=active.map(r=>URL_RE.exec(r.campaign_url)[1].toLowerCase().replace(/-+/g,"-"));
  if(new Set(slugs).size!==slugs.length)throw Error("Campagne Ulule publiée en doublon ; aucun changement.");
  const revisionIndex=Object.fromEntries(active.map(r=>[r.id,r.revision]));
  const out=new Map(active.map(r=>[`${DIR}/campagne-${r.id}/index.html`,page(r)]));
