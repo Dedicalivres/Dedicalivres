@@ -1,0 +1,69 @@
+name: Refresh approved partner campaign pages
+on:
+  schedule:
+    - cron: '13,43 * * * *'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - ".github/workflows/refresh-partner-seo.yml"
+      - "scripts/*partner*seo.mjs"
+      - "supabase/functions/partner-ulule-gauge/**"
+      - "partenaires/**"
+      - "partner-widgets.*"
+permissions:
+  contents: read
+concurrency:
+  group: dedicalivres-partner-seo
+  cancel-in-progress: false
+jobs:
+  test:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          node --test scripts/test-partner-ulule-seo.mjs
+          node scripts/test-admin-v11-partner-campaigns.mjs
+          node --check partner-widgets.js
+          node --check partenaires/campagne.js
+  refresh:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+      pages: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node --test scripts/test-partner-ulule-seo.mjs
+      - name: Reconcile only the public approved projection
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$(git rev-parse HEAD)"
+          node scripts/refresh-partner-seo.mjs
+          git add -A -- partenaires sitemap-partenaires.xml
+          git diff --cached --check
+          git diff --quiet
+          test -z "$(git ls-files --others --exclude-standard)"
+          git diff --cached --name-only | awk '!/^partenaires\/campagne-[0-9]+\/index\.html$/ && !/^partenaires\/campagnes-index\.json$/ && !/^partenaires\/campagnes-config\.js$/ && !/^sitemap-partenaires\.xml$/ {exit 1}'
+          test "$(git diff --cached --name-only | wc -l)" -le 43
+          if git diff --cached --quiet; then exit 0; fi
+          node scripts/refresh-partner-seo.mjs --verify-live
+          gh api "repos/$GITHUB_REPOSITORY/pages" --jq '.build_type == "legacy" and .source.branch == "main" and .source.path == "/"' | grep -qx true
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore(partenaires): aligner les campagnes approuvées'
+          git push origin HEAD:main
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$(git rev-parse HEAD)"
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq .status
