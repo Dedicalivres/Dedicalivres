@@ -1,0 +1,9 @@
+/* Identité éditoriale ; le registre et les cartes restent indépendants. */
+.dpw-partner-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:clamp(16px,4vw,48px);align-items:center;margin:24px 0 28px}
+.dpw-partner-intro p{max-width:62ch}
+.dpw-partner-logo{display:block;width:100px;height:auto}
+.dpw-partner-art{display:block;width:100%;height:auto;max-width:300px;aspect-ratio:1;border-radius:20px;justify-self:end}
+@media(max-width:640px){
+ .dpw-partner-hero{grid-template-columns:1fr;gap:12px;margin:18px 0 22px}
+ .dpw-partner-art{justify-self:start;max-width:156px;border-radius:12px}
+}
