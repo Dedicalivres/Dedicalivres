@@ -12,8 +12,14 @@
  function gauge(r,parent){
  if(r.kind!=="ulule"||!Number.isSafeInteger(r.id)||!Number.isSafeInteger(r.revision))return;
  const container=el("div","dpw-gauge");container.hidden=true;parent.append(container);
+ const interval=1800000;
+ let timer, sequence=0;
+ const schedule=delay=>{clearTimeout(timer);timer=setTimeout(()=>void reload(),Math.max(1000,delay))};
+ const focus=()=>{clearTimeout(timer);if(document.hidden){++sequence;container.hidden=true}else void reload()};
  async function reload(){
- if(!container.isConnected||document.hidden)return;
+ if(!container.isConnected){document.removeEventListener("visibilitychange",focus);return}
+ if(document.hidden)return;
+ const generation=++sequence;
  container.hidden=true;
  const c=window.DEDICALIVRES_CONFIG;
  try{
@@ -21,18 +27,17 @@
  u.search=new URLSearchParams({id:String(r.id),revision:String(r.revision)}).toString();
  const result=await fetch(u,{headers:{apikey:c.supabaseAnonKey},credentials:"omit",cache:"no-store",referrerPolicy:"no-referrer",signal:AbortSignal.timeout(6000)});
  const d=result.ok?await result.json():null;const age=Date.now()-d?.checked_at;
- if(!container.isConnected)return;
- if(!d||d.id!==String(r.id)||d.revision!==String(r.revision)||!Number.isSafeInteger(d.percent)||d.percent<0||d.percent>100000||!(age>=-60000&&age<1800000)){container.hidden=true;return}
+ if(generation!==sequence||!container.isConnected)return;
+ if(!d||d.id!==String(r.id)||d.revision!==String(r.revision)||!Number.isSafeInteger(d.percent)||d.percent<0||d.percent>100000||!(age>=-60000&&age<interval)){schedule(interval);return}
  const label=el("div","dpw-gauge-label","Collecte Ulule · "+new Intl.NumberFormat("fr-FR").format(d.percent)+" % de l’objectif");
  const bar=el("progress","dpw-gauge-track");bar.max=100;bar.value=Math.min(d.percent,100);bar.setAttribute("aria-label",label.textContent);
  const at=new Intl.DateTimeFormat("fr-FR",{timeZone:"Europe/Paris",hour:"2-digit",minute:"2-digit"}).format(new Date(d.checked_at));
  container.replaceChildren(label,bar,el("small",null,"Vérifié à "+at));container.hidden=false;
- }catch(_){container.hidden=true}
+ schedule(interval-Math.max(0,age)+50);
+ }catch(_){if(generation===sequence&&container.isConnected)schedule(interval)}
  }
- // No calls in ADMIN preview. Stop the timer when this article is removed.
- const focus=()=>{if(!container.isConnected){document.removeEventListener("visibilitychange",focus);return}void reload()};
- const tick=()=>{if(!container.isConnected){document.removeEventListener("visibilitychange",focus);return}void reload();setTimeout(tick,1800000)};
- document.addEventListener("visibilitychange",focus); queueMicrotask(tick);
+ // No calls in ADMIN preview.
+ document.addEventListener("visibilitychange",focus);queueMicrotask(()=>void reload());
  }
  function card(r,preview=false){
  const a=el("article","dpw-card "+(r.kind==="banner"?"dpw-banner":""));
