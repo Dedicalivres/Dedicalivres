@@ -1,0 +1,77 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {mkdtemp,mkdir,readFile,writeFile,rm,access} from 'node:fs/promises';
+import {tmpdir} from 'node:os';
+import path from 'node:path';
+import {createGauge,gaugePayload} from '../supabase/functions/partner-ulule-gauge/gauge.mjs';
+import {generate,reconcile} from './refresh-partner-seo.mjs';
+
+const now = new Date('2026-12-06T21:00:00Z');
+const approved = {id:1,revision:7, title:'Test <roman> & suite',author:'Porteuse',description:'Un projet de roman.',kind:'ulule', campaign_url:'https://fr.ulule.com/un-roman/',image_url:'',enabled:true,voluntary:true,starts_on:'2026-12-06',ends_on:'2026-12-07'};
+const flags = {slug:'un-roman',percent:125,goal:100,is_online:true,is_cancelled:false,finished:false,visible:true};
+const target = 'partenaires/campagne-1/index.html';
+test('une seule page canonique, OG statiques, preuve de révision et contenu échappé',()=>{
+ const out=generate([approved,{...approved,id:2,enabled:false}],now);
+ assert.match(out.get(target),/<link rel="canonical" href="https:\/\/dedicalivres\.fr\/partenaires\/campagne-1\/"\s*>/);
+ assert.match(out.get(target),/og:image/);
+ assert.match(out.get(target),/Test &lt;roman&gt; &amp; suite/);
+ assert.match(out.get(target),/data-dpw-campaign="1" data-revision="7" hidden/);
+ assert.deepEqual(JSON.parse(out.get('partenaires/campagnes-index.json')),{'1':7});
+ assert.match(out.get('sitemap-partenaires.xml'),/campagne-1/);
+ assert.doesNotMatch(out.get('sitemap-partenaires.xml'),/campagne-2/);
+});
+test('bascule horaire Paris, retrait, non bénévole et début futur',()=>{
+ for(const r of [{...approved,voluntary:false},{...approved,enabled:false},{...approved,starts_on:'2026-12-07'}])assert(!generate([r],now).has(target));
+ assert(!generate([{...approved,ends_on:'2026-12-06'}],new Date('2026-12-06T23:00:00Z')).has(target));
+});
+test('identités, doublons, liens externes et volume bornés',()=>{
+ assert.throws(()=>generate([approved,{...approved,id:2}],now),/doublon/);
+ assert.throws(()=>generate([approved,approved],now));
+ assert.throws(()=>generate([{...approved,campaign_url:'https://fr.ulule.com.evil.test/titre/'}],now));
+ assert.throws(()=>generate(Array.from({length:21},(_,i)=>({...approved,id:i+1})),now));
+});
+test('ajout puis retrait physique, sans toucher un dossier non géré',async()=>{
+ const root=await mkdtemp(path.join(tmpdir(),'dd-partners-fixture-'));
+ try{
+ await mkdir(path.join(root,'partenaires'));
+ await reconcile(root,generate([approved],now));
+ await access(path.join(root,target));
+ assert(await reconcile(root,generate([approved],now),true));
+ await reconcile(root,generate([],now));
+ await assert.rejects(access(path.join(root,target)));
+ assert.doesNotMatch(await readFile(path.join(root,'sitemap-partenaires.xml'),'utf8'),/campagne-1/);
+ await mkdir(path.join(root,'partenaires/campagne-8'));
+ await writeFile(path.join(root,'partenaires/campagne-8/index.html'),'humain');
+ await assert.rejects(reconcile(root,generate([],now)),/non géré/);
+ assert.equal(await readFile(path.join(root,'partenaires/campagne-8/index.html'),'utf8'),'humain');
+ }finally{await rm(root,{recursive:true,force:true})}
+});
+test('si le registre évolue pendant l’exécution, aucun fichier ne change',async()=>{
+ const root=await mkdtemp(path.join(tmpdir(),'dd-partners-race-'));
+ try{
+ await mkdir(path.join(root,'partenaires'));
+ await assert.rejects(reconcile(root,generate([approved],now),false,async()=>{throw Error('révision changée')}));
+ await assert.rejects(access(path.join(root,target)));
+ }finally{await rm(root,{recursive:true,force:true})}
+});
+test('progression fidèle au-dessus de 100 %, aucune jauge pour un projet clos ou incohérent',()=>{
+ assert.deepEqual(gaugePayload(flags,'un-roman'),{percent:125});
+ for(const d of [{...flags,visible:false},{...flags,finished:true},{...flags,is_cancelled:true},{...flags,percent:'125'},{...flags,goal:0},{...flags,slug:'autre'}])assert.equal(gaugePayload(d,'un-roman'),null);
+});
+test('jauge : identité et version strictes, cache 30 min, retrait immédiat, cas d’erreur',async()=>{
+ let t=1000, row=approved, calls=0, failed=false;const f=createGauge({url:'https://db.example.test',anonKey:'cle-test',allowedClientKeys:['cle-test'],now:()=>t,network:async u=>{
+ if(String(u).includes('db.example.test'))return Response.json(row?[row]:[]);
+ assert.equal(String(u),'https://api.ulule.com/v1/projects/un-roman');++calls;
+ return failed?new Response(null,{status:503}):Response.json(flags);
+ }});
+ const req=(s='',opt={})=>new Request('https://api.example.test/?id=1&revision=7'+s,{...opt,headers:{apikey:'cle-test',...opt.headers}});
+ assert.equal((await f(new Request('https://api.example.test/?id=1&revision=7'))).status,401);
+ assert.equal((await f(req('&target=ailleurs'))).status,400);
+ assert.equal((await f(req('',{method:'POST'}))).status,405);
+ assert.equal((await f(req('',{headers:{origin:'https://autre.example'}}))).status,403);
+ assert.deepEqual(await (await f(req())).json(),{id:'1',revision:'7',checked_at:1000,percent:125});
+ await f(req());assert.equal(calls,1);
+ row={...approved,revision:8};assert.equal((await f(req())).status,404);
+ row=null;assert.equal((await f(req())).status,404);
+ row=approved;t+=1800001;failed=true;assert.equal(await (await f(req())).json(),null);assert.equal(calls,2);
+});
