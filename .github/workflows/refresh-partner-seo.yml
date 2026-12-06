@@ -13,7 +13,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: dedicalivres-event-publication
+  group: dedicalivres-partner-seo
   cancel-in-progress: false
 jobs:
   test:
