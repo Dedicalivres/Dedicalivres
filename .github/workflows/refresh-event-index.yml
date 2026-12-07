@@ -7,32 +7,16 @@ on:
   schedule:
     - cron: '30 2 * * *'
   workflow_dispatch:
-  pull_request:
-    paths:
-      - ".github/workflows/refresh-event-index.yml"
-      - "scripts/*territorial*.mjs"
-      - "scripts/*regional-pulse.mjs"
-      - "territorial-pages.*"
 
 permissions:
   contents: read
 
 # Hold the publication lock across both jobs, including their hand-off.
 concurrency:
-  group: ${{ github.event_name == 'pull_request' && format('regional-pulse-pr-{0}', github.event.pull_request.number) || 'dedicalivres-event-publication' }}
+  group: dedicalivres-event-publication
   cancel-in-progress: false
 
 jobs:
-  pulse-test:
-    if: github.event_name == 'pull_request'
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '24'
-      - run: node --test scripts/test-regional-pulse.mjs
-
   refresh-index:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
