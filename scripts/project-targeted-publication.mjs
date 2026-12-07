@@ -1,4 +1,5 @@
 import {assertEvidence as assertBriveEvidence} from './brive-edit-policy.mjs';
+import {readPulse} from './territorial-pulse.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
@@ -418,6 +419,12 @@ function projectAggregates(temporalOnly = false, frozenScope = null, exactLorien
   const restored = new Set(), changed = new Set();
   for (const [file, fresh] of freshPages) {
     const old = oldPages.get(file) ?? null;
+    if (['evenements-litteraires-bretagne.html','evenements-litteraires-nouvelle-aquitaine.html'].includes(file)
+        && old && readPulse(old)) {
+      if (fresh !== old) stop(`page régionale autonome modifiée hors de son circuit : ${file}`);
+      restored.add(file);
+      continue;
+    }
     const oldItems = old ? pageItems(old) : [], newItems = pageItems(fresh);
     if (old === null && newItems.some(([id]) => !allowed.has(id)) && !newArchives.has(file)) stop(`nouvel agrégat tiers : ${file}`);
     collect(oldCards, oldItems); collect(newCards, newItems);

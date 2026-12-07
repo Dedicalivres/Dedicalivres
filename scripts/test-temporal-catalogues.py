@@ -116,7 +116,8 @@ class TemporalTests(unittest.TestCase):
     def test_workflow_separates_index_write_and_projection_read(self):
         workflow = (ROOT / '.github/workflows/refresh-event-index.yml').read_text()
         global_part, jobs = workflow.split('jobs:', 1)
-        index, projection = jobs.split('  project-temporal:', 1)
+        index, remaining = jobs.split('  project-temporal:', 1)
+        projection, regional = remaining.split('  refresh-regional-pulse:', 1)
         self.assertIn('permissions:\n  contents: read', global_part)
         self.assertIn('group: dedicalivres-event-publication', global_part)
         self.assertIn('cancel-in-progress: false', global_part)
@@ -138,6 +139,14 @@ class TemporalTests(unittest.TestCase):
         self.assertIn('actions/upload-artifact@v4', projection)
         for forbidden in ('git push', 'git commit', 'git add', 'contents: write', 'git apply'):
             self.assertNotIn(forbidden, projection)
+        self.assertIn('needs: [refresh-index, project-temporal]', regional)
+        self.assertIn("needs.refresh-index.result == 'success'", regional)
+        self.assertIn("github.ref == 'refs/heads/main'", regional)
+        self.assertIn('test "$(git rev-parse HEAD)" = "$EXPECTED_MAIN_SHA"', regional)
+        self.assertEqual(re.findall(r'git add -- (.+)', regional), [
+            'evenements-litteraires-bretagne.html evenements-litteraires-nouvelle-aquitaine.html sitemap.xml'])
+        self.assertIn('git diff --quiet', regional)
+        self.assertIn('git diff --cached --check', regional)
         for forbidden in ('SUPABASE', 'EXECUTE', 'capture-', 'PUBLICATION_AUTOMATION_ENABLED'):
             self.assertNotIn(forbidden, workflow)
 

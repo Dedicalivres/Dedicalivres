@@ -18,6 +18,7 @@ concurrency:
 
 jobs:
   refresh-index:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -77,3 +78,41 @@ jobs:
           name: temporal-catalogues-preview
           path: ${{ runner.temp }}/temporal-preview/
           if-no-files-found: error
+
+  refresh-regional-pulse:
+    needs: [refresh-index, project-temporal]
+    if: always() && needs.refresh-index.result == 'success' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+      pages: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      EXPECTED_MAIN_SHA: ${{ needs.refresh-index.outputs.main_sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node --test scripts/test-regional-pulse.mjs
+      - name: Refresh the two pilot pages from the public catalogue only
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$EXPECTED_MAIN_SHA"
+          node scripts/refresh-regional-pulse.mjs
+          git add -- evenements-litteraires-bretagne.html evenements-litteraires-nouvelle-aquitaine.html sitemap.xml
+          git diff --cached --check
+          git diff --quiet
+          test -z "$(git ls-files --others --exclude-standard)"
+          if git diff --cached --quiet; then exit 0; fi
+          gh api "repos/$GITHUB_REPOSITORY/pages" --jq '.build_type == "legacy" and .source.branch == "main" and .source.path == "/"' | grep -qx true
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore(agenda): actualiser les deux pages régionales pilotes'
+          git push origin HEAD:main
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$(git rev-parse HEAD)"
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq .status
