@@ -31,3 +31,8 @@
 .territory-navigation a{display:inline-block;padding:8px 0;color:#3a1c71}
 .territory-navigation [aria-current="page"]{font-weight:800;text-decoration-thickness:3px}
 .territory-editorial{line-height:1.65}.territory-editorial h2{font-size:24px}
+
+.territory-pulse{margin-block:1.35rem;padding:clamp(.85rem,2vw,1.3rem);border:1px solid currentColor;border-radius:1rem}
+.territory-pulse h2{margin-top:0}
+.territory-pulse .territory-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.75rem}
+.territory-pulse .territory-list li{min-width:0;overflow-wrap:anywhere}

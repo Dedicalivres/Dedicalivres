@@ -1,3 +1,4 @@
+import {readPulse,pulseIds,parisDay} from './territorial-pulse.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {classify,qualify,territoryFor,validDate,duplicateGroups,fetchPublicEvents,normalize} from './territorial-catalog.mjs';
@@ -31,6 +32,8 @@ const sitemapEntries=[...sitemap.matchAll(/<url>\s*<loc>([^<]+)<\/loc>\s*(?:<las
 const sitemapLocs=sitemapEntries.map(entry=>entry.loc);
 const audit=JSON.parse(fs.readFileSync('docs/territoires/audit.json'));
 const expectedTerritorialLastmod=audit.today;
+const livePilot=(p,html)=>pulseIds.has(p.id)?readPulse(html):null;
+const dateLimit=(p,html)=>livePilot(p,html)?parisDay():expectedTerritorialLastmod;
 assert.equal(territories.length,21,'21 territoires attendus');
 for(const p of territories){
  const matches=sitemapEntries.filter(entry=>entry.loc===p.canonical);
@@ -38,7 +41,7 @@ for(const p of territories){
  const html=fs.readFileSync(p.file,'utf8');
  const modified=JSON.parse(html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]).dateModified;
  assert.equal(matches[0].lastmod,modified,`${p.canonical}: lastmod de la page`);
- assert(modified<=expectedTerritorialLastmod,`${p.canonical}: date future interdite`);
+ assert(modified<=dateLimit(p,html),`${p.canonical}: date future interdite`);
 }
 assert.equal(new Set(sitemapLocs).size,sitemapLocs.length,'Aucun doublon <loc> dans sitemap.xml');
 const source=new Map(snapshot.events.map(e=>[e.id,e]));
@@ -48,8 +51,14 @@ for(const p of audit.territorialPages){
  const html=fs.readFileSync(p.file,'utf8');
  const ids=[...html.matchAll(/<li data-event-id="([^"]+)"/g)].map(m=>m[1]);
  const expectedIds=p.id==='FR'?p.ids.filter(id=>classify(source.get(id),expectedTerritorialLastmod)!=='past'):p.ids;
- assert.deepEqual([...ids].sort(),[...expectedIds].sort(),`${p.label}: événements`);
- assert.equal(new Set(ids).size,expectedIds.length,`${p.label}: événements uniques`);
+ const ledger=livePilot(p,html);
+ if(ledger){
+  const upcoming=html.split('id="a-venir"')[1].split('</section>')[0];
+  const upcomingIds=[...upcoming.matchAll(/data-event-id="([^"]+)"/g)].map(m=>m[1]).sort();
+  assert.deepEqual(upcomingIds,ledger.seen.map(([id])=>id).sort(),`${p.label}: concordance de la capture publique affichée`);
+  assert.equal(Number(html.match(/data-count="total">(\d+)</)[1]),ids.length);
+ }else assert.deepEqual([...ids].sort(),[...expectedIds].sort(),`${p.label}: événements`);
+ assert.equal(new Set(ids).size,ids.length,`${p.label}: événements uniques`);
  const title=html.match(/<title>([^<]+)<\/title>/)[1];
  const expectedTitle=p.kind==='country'?`Événements littéraires ${countryLocation(p)} — Dédicalivres`:`Événements littéraires en ${p.label}, ${p.country} — Dédicalivres`;
  assert.equal(title,expectedTitle);
@@ -67,7 +76,7 @@ for(const p of audit.territorialPages){
  const structured=JSON.parse(html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
  assert.equal(structured['@type'],'CollectionPage');
  assert.equal(structured.url,p.canonical);
- assert(structured.dateModified<=expectedTerritorialLastmod);
+ assert(structured.dateModified<=dateLimit(p,html));
  assert.equal(structured.isPartOf?.name,'Dédicalivres');
  assert.equal(structured.about?.name,p.label);
  if(p.kind==='region')assert.equal(structured.about?.containedInPlace?.name,p.country);
@@ -99,6 +108,7 @@ for(const [name,set] of Object.entries({titles,descriptions,canonicals,intros}))
 const pilotIntros=[];
 for(const p of audit.pilots){
  const html=fs.readFileSync(p.file,'utf8');
+ if(livePilot(p,html)){pilotIntros.push(html.match(/<section class="territory-hero">[\s\S]*?<h1>[^<]+<\/h1><p>([^<]+)<\/p>/)[1]);continue;}
  const ids=[...html.matchAll(/<li data-event-id="([^"]+)"/g)].map(m=>m[1]);
  assert.equal(ids.length,p.total);
  assert.equal(new Set(ids).size,p.total);

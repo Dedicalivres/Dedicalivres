@@ -1,5 +1,6 @@
 import {territories,renderTerritory,countryLinks} from './territorial-render.mjs';
 import {analyzeQuality} from './territorial-quality.mjs';
+import {readPulse,pulseIds} from './territorial-pulse.mjs';
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {qualify,duplicateGroups,territoryFor} from './territorial-catalog.mjs';
@@ -32,9 +33,11 @@ const {accepted,rejected}=qualify(snapshot.events,registry,observations,today);
 const base=fs.readFileSync('evenements-litteraires-bretagne.html','utf8');
 const results=[];
 const archiveFiles=new Map();
+const liveRegionalFiles=new Set();
 const selected=process.argv.includes('--sample')?territories.filter(p=>p.kind==='country'||['FR-BRE','BE-WAL','CH-local-24'].includes(p.id)):territories;
 for(const p of selected){
- const {main,stats,rows,archivePages}=renderTerritory({p,events:snapshot.events,registry,verified,capturedAt:snapshot.capturedAt,referenceDate});
+ const pulseState=pulseIds.has(p.id)&&fs.existsSync(p.file)?readPulse(fs.readFileSync(p.file,'utf8')):null;
+ const {main,stats,rows,archivePages}=renderTerritory({p,events:snapshot.events,registry,verified,capturedAt:snapshot.capturedAt,referenceDate,pulseState});
  let html=base.replace('href="index.html?country=FR#agenda">France</a>', 'href="evenements-litteraires-france.html">France</a>').replace(/<main[\s\S]*?<\/main>/,main)
  .replace(/<title>[\s\S]*?<\/title>/,`<title>${seoTitle(p)}</title>`)
  .replace(/<meta name="description"[^>]*>/,`<meta name="description" content="${seoDescription(p)}" />`)
@@ -47,7 +50,10 @@ for(const p of selected){
  .replace('</head>',`<link rel="stylesheet" href="territorial-pages.css" />\n<meta property="og:title" content="${ogTitle(p)}" />\n<meta property="og:description" content="${seoDescription(p)}" />\n<meta property="og:url" content="${p.canonical}" />\n<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@type':'CollectionPage',name:structuredName(p),description:seoDescription(p),url:p.canonical,inLanguage:'fr-FR',dateModified:modifiedOn,isPartOf:{'@type':'WebSite',name:'Dédicalivres',url:'https://dedicalivres.fr/'},about:structuredAbout(p),breadcrumb:{'@type':'BreadcrumbList',itemListElement:breadcrumbItems(p).map((x,i)=>({'@type':'ListItem',position:i+1,...x}))}})}</script>\n</head>`);
  html=html.replace(/<script[^>]*src="territorial-pages.js"[^>]*><\/script>/g,'').replace('</body>','<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>\n<script src="config.js?v=territorial-live-1"></script>\n<script src="tracking-v4.js?v=p1-static-1"></script>\n<script type="module" src="territorial-pages.js"></script>\n</body>');
  html=html.replace(/[ \t]+$/gm,'').replace(/\n{3,}/g,'\n\n');
- fs.writeFileSync(p.file,html);
+ // Live pilot pages have their own bounded, public-only refresh; never overwrite
+ // them with an older Git snapshot during an unrelated event publication.
+ if(pulseState) liveRegionalFiles.add(p.file);
+ else fs.writeFileSync(p.file,html);
  for(const archive of archivePages){
   const canonical=`https://dedicalivres.fr/${archive.file}`;
   const title=`Archives des événements littéraires en France — page ${archive.file.match(/\d+(?=\.html$)/)[0]} | Dédicalivres`;
@@ -100,6 +106,7 @@ const sitemapPath='sitemap.xml';
 const sitemapDate=referenceDate;
 let sitemap=fs.readFileSync(sitemapPath,'utf8');
 for(const p of territories){
+ if(liveRegionalFiles.has(p.file))continue;
  const escaped=p.canonical.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
  const entryPattern=new RegExp(`<url>\\s*<loc>${escaped}<\\/loc>[\\s\\S]*?<\\/url>`);
  const entry=sitemap.match(entryPattern)?.[0];
