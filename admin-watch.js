@@ -1093,6 +1093,46 @@
     return result;
   }
 
+  function canResumeHandledWatchCandidate(row) {
+    return isUuid(row?.id) &&
+      row.workflow_status === "handled" &&
+      row.submitted_event_id === null &&
+      row.duplicate_event_id === null &&
+      Number.isInteger(Number(row.version)) &&
+      Number(row.version) > 0;
+  }
+
+  async function resumeHandledWatchCandidate(item, button) {
+    const row = findServerWatchCandidate(item);
+    if (!client || !canResumeHandledWatchCandidate(row) || button.disabled) return;
+    button.disabled = true;
+    try {
+      const result = await awaitWatchPersistenceQuery(
+        client.from("admin_watch_candidates")
+          .update({ workflow_status: "review" })
+          .eq("id", row.id)
+          .eq("version", Number(row.version))
+          .eq("workflow_status", "handled")
+          .is("submitted_event_id", null)
+          .is("duplicate_event_id", null)
+          .select(WATCH_SERVER_CANDIDATE_COLUMNS)
+      );
+      const saved = Array.isArray(result?.data) && result.data.length === 1 ? result.data[0] : null;
+      if (result?.error || !saved || saved.id !== row.id || saved.workflow_status !== "review") {
+        showWatchPersistenceNotice("Reprise non confirmée. Actualise les candidats avant de réessayer.");
+        return;
+      }
+      adoptServerWatchCandidate(saved);
+      writeLocalWatchWorkflowState(item, "review", saved.status_updated_at);
+      refreshWatchCandidateWorkflowView();
+      showWatchPersistenceNotice("Fiche remise à vérifier, sans soumission. Retrouve-la dans « À vérifier ».");
+    } catch (error) {
+      showWatchPersistenceNotice("Reprise non confirmée. Actualise les candidats avant de réessayer.");
+    } finally {
+      button.disabled = false;
+    }
+  }
+
   async function persistCandidateWorkflowDecision(item, nextWorkflowStatus) {
     if (!item || !WATCH_CANDIDATE_WORKFLOW_STATES.includes(nextWorkflowStatus)) {
       return { status: "unavailable", row: null, error: new Error("Décision candidat invalide") };
@@ -2869,6 +2909,13 @@
       });
     });
 
+    container.querySelectorAll("[data-watch-resume]").forEach((button) => {
+      button.addEventListener("click", () => {
+        const item = queueResults[Number(button.dataset.watchResume)];
+        if (item) resumeHandledWatchCandidate(item, button);
+      });
+    });
+
     container.querySelectorAll("[data-watch-rejected]").forEach((button) => {
       button.addEventListener("click", () => {
         const index = Number(button.dataset.watchRejected);
@@ -2895,11 +2942,50 @@
       });
     });
 
+    container.querySelectorAll("[data-watch-image-file]").forEach((input) => {
+      input.addEventListener("change", () => {
+        const form = input.form;
+        const preview = form?.querySelector("[data-watch-image-preview]");
+        const notice = form?.querySelector("[data-watch-image-notice]");
+        if (!preview || !notice) return;
+        preview.removeAttribute("src");
+        preview.hidden = true;
+        notice.textContent = "";
+        const file = input.files?.[0];
+        if (!file) return;
+        try {
+          const imageUpload = window.DEDICALIVRES_ADMIN_EVENT_IMAGE;
+          if (!imageUpload) throw new Error("Chargement de l’affiche indisponible.");
+          imageUpload.validate(file);
+          const reader = new FileReader();
+          reader.addEventListener("load", () => {
+            if (input.files?.[0] !== file) return;
+            preview.src = String(reader.result);
+            preview.hidden = false;
+          });
+          reader.addEventListener("error", () => {
+            notice.textContent = "Impossible d’afficher un aperçu de ce fichier.";
+          });
+          reader.readAsDataURL(file);
+        } catch (error) {
+          input.value = "";
+          notice.textContent = error?.message || "Ce fichier ne peut pas être utilisé.";
+        }
+      });
+    });
+
     container.querySelectorAll("[data-watch-edit-cancel]").forEach((button) => {
       button.addEventListener("click", () => {
         const editor = button.closest("[data-watch-candidate-editor]");
         const form = editor?.querySelector("form");
-        if (form) form.reset();
+        if (form?.dataset.watchImageBusy === "true") return;
+        if (form) {
+          form.reset();
+          const preview = form.querySelector("[data-watch-image-preview]");
+          if (preview) { preview.removeAttribute("src"); preview.hidden = true; }
+          const notice = form.querySelector("[data-watch-image-notice]");
+          if (notice) notice.textContent = "";
+        }
         if (editor) editor.open = false;
       });
     });
@@ -2928,9 +3014,36 @@
     });
   }
 
-  function saveWatchCandidateEdits(index, form, results = lastResults) {
+  async function saveWatchCandidateEdits(index, form, results = lastResults) {
     const item = results[index];
-    if (!item || !form) return;
+    if (!item || !form || form.dataset.watchImageBusy === "true") return;
+    const imageInput = form.elements.namedItem("imageFile");
+    const imageFile = imageInput?.files?.[0];
+    const imageNotice = form.querySelector("[data-watch-image-notice]");
+    const submitButton = form.querySelector('button[type="submit"]');
+    if (imageFile) {
+      const row = findServerWatchCandidate(item);
+      if (!row || !["ready", "review"].includes(row.workflow_status)) {
+        if (imageNotice) imageNotice.textContent = "Cette fiche doit être persistée et ouverte avant de charger une affiche.";
+        return;
+      }
+      form.dataset.watchImageBusy = "true";
+      if (submitButton) submitButton.disabled = true;
+      if (imageNotice) imageNotice.textContent = "Chargement de l’affiche…";
+      try {
+        const imageUpload = window.DEDICALIVRES_ADMIN_EVENT_IMAGE;
+        if (!imageUpload) throw new Error("Chargement de l’affiche indisponible.");
+        const uploadedUrl = await imageUpload.upload(imageFile);
+        form.elements.namedItem("imageUrl").value = uploadedUrl;
+        imageInput.value = "";
+      } catch (error) {
+        if (imageNotice) imageNotice.textContent = error?.message || "Impossible de charger l’affiche.";
+        return;
+      } finally {
+        form.dataset.watchImageBusy = "false";
+        if (submitButton) submitButton.disabled = false;
+      }
+    }
     const previousDuplicateKey = getWatchDuplicateKey(item);
     const previousWorkflowState = getWatchWorkflowState(item);
 
@@ -3574,6 +3687,7 @@
     const isPersisted = result?._watchPersisted === true;
     const isServerOnly = result?._watchServerOnly === true;
     const hasDurableContent = !isServerOnly || result?._watchDurableContent === true;
+    const canResume = workflowState === "handled" && hasDurableContent && canResumeHandledWatchCandidate(findServerWatchCandidate(result));
     const canMarkHandled = isActiveWorkflow;
     const canReject = isActiveWorkflow || (isServerOnly && workflowState === "handled");
     const imageQuality = hasDurableContent ? getWatchImageQuality(result) : null;
@@ -3631,6 +3745,7 @@
         </div>
 
         <div class="watch-result-actions">
+          ${canResume ? `<button class="cyber-btn-primary" data-watch-resume="${index}" type="button">Reprendre la fiche</button>` : ""}
           ${isActiveWorkflow && hasDurableContent ? `<button class="cyber-btn-primary" data-watch-examine="${index}" aria-controls="watch-candidate-detail-${index}" aria-expanded="false" type="button">Examiner</button>` : ""}
           <a class="cyber-btn-secondary" href="${escapeAttr(sourceHref)}" target="_blank" rel="noopener noreferrer">Ouvrir la source</a>
           ${officialHref && officialHref !== sourceHref ? `<a class="cyber-btn-secondary" href="${escapeAttr(officialHref)}" target="_blank" rel="noopener noreferrer">Site officiel</a>` : ""}
@@ -3751,6 +3866,13 @@
               <span>URL de l’image</span>
               <input name="imageUrl" type="url" value="${escapeAttr(result.imageUrl || "")}">
             </label>
+            ${result?._watchPersisted === true ? `<label class="watch-editor-wide">
+              <span>Charger une affiche depuis cet appareil</span>
+              <input name="imageFile" data-watch-image-file type="file" accept="image/jpeg,image/png,image/webp">
+              <small>JPG, PNG ou WEBP, 5 Mo maximum. Utilise uniquement un visuel autorisé.</small>
+              <img data-watch-image-preview alt="Aperçu de l’affiche sélectionnée" width="160" hidden>
+              <small data-watch-image-notice role="status" aria-live="polite"></small>
+            </label>` : ""}
           </div>
           <div class="watch-editor-actions">
             <button class="cyber-btn-primary" type="submit">Enregistrer</button>
