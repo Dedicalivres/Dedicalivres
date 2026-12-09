@@ -68,12 +68,19 @@
  for(const root of roots){const list=root.querySelector("[data-dpw-list]");const eligible=activeRows(rows,new Date());if(root.dataset.dpwSlot==="directory-link"){root.hidden=!eligible.length;continue}const selected=choose(eligible,root.dataset.dpwSlot);if(!list)continue;list.replaceChildren(...selected.map(x=>{
  if(root.dataset.dpwSlot==="promotion")return promotionCard(x);
  const a=card(x);
+ if(root.dataset.dpwSlot==="directory"){
+  const href=window.DEDICALIVRES_VITRINES?.get(x.campaign_url);
+  if(href){
+   const showcase=el("a","dpw-fiche","Découvrir la vitrine");showcase.href=href;showcase.target="_blank";showcase.rel="noopener noreferrer";showcase.setAttribute("aria-label","Découvrir la vitrine : "+x.title+" (nouvel onglet)");a.querySelector(".dpw-copy").append(showcase);
+   const name=href.split("/").filter(Boolean).at(-1);const fallback=root.querySelector('[data-vitrine-fallback="'+name+'"]');if(fallback)fallback.remove();
+  }
+ }
  if(root.dataset.dpwSlot==="directory"&&Number.isSafeInteger(x.id)&&seo?.[String(x.id)]===x.revision){
   const fiche=el("a","dpw-fiche","Lire la fiche sur Dédicalivres");fiche.href="/partenaires/campagne-"+x.id+"/";a.querySelector(".dpw-copy").append(fiche);
  }
  return a;
- }));root.hidden=!selected.length;if(root.dataset.dpwSlot==="directory"){root.hidden=false;root.querySelector("[data-dpw-empty]").hidden=!!selected.length}}
- }catch(_){for(const root of roots){root.querySelector("[data-dpw-list]")?.replaceChildren();root.hidden=true;if(root.dataset.dpwSlot==="directory"){root.hidden=false;const msg=root.querySelector("[data-dpw-empty]");msg.hidden=false;msg.textContent="Les projets sont momentanément indisponibles."}}}}
+ }));root.hidden=!selected.length;if(root.dataset.dpwSlot==="directory"){root.hidden=false;root.querySelector("[data-dpw-empty]").hidden=!!selected.length||!!root.querySelector("[data-vitrine-fallback]:not([hidden])")}}
+ }catch(_){for(const root of roots){root.querySelector("[data-dpw-list]")?.replaceChildren();root.hidden=true;if(root.dataset.dpwSlot==="directory"){root.hidden=false;const msg=root.querySelector("[data-dpw-empty]");msg.hidden=!!root.querySelector("[data-vitrine-fallback]:not([hidden])");msg.textContent="Les projets sont momentanément indisponibles."}}}}
  window.DPW=Object.freeze({fields,valid,extract,card,promotionCard,choose,safeImage,embed,activeRows,gauge,start});
  if(typeof document!=="undefined"&&document.currentScript?.hasAttribute("data-dpw-public"))start();
 })();
