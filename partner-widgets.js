@@ -39,18 +39,24 @@
  // No calls in ADMIN preview.
  document.addEventListener("visibilitychange",focus);queueMicrotask(()=>void reload());
  }
- function card(r,preview=false){
+ function directoryDestination(r,seo){
+ const vitrine=window.DEDICALIVRES_VITRINES?.get(r.campaign_url);
+ if(vitrine)return {href:vitrine,label:"Découvrir la vitrine",vitrine:true};
+ if(Number.isSafeInteger(r.id)&&seo?.[String(r.id)]===r.revision)return {href:"/partenaires/campagne-"+r.id+"/",label:"Découvrir le projet sur Dédicalivres"};
+ return r.kind==="ulule"?null:undefined;
+ }
+ function card(r,preview=false,destination=undefined){
  const a=el("article","dpw-card "+(r.kind==="banner"?"dpw-banner":""));
- if(r.image_url&&safeImage(r.image_url)){const media=el("a","dpw-media");media.href=preview?"#":r.campaign_url;media.target="_blank";media.rel="noopener noreferrer";media.referrerPolicy="no-referrer";media.setAttribute("aria-label","Découvrir "+r.title);if(preview)media.addEventListener("click",e=>e.preventDefault());const im=el("img","dpw-image");im.alt="";im.loading="lazy";im.decoding="async";im.referrerPolicy="no-referrer";im.src=r.image_url;im.addEventListener("error",()=>media.remove());media.append(im);a.append(media)}
+ if(r.image_url&&safeImage(r.image_url)){const media=el(destination===null?"div":"a","dpw-media");if(destination!==null){media.href=preview?"#":(destination?.href||r.campaign_url);media.target="_blank";media.rel="noopener noreferrer";media.referrerPolicy="no-referrer";media.setAttribute("aria-label",(destination?.label||"Découvrir")+" : "+r.title+" (nouvel onglet)");if(preview)media.addEventListener("click",e=>e.preventDefault())}const im=el("img","dpw-image");im.alt="";im.loading="lazy";im.decoding="async";im.referrerPolicy="no-referrer";im.src=r.image_url;im.addEventListener("error",()=>media.remove());media.append(im);a.append(media)}
  const b=el("div","dpw-copy");b.append(el("span","dpw-kicker",r.kind==="ulule"?"FINANCEMENT PARTICIPATIF":"INITIATIVE LITTÉRAIRE"),el("h3",null,r.title),el("p","dpw-author",r.author));
  if(!preview)gauge(r,b);
  b.append(el("p","dpw-description",r.description),el("p","dpw-disclosure",r.voluntary?"Soutien associatif bénévole · non rémunéré":"Partenariat · conditions à vérifier"));
- const link=el("a","dpw-link",r.kind==="ulule"?"Découvrir la campagne Ulule":"Découvrir le projet");link.href=preview?"#":r.campaign_url;link.target="_blank";link.rel="noopener noreferrer";link.referrerPolicy="no-referrer";if(preview)link.addEventListener("click",e=>e.preventDefault());b.append(link);
- if(r.embed_url&&embed.test(r.embed_url)){const details=el("div","dpw-embed");const note=el("p",null,"Contenu externe Ulule : le chargement transmet votre adresse IP à Ulule et peut utiliser des traceurs.");const button=el("button","dpw-secondary","Autoriser et afficher le widget Ulule");button.type="button";button.addEventListener("click",()=>{if(preview)return;const frame=el("iframe","dpw-frame");frame.title="Collecte Ulule : "+r.title;frame.sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox";frame.referrerPolicy="no-referrer";frame.loading="lazy";frame.src=r.embed_url;const close=el("button","dpw-secondary","Fermer le widget externe");close.type="button";close.addEventListener("click",()=>{frame.remove();close.remove();button.hidden=false;button.focus()});button.hidden=true;details.append(frame,close);close.focus()});details.append(note,button);b.append(details)}
+ if(destination!==null){const link=el("a","dpw-link",destination?.label||(r.kind==="ulule"?"Découvrir la campagne Ulule":"Découvrir le projet"));link.href=preview?"#":(destination?.href||r.campaign_url);link.target="_blank";link.rel="noopener noreferrer";link.referrerPolicy="no-referrer";if(destination?.vitrine)link.setAttribute("aria-label","Découvrir la vitrine : "+r.title+" (nouvel onglet)");if(preview)link.addEventListener("click",e=>e.preventDefault());b.append(link)}
+ if(destination===undefined&&r.embed_url&&embed.test(r.embed_url)){const details=el("div","dpw-embed");const note=el("p",null,"Contenu externe Ulule : le chargement transmet votre adresse IP à Ulule et peut utiliser des traceurs.");const button=el("button","dpw-secondary","Autoriser et afficher le widget Ulule");button.type="button";button.addEventListener("click",()=>{if(preview)return;const frame=el("iframe","dpw-frame");frame.title="Collecte Ulule : "+r.title;frame.sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox";frame.referrerPolicy="no-referrer";frame.loading="lazy";frame.src=r.embed_url;const close=el("button","dpw-secondary","Fermer le widget externe");close.type="button";close.addEventListener("click",()=>{frame.remove();close.remove();button.hidden=false;button.focus()});button.hidden=true;details.append(frame,close);close.focus()});details.append(note,button);b.append(details)}
  a.append(b);return a;
  }
- function promotionCard(r,preview=false){
- const link=el("a","dpw-promotion-link");link.href=preview?"#":r.campaign_url;link.target="_blank";link.rel="noopener noreferrer";link.referrerPolicy="no-referrer";link.setAttribute("aria-label","Découvrir "+r.title+" — "+r.author);if(preview)link.addEventListener("click",e=>e.preventDefault());
+ function promotionCard(r,preview=false,destination=undefined){
+ const link=el(destination===null?"div":"a","dpw-promotion-link");if(destination!==null){link.href=preview?"#":(destination?.href||r.campaign_url);link.target="_blank";link.rel="noopener noreferrer";link.referrerPolicy="no-referrer";link.setAttribute("aria-label",(destination?.label||"Découvrir")+" : "+r.title+" — "+r.author+" (nouvel onglet)");if(preview)link.addEventListener("click",e=>e.preventDefault())}
  const fallback=el("span","dpw-promotion-fallback",r.title+" — "+r.author);
  if(r.image_url&&safeImage(r.image_url)){const im=el("img","dpw-promotion-image");im.alt="";im.width=1280;im.height=720;im.decoding="async";im.referrerPolicy="no-referrer";im.addEventListener("error",()=>link.replaceChildren(fallback));im.src=r.image_url;link.append(im)}else link.append(fallback);
  return link;
@@ -59,28 +65,24 @@
  function choose(rows,slot){const sorted=rows.slice().sort((a,b)=>b.priority-a.priority||String(a.ends_on).localeCompare(b.ends_on)||Number(a.id)-Number(b.id));if(slot==="promotion")return sorted.filter(r=>r.home_list||r.featured).slice(0,5);const vedette=sorted.find(r=>r.featured);return slot==="featured"?(vedette?[vedette]:[]):slot==="home"?sorted.filter(r=>r.home_list&&r!==vedette).slice(0,4):sorted}
  async function start(){const roots=[...document.querySelectorAll("[data-dpw-slot]")];if(!roots.length)return;
  const c=window.DEDICALIVRES_CONFIG;if(!c?.supabaseUrl||!c?.supabaseAnonKey)return;
- const discover=roots.some(root=>root.dataset.dpwSlot==="directory")
+ const discover=roots.some(root=>["directory","promotion"].includes(root.dataset.dpwSlot))
   ?fetch("/partenaires/campagnes-index.json",{credentials:"omit",cache:"no-store",signal:AbortSignal.timeout(2500)}).then(r=>r.ok?r.json():{}).catch(()=>({}))
   :Promise.resolve({});
 
  try{const u=new URL("/rest/v1/partner_widgets",c.supabaseUrl);u.searchParams.set("select",fields);u.searchParams.set("limit","1000");const r=await fetch(u,{headers:{apikey:c.supabaseAnonKey,Prefer:"count=exact"},credentials:"omit",cache:"no-store",referrerPolicy:"no-referrer"});if(!r.ok)throw Error("backend");const rows=await r.json();if(!Array.isArray(rows)||r.headers.get("Content-Range")?.split("/").pop()!==String(rows.length)||!rows.every(valid))throw Error("incomplete");
  const seo=await discover;
  for(const root of roots){const list=root.querySelector("[data-dpw-list]");const eligible=activeRows(rows,new Date());if(root.dataset.dpwSlot==="directory-link"){root.hidden=!eligible.length;continue}const selected=choose(eligible,root.dataset.dpwSlot);if(!list)continue;list.replaceChildren(...selected.map(x=>{
- if(root.dataset.dpwSlot==="promotion")return promotionCard(x);
- const a=card(x);
- if(root.dataset.dpwSlot==="directory"){
-  const href=window.DEDICALIVRES_VITRINES?.get(x.campaign_url);
-  if(href){
-   const showcase=el("a","dpw-fiche","Découvrir la vitrine");showcase.href=href;showcase.target="_blank";showcase.rel="noopener noreferrer";showcase.setAttribute("aria-label","Découvrir la vitrine : "+x.title+" (nouvel onglet)");a.querySelector(".dpw-copy").append(showcase);
-   const name=href.split("/").filter(Boolean).at(-1);const fallback=root.querySelector('[data-vitrine-fallback="'+name+'"]');if(fallback)fallback.remove();
-  }
- }
- if(root.dataset.dpwSlot==="directory"&&Number.isSafeInteger(x.id)&&seo?.[String(x.id)]===x.revision){
-  const fiche=el("a","dpw-fiche","Lire la fiche sur Dédicalivres");fiche.href="/partenaires/campagne-"+x.id+"/";a.querySelector(".dpw-copy").append(fiche);
+ if(root.dataset.dpwSlot==="promotion")return promotionCard(x,false,directoryDestination(x,seo));
+ const destination=root.dataset.dpwSlot==="directory"?directoryDestination(x,seo):undefined;
+ const a=card(x,false,destination);
+ if(destination?.vitrine){
+  const name=destination.href.split("/").filter(Boolean).at(-1);
+  const fallback=root.querySelector('[data-vitrine-fallback="'+name+'"]');
+  if(fallback)fallback.remove();
  }
  return a;
  }));root.hidden=!selected.length;if(root.dataset.dpwSlot==="directory"){root.hidden=false;root.querySelector("[data-dpw-empty]").hidden=!!selected.length||!!root.querySelector("[data-vitrine-fallback]:not([hidden])")}}
  }catch(_){for(const root of roots){root.querySelector("[data-dpw-list]")?.replaceChildren();root.hidden=true;if(root.dataset.dpwSlot==="directory"){root.hidden=false;const msg=root.querySelector("[data-dpw-empty]");msg.hidden=!!root.querySelector("[data-vitrine-fallback]:not([hidden])");msg.textContent="Les projets sont momentanément indisponibles."}}}}
- window.DPW=Object.freeze({fields,valid,extract,card,promotionCard,choose,safeImage,embed,activeRows,gauge,start});
+ window.DPW=Object.freeze({fields,valid,extract,card,directoryDestination,promotionCard,choose,safeImage,embed,activeRows,gauge,start});
  if(typeof document!=="undefined"&&document.currentScript?.hasAttribute("data-dpw-public"))start();
 })();

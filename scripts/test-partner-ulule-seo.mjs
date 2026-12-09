@@ -88,3 +88,28 @@ test("la configuration crawlable ne contient que les deux champs publics",async(
   await assert.rejects(anonymousConfig(root));
  }finally{await rm(root,{recursive:true,force:true})}
 });
+
+test('annuaire : bouton vitrine en premier, sinon fiche interne vérifiée, jamais Ulule direct',async()=>{
+ const vm=await import('node:vm');
+ const make=tag=>({tag,kids:[],append(...v){this.kids.push(...v)},setAttribute(){},addEventListener(){}});
+ const sandbox={window:{},URL,document:{createElement:make}};
+ for (const f of ['../partenaires/vitrines-links.js','../partner-widgets.js'])
+  vm.runInNewContext(await readFile(new URL(f,import.meta.url),'utf8'),sandbox);
+ const dest=sandbox.window.DPW.directoryDestination;
+ const katell={...approved,campaign_url:'https://fr.ulule.com/le-chien-du-forgeron/?source=test'};
+ const el={...approved,id:2,revision:3,campaign_url:'https://fr.ulule.com/orpheus-down-broche-jaspage/'};
+ assert.equal(dest(katell,{'1':7}).href,'/partenaires/le-chien-du-forgeron/');
+ assert.equal(dest(katell,{}).label,'Découvrir la vitrine');
+ assert.equal(dest(el,{'2':3}).href,'/partenaires/campagne-2/');
+ assert.equal(dest(el,{'2':2}),null);
+ const imageHome=sandbox.window.DPW.promotionCard(katell,false,dest(katell,{}));
+ assert.equal(imageHome.href,'/partenaires/le-chien-du-forgeron/');
+ assert.equal(imageHome.target,'_blank');
+ assert.equal(sandbox.window.DPW.promotionCard(el,false,dest(el,{'2':3})).href,'/partenaires/campagne-2/');
+ assert.equal(sandbox.window.DPW.promotionCard(el,false,dest(el,{})).href,undefined);
+ assert.equal(dest({...approved,kind:'card'},{}),undefined);
+ const html=await readFile(new URL('../partenaires/le-chien-du-forgeron/index.html',import.meta.url),'utf8');
+ assert.match(html,/<p class="eyebrow">L’autrice<\/p><img[^>]+><h2[^>]+>Katell Poquet<\/h2><p data-field="bio">/u);
+ assert.equal((html.match(/<details class="reward(?: |")/g)||[]).length,8);
+ assert.doesNotMatch(html,/Aperçu privé|noindex|reference\.html/);
+});
