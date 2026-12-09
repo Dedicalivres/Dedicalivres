@@ -100,16 +100,36 @@ test('annuaire : bouton vitrine en premier, sinon fiche interne vérifiée, jama
  const el={...approved,id:2,revision:3,campaign_url:'https://fr.ulule.com/orpheus-down-broche-jaspage/'};
  assert.equal(dest(katell,{'1':7}).href,'/partenaires/le-chien-du-forgeron/');
  assert.equal(dest(katell,{}).label,'Découvrir la vitrine');
- assert.equal(dest(el,{'2':3}).href,'/partenaires/campagne-2/');
- assert.equal(dest(el,{'2':2}),null);
+ assert.equal(dest(el,{'2':3}).href,'/partenaires/orpheus-down/');
+ assert.equal(dest({...el,campaign_url:'https://fr.ulule.com/orpheus-down--broche-jaspage/'},{}).href,'/partenaires/orpheus-down/');
+ const unknown={...el,campaign_url:'https://fr.ulule.com/autre-projet/'};
+ assert.equal(dest(unknown,{'2':3}).href,'/partenaires/campagne-2/');
+ assert.equal(dest(unknown,{'2':2}),null);
  const imageHome=sandbox.window.DPW.promotionCard(katell,false,dest(katell,{}));
  assert.equal(imageHome.href,'/partenaires/le-chien-du-forgeron/');
  assert.equal(imageHome.target,'_blank');
- assert.equal(sandbox.window.DPW.promotionCard(el,false,dest(el,{'2':3})).href,'/partenaires/campagne-2/');
- assert.equal(sandbox.window.DPW.promotionCard(el,false,dest(el,{})).href,undefined);
+ const imageEl=sandbox.window.DPW.promotionCard(el,false,dest(el,{'2':3}));
+ assert.equal(imageEl.href,'/partenaires/orpheus-down/');
+ assert.equal(imageEl.target,'_blank');
+ assert.equal(sandbox.window.DPW.promotionCard(unknown,false,dest(unknown,{})).href,undefined);
  assert.equal(dest({...approved,kind:'card'},{}),undefined);
  const html=await readFile(new URL('../partenaires/le-chien-du-forgeron/index.html',import.meta.url),'utf8');
  assert.match(html,/<p class="eyebrow">L’autrice<\/p><img[^>]+><h2[^>]+>Katell Poquet<\/h2><p data-field="bio">/u);
  assert.equal((html.match(/<details class="reward(?: |")/g)||[]).length,8);
  assert.doesNotMatch(html,/Aperçu privé|noindex|reference\.html/);
+});
+
+
+test('vitrine publique Orpheus Down : visuels locaux, offre dépliable, sans code privé',async()=>{
+ const folder=new URL('../partenaires/orpheus-down/',import.meta.url);
+ const html=await readFile(new URL('index.html',folder),'utf8');
+ assert.match(html,/href="https:\/\/dedicalivres\.fr\/partenaires\/orpheus-down\/"/);
+ assert.match(html,/<p class="eyebrow">L’autrice<\/p><img[^>]+><h2[^>]+>Elésia JLM<\/h2><p data-field="bio">/u);
+ assert.equal((html.match(/<details class="reward(?: |")/g)||[]).length,7);
+ assert.doesNotMatch(html,/chatgpt\.site|comparer\.html|noindex|challenge-platform|page\.js|Brouillon de l’atelier/u);
+ for(const f of ['banniere','portrait',...Array.from({length:7},(_,i)=>'pack-'+(i+1))]){
+  const buf=await readFile(new URL('media/'+f+'.webp',folder));
+  assert.equal(buf.toString('ascii',0,4),'RIFF');
+  assert.equal(buf.toString('ascii',8,12),'WEBP');
+ }
 });
