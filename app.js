@@ -502,7 +502,10 @@
 
     if (!input || !preview) return;
 
-    document.getElementById("remove-event-image")?.addEventListener("click", () => clearEventImageSelection(input, preview));
+    document.getElementById("remove-event-image")?.addEventListener("click", () => {
+      clearEventImageSelection(input, preview);
+      setEventImageFeedback("Affiche retirée. Vous pouvez envoyer votre proposition sans visuel.", false);
+    });
     document.getElementById("remove-event-portrait")?.addEventListener("click", () => {
       const portrait = form?.querySelector('[name="author_portrait"]');
       if (portrait) { portrait.value = ""; portrait.dispatchEvent(new Event("change", { bubbles: true })); }
@@ -520,11 +523,13 @@
         validateEventImageFile(file);
       } catch (error) {
         clearEventImageSelection(input, preview);
-        setFormFeedback(error.message, "error");
+        setFormFeedback("", "");
+        setEventImageFeedback(error.message + " Choisissez une autre image ou envoyez la fiche sans affiche.", true);
         return;
       }
 
       selectedPreviewImage = file;
+      setEventImageFeedback();
       setFormFeedback("", "");
 
       const reader = new FileReader();
@@ -532,7 +537,7 @@
       reader.onerror = () => {
         if (selectedPreviewImage !== file) return;
         clearEventImageSelection(input, preview);
-        setFormFeedback("Lecture du visuel impossible. Vous pouvez choisir une autre image ou envoyer sans visuel.", "error");
+        setEventImageFeedback("Lecture de l’affiche impossible. Choisissez une autre image ou envoyez la fiche sans affiche.", true);
       };
       reader.onload = (e) => {
         if (selectedPreviewImage !== file) return;
@@ -585,6 +590,18 @@
     }
     selectedPreviewImage = null;
     eventImageUploadCache.clear();
+    setEventImageFeedback();
+  }
+
+  function setEventImageFeedback(message = "", isError = false, focus = false) {
+    const feedback = document.getElementById("event-image-feedback");
+    const input = document.getElementById("event-image-input");
+    if (isError) input?.setAttribute("aria-invalid", "true");
+    else input?.removeAttribute("aria-invalid");
+    if (!feedback) return;
+    feedback.textContent = message;
+    feedback.classList.toggle("error", isError);
+    if (focus) feedback.focus();
   }
 
   function validateEventImageFile(file) {
@@ -2074,6 +2091,7 @@
 
       if (imageFile instanceof File && imageFile.size > 0) {
         submissionStage = "visuel";
+        setEventImageFeedback();
         payload.image_url = await uploadImage(imageFile);
       }
 
@@ -2110,10 +2128,12 @@
     } catch (error) {
       console.error(error);
 
-      setFormFeedback(
-        submissionFailureMessage(error, submissionStage),
-        "error"
-      );
+      const message = submissionFailureMessage(error, submissionStage);
+      setFormFeedback(message, "error");
+      if (submissionStage === "visuel") {
+        const help = isSubmissionNetworkError(error) ? message : `${message} Vous pouvez choisir une autre image ou retirer l’affiche et continuer sans.`;
+        setEventImageFeedback(help, true, true);
+      }
     } finally {
       if (submitButton) submitButton.disabled = false;
       syncMultipleEventsMode();
@@ -2139,6 +2159,7 @@
 
   function resetSubmissionForm() {
     form?.reset();
+    setEventImageFeedback();
     clearSelectedCity();
     clearCitySuggestions();
     selectedPreviewImage = null;
