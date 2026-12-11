@@ -39,8 +39,9 @@
   e.preventDefault();if(busy||!form.reportValidity())return;
   const f=new FormData(form);
   if(trim(f,"website")){status.textContent="Envoi non confirmé.";return;}
-  const territories=trim(f,"territories"), protection=trim(f,"protection");
-  if(!["France métropolitaine","Tous les territoires francophones"].includes(territories)||!["Oui","Non"].includes(protection)){status.textContent="Choisis un territoire et indique si ton livre comporte une protection.";return;}
+  const territories="Tous les territoires francophones", protection=trim(f,"protection");
+  if(f.get("rights_confirmed")!=="on"){status.textContent="Confirme que tu peux offrir cet ebook dans tous les territoires francophones, ou contacte Dédicalivres avant le dépôt.";return;}
+  if(!["Oui","Non"].includes(protection)){status.textContent="Indique si ton livre comporte une protection.";return;}
   const cover=trim(f,"cover_url"), book=trim(f,"book_url"), file=f.get("cover");
   if(!validUrl(cover)||!validUrl(book)){status.textContent="Utilise des liens HTTPS valides.";return;}
   if(cover&&file&&file.size){status.textContent="Choisis un fichier de couverture ou un lien, pas les deux.";return;}
