@@ -357,7 +357,7 @@ html.hotte-vues main#contenu h1:focus,html.hotte-vues main#contenu h2:focus{outl
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=table-02" />
   <link rel="icon" type="image/svg+xml" href="/assets/brand/favicon-table-rencontres.svg" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=table-02" />
-<link rel="stylesheet" href="/hotte-noel/lecteurs.css">
+<link rel="stylesheet" href="/hotte-noel/lecteurs.css?v=confirmation-ux-20261212">
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -434,6 +434,8 @@ html.hotte-vues main#contenu h1:focus,html.hotte-vues main#contenu h2:focus{outl
             <p><a href="/hotte-noel/reglement.html">Règlement</a> · <a href="/hotte-noel/notice.html">Notice de confidentialité</a></p>
             <p id="hotte-readers-status" role="status" aria-live="polite">Les inscriptions ne sont pas ouvertes.</p>
             <div id="hotte-readers-forms" hidden>
+              <p id="hotte-readers-step"></p>
+              <p id="hotte-readers-feedback" role="status" aria-live="polite" aria-atomic="true"></p>
               <form id="hotte-readers-register" method="post">
                 <label for="hotte-reader-email">Votre adresse e-mail</label>
                 <input id="hotte-reader-email" name="email" type="email" autocomplete="email" maxlength="254" required>
@@ -441,12 +443,22 @@ html.hotte-vues main#contenu h1:focus,html.hotte-vues main#contenu h2:focus{outl
                 <div hidden><label>Site web<input name="website" tabindex="-1" autocomplete="off"></label></div>
                 <button class="button primary" type="submit">Demander un code</button>
               </form>
-              <form id="hotte-readers-confirm" method="post">
+              <button id="hotte-readers-already" class="hotte-reader-switch" type="button">J’ai déjà reçu mon code</button>
+              <form id="hotte-readers-confirm" method="post" hidden>
                 <label for="hotte-reader-code">Le code reçu par e-mail</label>
                 <input id="hotte-reader-code" name="code" type="text" autocomplete="one-time-code" maxlength="43"
                   autocapitalize="off" spellcheck="false" required>
-                <button class="button primary" type="submit">Confirmer mon adresse</button>
+                <button class="button primary" type="submit">Confirmer ma participation</button>
               </form>
+              <button id="hotte-readers-back" class="hotte-reader-switch" type="button" hidden>Revenir à la demande de code</button>
+            </div>
+            <div id="hotte-readers-success" role="region" aria-labelledby="hotte-readers-success-title" tabindex="-1" hidden>
+              <h4 id="hotte-readers-success-title">Votre participation est confirmée !</h4>
+              <p>Votre adresse est validée et votre participation à la Hotte de Noël 2026 est enregistrée.</p>
+              <p>Votre numéro de participation vous sera envoyé par e-mail. Patientez quelques minutes et pensez à consulter vos courriers indésirables (spam).</p>
+              <p>Le tirage aura lieu le 25 décembre à 8 h, heure de Paris. Les gagnants seront contactés par e-mail.</p>
+              <p><strong>Bonne chance et joyeuses fêtes !</strong></p>
+              <a href="#cadeaux">Découvrir les livres de la Hotte</a>
             </div>
           </div>
         </div>
@@ -514,7 +526,7 @@ html.hotte-vues main#contenu h1:focus,html.hotte-vues main#contenu h2:focus{outl
     <button class="holiday-wishes-close" id="holiday-wishes-close" type="button" aria-label="Masquer le message de bonnes fêtes" title="Masquer les vœux">×</button>
   </aside>
 
-<script id="phase2-vitrine-display">(()=>{const t=document.getElementById('motion-toggle');if(t)t.addEventListener('click',()=>{const r=document.body.classList.toggle('low-motion');t.setAttribute('aria-pressed',String(r));t.textContent=r?'Réactiver les animations':'Réduire les animations';});document.querySelectorAll('.mosaique-photo img').forEach(img=>{const f=img.closest('figure');const fail=()=>f.classList.add('photo-indisponible');img.addEventListener('error',fail);img.addEventListener('load',()=>f.classList.remove('photo-indisponible'));if(img.complete&&!img.naturalWidth)fail();});const b=document.getElementById('holiday-wishes-close');if(b)b.addEventListener('click',()=>document.body.classList.add('holiday-wishes-dismissed'));})();</script><script src="/config.js?v=hotte-catalogue-01-numerique" defer></script><script src="/hotte-noel/author-intake.js?v=remise-claire-01" defer></script><script src="/hotte-noel/catalogue.js?v=hotte-catalogue-01-numerique" defer data-hotte-catalogue></script><script src="/hotte-noel/lecteurs.js" defer></script><script id="hotte-navigation-v1-script">
+<script id="phase2-vitrine-display">(()=>{const t=document.getElementById('motion-toggle');if(t)t.addEventListener('click',()=>{const r=document.body.classList.toggle('low-motion');t.setAttribute('aria-pressed',String(r));t.textContent=r?'Réactiver les animations':'Réduire les animations';});document.querySelectorAll('.mosaique-photo img').forEach(img=>{const f=img.closest('figure');const fail=()=>f.classList.add('photo-indisponible');img.addEventListener('error',fail);img.addEventListener('load',()=>f.classList.remove('photo-indisponible'));if(img.complete&&!img.naturalWidth)fail();});const b=document.getElementById('holiday-wishes-close');if(b)b.addEventListener('click',()=>document.body.classList.add('holiday-wishes-dismissed'));})();</script><script src="/config.js?v=hotte-catalogue-01-numerique" defer></script><script src="/hotte-noel/author-intake.js?v=remise-claire-01" defer></script><script src="/hotte-noel/catalogue.js?v=hotte-catalogue-01-numerique" defer data-hotte-catalogue></script><script src="/hotte-noel/lecteurs.js?v=confirmation-ux-20261212" defer></script><script id="hotte-navigation-v1-script">
 (()=>{
   const main=document.getElementById('contenu'), nav=document.querySelector('.main-nav'), header=document.querySelector('.site-header');
   if(!main||!nav||!header)return;
