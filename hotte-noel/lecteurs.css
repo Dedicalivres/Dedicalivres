@@ -16,3 +16,16 @@
 }
 .hotte-reader-document h1, .hotte-reader-document h2 { font-family: Georgia, serif; line-height: 1.2; }
 .hotte-reader-document a { color: #532080; }
+
+/* Parcours lecteur : étapes et confirmation durable dans la page. */
+#hotte-readers [hidden] { display: none !important; }
+#hotte-readers-step { font-size: 1rem; font-weight: 750; color: #285841; margin: 1rem 0 .4rem; }
+#hotte-readers-feedback { font-size: 1rem; line-height: 1.55; overflow-wrap: anywhere; }
+#hotte-readers-feedback:empty { display: none; }
+#hotte-readers-feedback[data-kind="error"] { color: #8d2929; border-left: 3px solid currentColor; padding-left: .75rem; }
+#hotte-readers .hotte-reader-switch { background: transparent; color: #532080; border: 0; text-decoration: underline; font: inherit; padding: .7rem 0; cursor: pointer; min-height: 44px; text-align: left; }
+#hotte-readers button:disabled { opacity: .7; cursor: wait; }
+#hotte-readers-success { background: #edf4e9; color: #234b36; border: 2px solid #477552; padding: clamp(1rem, 3vw, 1.5rem); margin-top: 1rem; border-radius: 8px; overflow-wrap: anywhere; }
+#hotte-readers-success h4 { font-size: clamp(1.25rem, 3vw, 1.65rem); line-height: 1.3; margin: 0 0 .7rem; }
+#hotte-readers-success p { font-size: 1rem; line-height: 1.55; color: #234b36; margin: .65rem 0; }
+#hotte-readers-success a { display: inline-block; padding-block: .6rem; }
