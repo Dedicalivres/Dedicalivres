@@ -1,2 +1,6 @@
 [functions.event-publication-dispatch]
 verify_jwt = false
+
+[functions.hotte-lecteurs]
+# Le formulaire est public. Le relais interne reste protégé par une clé dédiée.
+verify_jwt = false

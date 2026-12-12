@@ -1,0 +1,18 @@
+#hotte-readers-forms[hidden] { display: none; }
+#hotte-readers-forms form { display: grid; gap: .65rem; margin-block: 1.25rem 0; }
+#hotte-readers-forms input:not([type="checkbox"]) {
+  width: 100%; min-width: 0; box-sizing: border-box; padding: .65rem;
+  font: inherit; border: 1px solid #886d58; border-radius: 6px; background: #fff; color: #253f33;
+}
+#hotte-readers-forms input[type="checkbox"] { width: 1.15rem; height: 1.15rem; flex-shrink: 0; }
+#hotte-readers-forms .hotte-readers-check { display: flex; align-items: flex-start; gap: .55rem; }
+#hotte-readers-forms button { justify-self: start; white-space: normal; text-align: left; }
+#hotte-readers a { color: #532080; text-decoration: underline; }
+#hotte-readers :focus-visible { outline: 2px solid #532080; outline-offset: 3px; }
+
+.hotte-reader-document {
+  max-width: 44rem; margin: 0 auto; padding: 2rem 1rem 3rem;
+  color: #253f33; background: #fffdf6; font: 1.1rem/1.6 system-ui, sans-serif;
+}
+.hotte-reader-document h1, .hotte-reader-document h2 { font-family: Georgia, serif; line-height: 1.2; }
+.hotte-reader-document a { color: #532080; }

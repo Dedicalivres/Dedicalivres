@@ -357,15 +357,16 @@ html.hotte-vues main#contenu h1:focus,html.hotte-vues main#contenu h2:focus{outl
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=table-02" />
   <link rel="icon" type="image/svg+xml" href="/assets/brand/favicon-table-rencontres.svg" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=table-02" />
+<link rel="stylesheet" href="/hotte-noel/lecteurs.css">
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
-  <div class="lab-ribbon" role="status"><span class="ribbon-dot"></span> LA HOTTE SE PRÉPARE <span class="ribbon-sep">✦</span> INSCRIPTIONS LECTEURS NON OUVERTES</div>
+  <div class="lab-ribbon" role="status"><span class="ribbon-dot"></span> LA HOTTE SE PRÉPARE <span class="ribbon-sep">✦</span> <span data-hotte-reader-state>INSCRIPTIONS LECTEURS NON OUVERTES</span></div>
   <div class="snow" aria-hidden="true"></div>
   <div class="page-shell">
     <header class="site-header">
       <div class="brand hotte-brand"><a href="https://dedicalivres.fr/" class="brand-parent" target="_blank" rel="noopener noreferrer" aria-label="Accéder au site Dédicalivres">← Retour à Dédicalivres</a><span class="brand-divider" aria-hidden="true"></span><a href="#accueil" class="hotte-page-name">La Hotte <em>de Noël</em></a></div>
-      <nav aria-label="Navigation de la page" class="main-nav"><a href="#accueil">Accueil</a><a href="#auteurs">Pour les autrices et auteurs</a><a href="#cadeaux">Les cadeaux</a><a href="#inscription">Inscriptions à venir</a><a href="#tirage">Le tirage</a><a href="#droits-auteur">Droit d’auteur</a><a href="#soutenir">Soutenir</a></nav>
+      <nav aria-label="Navigation de la page" class="main-nav"><a href="#accueil">Accueil</a><a href="#auteurs">Pour les autrices et auteurs</a><a href="#cadeaux">Les cadeaux</a><a href="#inscription">Inscriptions</a><a href="#tirage">Le tirage</a><a href="#droits-auteur">Droit d’auteur</a><a href="#soutenir">Soutenir</a></nav>
       <span class="header-season"><span aria-hidden="true">✦</span> ÉDITION 2026 · AVANT-PREMIÈRE</span>
     </header>
 
@@ -376,7 +377,7 @@ html.hotte-vues main#contenu h1:focus,html.hotte-vues main#contenu h2:focus{outl
           <h1 id="hero-title">Il était une fois…<em>une hotte</em> <span class="gold-type">pleine d'histoires.</span></h1>
           <p class="hero-lead">Des autrices et auteurs offrent leurs livres numériques. Des lecteurs francophones, où qu’ils vivent, découvrent leurs univers. Aucun colis, aucun frais de remise : simplement le plaisir de lire.</p>
           <div class="hero-actions"><a class="button primary" href="#auteurs">Découvrir le projet</a><a class="button ghost" href="#tirage">Comprendre le tirage</a></div>
-          <div class="hero-disclaimer">Inscriptions des lecteurs non ouvertes.</div>
+          <div class="hero-disclaimer" data-hotte-reader-state>Inscriptions des lecteurs non ouvertes.</div>
         </div>
         <div class="hero-art hero-photographies" aria-label="Pêle-mêle de photographies de Noël et de livres">
           <div class="guirlande-lumineuse" aria-hidden="true">
@@ -423,7 +424,33 @@ html.hotte-vues main#contenu h1:focus,html.hotte-vues main#contenu h2:focus{outl
         <div class="stats-grid" aria-label="Principes de la Hotte"><div class="stat"><strong>0 €</strong><span>INSCRIPTION GRATUITE</span></div><div class="stat"><strong>1</strong><span>LOT MAXIMUM PAR PERSONNE</span></div><div class="stat"><strong>14 j</strong><span>RÉCLAMATION PRÉVUE</span></div><div class="stat highlight-stat"><strong>NOËL</strong><span>UN GRAND TIRAGE PRÉVU</span></div></div>
       </section>
 
-      <section class="registration-section" id="inscription" aria-labelledby="registration-title"><div class="reg-columns"><div class="reg-editorial"><h2 id="registration-title">Un e-mail.<br><em>Un numéro. Une chance.</em></h2></div><div class="phase2-card"><h3>Inscriptions à venir</h3><p>Il n’est pas encore possible de participer ni de transmettre une adresse e-mail sur cette page.</p><p>Le concours prévu sera gratuit et s’adressera aux lecteurs francophones du monde entier, âgés d’au moins 18 ans et majeurs selon la loi de leur lieu de résidence, sous réserve de l’autorisation du concours et des droits de diffusion sur leur territoire. Un numéro sera attribué par inscription validée et un seul lot pourra être gagné par personne. Les territoires éligibles, les dates et le règlement définitif seront annoncés avant l’ouverture. La remise numérique sera effectuée directement par l’autrice, l’auteur ou l’ayant droit, sans frais.</p></div></div></section>
+      <section class="registration-section" id="inscription" aria-labelledby="registration-title">
+        <div class="reg-columns">
+          <div class="reg-editorial"><h2 id="registration-title">Un e-mail.<br><em>Un numéro. Une chance.</em></h2></div>
+          <div class="phase2-card" id="hotte-readers">
+            <h3>Inscriptions lecteurs</h3>
+            <p>Participation gratuite pour les lecteurs et lectrices francophones, sans filtre de pays ni de nationalité.</p>
+            <p>Du 12 décembre 2026 à 8 h au 24 décembre à 20 h, heure de Paris.</p>
+            <p><a href="/hotte-noel/reglement.html">Règlement</a> · <a href="/hotte-noel/notice.html">Notice de confidentialité</a></p>
+            <p id="hotte-readers-status" role="status" aria-live="polite">Les inscriptions ne sont pas ouvertes.</p>
+            <div id="hotte-readers-forms" hidden>
+              <form id="hotte-readers-register" method="post">
+                <label for="hotte-reader-email">Votre adresse e-mail</label>
+                <input id="hotte-reader-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+                <label class="hotte-readers-check"><input name="terms" type="checkbox" required> J’accepte le règlement de la Hotte.</label>
+                <div hidden><label>Site web<input name="website" tabindex="-1" autocomplete="off"></label></div>
+                <button class="button primary" type="submit">Demander un code</button>
+              </form>
+              <form id="hotte-readers-confirm" method="post">
+                <label for="hotte-reader-code">Le code reçu par e-mail</label>
+                <input id="hotte-reader-code" name="code" type="text" autocomplete="one-time-code" maxlength="43"
+                  autocapitalize="off" spellcheck="false" required>
+                <button class="button primary" type="submit">Confirmer mon adresse</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <section class="support-section" id="soutenir" aria-labelledby="support-title">
         <div class="support-copy"><p class="section-kicker">DÉDICALIVRES · LE SOUTIEN BIENTÔT DISPONIBLE</p>
@@ -475,7 +502,7 @@ html.hotte-vues main#contenu h1:focus,html.hotte-vues main#contenu h2:focus{outl
       <section class="closing"><span class="closing-ornament">✶</span><p>La magie, c'est de transmettre une histoire.</p><strong>DÉDICALIVRES <span>✦</span> NOËL 2026</strong></section>
     </main>
 <aside class="credits-photos" aria-label="Crédits photographiques"><details><summary>Crédits des photographies et licences</summary><p>Photographies de <a href="https://unsplash.com/photos/an-open-book-with-lights-in-the-background-zEnF2Gfxu1s" target="_blank" rel="noopener noreferrer">Olena Bohovyk</a>, <a href="https://unsplash.com/photos/a-christmas-tree-with-red-and-gold-presents-Lg2-jJNEnYk" target="_blank" rel="noopener noreferrer">CHUTTERSNAP</a>, <a href="https://unsplash.com/photos/wrapped-christmas-gifts-with-red-ribbons-and-pine-sprigs-pH5nOE-Wyzs" target="_blank" rel="noopener noreferrer">Raymond Petrik</a>, <a href="https://unsplash.com/photos/brown-star-string-lights-on-book-lmLxhTj5NwI" target="_blank" rel="noopener noreferrer">Madara Parma</a> et <a href="https://unsplash.com/photos/christmas-tree-with-red-and-gold-ornaments-and-gifts-cxvfPfbu2vE" target="_blank" rel="noopener noreferrer">Fujiphilm</a>, sous <a href="https://unsplash.com/fr/licence" target="_blank" rel="noopener noreferrer">licence Unsplash</a>. Les photographies servent exclusivement de décor, pas de visuel des lots.</p></details></aside>
-    <footer class="site-footer"><div class="footer-identite"><strong>La Hotte <span>de Noël</span></strong><small>UNE OPÉRATION DE L’ASSOCIATION DÉDICALIVRES</small></div><div class="footer-infos"><p>Inscriptions et tirage non ouverts.</p><p><a href="https://dedicalivres.fr/">Site Dédicalivres</a> · <a href="/mentions-legales.html">Mentions légales</a> · <a href="/confidentialite.html">Confidentialité</a></p></div><button type="button" id="motion-toggle" aria-pressed="false">Réduire les animations</button></footer>
+    <footer class="site-footer"><div class="footer-identite"><strong>La Hotte <span>de Noël</span></strong><small>UNE OPÉRATION DE L’ASSOCIATION DÉDICALIVRES</small></div><div class="footer-infos"><p data-hotte-reader-state>Inscriptions des lecteurs non ouvertes.</p><p><a href="https://dedicalivres.fr/">Site Dédicalivres</a> · <a href="/mentions-legales.html">Mentions légales</a> · <a href="/confidentialite.html">Confidentialité</a></p></div><button type="button" id="motion-toggle" aria-pressed="false">Réduire les animations</button></footer>
   </div>
 
 
@@ -487,7 +514,7 @@ html.hotte-vues main#contenu h1:focus,html.hotte-vues main#contenu h2:focus{outl
     <button class="holiday-wishes-close" id="holiday-wishes-close" type="button" aria-label="Masquer le message de bonnes fêtes" title="Masquer les vœux">×</button>
   </aside>
 
-<script id="phase2-vitrine-display">(()=>{const t=document.getElementById('motion-toggle');if(t)t.addEventListener('click',()=>{const r=document.body.classList.toggle('low-motion');t.setAttribute('aria-pressed',String(r));t.textContent=r?'Réactiver les animations':'Réduire les animations';});document.querySelectorAll('.mosaique-photo img').forEach(img=>{const f=img.closest('figure');const fail=()=>f.classList.add('photo-indisponible');img.addEventListener('error',fail);img.addEventListener('load',()=>f.classList.remove('photo-indisponible'));if(img.complete&&!img.naturalWidth)fail();});const b=document.getElementById('holiday-wishes-close');if(b)b.addEventListener('click',()=>document.body.classList.add('holiday-wishes-dismissed'));})();</script><script src="/config.js?v=hotte-catalogue-01-numerique" defer></script><script src="/hotte-noel/author-intake.js?v=remise-claire-01" defer></script><script src="/hotte-noel/catalogue.js?v=hotte-catalogue-01-numerique" defer data-hotte-catalogue></script><script id="hotte-navigation-v1-script">
+<script id="phase2-vitrine-display">(()=>{const t=document.getElementById('motion-toggle');if(t)t.addEventListener('click',()=>{const r=document.body.classList.toggle('low-motion');t.setAttribute('aria-pressed',String(r));t.textContent=r?'Réactiver les animations':'Réduire les animations';});document.querySelectorAll('.mosaique-photo img').forEach(img=>{const f=img.closest('figure');const fail=()=>f.classList.add('photo-indisponible');img.addEventListener('error',fail);img.addEventListener('load',()=>f.classList.remove('photo-indisponible'));if(img.complete&&!img.naturalWidth)fail();});const b=document.getElementById('holiday-wishes-close');if(b)b.addEventListener('click',()=>document.body.classList.add('holiday-wishes-dismissed'));})();</script><script src="/config.js?v=hotte-catalogue-01-numerique" defer></script><script src="/hotte-noel/author-intake.js?v=remise-claire-01" defer></script><script src="/hotte-noel/catalogue.js?v=hotte-catalogue-01-numerique" defer data-hotte-catalogue></script><script src="/hotte-noel/lecteurs.js" defer></script><script id="hotte-navigation-v1-script">
 (()=>{
   const main=document.getElementById('contenu'), nav=document.querySelector('.main-nav'), header=document.querySelector('.site-header');
   if(!main||!nav||!header)return;
