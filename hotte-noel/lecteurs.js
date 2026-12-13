@@ -9,12 +9,19 @@
   if (!config?.supabaseUrl) return;
   const base = new URL("/functions/v1/hotte-lecteurs/", config.supabaseUrl);
   const closed = "Les inscriptions sont fermées.";
+  const readerCta = document.querySelector("[data-hotte-reader-cta]");
+  const projectCta = document.querySelector("[data-hotte-project-cta]");
   let isOpen = false;
   let busy = false;
 
   function showState(open, message) {
     isOpen = open;
     forms.hidden = !open;
+    if (readerCta) readerCta.hidden = !open;
+    if (projectCta) {
+      projectCta.classList.toggle("primary", !open);
+      projectCta.classList.toggle("ghost", open);
+    }
     status.textContent = message;
     document.querySelectorAll("[data-hotte-reader-state]").forEach((label) => {
       label.textContent = open ? "Inscriptions lecteurs ouvertes." : "Inscriptions des lecteurs fermées.";
