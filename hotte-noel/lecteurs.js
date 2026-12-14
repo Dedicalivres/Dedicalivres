@@ -13,8 +13,10 @@
   const projectCta = document.querySelector("[data-hotte-project-cta]");
   let isOpen = false;
   let busy = false;
+  let checking = false;
+  const retry = document.getElementById("hotte-readers-retry");
 
-  function showState(open, message) {
+  function showState(open, message, unavailable = false) {
     isOpen = open;
     forms.hidden = !open;
     if (readerCta) readerCta.hidden = !open;
@@ -24,33 +26,48 @@
     }
     status.textContent = message;
     document.querySelectorAll("[data-hotte-reader-state]").forEach((label) => {
-      label.textContent = open ? "Inscriptions lecteurs ouvertes." : "Inscriptions des lecteurs fermées.";
+      label.textContent = unavailable ? "Inscriptions momentanément indisponibles." : open ? "Inscriptions lecteurs ouvertes." : "Inscriptions des lecteurs fermées.";
     });
   }
 
   async function request(action, data) {
-    const response = await fetch(new URL(action, base), {
-      method: data ? "POST" : "GET",
-      headers: data ? { "Content-Type": "application/json" } : {},
-      body: data ? JSON.stringify(data) : undefined,
-      cache: "no-store", credentials: base.origin === location.origin ? "same-origin" : "omit",
-      referrerPolicy: "no-referrer",
-      signal: AbortSignal.timeout(12000),
-    });
-    return { status: response.status, ...(await response.json()) };
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 12000);
+    try {
+      const response = await fetch(new URL(action, base), {
+        method: data ? "POST" : "GET",
+        headers: data ? { "Content-Type": "application/json" } : {},
+        body: data ? JSON.stringify(data) : undefined,
+        cache: "no-store", credentials: base.origin === location.origin ? "same-origin" : "omit",
+        referrerPolicy: "no-referrer",
+        signal: controller.signal,
+      });
+      return { status: response.status, ...(await response.json()) };
+    } finally {
+      clearTimeout(timer);
+    }
   }
 
   async function refresh() {
-    if (busy) return;
+    if (busy || checking) return;
+    checking = true;
+    if (retry) retry.disabled = true;
     try {
       const result = await request("state");
       if (busy) return;
       if (result.status !== 200 || typeof result.open !== "boolean") throw Error();
+      if (retry) retry.hidden = true;
       if (result.open && isOpen) return;
       showState(result.open, result.open ? "Les inscriptions sont ouvertes."
         : result.closed ? "Les inscriptions sont terminées." : "Les inscriptions ne sont pas ouvertes.");
     } catch {
-      if (!busy) showState(false, "Le formulaire est momentanément indisponible.");
+      if (!busy) {
+        showState(false, "Impossible de vérifier l’ouverture des inscriptions. Réessayez. Si le lien a été ouvert dans une application, ouvrez-le dans Safari ou Chrome.", true);
+        if (retry) retry.hidden = false;
+      }
+    } finally {
+      checking = false;
+      if (retry) retry.disabled = false;
     }
   }
 
@@ -80,6 +97,7 @@
     email: data.get("email"), terms: data.get("terms") ? terms : null, website: data.get("website"),
   }));
   bind("hotte-readers-confirm", "confirm", (data) => ({ code: data.get("code") }));
+  if (retry) retry.addEventListener("click", refresh);
   window.addEventListener("pageshow", refresh);
   window.addEventListener("hashchange", refresh);
   document.addEventListener("visibilitychange", () => { if (!document.hidden) refresh(); });
