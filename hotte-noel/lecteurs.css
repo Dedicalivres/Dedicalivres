@@ -16,3 +16,12 @@
 }
 .hotte-reader-document h1, .hotte-reader-document h2 { font-family: Georgia, serif; line-height: 1.2; }
 .hotte-reader-document a { color: #532080; }
+
+#hotte-readers-status[data-feedback] {
+  padding: .8rem 1rem; border-left: .3rem solid #94611e;
+  color: #382407; background: #fff1d6; overflow-wrap: anywhere;
+}
+#hotte-readers-status[data-feedback="success"] {
+  border-color: #216642; color: #15422c; background: #e2f5e7; font-weight: 600;
+}
+#hotte-reader-help { font-size: .95rem; }
