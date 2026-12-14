@@ -4,6 +4,7 @@ import { readFile, mkdtemp, rm } from "node:fs/promises";
 import { createRequire } from "node:module";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
+import { parcours } from "./parcours.mjs";
 import { test } from "node:test";
 import { createHandler, TERMS } from "../../supabase/functions/hotte-lecteurs/handler.mjs";
 import { base64url, gmailRelay } from "../../supabase/functions/hotte-lecteurs/relay.mjs";
@@ -20,14 +21,14 @@ const recipeKey = "recette-locale-sans-autorisation-reelle";
 const workerKey = "worker-local-sans-autorisation-reelle";
 const relayOptions = { clientId: "fake-client", clientSecret: "fake-secret", refreshToken: "fake-refresh" };
 
-async function setup(dir) {
+async function setup(dir, migration = sql) {
   const db = new PGlite(dir);
   await db.exec("create role anon; create role authenticated; create role service_role bypassrls;");
-  await db.exec(sql);
+  await db.exec(migration);
   return db;
 }
 
-function environment(db, origin, realGmail) {
+function environment(db, origin, realGmail, scheduledOnly = false) {
   const messages = [];
   const background = [];
   const secret = base64url(new Uint8Array(32).fill(17));
@@ -61,7 +62,7 @@ function environment(db, origin, realGmail) {
       if (failed) throw Error("Acceptation ambiguë de recette");
       return Response.json({ id: "fake-" + messages.length });
     });
-    return createHandler({ rpc, relay, secret, origin, recipeKey, workerKey, cycle: "actif",
+    return createHandler({ rpc, relay, secret, origin, recipeKey, workerKey, scheduledOnly, cycle: "actif",
       waitUntil: (promise) => background.push(promise) });
   }
 
@@ -241,6 +242,13 @@ async function serveRecipe(db, port = 0, realGmail) {
   return { server, origin, env };
 }
 
+if (!preview) parcours({
+  setup, sql, windowIn, source, staticPaths, types, fixture, invoke, workerKey,
+  browsers: dependencies("playwright"),
+  scheduled: (db, origin) => environment(db, origin, undefined, true),
+  recipeKey,
+});
+
 if (!preview) for (const width of [390, 1440]) {
   test(`Chromium ${width} px : avant, pendant, après, documents et onglet resté ouvert`, async () => {
     const db = await setup();
@@ -282,6 +290,9 @@ if (!preview) for (const width of [390, 1440]) {
       assert.equal(env.messages.length, 2);
       assert.match(env.messages[1].value, /^\d{8}$/);
       assert(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth));
+      // Repartir avec une page ouverte pour tester un formulaire devenu périmé.
+      await page.reload();
+      await forms.waitFor();
       await windowIn(db, "after");
       await page.getByLabel("Votre adresse e-mail").fill(fixture.email);
       await page.getByLabel("J’accepte le règlement de la Hotte.").check();

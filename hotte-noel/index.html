@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#4b1b70">
   <meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
-  <meta name="description" content="La Hotte littéraire de Noël de Dédicalivres : des livres numériques offerts aux lecteurs francophones. Inscriptions à venir.">
+  <meta name="description" content="La Hotte littéraire de Noël de Dédicalivres : des livres numériques offerts aux lecteurs francophones. Inscriptions du 12 au 24 décembre 2026.">
   <title>La Hotte littéraire de Noël — Dédicalivres</title>
   <style>:root{--pine:#142d28;--pine-dark:#0b2420;--pine-mid:#204138;--pine-light:#315247;--cream:#faf6e9;--cream-dark:#eae4d3;--gold:#cfaa68;--gold-light:#e8cda0;--wine:#853c3b;--ink:#20302b;--text-dim:#66726b;--font-display:Georgia,'Times New Roman',serif;--font-body:'Avenir Next',Avenir,'Segoe UI',Arial,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--font-body);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button,input,select{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.48}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:4px}.skip-link{position:fixed;left:12px;top:-100px;z-index:120;padding:12px;background:white}.skip-link:focus{top:12px}.page-shell{overflow:hidden}.lab-ribbon{min-height:32px;display:flex;justify-content:center;align-items:center;gap:12px;background:#a7423d;color:#fff5df;font-size:10px;letter-spacing:.17em;font-weight:750;position:relative;z-index:12;text-align:center;padding:8px 14px}.ribbon-dot,.demo-pill span{height:7px;width:7px;border-radius:50%;display:inline-block;background:#e9ce8a;box-shadow:0 0 0 4px #e9ce8a2a}.ribbon-sep{color:#ffd5a0}.site-header{height:93px;padding:0 clamp(28px,6.5vw,120px);background:var(--pine);color:#fff7e6;display:flex;align-items:center;gap:30px;position:relative;z-index:9;border-bottom:1px solid #edcd8d22}.brand{display:flex;align-items:center;gap:11px;min-width:240px}.brand-mark{border:1.5px solid var(--gold);width:39px;height:39px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:25px;line-height:1;position:relative;color:#f3ddae}.brand-mark span{position:absolute;right:-5px;top:-6px;font-size:13px;color:var(--gold)}.brand-text{font-family:var(--font-display);font-size:20px;letter-spacing:.11em;white-space:nowrap}.brand-text small{display:block;font:500 8px var(--font-body);letter-spacing:.185em;color:#cbbfa2;margin-top:4px}.main-nav{display:flex;justify-content:center;align-items:center;gap:clamp(18px,2.5vw,42px);flex:1}.main-nav a{font-size:12px;letter-spacing:.035em;color:#e9e2d2;transition:color .2s}.main-nav a:hover{color:var(--gold-light)}.header-season{font-size:10px;letter-spacing:.16em;color:var(--gold-light);white-space:nowrap}.header-season span{margin-left:8px}
@@ -359,7 +359,7 @@ html.hotte-vues main#contenu h1:focus,html.hotte-vues main#contenu h2:focus{outl
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=table-02" />
   <link rel="icon" type="image/svg+xml" href="/assets/brand/favicon-table-rencontres.svg" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=table-02" />
-<link rel="stylesheet" href="/hotte-noel/lecteurs.css">
+<link rel="stylesheet" href="/hotte-noel/lecteurs.css?v=confirmation-03">
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -428,17 +428,18 @@ html.hotte-vues main#contenu h1:focus,html.hotte-vues main#contenu h2:focus{outl
 
       <section class="registration-section" id="inscription" aria-labelledby="registration-title">
         <div class="reg-columns">
-          <div class="reg-editorial"><h2 id="registration-title">Un e-mail.<br><em>Un numéro. Une chance.</em></h2></div>
+          <div class="reg-editorial"><h2 id="registration-title">Deux e-mails.<br><em>Une participation.</em></h2></div>
           <div class="phase2-card" id="hotte-readers">
             <h3>Inscriptions lecteurs</h3>
             <p>Participation gratuite pour les lecteurs et lectrices francophones, sans filtre de pays ni de nationalité.</p>
             <p>Du 12 décembre 2026 à 8 h au 24 décembre à 20 h, heure de Paris.</p>
             <p><a href="/hotte-noel/reglement.html">Règlement</a> · <a href="/hotte-noel/notice.html">Notice de confidentialité</a></p>
-            <p id="hotte-readers-status" role="status" aria-live="polite">Vérification de l’ouverture des inscriptions…</p>
+            <p id="hotte-readers-status" tabindex="-1" role="status" aria-live="polite">Vérification de l’ouverture des inscriptions…</p>
             <button type="button" class="button" id="hotte-readers-retry" hidden>Réessayer d’afficher le formulaire</button>
             <noscript><p>Activez JavaScript dans votre navigateur pour afficher le formulaire d’inscription.</p></noscript>
             <div id="hotte-readers-forms" hidden>
               <form id="hotte-readers-register" method="post">
+                <strong>1. Premier e-mail · Demandez votre code</strong>
                 <label for="hotte-reader-email">Votre adresse e-mail</label>
                 <input id="hotte-reader-email" name="email" type="email" autocomplete="email" maxlength="254" required>
                 <label class="hotte-readers-check"><input name="terms" type="checkbox" required> J’accepte le règlement de la Hotte.</label>
@@ -446,10 +447,12 @@ html.hotte-vues main#contenu h1:focus,html.hotte-vues main#contenu h2:focus{outl
                 <button class="button primary" type="submit">Demander un code</button>
               </form>
               <form id="hotte-readers-confirm" method="post">
-                <label for="hotte-reader-code">Le code reçu par e-mail</label>
-                <input id="hotte-reader-code" name="code" type="text" autocomplete="one-time-code" maxlength="43"
-                  autocapitalize="off" spellcheck="false" required>
+                <strong>2. Confirmez avant la clôture</strong>
+                <label for="hotte-reader-code">Le code reçu par e-mail (premier message)</label>
+                <input id="hotte-reader-code" name="code" type="text" autocomplete="one-time-code" maxlength="128"
+                  autocapitalize="off" autocorrect="off" spellcheck="false" aria-describedby="hotte-reader-help" required>
                 <button class="button primary" type="submit">Confirmer mon adresse</button>
+                <p id="hotte-reader-help">Déjà cliqué ? Vérifiez vos indésirables et attendez quelques minutes. Le second e-mail contient votre numéro de participation à 8 chiffres. Conservez-le, rien à ressaisir.</p>
               </form>
             </div>
           </div>
@@ -518,7 +521,7 @@ html.hotte-vues main#contenu h1:focus,html.hotte-vues main#contenu h2:focus{outl
     <button class="holiday-wishes-close" id="holiday-wishes-close" type="button" aria-label="Masquer le message de bonnes fêtes" title="Masquer les vœux">×</button>
   </aside>
 
-<script id="phase2-vitrine-display">(()=>{const t=document.getElementById('motion-toggle');if(t)t.addEventListener('click',()=>{const r=document.body.classList.toggle('low-motion');t.setAttribute('aria-pressed',String(r));t.textContent=r?'Réactiver les animations':'Réduire les animations';});document.querySelectorAll('.mosaique-photo img').forEach(img=>{const f=img.closest('figure');const fail=()=>f.classList.add('photo-indisponible');img.addEventListener('error',fail);img.addEventListener('load',()=>f.classList.remove('photo-indisponible'));if(img.complete&&!img.naturalWidth)fail();});const b=document.getElementById('holiday-wishes-close');if(b)b.addEventListener('click',()=>document.body.classList.add('holiday-wishes-dismissed'));})();</script><script src="/config.js?v=hotte-catalogue-01-numerique" defer></script><script src="/hotte-noel/author-intake.js?v=remise-claire-01" defer></script><script src="/hotte-noel/catalogue.js?v=hotte-catalogue-01-numerique" defer data-hotte-catalogue></script><script src="/hotte-noel/lecteurs.js?v=inscription-reprise-02" defer></script><script id="hotte-lecteurs-chargement">(()=>{const status=document.getElementById("hotte-readers-status");const initial=status.textContent;setTimeout(()=>{if(status.textContent===initial)status.textContent="Le formulaire met du temps à se charger. Attendez quelques secondes ou actualisez la page.";},8000);})();</script><script id="hotte-navigation-v1-script">
+<script id="phase2-vitrine-display">(()=>{const t=document.getElementById('motion-toggle');if(t)t.addEventListener('click',()=>{const r=document.body.classList.toggle('low-motion');t.setAttribute('aria-pressed',String(r));t.textContent=r?'Réactiver les animations':'Réduire les animations';});document.querySelectorAll('.mosaique-photo img').forEach(img=>{const f=img.closest('figure');const fail=()=>f.classList.add('photo-indisponible');img.addEventListener('error',fail);img.addEventListener('load',()=>f.classList.remove('photo-indisponible'));if(img.complete&&!img.naturalWidth)fail();});const b=document.getElementById('holiday-wishes-close');if(b)b.addEventListener('click',()=>document.body.classList.add('holiday-wishes-dismissed'));})();</script><script src="/config.js?v=hotte-catalogue-01-numerique" defer></script><script src="/hotte-noel/author-intake.js?v=remise-claire-01" defer></script><script src="/hotte-noel/catalogue.js?v=hotte-catalogue-01-numerique" defer data-hotte-catalogue></script><script src="/hotte-noel/lecteurs.js?v=inscription-confirmation-03" defer></script><script id="hotte-lecteurs-chargement">(()=>{const status=document.getElementById("hotte-readers-status");const initial=status.textContent;setTimeout(()=>{if(status.textContent===initial)status.textContent="Le formulaire met du temps à se charger. Attendez quelques secondes ou actualisez la page.";},8000);})();</script><script id="hotte-navigation-v1-script">
 (()=>{
   const main=document.getElementById('contenu'), nav=document.querySelector('.main-nav'), header=document.querySelector('.site-header');
   if(!main||!nav||!header)return;
