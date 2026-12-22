@@ -1,0 +1,12 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net; connect-src https://pwyetrqyiaxpzjrafpvb.supabase.co; style-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'">
+<title>Dédicalivres · ADMIN V12 · Fusions auteurs</title><link rel="stylesheet" href="./veille/veille.css">
+<script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script defer src="/config.js?v=shared-client-1"></script><script type="module" src="./auteurs-fusions.mjs"></script>
+</head><body><header><nav class="ligne" aria-label="Administration"><b>Dédicalivres · ADMIN V12</b><a href="/admin-v12/">Accueil V12</a><a href="/admin-v12/auteurs-publication.html">Relecture auteurs</a><a href="/admin.html">Retour à la V11</a></nav></header>
+<main><h1>Auteurs · fusions contrôlées</h1><p>Comparer deux fiches, justifier l’identité commune par une preuve et confirmer le transfert des présences. La fiche secondaire est archivée, jamais supprimée. Les contenus du principal sont conservés. Une secondaire publique ou prête, un conflit de présence ou une proposition en attente bloquent la fusion. Une fusion V12 peut être annulée tant que son état reste intact.</p>
+<p id="statut" role="status">Vérification de la session habituelle…</p><button id="actualiser" type="button">Actualiser</button>
+<section id="contenu" hidden>
+<h2>Comparer deux profils</h2><label for="principal">Profil à conserver</label><select id="principal"><option value="">Sélectionner un profil</option></select><label for="secondaire">Profil à archiver</label><select id="secondaire"><option value="">Sélectionner un profil</option></select><button id="comparer" type="button">Comparer</button><section id="comparaison" aria-label="Comparaison des deux fiches"></section>
+<h2>Journal des fusions V12</h2><p>Les fusions historiques V11 ne sont pas modifiées par ce parcours.</p><div id="journal"></div>
+</section>
+</main></body></html>
