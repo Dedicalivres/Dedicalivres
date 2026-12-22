@@ -57,5 +57,5 @@ export function optionsAgenda({el,row,client,box,load}){
   f.onsubmit=e=>{e.preventDefault();if(confirm('Enregistrer ces inscriptions ? Les informations de la fiche publique pourront être mises à jour.'))save(true)};
   if(row.registration_enabled)el(f,'button','Retirer les inscriptions',{type:'button'}).onclick=()=>{if(confirm('Retirer les informations d’inscription de la fiche publique ?'))save(false)};
  }
- el(box,'a','Gérer les photos dans V11',{href:'/admin.html'});
+ el(box,'a','Gérer les photos dans V11',{href:'/admin-v11.html'});
 }

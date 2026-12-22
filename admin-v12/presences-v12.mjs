@@ -32,7 +32,7 @@ function demarrer(){
    prev.hidden=!page;next.hidden=data.length<=limite;
    for(const row of data.slice(0,limite)){
     const c=add(liste,'article','');c.className='fiche';add(c,'h2',row.nom);add(c,'p',[row.rencontre,row.a_partir].filter(Boolean).join(' · '));
-    if(!row.eligible){const a=add(c,'a','Traiter dans V11 : rencontre passée ou identité à vérifier');a.href='/admin.html';continue;}
+    if(!row.eligible){const a=add(c,'a','Traiter dans V11 : rencontre passée ou identité à vérifier');a.href='/admin-v11.html';continue;}
     const v=add(c,'button','Valider'),r=add(c,'button','Refuser'),msg=add(c,'p','');msg.setAttribute('role','status');v.type=r.type='button';
     const action=async valider=>{
      if(loc!==gen||v.disabled||!confirm((valider?'Valider':'Refuser')+' cette demande ?'))return;
