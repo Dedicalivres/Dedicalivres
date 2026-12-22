@@ -1,0 +1,13 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net; connect-src 'self' https://pwyetrqyiaxpzjrafpvb.supabase.co; style-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'">
+<title>Dédicalivres · ADMIN V12 · Diffusion publique</title><link rel="stylesheet" href="./veille/veille.css"><link rel="stylesheet" href="./dashboard-shell.css"><link rel="stylesheet" href="./pilotage-diffusion.css">
+<script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script defer src="/config.js?v=shared-client-1"></script><script defer src="./dashboard-shell.js"></script><script type="module" src="./pilotage-diffusion.mjs"></script></head><body>
+<main id="diffusion"><h1>Diffusion publique · contrôle des fiches</h1><p>Comparer le catalogue réellement visible sans connexion, les adresses canoniques et les fiches indexables. Une rencontre accessible en dynamique peut manquer sa fiche dédiée au référencement. Ce contrôle ne relance ni ne valide aucune publication.</p>
+<p><a class="dash-btn" href="./pilotage-publications.html">Consulter la file technique</a></p><p id="statut" role="status">Vérification de la session habituelle…</p>
+<button id="actualiser" type="button" disabled>Comparer le site public</button>
+<section id="contenu" hidden>
+<h2>Résultat public</h2><p id="contexte"></p><div id="compteurs" class="diff-kpis"></div>
+<p class="preuve">Une fiche concordante signifie que son identifiant, ses dates civiles, son titre, sa commune et son pays correspondent, que son adresse est dans le sitemap et qu'elle n'a pas de noindex. Ce n'est pas une preuve d'indexation Google ni de vérification des informations par l'organisateur.</p>
+<label for="filtre">Afficher</label><select id="filtre"><option value="">Toutes les rencontres à venir</option><option value="DYNAMIQUE_SEULE">Sans fiche statique dédiée</option><option value="A_VERIFIER">Écarts à relire</option><option value="STATIQUE_CONCORDANTE">Fiches concordantes</option><option value="ANNULATION">Titre d'annulation à qualifier</option></select>
+<p id="resultats"></p><div class="diff-table"><table><thead><tr><th>Rencontre</th><th>Date / lieu</th><th>Diffusion</th><th>Diagnostic</th></tr></thead><tbody id="liste"></tbody></table></div><button id="export" disabled type="button">Exporter le relevé CSV</button></section>
+</main></body></html>
