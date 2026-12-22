@@ -1,0 +1,14 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net; connect-src https://pwyetrqyiaxpzjrafpvb.supabase.co; style-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'">
+<title>Dédicalivres · ADMIN V12 · Bilan des campagnes</title><link rel="stylesheet" href="./veille/veille.css">
+<script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script defer src="/config.js?v=shared-client-1"></script>
+<link rel="stylesheet" href="./dashboard-shell.css"><script defer src="./dashboard-shell.js"></script><link rel="stylesheet" href="./partenaires-bilan.css"><script type="module" src="./partenaires-bilan.mjs"></script></head><body><header><nav class="ligne" aria-label="Administration"><b>Dédicalivres · ADMIN V12</b><a href="/admin/">Accueil V12</a><a href="/admin-v11.html">Retour à la V11</a></nav></header>
+<main class="pb-main"><div class="pb-heading"><h1>Bilan des campagnes partenaires</h1><a class="dash-btn" href="./partenaires-campagnes.html">Gérer les campagnes</a></div><section id="partenaire-mesures" aria-labelledby="titre-partenaire-mesures">
+<h2 id="titre-partenaire-mesures" class="pb-sr">Impact de notre partenariat</h2>
+<p>Mesures agrégées, sans visiteur identifié : une impression si la carte reste au moins à moitié visible pendant une seconde ; une ouverture si le titre de la vitrine est visible une seconde. Un comptage au plus par type, campagne, emplacement et écran pendant le chargement courant. Robots connus et refus de mesure exclus. Ces chiffres sont indicatifs, pas une audience unique ni des ventes.</p>
+<div class="pm-controls"><label>Période <select id="pm-periode"><option value="today">Aujourd’hui</option><option value="7d">7 jours calendaires</option><option value="30d">30 jours calendaires</option><option value="60d">60 jours calendaires</option><option value="all" selected>Depuis le début des mesures</option></select></label>
+<label>Campagne <select id="pm-campagne"><option value="">Tous les partenaires</option></select></label>
+<button id="pm-charge" type="button">Actualiser le suivi</button><button id="pm-csv" type="button" disabled>Exporter CSV</button><button id="pm-print" type="button" disabled>Imprimer / PDF</button></div>
+<p id="pm-statut" role="status">Vérification de la session…</p>
+<div id="pm-resultat"></div><p class="pb-foot">Mesure indicative et agrégée, sans parcours individuel. Les montants ne sont attribuables à Dédicalivres que sur preuve Ulule. Les données antérieures à la mise en service des compteurs ne sont pas reconstituées.</p>
+</section></main></body></html>
