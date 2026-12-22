@@ -1,0 +1,19 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net; connect-src https://pwyetrqyiaxpzjrafpvb.supabase.co; style-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'">
+<title>Dédicalivres · ADMIN V12 · Créer une rencontre</title><link rel="stylesheet" href="./veille/veille.css">
+<script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script defer src="/config.js?v=shared-client-1"></script><script type="module" src="./agenda-creation.mjs"></script>
+</head><body><header><nav class="ligne" aria-label="Administration"><b>Dédicalivres · ADMIN V12</b><a href="/admin-v12/">Accueil V12</a><a href="/admin-v12/soumissions.html">Événements soumis</a><a href="/admin.html">Retour à la V11</a></nav></header>
+<main><h1>Agenda · créer une rencontre</h1><p>Prépare un brouillon non publié pour le circuit des soumissions. Renseigne seulement les éléments publics et sourcés ; laisse l'heure absente si elle n’est pas confirmée. Ne mets aucun contact privé ni note de vérification dans le texte.</p>
+<p id="statut" role="status">Vérification de la session habituelle…</p>
+<form id="fiche" hidden class="fiche">
+<label>Titre public<input name="titre" required maxlength="200"></label>
+<label>Type<select name="type" required><option>Salon</option><option>Festival</option><option>Dédicace</option><option>Autre</option></select></label>
+<label>Pays<select name="pays" required><option value="FR">France</option><option value="BE">Belgique</option><option value="CH">Suisse</option><option value="LU">Luxembourg</option><option value="MC">Monaco</option></select></label>
+<label>Région / subdivision<input name="region" required maxlength="150"></label>
+<label>Commune<input name="commune" required maxlength="150"></label>
+<label>Date de début<input name="debut" type="date" required></label>
+<label>Date de fin (facultative)<input name="fin" type="date"></label>
+<label>Description publique : lieu exact, horaires confirmés et accès<textarea name="description" rows="8" required maxlength="12000"></textarea></label>
+<label>Source publique officielle (URL)<input name="source" type="url" required maxlength="1000"></label>
+<button id="creer" type="submit">Créer le brouillon pour relecture</button></form>
+<p id="succes" role="status"></p><p><a href="/admin-v12/soumissions.html">Aller à la file des événements soumis</a></p></main></body></html>
