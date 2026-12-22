@@ -72,9 +72,9 @@
  try{const u=new URL("/rest/v1/partner_widgets",c.supabaseUrl);u.searchParams.set("select",fields);u.searchParams.set("limit","1000");const r=await fetch(u,{headers:{apikey:c.supabaseAnonKey,Prefer:"count=exact"},credentials:"omit",cache:"no-store",referrerPolicy:"no-referrer"});if(!r.ok)throw Error("backend");const rows=await r.json();if(!Array.isArray(rows)||r.headers.get("Content-Range")?.split("/").pop()!==String(rows.length)||!rows.every(valid))throw Error("incomplete");
  const seo=await discover;
  for(const root of roots){const list=root.querySelector("[data-dpw-list]");const eligible=activeRows(rows,new Date());if(root.dataset.dpwSlot==="directory-link"){root.hidden=!eligible.length;continue}const selected=choose(eligible,root.dataset.dpwSlot);if(!list)continue;list.replaceChildren(...selected.map(x=>{
- if(root.dataset.dpwSlot==="promotion")return promotionCard(x,false,directoryDestination(x,seo));
+ if(root.dataset.dpwSlot==="promotion"){const a=promotionCard(x,false,directoryDestination(x,seo));a.dataset.pmId=x.id;a.dataset.pmPlacement="accueil";a.dataset.pmTarget=x.campaign_url;return a;}
  const destination=root.dataset.dpwSlot==="directory"?directoryDestination(x,seo):undefined;
- const a=card(x,false,destination);
+ const a=card(x,false,destination);a.dataset.pmId=x.id;a.dataset.pmPlacement=root.dataset.dpwSlot==="directory"?"partenaires":"widget";a.dataset.pmTarget=x.campaign_url;
  if(destination?.vitrine){
   const name=destination.href.split("/").filter(Boolean).at(-1);
   const fallback=root.querySelector('[data-vitrine-fallback="'+name+'"]');
