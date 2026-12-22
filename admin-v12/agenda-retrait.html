@@ -1,0 +1,10 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net; connect-src https://pwyetrqyiaxpzjrafpvb.supabase.co; style-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'">
+<title>Dédicalivres · ADMIN V12 · Retrait des rencontres</title><link rel="stylesheet" href="./veille/veille.css">
+<script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script defer src="/config.js?v=shared-client-1"></script><script type="module" src="./agenda-retrait.mjs"></script>
+</head><body><header><nav class="ligne" aria-label="Administration"><b>Dédicalivres · ADMIN V12</b><a href="/admin-v12/">Accueil V12</a><a href="/admin-v12/connexion.html">Connexion V12</a></nav></header>
+<main><h1>Agenda · Retirer ou rouvrir une rencontre</h1><p>Le retrait modifie le statut public et crée une tâche de mise à jour par le moteur existant. Il ne supprime pas la rencontre. La réouverture remet une fiche refusée en relecture, sans publication automatique. Ne pas utiliser un retrait comme preuve d’annulation.</p>
+<p id="statut" role="status">Vérification de la session habituelle…</p>
+<label for="mode">État</label><select id="mode"><option value="venir">Publiées à venir</option><option value="passe">Publiées passées</option><option value="refuse">Retirées ou refusées</option></select><label for="recherche">Titre ou commune</label><input id="recherche" type="search" maxlength="160"><button id="actualiser" type="button">Rechercher / actualiser</button>
+<section id="fiches" aria-label="Rencontres"></section><nav aria-label="Pages"><button id="precedent" hidden type="button">Page précédente</button><button id="suivant" hidden type="button">Page suivante</button></nav>
+<section id="historique" aria-label="Journal de retrait"></section><p><a href="/admin-v12/soumissions.html">Voir les fiches à relire</a></p></main></body></html>
