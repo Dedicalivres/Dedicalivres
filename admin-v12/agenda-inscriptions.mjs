@@ -1,5 +1,6 @@
 import {optionsAgenda} from './options-inscriptions-cible.mjs';
 import {suivreIdentite} from './session-events.mjs';
+import {eventId,eventPage,eventNav} from './event-selection.mjs';
 const columns='id,title,type,city,start_date,end_date,updated_at,registration_enabled,registration_url,registration_audience,registration_open_date,registration_deadline,registration_force_status,registration_note';
 const PAGE=20;
 export async function verifierAgenda(client){
@@ -12,12 +13,12 @@ export async function verifierAgenda(client){
   return reply.data===true?'ouvert':'refuse';
  }catch{return 'hors-ligne';}
 }
-export async function pageAgenda(client,page){
+export async function pageAgenda(client,page,cible=null){
  if(!Number.isSafeInteger(page)||page<0)throw Error('Page invalide');
  const start=page*PAGE;
- const {data,error}=await client.from('events').select(columns).eq('validated',true)
+ const {data,error}=await eventPage(client.from('events').select(columns).eq('validated',true)
   .or('rejected.is.null,rejected.eq.false').in('type',['Salon','Festival'])
-  .order('start_date',{ascending:false}).order('id',{ascending:true}).range(start,start+PAGE);
+  .order('start_date',{ascending:false}).order('id',{ascending:true}),page,PAGE,cible);
  if(error||!Array.isArray(data)||data.length>PAGE+1)throw Error('Lecture indisponible');
  return {rows:data.slice(0,PAGE),next:data.length>PAGE};
 }
@@ -41,17 +42,17 @@ function demarrer(){
    const mode=await verifierAgenda(client);
    if(n!==generation)return;
    if(mode!=='ouvert'){etat.textContent=messages[mode];return;}
-   const {rows,next:more}=await pageAgenda(client,index);
+   const cible=eventId();const {rows,next:more}=await pageAgenda(client,index,cible);
    if(n!==generation)return;
    if(!rows.length&&index>0)return load(index-1);
-   page=index;etat.textContent=message||('Agenda · page '+(page+1));prev.hidden=page===0;next.hidden=!more;
+   page=index;etat.textContent=message||('Agenda · page '+(page+1));prev.hidden=!!cible||page===0;next.hidden=!!cible||!more;
    if(!rows.length)el(liste,'p','Aucun salon ou festival validé.');
    for(const row of rows){
     const article=el(liste,'article','',{class:'fiche'});
     el(article,'h2',row.title||'Sans titre');el(article,'p',[row.type,row.city,row.start_date].filter(Boolean).join(' · '));
     const b=el(article,'button','Modifier les inscriptions',{type:'button'});
     b.onclick=()=>ouvrir(row,n);
-    if(row.id===selected)ouvrir(row,n);
+    if(cible)eventNav(liste,row);if(row.id===(cible||selected))ouvrir(row,n);
    }
   }catch{if(n===generation)etat.textContent=messages['hors-ligne'];}
   finally{if(n===generation)reload.disabled=false;}

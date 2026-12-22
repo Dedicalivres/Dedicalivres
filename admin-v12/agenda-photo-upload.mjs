@@ -1,4 +1,5 @@
 import {suivreIdentite} from './session-events.mjs';
+import {eventId,eventPage,eventNav} from './event-selection.mjs';
 const WORKER='https://dedicalivres-v12-photo.dedicalivres.workers.dev';
 const MAX=4*1024*1024;
 const q=id=>document.getElementById(id);
@@ -26,15 +27,17 @@ async function charger(i=0){
  try{
   if(!client)throw Error('Service indisponible.');
   await admin();if(g!==gen)return;
-  const {data,error}=await client.from('events').select('id,title,type,city,start_date,end_date,image_url,updated_at,created_at').eq('validated',true).eq('rejected',false).order('start_date',{ascending:false}).order('id',{ascending:true}).range(i*20,i*20+20);
+  const cible=eventId();
+   const {data,error}=await eventPage(client.from('events').select('id,title,type,city,start_date,end_date,image_url,updated_at,created_at').eq('validated',true).eq('rejected',false).order('start_date',{ascending:false}).order('id',{ascending:true}),i,20,cible);
   if(g!==gen)return;if(error)throw Error('Liste inaccessible.');
+  if(!data.length&&cible){q('statut').textContent='Rencontre absente ou non éditable dans ce parcours.';return;}
   if(!data.length&&i>0)return charger(i-1);
   page=i;q('statut').textContent='Fiches validées · page '+(i+1);
-  q('precedent').hidden=!i;q('suivant').hidden=data.length<=20;
+  q('precedent').hidden=!!cible||!i;q('suivant').hidden=!!cible||data.length<=20;
   const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
   for(const row of data.slice(0,20)){
    const c=add(q('fiches'),'article');c.className='fiche';add(c,'h2',row.title||'Sans titre');add(c,'p',[row.type,row.city,row.start_date].filter(Boolean).join(' · '));
-   const b=add(c,'button',row.image_url?'Remplacer la photo':'Ajouter une photo');b.type='button';b.disabled=(row.end_date||row.start_date||'')<today;b.onclick=()=>ouvrir(row,g);
+   const b=add(c,'button',row.image_url?'Remplacer la photo':'Ajouter une photo');b.type='button';b.disabled=(row.end_date||row.start_date||'')<today;b.onclick=()=>ouvrir(row,g);if(cible){eventNav(q('fiches'),row);if(!b.disabled)ouvrir(row,g);}
   }
  }catch(e){if(g===gen)q('statut').textContent=e.message;}finally{if(g===gen)q('actualiser').disabled=false;}
 }

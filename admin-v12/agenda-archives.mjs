@@ -1,4 +1,5 @@
 import {suivreIdentite} from './session-events.mjs';
+import {eventId,eventPage,eventNav,eventHref} from './event-selection.mjs';
 const q=id=>document.getElementById(id),client=window.getDedicalivresSupabaseClient?.(),add=(p,t,s='')=>{const el=document.createElement(t);el.textContent=s;p.append(el);return el};
 const fmt=new Intl.DateTimeFormat('fr-CA',{timeZone:'Europe/Paris',day:'2-digit',month:'2-digit',year:'numeric'});const today=()=>{const p=Object.fromEntries(fmt.formatToParts(new Date()).map(x=>[x.type,x.value]));return p.year+'-'+p.month+'-'+p.day};
 const date=x=>x&&Number.isFinite(Date.parse(x))?new Intl.DateTimeFormat('fr-FR',{dateStyle:'short',timeStyle:'short',timeZone:'Europe/Paris'}).format(new Date(x)):'—';
@@ -11,19 +12,20 @@ async function admin(g){
 async function charger(i=0,query=filter,scope=mode,msg=''){
  if(busy)return;clear();const g=gen;q('statut').textContent='Vérification…';q('actualiser').disabled=true;
  try{
-  if(!await admin(g)||g!==gen)return;let p=client.from('events').select('id,title,type,city,region,country_code,start_date,end_date,validated,rejected,featured,verified,updated_at,created_at');
+  if(!await admin(g)||g!==gen)return;const cible=eventId();let p=client.from('events').select('id,title,type,city,region,country_code,start_date,end_date,validated,rejected,featured,verified,updated_at,created_at');
   const t=today();
-  if(scope==='current')p=p.eq('validated',true).eq('rejected',false).or('end_date.gte.'+t+',and(end_date.is.null,start_date.gte.'+t+')');
-  if(scope==='past')p=p.eq('validated',true).eq('rejected',false).or('end_date.lt.'+t+',and(end_date.is.null,start_date.lt.'+t+')');
-  if(scope==='pending')p=p.eq('validated',false).eq('rejected',false);
-  if(scope==='rejected')p=p.eq('rejected',true);
-  if(query)p=p.ilike('title','%'+query.replace(/[%_\\]/g,'')+'%');
-  const {data,error}=await p.order('start_date',{ascending:scope==='current',nullsFirst:false}).order('id').range(i*20,i*20+20);if(g!==gen)return;
+  if(!cible&&scope==='current')p=p.eq('validated',true).eq('rejected',false).or('end_date.gte.'+t+',and(end_date.is.null,start_date.gte.'+t+')');
+  if(!cible&&scope==='past')p=p.eq('validated',true).eq('rejected',false).or('end_date.lt.'+t+',and(end_date.is.null,start_date.lt.'+t+')');
+  if(!cible&&scope==='pending')p=p.eq('validated',false).eq('rejected',false);
+  if(!cible&&scope==='rejected')p=p.eq('rejected',true);
+  if(!cible&&query)p=p.ilike('title','%'+query.replace(/[%_\\]/g,'')+'%');
+  const {data,error}=await eventPage(p.order('start_date',{ascending:scope==='current',nullsFirst:false}).order('id'),i,20,cible);if(g!==gen)return;
   if(error||!Array.isArray(data))throw Error('Liste indisponible.');if(!data.length&&i>0)return charger(i-1,query,scope);
   page=i;filter=query;mode=scope;q('statut').textContent=msg||(data.length?'Inventaire · page '+(i+1):'Aucune fiche correspondante.');
-  q('precedent').hidden=!i;q('suivant').hidden=data.length<=20;
+  q('precedent').hidden=!!cible||!i;q('suivant').hidden=!!cible||data.length<=20;
   for(const row of data.slice(0,20)){const card=add(q('fiches'),'article');card.className='fiche';add(card,'h2',row.title||'Sans titre');add(card,'p',[row.start_date,row.end_date!==row.start_date?row.end_date:'',row.city,row.country_code].filter(Boolean).join(' · '));add(card,'p',(row.rejected?'Refusée':row.validated?'Validée':'En attente')+(row.featured?' · Mise en avant':''));
-  const b=add(card,'button','Historique des décisions');b.type='button';b.onclick=()=>historique(row,g);
+  const hub=add(card,'a','Ouvrir la fiche V12');hub.href=eventHref('agenda-archives',row.id);if(cible)eventNav(q('fiches'),row);
+  const b=add(card,'button','Historique des décisions');b.type='button';b.onclick=()=>historique(row,g);if(cible)void historique(row,g);
   if(row.validated&&!row.rejected&&(row.end_date||row.start_date||'')>=t){const a=add(card,'button',row.featured?'Retirer la mise en avant':'Mettre en avant');a.type='button';a.onclick=()=>changer(row,g,a);}
   const l=add(card,'a','Voir la fiche');l.href='/event.html?id='+encodeURIComponent(row.id);l.target='_blank';l.rel='noopener noreferrer';
   }

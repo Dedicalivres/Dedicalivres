@@ -1,4 +1,5 @@
 import {suivreIdentite} from './session-events.mjs';
+import {eventId,eventPage,eventNav} from './event-selection.mjs';
 export const formatTexte=(row,titre,description)=>({
  p_id:row.id,p_lu:row.updated_at,p_titre:titre,
  p_description:description===''&&row.description==null?null:description
@@ -25,17 +26,19 @@ function demarrer(){
   try{
    const mode=await verifierEdition(client);if(g!==gen)return;
    if(mode!=='ouvert'){statut.textContent=msgs[mode];return;}
-   const {data,error}=await client.from('events').select('id,title,description,city,type,start_date,updated_at')
+   const cible=eventId();
+   const {data,error}=await eventPage(client.from('events').select('id,title,description,city,type,start_date,updated_at')
     .eq('validated',true).or('rejected.is.null,rejected.eq.false')
-    .order('start_date',{ascending:false}).order('id',{ascending:true}).range(i*20,i*20+20);
+    .order('start_date',{ascending:false}).order('id',{ascending:true}),i,20,cible);
    if(g!==gen)return;
    if(error||!Array.isArray(data)||data.length>21)throw Error();
+   if(!data.length&&cible){statut.textContent='Rencontre absente ou non éditable dans ce parcours.';return;}
    if(!data.length&&i>0)return charger(i-1);
    page=i;statut.textContent=message||(data.length?'Fiches validées · page '+(i+1):'Aucune fiche.');
-   prev.hidden=!i;next.hidden=data.length<=20;
+   prev.hidden=!!cible||!i;next.hidden=!!cible||data.length<=20;
    for(const row of data.slice(0,20)){
     const c=add(liste,'article');c.className='fiche';add(c,'h2',row.title||'Sans titre');add(c,'p',[row.type,row.city,row.start_date].filter(Boolean).join(' · '));
-    const b=add(c,'button','Modifier le texte');b.type='button';b.onclick=()=>ouvrir(row,g);if(row.id===selected)ouvrir(row,g);
+    const b=add(c,'button','Modifier le texte');b.type='button';b.onclick=()=>ouvrir(row,g);if(cible)eventNav(liste,row);if(row.id===(cible||selected))ouvrir(row,g);
    }
   }catch{if(g===gen)statut.textContent=msgs.indisponible;}
   finally{if(g===gen)reload.disabled=false;}
