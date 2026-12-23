@@ -1,0 +1,8 @@
+.watch-kpis{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin-block:1rem}
+.watch-kpis>li{border:1px solid currentColor;border-radius:.65rem;padding:.8rem;min-width:0}
+.watch-kpis strong{display:block;font-size:1.55em}
+.watch-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.65rem}
+.watch-filters label{min-width:0}.watch-filters input,.watch-filters select{max-width:100%;width:100%}
+#liste-sources article,#liste-candidats article{overflow-wrap:anywhere;margin-block:.6rem;padding:.65rem .85rem}
+#liste-sources article h3,#liste-candidats article h3{margin:.25rem 0}.watch-bottom{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center}
+[hidden]{display:none!important}

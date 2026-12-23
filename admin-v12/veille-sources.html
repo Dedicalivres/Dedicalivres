@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net; connect-src https://pwyetrqyiaxpzjrafpvb.supabase.co; style-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'">
+<title>Dédicalivres · ADMIN V12 · Sources et suivi</title><link rel="stylesheet" href="./veille/veille.css"><link rel="stylesheet" href="./dashboard-shell.css"><link rel="stylesheet" href="./veille-sources.css">
+<script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script defer src="/config.js?v=shared-client-1"></script><script type="module" src="./veille-sources.mjs"></script><script defer src="./dashboard-shell.js"></script></head>
+<body><header><nav class="ligne" aria-label="Administration"><b>Dédicalivres · ADMIN V12</b><a href="/admin/">Accueil V12</a><a href="./veille-multisource.html">Import multisource</a><a href="./soumissions.html">Événements soumis</a></nav></header>
+<main><h1>Veille · Sources et suivi</h1><p>Tableau privé du catalogue des sources et des candidatures à venir. Lecture seule : aucun scan, import, changement de statut ni publication depuis cet écran.</p>
+<p id="statut" role="status">Vérification de la session habituelle…</p><button id="actualiser" type="button">Actualiser</button>
+<section id="contenu" hidden>
+<h2>Vue d’ensemble</h2><ul class="watch-kpis" id="compteurs"></ul><p class="aide">Observée = dernière observation enregistrée dans le registre V12, non une preuve de scan réussi. Les scans locaux Auto-Matte ne sont pas raccordés. Aucun compteur de fréquence supposé.</p>
+<h2>Explorer</h2><div class="watch-filters"><label for="recherche">Recherche<input id="recherche" type="search" placeholder="Titre, commune, domaine"></label><label for="source">Sources<select id="source"><option value="">Toutes</option><option value="active">Actives dans V12</option><option value="inactif">Inactives</option></select></label><label for="etat">Candidatures<select id="etat"><option value="">Tous les statuts</option></select></label><label for="liaison">Liens au catalogue<select id="liaison"><option value="">Toutes</option><option value="liee">Liées</option><option value="nonliee">Non liées</option></select></label></div>
+<h2>Catalogue des sources</h2><p id="resultats-sources" role="status"></p><div id="liste-sources"></div><button id="plus-sources" type="button" class="secondaire" hidden>Afficher plus de sources</button>
+<h2>Candidatures à venir (registre de veille, pas agenda public)</h2><p id="resultats-candidats" role="status"></p><div id="liste-candidats"></div><button id="plus-candidats" type="button" class="secondaire" hidden>Afficher plus de candidatures</button>
+<p><a class="dash-btn" href="./veille-multisource.html">Ouvrir l’import multisource privé</a> <a class="dash-btn" href="./soumissions.html">Ouvrir les événements soumis</a></p>
+</section></main></body></html>
