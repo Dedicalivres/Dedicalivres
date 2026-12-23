@@ -1,3 +1,4 @@
+import {createTransferPanel} from './veille-transfert.mjs';
 import {suivreIdentite} from './session-events.mjs';
 export const SOURCE_FIELDS='id,title,canonical_url,is_active,last_seen_at,analyses_count,observed_count,complete_count,review_count,rejected_count,duplicate_certain_count,duplicate_probable_count';
 export const CANDIDATE_FIELDS='id,title,type,city,country,venue,start_date,end_date,workflow_status,source_id,canonical_origin_url';
@@ -35,7 +36,8 @@ function init(){
  const $=id=>document.getElementById(id),client=window.getDedicalivresSupabaseClient?.();
  const el=(tag,value='')=>{const e=document.createElement(tag);e.textContent=String(value);return e};
  let generation=0,sources=[],candidates=[],sourceLimit=30,candidateLimit=30;
- function clear(message){++generation;sources=[];candidates=[];$('contenu').hidden=true;$('liste-sources').replaceChildren();$('liste-candidats').replaceChildren();$('compteurs').replaceChildren();$('etat').replaceChildren(option('','Tous les statuts'));$('recherche').value='';$('source').value='';$('liaison').value='';$('statut').textContent=message;$('actualiser').disabled=false}
+ const transfer=createTransferPanel({client,stillActive:()=>!$('contenu').hidden&&document.visibilityState==='visible',onSuccess:async result=>{await load();if(!$('contenu').hidden) $('statut').textContent='Brouillon privé créé : '+result.titre+'. Retrouvez-le dans Événements soumis.'}});
+ function clear(message){transfer.clear();++generation;sources=[];candidates=[];$('contenu').hidden=true;$('liste-sources').replaceChildren();$('liste-candidats').replaceChildren();$('compteurs').replaceChildren();$('etat').replaceChildren(option('','Tous les statuts'));$('recherche').value='';$('source').value='';$('liaison').value='';$('statut').textContent=message;$('actualiser').disabled=false}
  function option(v,t){const o=el('option',t);o.value=v;return o}
  function link(parent,raw){const p=el('p'),s=safeUrl(raw);if(s){const a=el('a',host(s));a.href=s;a.target='_blank';a.rel='noopener noreferrer';p.append(a)}else p.textContent='Lien de source à vérifier';parent.append(p)}
  function pair(label,value){return el('p',label+' : '+(value??'—'))}
@@ -45,7 +47,7 @@ function init(){
   $('resultats-sources').textContent=data.sources.length+' source(s) correspondant aux filtres.';
   $('resultats-candidats').textContent=data.candidates.length+' candidature(s) correspondant aux filtres.';
   $('liste-sources').replaceChildren(...data.sources.slice(0,sourceLimit).map(s=>{const a=el('article');a.append(el('h3',s.title||host(s.canonical_url)||'Source sans titre'),el('p',s.is_active===true?'Active dans V12':'Inactive dans V12'),pair('Dernière observation',formatDate(s.last_seen_at)),pair('Analyses enregistrées',s.analyses_count),pair('Observées / complètes / à relire',[s.observed_count,s.complete_count,s.review_count].map(x=>x??'—').join(' / ')),pair('Refusées / doublons certains / probables',[s.rejected_count,s.duplicate_certain_count,s.duplicate_probable_count].map(x=>x??'—').join(' / ')));link(a,s.canonical_url);return a}));
-  $('liste-candidats').replaceChildren(...data.candidates.slice(0,candidateLimit).map(c=>{const a=el('article');a.append(el('h3',c.title||'Sans titre'),el('p',[labels[c.workflow_status]||c.workflow_status||'État inconnu',c.type,c.city,c.country].filter(Boolean).join(' · ')),pair('Dates',[c.start_date,c.end_date].filter(Boolean).join(' → ')),pair('Lieu',c.venue||'À compléter'),pair('Catalogue',c.source_id?(index.get(c.source_id)?.title||'Source liée'):'Non liée'));link(a,c.canonical_origin_url);return a}));
+  $('liste-candidats').replaceChildren(...data.candidates.slice(0,candidateLimit).map(c=>{const a=el('article');a.append(el('h3',c.title||'Sans titre'),el('p',[labels[c.workflow_status]||c.workflow_status||'État inconnu',c.type,c.city,c.country].filter(Boolean).join(' · ')),pair('Dates',[c.start_date,c.end_date].filter(Boolean).join(' → ')),pair('Lieu',c.venue||'À compléter'),pair('Catalogue',c.source_id?(index.get(c.source_id)?.title||'Source liée'):'Non liée'));link(a,c.canonical_origin_url);if(actionable(c)){const b=el('button','Préparer un brouillon');b.type='button';b.onclick=()=>transfer.open(c);a.append(b)}return a}));
   $('plus-sources').hidden=data.sources.length<=sourceLimit;$('plus-candidats').hidden=data.candidates.length<=candidateLimit;
  }
  function reset(){sourceLimit=candidateLimit=30;display()}
