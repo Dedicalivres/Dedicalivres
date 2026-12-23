@@ -1,5 +1,5 @@
 import {suivreIdentite} from './session-events.mjs';
-import {renderTraffic} from './trafic-render.mjs';
+import {renderTraffic} from './trafic-render.mjs?v=20261223-1';
 const q=id=>document.getElementById(id),client=window.getDedicalivresSupabaseClient?.();
 let gen=0;
 function clear(){++gen;for(const id of ['resume','sources','destinations','matrice'])q(id).replaceChildren();}
