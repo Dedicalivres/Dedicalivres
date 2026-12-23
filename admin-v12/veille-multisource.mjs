@@ -8,11 +8,22 @@ async function admin(g){
 }
 async function liste(g){
  const r=await client.rpc('v12_veille_multi_historique',{p_id:null});if(g!==gen)return;if(r.error||!Array.isArray(r.data))throw Error('Parcours fermé ou historique indisponible.');
- q('historique').replaceChildren();q('preuve').replaceChildren();if(!r.data.length)add(q('historique'),'p','Aucun lot importé par ce parcours.');
+ const hist=q('historique');hist.replaceChildren();q('preuve').replaceChildren();
+ const aValider=r.data.filter(d=>d.etat==='attente'),valides=r.data.filter(d=>d.etat==='validee'),autres=r.data.filter(d=>!['attente','validee'].includes(d.etat));
+ const recent=add(hist,'section');add(recent,'h3','À valider · '+aValider.length);
+ if(!aValider.length)add(recent,'p','Aucun import en attente parmi les 100 derniers.');
+ const archive=add(hist,'details');add(archive,'summary','Historique validé · '+valides.length);
+ if(!valides.length)add(archive,'p','Aucun import validé dans cette liste.');
+ const ecarts=add(hist,'details');add(ecarts,'summary','Refusés, absents et autres statuts · '+autres.length);
+ if(!autres.length)add(ecarts,'p','Aucun dossier dans cette catégorie.');
+ const labels={attente:'À valider',validee:'Validé',refusee:'Refusé',absente:'Absent'};
+ const fmt=new Intl.DateTimeFormat('fr-FR',{dateStyle:'short',timeStyle:'short',timeZone:'Europe/Paris'});
  let fermerPreuve=null;
  for(const d of r.data){
-  const a=add(q('historique'),'article');
-  add(a,'h3',d.titre);add(a,'p',[d.jour,d.commune,d.etat].join(' · '));
+  const groupe=d.etat==='attente'?recent:d.etat==='validee'?archive:ecarts;
+  const a=add(groupe,'article');
+  add(a,'h4',d.titre);add(a,'p',[d.jour,d.commune,labels[d.etat]||d.etat].join(' · '));
+  if(d.cree_le&&!Number.isNaN(Date.parse(d.cree_le)))add(a,'p','Importé le '+fmt.format(new Date(d.cree_le))+' (Paris)');
   const b=add(a,'button','Lire la preuve privée');b.type='button';
   const pane=add(a,'section');pane.id='preuve-import-'+d.id;pane.className='preuve';pane.hidden=true;
   pane.setAttribute('aria-label','Preuve privée');pane.setAttribute('aria-live','polite');
