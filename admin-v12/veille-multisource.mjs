@@ -9,7 +9,47 @@ async function admin(g){
 async function liste(g){
  const r=await client.rpc('v12_veille_multi_historique',{p_id:null});if(g!==gen)return;if(r.error||!Array.isArray(r.data))throw Error('Parcours fermé ou historique indisponible.');
  q('historique').replaceChildren();q('preuve').replaceChildren();if(!r.data.length)add(q('historique'),'p','Aucun lot importé par ce parcours.');
- for(const d of r.data){const a=add(q('historique'),'article');add(a,'h3',d.titre);add(a,'p',[d.jour,d.commune,d.etat].join(' · '));const b=add(a,'button','Lire la preuve privée');b.type='button';b.onclick=async()=>{if(g!==gen)return;const pane=q('preuve');pane.replaceChildren();const st=add(pane,'p','Chargement…');try{if(!await admin(g)||g!==gen||!st.isConnected)return;const r=await client.rpc('v12_veille_multi_historique',{p_id:d.id});if(g!==gen||!st.isConnected)return;if(r.error||!r.data)throw Error('Preuve indisponible.');st.textContent='Preuve privée · '+d.titre;for(const value of [r.data.source,r.data.lieu,r.data.jour,r.data.heure,r.data.preuve])if(value)add(pane,'p',value);}catch(e){if(st.isConnected)st.textContent=e.message;}};};
+ let fermerPreuve=null;
+ for(const d of r.data){
+  const a=add(q('historique'),'article');
+  add(a,'h3',d.titre);add(a,'p',[d.jour,d.commune,d.etat].join(' · '));
+  const b=add(a,'button','Lire la preuve privée');b.type='button';
+  const pane=add(a,'section');pane.id='preuve-import-'+d.id;pane.className='preuve';pane.hidden=true;
+  pane.setAttribute('aria-label','Preuve privée');pane.setAttribute('aria-live','polite');
+  b.setAttribute('aria-controls',pane.id);b.setAttribute('aria-expanded','false');
+  let ticket=0;
+  const fermer=()=>{
+   ++ticket;pane.hidden=true;pane.replaceChildren();
+   b.textContent='Lire la preuve privée';b.setAttribute('aria-expanded','false');
+   if(fermerPreuve===fermer)fermerPreuve=null;
+  };
+  b.onclick=async()=>{
+   if(g!==gen)return;
+   if(!pane.hidden){fermer();return;}
+   fermerPreuve?.();fermerPreuve=fermer;
+   const t=++ticket;
+   pane.hidden=false;b.textContent='Fermer la preuve';b.setAttribute('aria-expanded','true');
+   const st=add(pane,'p','Chargement…');
+   const actif=()=>g===gen&&t===ticket&&st.isConnected;
+   try{
+    if(!await admin(g)||!actif())return;
+    const r=await client.rpc('v12_veille_multi_historique',{p_id:d.id});
+    if(!actif())return;
+    if(r.error||!r.data)throw Error('Preuve indisponible.');
+    st.textContent='Preuve privée · '+d.titre;
+    if(r.data.source){
+     const src=add(pane,'p','Source : ');
+     try{
+      const url=new URL(r.data.source);
+      if(url.protocol!=='https:'||url.username||url.password)throw Error();
+      const l=add(src,'a','Ouvrir la source');l.href=url.href;l.target='_blank';l.rel='noopener noreferrer';
+      add(src,'span',' · '+url.href);
+     }catch{add(src,'span',r.data.source);}
+    }
+    for(const [label,value] of [['Lieu',r.data.lieu],['Date',r.data.jour],['Heure',r.data.heure],['Preuve',r.data.preuve]])if(value)add(pane,'p',label+' : '+value);
+   }catch(e){if(actif())st.textContent=e.message;}
+  };
+ }
 }
 async function verifier(){if(busy)return;clear();const g=gen;q('statut').textContent='Vérification…';q('actualiser').disabled=true;try{if(!await admin(g)||g!==gen)return;await liste(g);if(g!==gen)return;q('contenu').hidden=false;q('statut').textContent='Import privé disponible.';}catch(e){if(g===gen)q('statut').textContent=e.message;}finally{if(g===gen)q('actualiser').disabled=false;}}
 function invalider(){++edition;q('resultats').replaceChildren();q('message').textContent='';}
