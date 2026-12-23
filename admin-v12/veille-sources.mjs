@@ -1,3 +1,4 @@
+import {createReportsPanel} from './veille-rapports.mjs';
 import {createTransferPanel} from './veille-transfert.mjs';
 import {suivreIdentite} from './session-events.mjs';
 export const SOURCE_FIELDS='id,title,canonical_url,is_active,last_seen_at,analyses_count,observed_count,complete_count,review_count,rejected_count,duplicate_certain_count,duplicate_probable_count';
@@ -36,8 +37,9 @@ function init(){
  const $=id=>document.getElementById(id),client=window.getDedicalivresSupabaseClient?.();
  const el=(tag,value='')=>{const e=document.createElement(tag);e.textContent=String(value);return e};
  let generation=0,sources=[],candidates=[],sourceLimit=30,candidateLimit=30;
+ const reports=createReportsPanel({client,mount:$('contenu'),stillActive:()=>!$('contenu').hidden&&document.visibilityState==='visible'});
  const transfer=createTransferPanel({client,stillActive:()=>!$('contenu').hidden&&document.visibilityState==='visible',onSuccess:async result=>{await load();if(!$('contenu').hidden) $('statut').textContent='Brouillon privé créé : '+result.titre+'. Retrouvez-le dans Événements soumis.'}});
- function clear(message){transfer.clear();++generation;sources=[];candidates=[];$('contenu').hidden=true;$('liste-sources').replaceChildren();$('liste-candidats').replaceChildren();$('compteurs').replaceChildren();$('etat').replaceChildren(option('','Tous les statuts'));$('recherche').value='';$('source').value='';$('liaison').value='';$('statut').textContent=message;$('actualiser').disabled=false}
+ function clear(message){reports.clear();transfer.clear();++generation;sources=[];candidates=[];$('contenu').hidden=true;$('liste-sources').replaceChildren();$('liste-candidats').replaceChildren();$('compteurs').replaceChildren();$('etat').replaceChildren(option('','Tous les statuts'));$('recherche').value='';$('source').value='';$('liaison').value='';$('statut').textContent=message;$('actualiser').disabled=false}
  function option(v,t){const o=el('option',t);o.value=v;return o}
  function link(parent,raw){const p=el('p'),s=safeUrl(raw);if(s){const a=el('a',host(s));a.href=s;a.target='_blank';a.rel='noopener noreferrer';p.append(a)}else p.textContent='Lien de source à vérifier';parent.append(p)}
  function pair(label,value){return el('p',label+' : '+(value??'—'))}
@@ -64,7 +66,7 @@ function init(){
    sources=s;candidates=c.sort((a,b)=>String(a.start_date||'').localeCompare(String(b.start_date||''))||String(a.title||'').localeCompare(String(b.title||''),'fr'));
    $('etat').replaceChildren(option('','Tous les statuts'),...[...new Set(candidates.map(x=>x.workflow_status).filter(Boolean))].sort().map(x=>option(x,labels[x]||x)));
    const k=summary(sources,candidates);$('compteurs').replaceChildren(count('Sources au registre',k.sources),count('Actives dans V12',k.active),count('Candidatures à traiter',k.aRelire),count('Sans lien au catalogue',k.sansLien),count('Lieu à compléter',k.lieuManquant));
-   reset();$('contenu').hidden=false;$('statut').textContent='Registre privé consulté à '+dateParis.format(new Date())+' (Paris).';
+   reset();$('contenu').hidden=false;void reports.load();$('statut').textContent='Registre privé consulté à '+dateParis.format(new Date())+' (Paris).';
   }catch(e){if(g===generation)clear(e.message)}finally{if(g===generation)$('actualiser').disabled=false}
  }
  $('actualiser').onclick=load;$('recherche').oninput=reset;for(const id of ['source','etat','liaison'])$(id).onchange=reset;
