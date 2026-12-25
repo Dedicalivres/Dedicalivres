@@ -133,3 +133,19 @@ test('vitrine publique Orpheus Down : visuels locaux, offre dépliable, sans cod
   assert.equal(buf.toString('ascii',8,12),'WEBP');
  }
 });
+
+
+test("vitrines : indexation durable uniquement pour les deux campagnes approuvées et actives",()=>{
+ const a={...approved,campaign_url:"https://fr.ulule.com/le-chien-du-forgeron/"};
+ const b={...approved,id:2,campaign_url:"https://fr.ulule.com/orpheus-down--broche-jaspage/"};
+ const map=rows=>generate(rows,now).get("sitemap-partenaires.xml");
+ const live=map([a,b]);
+ assert.match(live,/partenaires\/le-chien-du-forgeron\//);
+ assert.match(live,/partenaires\/orpheus-down\//);
+ assert.equal((live.match(/<loc>/g)||[]).length,5);
+ assert.doesNotMatch(map([{...a,enabled:false},b]),/le-chien-du-forgeron/);
+ assert.doesNotMatch(map([a,{...b,starts_on:"2026-12-04",ends_on:"2026-12-05"}]),/orpheus-down/);
+ assert.doesNotMatch(map([{...a,id:9},b]),/le-chien-du-forgeron/);
+ assert.doesNotMatch(map([{...a,campaign_url:"https://fr.ulule.com/different/"},b]),/le-chien-du-forgeron/);
+ assert(!generate([a,b],now).has("partenaires/le-chien-du-forgeron/index.html"));
+});

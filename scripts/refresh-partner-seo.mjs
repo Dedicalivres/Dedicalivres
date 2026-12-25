@@ -20,6 +20,14 @@ function valid(row) {
  ["title","author","description"].every((k,i)=>typeof row[k]==="string"&&row[k].trim()&&row[k].length<=[100,100,450][i]);
 }
 const location = id => SITE+"/partenaires/campagne-"+id+"/";
+// The two existing, human-maintained vitrines are discoverable only while their
+// matching approved campaign is active. Generic managed pages remain intact.
+const vitrineLocations = Object.freeze({
+ "1:le-chien-du-forgeron": "/partenaires/le-chien-du-forgeron/",
+ "2:orpheus-down-broche-jaspage": "/partenaires/orpheus-down/",
+});
+const vitrineLocation = r => vitrineLocations[r.id+":"+URL_RE.exec(r.campaign_url)[1].toLowerCase().replace(/-+/g,"-")] ?? null;
+
 const metaDescription=r=>{
  const clean=r.description.replace(/\s+/gu," ").trim();
  if(clean.length<=160)return clean;
@@ -58,7 +66,7 @@ export function generate(rows,now=new Date()){
  const revisionIndex=Object.fromEntries(active.map(r=>[r.id,r.revision]));
  const out=new Map(active.map(r=>[`${DIR}/campagne-${r.id}/index.html`,page(r)]));
  out.set(DIR+"/campagnes-index.json",JSON.stringify(revisionIndex,null,2)+"\n");
- out.set("sitemap-partenaires.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+[SITE+"/partenaires/",...active.map(r=>location(r.id))].map(u=>"  <url><loc>"+u+"</loc></url>").join("\n")+"\n</urlset>\n");
+ out.set("sitemap-partenaires.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+[SITE+"/partenaires/",...active.map(r=>location(r.id)),...active.map(vitrineLocation).filter(Boolean).map(p=>SITE+p)].map(u=>"  <url><loc>"+u+"</loc></url>").join("\n")+"\n</urlset>\n");
  return out;
 }
 export async function anonymousConfig(root) {
