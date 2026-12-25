@@ -53,9 +53,29 @@
  if(!campaign)return raw;
  const u=new URL(raw);u.pathname="/"+slug+"/";u.searchParams.set("ul_campaign","presale_"+campaign);u.searchParams.set("ul_source","dedicalivres");u.searchParams.set("ul_medium",medium);return u.href;
  }
- function card(r,preview=false,destination=undefined){
+ // Display-only derivatives of these two exact, approved original images.
+ const partnerImages=Object.freeze({
+  "https://pub-45a59368068e48578d3b1a1bb519c543.r2.dev/event-images/2026/12/1796148955863-b37f99c3-f9bf-4a04-9e72-8f41aaaac358.png":"katell",
+  "https://pub-45a59368068e48578d3b1a1bb519c543.r2.dev/event-images/2026/12/1796148956477-f61c8013-9f32-48b0-a15a-209c14b91a63.png":"elesia"
+ });
+ function displayImage(im,original,preview,onFailure){
+  const key=!preview&&Object.hasOwn(partnerImages,original)?partnerImages[original]:null;
+  let usingDerivative=!!key;
+  im.addEventListener("error",()=>{
+   if(usingDerivative){usingDerivative=false;im.removeAttribute("srcset");im.removeAttribute("sizes");im.src=original;return}
+   onFailure();
+  });
+  if(key){
+   const base="/assets/partners/"+key;
+   im.width=1280;im.height=720;
+   im.sizes="(max-width: 680px) 100vw, 580px";
+   im.srcset=base+"-640.webp 640w, "+base+"-1280.webp 1280w";
+   im.src=base+"-1280.webp";
+  }else im.src=original;
+ }
+ function card(r,preview=false,destination=undefined,eager=false){
  const a=el("article","dpw-card "+(r.kind==="banner"?"dpw-banner":""));
- if(r.image_url&&safeImage(r.image_url)){const media=el(destination===null?"div":"a","dpw-media");if(destination!==null){media.href=preview?"#":(destination?.href||trackedCampaignUrl(r));media.target="_blank";media.rel="noopener noreferrer";media.referrerPolicy="no-referrer";media.setAttribute("aria-label",(destination?.label||"Découvrir")+" : "+r.title+" (nouvel onglet)");if(preview)media.addEventListener("click",e=>e.preventDefault())}const im=el("img","dpw-image");im.alt="";im.loading="lazy";im.decoding="async";im.referrerPolicy="no-referrer";im.src=r.image_url;im.addEventListener("error",()=>media.remove());media.append(im);a.append(media)}
+ if(r.image_url&&safeImage(r.image_url)){const media=el(destination===null?"div":"a","dpw-media");if(destination!==null){media.href=preview?"#":(destination?.href||trackedCampaignUrl(r));media.target="_blank";media.rel="noopener noreferrer";media.referrerPolicy="no-referrer";media.setAttribute("aria-label",(destination?.label||"Découvrir")+" : "+r.title+" (nouvel onglet)");if(preview)media.addEventListener("click",e=>e.preventDefault())}const im=el("img","dpw-image");im.alt="";im.loading=eager&&!preview?"eager":"lazy";im.decoding="async";im.referrerPolicy="no-referrer";displayImage(im,r.image_url,preview,()=>media.remove());media.append(im);a.append(media)}
  const b=el("div","dpw-copy");b.append(el("span","dpw-kicker",r.kind==="ulule"?"FINANCEMENT PARTICIPATIF":"INITIATIVE LITTÉRAIRE"),el("h3",null,r.title),el("p","dpw-author",r.author));
  if(!preview)gauge(r,b);
  b.append(el("p","dpw-description",r.description),el("p","dpw-disclosure",r.voluntary?"Soutien associatif bénévole · non rémunéré":"Partenariat · conditions à vérifier"));
@@ -66,7 +86,7 @@
  function promotionCard(r,preview=false,destination=undefined){
  const link=el(destination===null?"div":"a","dpw-promotion-link");if(destination!==null){link.href=preview?"#":(destination?.href||trackedCampaignUrl(r));link.target="_blank";link.rel="noopener noreferrer";link.referrerPolicy="no-referrer";link.setAttribute("aria-label",(destination?.label||"Découvrir")+" : "+r.title+" — "+r.author+" (nouvel onglet)");if(preview)link.addEventListener("click",e=>e.preventDefault())}
  const fallback=el("span","dpw-promotion-fallback",r.title+" — "+r.author);
- if(r.image_url&&safeImage(r.image_url)){const im=el("img","dpw-promotion-image");im.alt="";im.width=1280;im.height=720;im.decoding="async";im.referrerPolicy="no-referrer";im.addEventListener("error",()=>link.replaceChildren(fallback));im.src=r.image_url;link.append(im)}else link.append(fallback);
+ if(r.image_url&&safeImage(r.image_url)){const im=el("img","dpw-promotion-image");im.alt="";im.width=1280;im.height=720;if(!preview)im.loading="lazy";im.decoding="async";im.referrerPolicy="no-referrer";displayImage(im,r.image_url,preview,()=>link.replaceChildren(fallback));link.append(im)}else link.append(fallback);
  return link;
  }
  function activeRows(rows,now){const day=new Intl.DateTimeFormat("sv-SE",{timeZone:"Europe/Paris",year:"numeric",month:"2-digit",day:"2-digit"}).format(now);return rows.filter(r=>r.enabled&&r.voluntary&&r.starts_on<=day&&r.ends_on>=day)}
@@ -79,10 +99,10 @@
 
  try{const u=new URL("/rest/v1/partner_widgets",c.supabaseUrl);u.searchParams.set("select",fields);u.searchParams.set("limit","1000");const r=await fetch(u,{headers:{apikey:c.supabaseAnonKey,Prefer:"count=exact"},credentials:"omit",cache:"no-store",referrerPolicy:"no-referrer"});if(!r.ok)throw Error("backend");const rows=await r.json();if(!Array.isArray(rows)||r.headers.get("Content-Range")?.split("/").pop()!==String(rows.length)||!rows.every(valid))throw Error("incomplete");
  const seo=await discover;
- for(const root of roots){const list=root.querySelector("[data-dpw-list]");const eligible=activeRows(rows,new Date());if(root.dataset.dpwSlot==="directory-link"){root.hidden=!eligible.length;continue}const selected=choose(eligible,root.dataset.dpwSlot);if(!list)continue;list.replaceChildren(...selected.map(x=>{
+ for(const root of roots){const list=root.querySelector("[data-dpw-list]");const eligible=activeRows(rows,new Date());if(root.dataset.dpwSlot==="directory-link"){root.hidden=!eligible.length;continue}const selected=choose(eligible,root.dataset.dpwSlot);if(!list)continue;list.replaceChildren(...selected.map((x,index)=>{
  if(root.dataset.dpwSlot==="promotion"){const a=promotionCard(x,false,directoryDestination(x,seo));a.dataset.pmId=x.id;a.dataset.pmPlacement="accueil";a.dataset.pmTarget=x.campaign_url;return a;}
  const destination=root.dataset.dpwSlot==="directory"?directoryDestination(x,seo):undefined;
- const a=card(x,false,destination);a.dataset.pmId=x.id;a.dataset.pmPlacement=root.dataset.dpwSlot==="directory"?"partenaires":"widget";a.dataset.pmTarget=x.campaign_url;
+ const a=card(x,false,destination,root.dataset.dpwSlot==="directory"&&index===0);a.dataset.pmId=x.id;a.dataset.pmPlacement=root.dataset.dpwSlot==="directory"?"partenaires":"widget";a.dataset.pmTarget=x.campaign_url;
  if(destination?.vitrine){
   const name=destination.href.split("/").filter(Boolean).at(-1);
   const fallback=root.querySelector('[data-vitrine-fallback="'+name+'"]');
