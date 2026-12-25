@@ -163,6 +163,7 @@ export function renderAuthorStaticPage({ baseHtml, author, events, generatedAt }
       <div class="author-actions">${sameAs.map((url, index) => `<a class="${index ? "btn-secondary" : "btn-primary author-action-primary"}" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${index ? "Boutique / précommande" : "Vitrine / profil"}</a>`).join("")}<a class="btn-secondary" href="/#agenda">Voir l’agenda</a></div>
       <p class="author-note"><span>Historique des présences indiquées sur Dédicalivres, sous contrôle de modération.</span></p></div>
     </div></article>
+    ${slug === "katell-poquet" && author.validated === true && author.published === true && !author.merged_into ? `<section class="author-note" data-author-partner-link="true" aria-label="Projets soutenus"><p>Découvrir les projets littéraires soutenus par Dédicalivres, dont les campagnes participatives lorsqu’elles sont en cours.</p><a class="btn-secondary" href="/partenaires/">Explorer l’espace partenaires</a></section>` : ""}
     ${renderEventSection("ongoing", "Événements en cours", "Présences en cours indiquées sur Dédicalivres", groups.ongoing)}
     ${renderEventSection("upcoming", "Événements à venir", "Présences à venir indiquées sur Dédicalivres", groups.upcoming)}
     ${renderEventSection("past", "Événements passés", "Historique des présences indiquées sur Dédicalivres", groups.past)}
