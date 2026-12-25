@@ -34,26 +34,35 @@ const metaDescription=r=>{
  const words=clean.slice(0,156).replace(/\s+\S*$/u,"");
  return (words||clean.slice(0,156))+"…";
 };
+export function trackedCampaignUrl(r,medium="widget"){
+ const raw=r?.campaign_url;if(r?.kind!=="ulule"||!['widget','page-campagne'].includes(medium)||typeof raw!=="string")return raw;
+ const hit=raw.match(/^https:\/\/fr\.ulule\.com\/([a-z0-9_-]+)\/?$/i);if(!hit)return raw;
+ const slug=hit[1].toLowerCase().replace(/-+/g,"-");
+ const campaign={"1:le-chien-du-forgeron":241123,"2:orpheus-down-broche-jaspage":240849}[r.id+":"+slug];
+ if(!campaign)return raw;
+ const u=new URL(raw);u.pathname="/"+slug+"/";u.searchParams.set("ul_campaign","presale_"+campaign);u.searchParams.set("ul_source","dedicalivres");u.searchParams.set("ul_medium",medium);return u.href;
+ }
 function page(r){
  const canonical=location(r.id);
+ const tracked=trackedCampaignUrl(r,"page-campagne"),measured=tracked!==r.campaign_url;
  const title=esc(r.title+" · "+r.author+" | Dédicalivres");
  const desc=esc(metaDescription(r));const image=r.image_url?esc(r.image_url):SITE+"/assets/brand/table-rencontres-720.jpg";
  return `<!doctype html>
 <!-- ${MARK} -->
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="fr"${measured?' data-partner-metrics="on"':''}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${title}</title><meta name="description" content="${desc}"><meta name="robots" content="index,follow">
 <link rel="canonical" href="${canonical}"><meta property="og:url" content="${canonical}"><meta property="og:type" content="website"><meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Dédicalivres"><meta property="og:title" content="${title}"><meta property="og:description" content="${desc}"><meta property="og:image" content="${image}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.ico?v=table-02" sizes="any"><link rel="icon" type="image/svg+xml" href="/assets/brand/favicon-table-rencontres.svg"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=table-02">
 <link rel="stylesheet" href="/style.css?v=site-ux-01"><link rel="stylesheet" href="/partner-widgets.css?v=partners-ulule-01">
-<script src="/partenaires/campagnes-config.js" defer></script><script src="/partner-widgets.js?v=partners-ulule-01" defer></script><script src="/partenaires/campagne.js?v=1" defer></script></head>
+<script src="/partenaires/campagnes-config.js" defer></script><script src="/partner-widgets.js?v=partners-ulule-01" defer></script><script src="/partenaires/campagne.js?v=1" defer></script>${measured?'<script src="/partner-metrics.js" defer></script>':''}</head>
 <body><main class="dpw-campaign-page"><nav aria-label="Retour"><a href="/partenaires/">Retour aux projets partenaires</a></nav>
 <p data-dpw-status role="status">Vérification de la disponibilité de la campagne…</p>
-<article data-dpw-campaign="${r.id}" data-revision="${r.revision}" hidden>
+<article data-dpw-campaign="${r.id}" data-revision="${r.revision}" hidden${measured?` data-pm-id="${r.id}" data-pm-placement="vitrine" data-pm-target="${esc(r.campaign_url)}"`:''}>
 <p class="dpw-kicker">FINANCEMENT PARTICIPATIF · ULULE</p><h1>${esc(r.title)}</h1><p class="dpw-author">${esc(r.author)}</p>
 ${r.image_url?`<img class="dpw-image" src="${image}" alt="" decoding="async" referrerpolicy="no-referrer">`:""}
 <div data-gauge-target></div><p class="dpw-description">${esc(r.description)}</p><p class="dpw-disclosure">Soutien associatif bénévole, non rémunéré. Les contributions se font uniquement sur Ulule.</p>
-<a class="dpw-link" href="${esc(r.campaign_url)}" rel="noopener noreferrer" referrerpolicy="no-referrer">Voir la campagne sur Ulule</a>
+<a class="dpw-link" href="${esc(tracked)}" rel="noopener noreferrer" referrerpolicy="no-referrer">Voir la campagne sur Ulule</a>
 </article><noscript>Activez JavaScript pour vérifier si cette campagne est toujours affichée.</noscript>
 </main></body></html>
 `;
