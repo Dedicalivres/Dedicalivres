@@ -1,6 +1,6 @@
 {
-  "base": "f684b434130f53ed90189354e87b214a2a9abe62",
-  "capturedAt": "2026-12-26T20:06:21.991Z",
+  "base": "1f44daaa2e527446d9a1cd4f6ea1a1024df9570d",
+  "capturedAt": "2026-12-26T20:26:35.630Z",
   "today": "2026-12-26",
   "total": 1538,
   "registryCountries": [
@@ -70,7 +70,7 @@
       "id": "FR-local-06",
       "label": "Grand Est",
       "country": "FR",
-      "count": 77
+      "count": 78
     },
     {
       "id": "FR-local-07",
@@ -1076,22 +1076,6 @@
       "status": "past"
     },
     {
-      "id": "d2e1a4eb-838c-435d-a09d-b3f97689fac2",
-      "title": "Dédicace de Philippe Meisburger",
-      "type": "Dédicace",
-      "country_code": "FR",
-      "region": "",
-      "city": "Sierentz",
-      "start_date": "2027-03-27",
-      "end_date": "2027-03-27",
-      "validated": true,
-      "rejected": false,
-      "registration_force_status": null,
-      "website": "https://www.philippemeisburger.fr/dedicaces-et-salons/",
-      "territoryId": null,
-      "status": "future"
-    },
-    {
       "id": "d8a232ea-d1ac-46a8-98d2-cc07627ba8ba",
       "title": "Rencontre et dédicace avec Patricia Abadie",
       "type": "Dédicace",
@@ -1247,22 +1231,6 @@
       "region": "Brabant wallon",
       "start_date": "2027-01-16",
       "end_date": "2027-01-16",
-      "kind": "geography",
-      "reason": "Pays ou territoire absent / hors référentiel. Aucun classement géographique automatique.",
-      "source": null,
-      "checkedOn": null,
-      "published": true,
-      "status": "future"
-    },
-    {
-      "origin": "automatic",
-      "id": "d2e1a4eb-838c-435d-a09d-b3f97689fac2",
-      "title": "Dédicace de Philippe Meisburger",
-      "city": "Sierentz",
-      "country": "FR",
-      "region": "",
-      "start_date": "2027-03-27",
-      "end_date": "2027-03-27",
       "kind": "geography",
       "reason": "Pays ou territoire absent / hors référentiel. Aucun classement géographique automatique.",
       "source": null,
@@ -4317,8 +4285,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Grand Est</h2>\n    <p>Le Grand Est bénéficie d’une vie littéraire riche, portée par ses librairies, salons, festivals, médiathèques et rendez-vous transfrontaliers. Dédicalivres centralise les événements de la région pour faciliter la découverte des prochaines rencontres autour du livre.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Grand Est</h2>\n  <p>La région Grand Est regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-metz.html\">Metz</a> · <a href=\"evenements-litteraires-nancy.html\">Nancy</a> · <a href=\"evenements-litteraires-reims.html\">Reims</a> · <a href=\"evenements-litteraires-strasbourg.html\">Strasbourg</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Grand Est. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Grand Est</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Grand Est ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 77,
-      "upcoming": 23,
+      "total": 78,
+      "upcoming": 24,
       "ongoing": 0,
       "past": 54,
       "undated": 0,
@@ -4395,6 +4363,7 @@
         "a70360f9-c811-4c7b-8ec9-bae4684fd9d0",
         "7bab7493-e313-440c-bebb-3b024109e90b",
         "c3aafdda-11ca-4342-9686-6a5212e946c3",
+        "d2e1a4eb-838c-435d-a09d-b3f97689fac2",
         "e71f348b-b7d8-465d-b899-3b1f3d6cb022",
         "eef82883-5cdf-4529-a84b-0cfdc859a82e",
         "7e2cc867-197e-4e8c-8100-c64c0e69efe4",
