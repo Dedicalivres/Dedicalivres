@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-26T18:46:30.014Z",
+  "capturedAt": "2026-12-26T20:00:48.920Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -8099,7 +8099,7 @@
       "title": "Dédicace d’Éric Coudert",
       "type": "Dédicace",
       "country_code": "FR",
-      "region": "",
+      "region": "Île-de-France",
       "city": "Brétigny-sur-Orge",
       "start_date": "2027-02-03",
       "end_date": "2027-02-03",
@@ -9093,14 +9093,14 @@
       "title": "Les Mystériales de Redon",
       "type": "Festival",
       "country_code": "FR",
-      "region": "",
+      "region": "Bretagne",
       "city": "Redon",
       "start_date": "2027-06-05",
       "end_date": "2027-06-06",
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://mysteriales.fr/reglement-interieur/"
+      "website": "https://mysteriales.fr/"
     },
     {
       "id": "6dd56f2b-4679-49d9-b42f-1a9f927de16b",
@@ -12355,7 +12355,7 @@
       "title": "Dédicace de Jean-Philippe Peyraud et Philippe Berthet · Deux sœurs et un fusil",
       "type": "Dédicace",
       "country_code": "FR",
-      "region": "",
+      "region": "Pays de la Loire",
       "city": "Le Mans",
       "start_date": "2027-01-23",
       "end_date": "2027-01-23",
