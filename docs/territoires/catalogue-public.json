@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-26T10:29:36.193900+00:00",
+  "capturedAt": "2026-12-26T14:15:34.622Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -952,7 +952,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.avranches.fr/agenda/rencontre-exceptionnelle-avec-jean-christophe-rufin/"
+      "website": "https://www.avranches.fr/agenda/rencontre-exceptionnelle-avec-jean-christophe-rufin-2/"
     },
     {
       "id": "0a2f92ba-ad9a-41fe-96bc-ac7e2ad8669c",
@@ -1450,7 +1450,7 @@
       "type": "Autre",
       "country_code": "BE",
       "region": "Bruxelles-Capitale",
-      "city": "Bruxelles",
+      "city": "Etterbeek",
       "start_date": "2027-01-04",
       "end_date": "2027-01-04",
       "validated": true,
