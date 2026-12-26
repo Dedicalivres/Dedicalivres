@@ -334,10 +334,10 @@ print(
 )
 
 
-if len(entries) != len(new) + 1:
-    raise SystemExit(
-        "STOP : sitemap et corpus généré non alignés."
-    )
+# Canonical URLs and physical historical pages are intentionally distinct.
+sys.path.insert(0, str(root / "scripts" / "event-publisher"))
+from verify_canonical_corpus import verify_corpus
+verify_corpus(root, export, {f"evenement/{slug}.html" for slug in manifest_events.values()})
 
 
 if os.environ.get("PUBLICATION_P0_TARGETED") != "true" and os.environ.get("PUBLICATION_TARGETED") != "true":
@@ -442,11 +442,14 @@ print("Canonical map :", len(mapping))
 print("Missing :", len(missing))
 print("Sitemap :", len(entries))
 
-assert len(mapping) == len(pages)
+import sys
+sys.path.insert(0, str(Path("scripts/event-publisher")))
+from verify_canonical_corpus import verify_corpus
 assert not missing
-assert len(entries) == len(pages) + 1
+assert len(set(mapping.values())) == len(mapping)
+verify_corpus(Path.cwd(), Path.cwd(), set(mapping.values()))
 
-for p in pages:
+for p in [Path(name) for name in mapping.values()]:
     html = p.read_text(encoding="utf-8")
 
     assert 'rel="canonical"' in html, p
