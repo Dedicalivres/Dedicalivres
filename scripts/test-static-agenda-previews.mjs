@@ -192,16 +192,15 @@ for (const page of cityPages) {
   }
 }
 
+// Empty-state regression checks follow the current published catalogue, not a
+// frozen assumption that Dijon or Nice will never have events.
 for (const city of ["Avignon", "Dijon", "Nice"]) {
-  const page = cityPages.find(
-    candidate =>
-      candidate.html.includes(`data-city="${city}"`)
-  );
+  const page = cityPages.find(candidate => candidate.html.includes(`data-city="${city}"`));
   assert(page);
-  assert.match(
-    page.html,
-    new RegExp(`Aucun événement actuellement référencé à ${city}`)
-  );
+  const hasPublic = publicEvents.some(event => normalizeCity(event.city) === normalizeCity(city));
+  const emptyLabel = new RegExp(`Aucun événement actuellement référencé à ${city}`);
+  if (hasPublic) assert.doesNotMatch(page.html, emptyLabel);
+  else assert.match(page.html, emptyLabel);
 }
 
 const nonCityTerritories = fs.readdirSync(".")
