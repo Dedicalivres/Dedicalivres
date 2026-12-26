@@ -1,7 +1,7 @@
 {
   "base": "74a6c08f01e3a6f0f40552a192e405a5f10e2bd7",
   "capturedAt": "2026-12-26T20:31:26.625Z",
-  "today": "2026-12-26",
+  "today": "2026-12-27",
   "total": 1538,
   "registryCountries": [
     {
@@ -2010,9 +2010,9 @@
       ],
       "editorial": "",
       "total": 1444,
-      "upcoming": 505,
+      "upcoming": 504,
       "ongoing": 1,
-      "past": 939,
+      "past": 940,
       "undated": 0,
       "cancelled": 0,
       "excluded": 0,
@@ -4830,9 +4830,9 @@
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Normandie</h2>\n    <p>La Normandie accueille de nombreux rendez-vous autour du livre, entre salons, festivals, librairies, médiathèques et rencontres culturelles. Dédicalivres centralise ces événements pour aider les lecteurs à découvrir les prochaines sorties littéraires régionales.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Normandie</h2>\n  <p>La région Normandie regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-rouen.html\">Rouen</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Normandie. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Normandie</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Normandie ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
       "total": 95,
-      "upcoming": 31,
+      "upcoming": 30,
       "ongoing": 1,
-      "past": 64,
+      "past": 65,
       "undated": 0,
       "cancelled": 0,
       "excluded": 0,
