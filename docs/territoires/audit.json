@@ -1,6 +1,6 @@
 {
-  "base": "802b73a73c4482aa135b95d1d664b16cef962cc3",
-  "capturedAt": "2026-12-26T14:31:54.390Z",
+  "base": "7b8fb2e251e04aa21817fafef7a178b0ba023fce",
+  "capturedAt": "2026-12-26T15:29:03.107Z",
   "today": "2026-12-26",
   "total": 1538,
   "registryCountries": [
@@ -82,7 +82,7 @@
       "id": "FR-local-08",
       "label": "Île-de-France",
       "country": "FR",
-      "count": 334
+      "count": 333
     },
     {
       "id": "FR-local-09",
@@ -100,7 +100,7 @@
       "id": "FR-local-11",
       "label": "Occitanie",
       "country": "FR",
-      "count": 106
+      "count": 107
     },
     {
       "id": "FR-local-12",
@@ -2624,6 +2624,7 @@
         "6b9c46b2-e959-42df-b636-86c32e90f582",
         "8768b218-6593-42ac-9211-49b68dd239da",
         "0ca8d320-f4f6-4a44-a0e2-3ad6282828b7",
+        "104df8b2-f968-429f-aaa6-db6d1a51dede",
         "5352e3d4-f156-47c3-9131-f9d08cce014f",
         "003dee42-7453-4c47-aeec-b3986b767e2d",
         "c3af9bac-a762-47a9-b748-d471997dcc19",
@@ -2662,7 +2663,6 @@
         "8c3e7966-ba27-4c29-bf74-91ef3bfbdfcf",
         "284297b3-8855-4105-b95c-5779fa545ce9",
         "c257c086-e80e-4b53-9ec6-7be8a1c96147",
-        "104df8b2-f968-429f-aaa6-db6d1a51dede",
         "3e7af91b-4c92-477c-b9d9-360239e77bf5",
         "f022f981-c787-44ed-8241-3e4ba0fb3ed8",
         "13f86114-0ce8-484f-8108-0c2b6d80cd0b",
@@ -4680,10 +4680,10 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Île-de-France</h2>\n    <p>En Île-de-France, les rencontres littéraires se déploient entre Paris, les librairies indépendantes, les médiathèques, les salons spécialisés et les festivals culturels. Dédicalivres rassemble les événements franciliens pour aider les lecteurs à repérer les prochains rendez-vous autour du livre.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Île-de-France</h2>\n  <p>La région Île-de-France regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-paris.html\">Paris</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Île-de-France. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Île-de-France</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Île-de-France ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 334,
+      "total": 333,
       "upcoming": 119,
       "ongoing": 0,
-      "past": 215,
+      "past": 214,
       "undated": 0,
       "cancelled": 0,
       "excluded": 0,
@@ -4719,7 +4719,6 @@
         "28c751f5-f192-4b16-8c85-3b1867dff8dd",
         "37e9ce42-7fcd-4c8f-bdc1-f09e7a2d4f50",
         "c257c086-e80e-4b53-9ec6-7be8a1c96147",
-        "104df8b2-f968-429f-aaa6-db6d1a51dede",
         "bae4c57d-d266-460c-bdd8-248db010710f",
         "b597c400-63c7-4664-8e2a-b78fb7b58e89",
         "e1de6187-a314-4760-8be4-ac1185e15530",
@@ -5296,10 +5295,10 @@
       "canonical": "https://dedicalivres.fr/evenements-litteraires-occitanie",
       "creation": "",
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Occitanie</h2>\n    <p>L’Occitanie possède une vie culturelle riche, entre grandes villes, festivals, librairies, médiathèques et rendez-vous de proximité. Dédicalivres réunit les événements littéraires de la région pour aider chacun à préparer sa prochaine sortie autour du livre.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Occitanie</h2>\n  <p>La région Occitanie regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-montpellier.html\">Montpellier</a> · <a href=\"evenements-litteraires-toulouse.html\">Toulouse</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Occitanie. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Occitanie</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Occitanie ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 106,
+      "total": 107,
       "upcoming": 24,
       "ongoing": 0,
-      "past": 82,
+      "past": 83,
       "undated": 0,
       "cancelled": 0,
       "excluded": 0,
@@ -5347,6 +5346,7 @@
         "210b51c1-ed4a-4401-98fe-62735d60b40e",
         "a0b6ac70-15bd-457a-8498-2333727f33a0",
         "d1262155-dfb6-43df-87fa-c5b45146941d",
+        "104df8b2-f968-429f-aaa6-db6d1a51dede",
         "c5e7c9b7-0080-4f10-bee9-98315f8b2666",
         "3f50c40b-7893-49ef-a08f-b3a211caaee0",
         "4a6da203-e946-4e55-93da-69cf4d7baae0",

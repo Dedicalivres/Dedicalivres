@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-26T14:31:54.390Z",
+  "capturedAt": "2026-12-26T15:29:03.107Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -1100,13 +1100,13 @@
       "type": "Dédicace",
       "country_code": "FR",
       "region": "Grand Est",
-      "city": "Hartviller",
+      "city": "Hartzviller",
       "start_date": "2026-05-17",
       "end_date": "2026-05-17",
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": ""
+      "website": "https://www.jds.fr/sarrebourg/foires-et-salons/foires/salon-de-la-fete-des-meres-1529067_A"
     },
     {
       "id": "0c09b15d-9d5f-4cf5-a457-98d1a1a08300",
@@ -1558,17 +1558,17 @@
     },
     {
       "id": "104df8b2-f968-429f-aaa6-db6d1a51dede",
-      "title": "8ème Salon du Livre Pyrénéen",
+      "title": "17e Salon du Livre Pyrénéen",
       "type": "Salon",
       "country_code": "FR",
-      "region": "Île-de-France",
-      "city": "BAGNERES-DE-BIGORRE",
-      "start_date": "2026-10-04",
+      "region": "Occitanie",
+      "city": "Bagnères-de-Bigorre",
+      "start_date": "2026-10-03",
       "end_date": "2026-10-04",
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.ffcam.fr/salon-livre-pyreneen.html"
+      "website": "https://www.salondulivre-pyreneen.fr/slp/"
     },
     {
       "id": "1054c16c-c505-44d7-810d-187781546412",
