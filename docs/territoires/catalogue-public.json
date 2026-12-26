@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-26T18:36:35.492Z",
+  "capturedAt": "2026-12-26T18:46:30.014Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -13685,7 +13685,7 @@
       "title": "Rencontre et dédicace avec Johana Gustawsson · Les Ombres de Lidingö",
       "type": "Dédicace",
       "country_code": "FR",
-      "region": "",
+      "region": "Normandie",
       "city": "Rouen",
       "start_date": "2027-01-12",
       "end_date": "2027-01-12",

@@ -1,6 +1,6 @@
 {
-  "base": "a6c447caadf5d5e05cf1d0145d08937cedbab49f",
-  "capturedAt": "2026-12-26T18:36:35.492Z",
+  "base": "d4e13f3141dca07da038d0d4c0dfb37f325e9570",
+  "capturedAt": "2026-12-26T18:46:30.014Z",
   "today": "2026-12-26",
   "total": 1538,
   "registryCountries": [
@@ -88,7 +88,7 @@
       "id": "FR-local-09",
       "label": "Normandie",
       "country": "FR",
-      "count": 94
+      "count": 95
     },
     {
       "id": "FR-local-10",
@@ -1092,22 +1092,6 @@
       "status": "future"
     },
     {
-      "id": "a569bc24-ef77-42df-9d9a-b58f2788ce71",
-      "title": "Rencontre et dédicace avec Johana Gustawsson · Les Ombres de Lidingö",
-      "type": "Dédicace",
-      "country_code": "FR",
-      "region": "",
-      "city": "Rouen",
-      "start_date": "2027-01-12",
-      "end_date": "2027-01-12",
-      "validated": true,
-      "rejected": false,
-      "registration_force_status": null,
-      "website": "https://www.calmann-levy.fr/evenement/johana-gustawsson-rencontres-et-dedicaces/",
-      "territoryId": null,
-      "status": "future"
-    },
-    {
       "id": "ae50c535-922b-4022-b798-7d0fe1c1fa62",
       "title": "Stars Books — 2e édition",
       "type": "Salon",
@@ -1327,22 +1311,6 @@
       "region": "",
       "start_date": "2027-01-09",
       "end_date": "2027-01-10",
-      "kind": "geography",
-      "reason": "Pays ou territoire absent / hors référentiel. Aucun classement géographique automatique.",
-      "source": null,
-      "checkedOn": null,
-      "published": true,
-      "status": "future"
-    },
-    {
-      "origin": "automatic",
-      "id": "a569bc24-ef77-42df-9d9a-b58f2788ce71",
-      "title": "Rencontre et dédicace avec Johana Gustawsson · Les Ombres de Lidingö",
-      "city": "Rouen",
-      "country": "FR",
-      "region": "",
-      "start_date": "2027-01-12",
-      "end_date": "2027-01-12",
       "kind": "geography",
       "reason": "Pays ou territoire absent / hors référentiel. Aucun classement géographique automatique.",
       "source": null,
@@ -5074,8 +5042,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Normandie</h2>\n    <p>La Normandie accueille de nombreux rendez-vous autour du livre, entre salons, festivals, librairies, médiathèques et rencontres culturelles. Dédicalivres centralise ces événements pour aider les lecteurs à découvrir les prochaines sorties littéraires régionales.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Normandie</h2>\n  <p>La région Normandie regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-rouen.html\">Rouen</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Normandie. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Normandie</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Normandie ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 94,
-      "upcoming": 30,
+      "total": 95,
+      "upcoming": 31,
       "ongoing": 1,
       "past": 64,
       "undated": 0,
@@ -5148,6 +5116,7 @@
         "261029ff-6b85-4cf1-b68b-6065aabe0008",
         "0a2b7f14-4274-4348-bfa8-1bf9f1f6b4f0",
         "e51a9de7-a9bc-4b7f-9b30-de3418fc5fb3",
+        "a569bc24-ef77-42df-9d9a-b58f2788ce71",
         "58b4a32f-b800-43e8-be7a-6edf691549ad",
         "e8f19414-4dd3-440b-954c-b945bb288207",
         "baf432ce-ba0b-4813-a96e-3355c581da1d",
