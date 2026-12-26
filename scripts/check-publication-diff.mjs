@@ -1,6 +1,7 @@
 import {authorize as briveAuthorization,manualContext as briveContext,readEvidence as readBriveEvidence} from './brive-edit-policy.mjs';
 import {verifyWorkspace as verifyBriveWorkspace} from './project-brive-edit.mjs';
 import {excludedIds, guardRetiredJobs, ID as RETIRED_ID} from './retired-test-policy.mjs';
+import {hash,readIsolation} from './targeted-source-isolation.mjs';
 import {
   execFileSync,
 } from "node:child_process";
@@ -162,6 +163,22 @@ if (process.env.PUBLICATION_TARGETED === "true") {
   const oldSnapshot = JSON.parse(execFileSync("git", ["show", "HEAD:docs/territoires/catalogue-public.json"], {encoding:"utf8"}));
   const snapshot = JSON.parse(fs.readFileSync("docs/territoires/catalogue-public.json", "utf8"));
   assertCatalog(oldSnapshot, snapshot, allowed);
+  const proof=readIsolation();
+  if(proof) {
+    const file='docs/territoires/public-page-source-hashes.json';
+    const previous=JSON.parse(execFileSync('git',['show','HEAD:'+file],{encoding:'utf8'}));
+    const current=JSON.parse(fs.readFileSync(file,'utf8'));
+    const expected={...previous};
+    const sourceById=new Map(proof.source.map(e=>[e.id,e]));
+    for(const id of allowed) {
+      if(after[id]) {
+        if(!sourceById.has(id))throw Error('STOP : empreinte source sélectionnée absente');
+        expected[id]=hash(sourceById.get(id));
+      } else delete expected[id];
+    }
+    const normalized=x=>JSON.stringify(Object.fromEntries(Object.entries(x).sort()));
+    if(normalized(current)!==normalized(expected))throw Error('STOP : empreinte de fiche tierce modifiée');
+  }
   const referenceDate = JSON.parse(fs.readFileSync("docs/territoires/audit.json", "utf8")).today;
   assertIndex(snapshot, manifest, fs.readFileSync("evenement/index.html", "utf8"), referenceDate);
   assertSitemap(

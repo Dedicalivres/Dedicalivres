@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
-import {sealIsolation,isolatedRows,readIsolation,recheckIsolationQueue} from './targeted-source-isolation.mjs';
+import {sealIsolation,isolatedRows,readIsolation,recheckIsolationQueue,hash} from './targeted-source-isolation.mjs';
 import {assertEnrichment,assertCatalog,selectPublishedRows,parseJobs} from './project-targeted-publication.mjs';
 
 const root=process.cwd(),tmp=fs.mkdtempSync(path.join(os.tmpdir(),'targeted-isolation-')),fixture=path.join(tmp,'repo');
@@ -40,6 +40,7 @@ try {
  const fields='id,title,type,country_code,region,city,start_date,end_date,validated,rejected,registration_force_status,website'.split(',');
  const catalogue={events:old.map(e=>Object.fromEntries(fields.map(k=>[k,e[k]])))};
  fs.writeFileSync(path.join(fixture,'docs/territoires/catalogue-public.json'),JSON.stringify(catalogue));
+ fs.writeFileSync(path.join(fixture,'docs/territoires/public-page-source-hashes.json'),JSON.stringify(Object.fromEntries(old.map(e=>[e.id,hash(e)]))));
  for(const e of old)fs.writeFileSync(path.join(fixture,map[e.id]),page(e));
  git('init','-q');git('add','.');git('-c','user.name=Fixture','-c','user.email=fixture@example.invalid','commit','-qm','fixture');
  const proof=sealIsolation(source,jobs,selected,fixture),file=path.join(tmp,'proof.json');
@@ -59,6 +60,12 @@ try {
  assertCatalog(catalogue,{events:isolatedRows(source,fixture).map(e=>Object.fromEntries(fields.map(k=>[k,e[k]])))},new Set([G,D]));
  fs.writeFileSync(file,JSON.stringify(proof));
  pass('validation tierce déjà publique différée sans modifier page, catalogue ni file');
+ const noJobSource=source.map(e=>e.id===T?{...old[1]}:e);
+ const noJobProof=sealIsolation(noJobSource,selected,selected,fixture);
+ assert.equal(noJobProof.deferred[T].job_id,null);
+ assert.equal(noJobProof.deferred[T].page_sha256,hash(page(old[1])));
+ assert.throws(()=>sealIsolation(noJobSource.map(e=>e.id===T?{...e,description:'divergence non expliquée'}:e),selected,selected,fixture),/source complète inexpliquée/);
+ pass('source complète identique préserve le HTML existant ; changement sans job STOP');
  for(const delta of [{reason:'delete'},{reason:'unpublish'},{status:'RUNNING'},{batch_id:J},{commit_sha:'a'.repeat(40)},{target_event_id:G}]) {
   assert.throws(()=>sealIsolation(source,[...selected,{...jobs[2],...delta}],selected,fixture));}
  pass('job tiers incohérent ou concurrent STOP');

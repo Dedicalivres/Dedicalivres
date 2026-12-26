@@ -7,7 +7,7 @@ import {fileURLToPath} from 'node:url';
 import {businessFingerprint, normalizeMetadata, sitemapEntries, temporalStatus} from './project-p0-publication.mjs';
 import {excludedIds, guardRetiredJobs, ID as RETIRED_ID} from './retired-test-policy.mjs';
 import {verifyFrozenLorientRetirement} from './preview-lorient-test-retirement.mjs';
-import {isolatedRows} from './targeted-source-isolation.mjs';
+import {isolatedRows,hash,readIsolation} from './targeted-source-isolation.mjs';
 import {verifiedLocation,authorizedOrganizerOmission} from './verified-event-locations.mjs';
 
 const MAP = 'docs/territoires/event-canonical-map.json';
@@ -303,6 +303,19 @@ function projectPages(exportRoot) {
   if (read(INDEX) !== baseline(INDEX)) projected = projected.replace(before.get(indexUrl), after.get(indexUrl));
   if (!sameSet(new Set(sitemapEntries(projected).keys()), expected)) stop('sitemap projeté incohérent');
   if (projected !== oldXml) fs.writeFileSync(SITEMAP, projected);
+  const proof=readIsolation();
+  if(proof) {
+    const hashFile='docs/territoires/public-page-source-hashes.json';
+    const hashes=fs.existsSync(hashFile)?json(hashFile):{};
+    const sourceById=new Map(proof.source.map(e=>[e.id,e]));
+    for(const id of allowed) {
+      if(manifest[id]) {
+        if(!sourceById.has(id))stop('empreinte source sélectionnée absente : '+id);
+        hashes[id]=hash(sourceById.get(id));
+      } else delete hashes[id];
+    }
+    fs.writeFileSync(hashFile,JSON.stringify(Object.fromEntries(Object.entries(hashes).sort()),null,2)+'\n');
+  }
   console.log(`PASS projection ciblée : ${allowed.size} événement(s), fiches tierces conservées`);
 }
 

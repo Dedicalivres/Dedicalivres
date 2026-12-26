@@ -41,26 +41,35 @@ export function sealIsolation(source,queue,selected,root=process.cwd(),base=git(
   if(before.size!==catalogue.events.length||before.size!==Object.keys(map).length
       ||Object.keys(map).some(id=>!before.has(id))||new Set(Object.values(map)).size!==before.size)stop('catalogue/canonical incohérent');
   const deferred={};
+  const sourceHashPath='docs/territoires/public-page-source-hashes.json';
+  // This inventory records the full public source, independently of enriched HTML.
+  // An unchanged source must not cause unrelated editorial enrichments to be regenerated.
+  const sourceHashes=fs.existsSync(path.join(root,sourceHashPath))?JSON.parse(blob(root,base,sourceHashPath)):null;
   for(const [id,event] of before) {
     if(selectedIds.has(id))continue;
     const fresh=source.find(e=>e.id===id);
     if(!fresh)stop('événement publié absent de la source : '+id);
     const pending=queue.filter(j=>j.event_id===id||j.target_event_id===id);
     const different=PUBLIC_EVENT_FIELDS.split(',').some(k=>stable(event[k])!==stable(fresh[k]));
-    if(!pending.length) {if(different)stop('divergence inexpliquée : '+id);continue;}
-    if(pending.length!==1)stop('jobs tiers ambigus : '+id);
+    if(!pending.length) {
+      if(different)stop('divergence inexpliquée : '+id);
+      // Older fixtures/editions without a full hash continue through the existing
+      // business fingerprint check; only evidence-backed identical source is frozen.
+      if(!sourceHashes||!sourceHashes[id])continue;
+      if(sourceHashes[id]!==hash(fresh))stop('divergence source complète inexpliquée : '+id);
+    } else if(pending.length!==1)stop('jobs tiers ambigus : '+id);
     const j=pending[0];
     // An already-public validation may be deferred, just like an edit, without claiming it.
     // The existing UUID/canonical and page bytes are sealed below; the live catalogue's
     // previous public fields are retained and the entire queue is rechecked before push.
-    if(!['edit','validation'].includes(j.reason)||j.status!=='PENDING'||j.event_id!==id||j.target_event_id!==id
+    if(j&&(!['edit','validation'].includes(j.reason)||j.status!=='PENDING'||j.event_id!==id||j.target_event_id!==id
         ||!Number.isInteger(j.attempt_count)||j.attempt_count<0||j.attempt_count>=3
-        ||j.batch_id!==null||j.commit_sha!==null||!Number.isFinite(Date.parse(j.requested_at)))stop('job tiers incompatible : '+id);
+        ||j.batch_id!==null||j.commit_sha!==null||!Number.isFinite(Date.parse(j.requested_at))))stop('job tiers incompatible : '+id);
     const page=map[id];
     if(!/^evenement\/[a-z0-9-]+\.html$/.test(page)||page==='evenement/index.html')stop('canonical tiers invalide');
     const html=blob(root,base,page);
     if(!html.includes('data-event-id="'+id+'"')||!html.includes('<link rel="canonical" href="https://dedicalivres.fr/'+page+'">'))stop('identité de fiche tierce incohérente');
-    deferred[id]={job_id:j.id,page,page_sha256:hash(html)};
+    deferred[id]={job_id:j?.id??null,page,page_sha256:hash(html)};
   }
   if(!Number.isFinite(Date.parse(capturedAt)))stop('date de capture invalide');
   return {version:1,base,captured_at:capturedAt,source,queue,selected,deferred,author_source:authors};
