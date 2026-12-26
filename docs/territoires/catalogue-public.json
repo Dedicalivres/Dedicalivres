@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-26T15:29:03.107Z",
+  "capturedAt": "2026-12-26T15:35:19.172Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -1842,7 +1842,7 @@
       "type": "Salon",
       "country_code": "FR",
       "region": "Grand Est",
-      "city": "Saint Remy en Bouzemont",
+      "city": "Saint-Remy-en-Bouzemont-Saint-Genest-et-Isson",
       "start_date": "2026-05-31",
       "end_date": "2026-05-31",
       "validated": true,
@@ -3379,7 +3379,7 @@
     {
       "id": "2784cc6c-4327-4df5-a543-4f82fe94bf34",
       "title": "Festival La Semaine Acadienne : vente dédicace par Michel Charton du livre \"Saint-Aubin-sur-mer, la reine de l'iode\"",
-      "type": "Festival",
+      "type": "Dédicace",
       "country_code": "FR",
       "region": "Normandie",
       "city": "Saint-Aubin-sur-Mer",
@@ -9707,10 +9707,10 @@
     {
       "id": "76e746b1-f5b1-4439-a662-f63bdc0210c6",
       "title": "1er Salon du livre",
-      "type": "Dédicace",
+      "type": "Salon",
       "country_code": "FR",
       "region": "Grand Est",
-      "city": "saint-remy-en-bouzemont",
+      "city": "Saint-Remy-en-Bouzemont-Saint-Genest-et-Isson",
       "start_date": "2026-05-31",
       "end_date": "2026-05-31",
       "validated": true,
