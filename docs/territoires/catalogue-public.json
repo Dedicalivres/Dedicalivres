@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-26T16:02:18.211Z",
+  "capturedAt": "2026-12-26T16:31:01.210Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -13137,16 +13137,16 @@
     {
       "id": "a01689fe-8aa0-4af3-a194-7ba3a5463d6a",
       "title": "Conférence Bernard Werber",
-      "type": "Dédicace",
+      "type": "Rencontre",
       "country_code": "FR",
       "region": "Provence-Alpes-Côte d’Azur",
-      "city": "Marseille 8e Arrondissement",
+      "city": "Marseille",
       "start_date": "2026-08-20",
       "end_date": "2026-08-20",
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "http://www.lesentretiensdelete.fr/"
+      "website": "https://my.weezevent.com/conference-bernard-werber-marseille"
     },
     {
       "id": "a0579a8e-1383-44d7-96cb-fcee88f2f476",
@@ -14805,10 +14805,10 @@
       "title": "Séance de Dédicace du jeune auteur de Bourgogne - Cédric Leroux",
       "type": "Dédicace",
       "country_code": "FR",
-      "region": "Hauts-de-France",
+      "region": "Île-de-France",
       "city": "Varennes-sur-Seine",
       "start_date": "2026-10-03",
-      "end_date": "2026-10-04",
+      "end_date": "2026-10-03",
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
@@ -16878,13 +16878,13 @@
       "type": "Salon",
       "country_code": "FR",
       "region": "Normandie",
-      "city": "Tréport",
+      "city": "Le Tréport",
       "start_date": "2026-05-24",
       "end_date": "2026-05-24",
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": ""
+      "website": "https://www.ville-le-treport.fr/wp-content/uploads/2026/05/228web.pdf#page=4"
     },
     {
       "id": "cac315d3-e10a-4923-af89-377d3ab372e4",
