@@ -397,6 +397,13 @@
       "canonical": "https://dedicalivres.fr/evenements-litteraires-belgique"
     },
     {
+      "file": "evenements-litteraires-berne.html",
+      "region": "Berne",
+      "country": "CH",
+      "city": null,
+      "canonical": "https://dedicalivres.fr/evenements-litteraires-berne"
+    },
+    {
       "file": "evenements-litteraires-bordeaux.html",
       "region": null,
       "country": null,
@@ -416,6 +423,13 @@
       "country": "FR",
       "city": null,
       "canonical": "https://dedicalivres.fr/evenements-litteraires-bretagne"
+    },
+    {
+      "file": "evenements-litteraires-bruxelles.html",
+      "region": "Bruxelles-Capitale",
+      "country": "BE",
+      "city": null,
+      "canonical": "https://dedicalivres.fr/evenements-litteraires-bruxelles"
     },
     {
       "file": "evenements-litteraires-centre-val-de-loire.html",
@@ -453,6 +467,13 @@
       "canonical": "https://dedicalivres.fr/evenements-litteraires-fribourg"
     },
     {
+      "file": "evenements-litteraires-geneve.html",
+      "region": "Genève",
+      "country": "CH",
+      "city": null,
+      "canonical": "https://dedicalivres.fr/evenements-litteraires-geneve"
+    },
+    {
       "file": "evenements-litteraires-grand-est.html",
       "region": "Grand Est",
       "country": "FR",
@@ -479,6 +500,13 @@
       "country": "FR",
       "city": null,
       "canonical": "https://dedicalivres.fr/evenements-litteraires-ile-de-france"
+    },
+    {
+      "file": "evenements-litteraires-jura.html",
+      "region": "Jura",
+      "country": "CH",
+      "city": null,
+      "canonical": "https://dedicalivres.fr/evenements-litteraires-jura"
     },
     {
       "file": "evenements-litteraires-lille.html",
@@ -542,6 +570,13 @@
       "country": null,
       "city": "Nantes",
       "canonical": "https://dedicalivres.fr/evenements-litteraires-nantes"
+    },
+    {
+      "file": "evenements-litteraires-neuchatel.html",
+      "region": "Neuchâtel",
+      "country": "CH",
+      "city": null,
+      "canonical": "https://dedicalivres.fr/evenements-litteraires-neuchatel"
     },
     {
       "file": "evenements-litteraires-nice.html",
@@ -770,22 +805,6 @@
       "website": "https://openagenda.com/fr/librairie-mollat/events/76172325_rencontre-avec-salome-saque-3564944",
       "territoryId": null,
       "status": "past"
-    },
-    {
-      "id": "1c5fa308-82c8-4c4c-af61-ba1102bd428d",
-      "title": "Dédicace de Philippe Berthet – Deux sœurs et un fusil",
-      "type": "Dédicace",
-      "country_code": "BE",
-      "region": "Brabant wallon",
-      "city": "Waterloo",
-      "start_date": "2027-01-16",
-      "end_date": "2027-01-16",
-      "validated": true,
-      "rejected": false,
-      "registration_force_status": null,
-      "website": "https://www.glenat.com/evenement/dedicaces-de-philippe-berthet-waterloo/",
-      "territoryId": null,
-      "status": "future"
     },
     {
       "id": "1c6b161e-f3dc-4d20-acf8-1d70c901840e",
@@ -1108,22 +1127,6 @@
       "status": "past"
     },
     {
-      "id": "e5b02197-14a9-42c2-8270-51e05f61d66b",
-      "title": "Le Goût des Lettres — Martine Rouhart",
-      "type": "Autre",
-      "country_code": "BE",
-      "region": "Brabant wallon",
-      "city": "Beauvechain",
-      "start_date": "2027-04-16",
-      "end_date": "2027-04-16",
-      "validated": true,
-      "rejected": false,
-      "registration_force_status": null,
-      "website": "https://lecentreculturel.be/evenement/le-gout-des-lettres-martine-rouhart/",
-      "territoryId": null,
-      "status": "future"
-    },
-    {
       "id": "ea378059-bf30-4acf-99a6-cfd2602465c0",
       "title": "Rencontre et dédicace avec Mathias Gardet — Nous sommes venus en France",
       "type": "Dédicace",
@@ -1215,38 +1218,6 @@
       "region": "",
       "start_date": "2027-01-09",
       "end_date": "2027-01-10",
-      "kind": "geography",
-      "reason": "Pays ou territoire absent / hors référentiel. Aucun classement géographique automatique.",
-      "source": null,
-      "checkedOn": null,
-      "published": true,
-      "status": "future"
-    },
-    {
-      "origin": "automatic",
-      "id": "1c5fa308-82c8-4c4c-af61-ba1102bd428d",
-      "title": "Dédicace de Philippe Berthet – Deux sœurs et un fusil",
-      "city": "Waterloo",
-      "country": "BE",
-      "region": "Brabant wallon",
-      "start_date": "2027-01-16",
-      "end_date": "2027-01-16",
-      "kind": "geography",
-      "reason": "Pays ou territoire absent / hors référentiel. Aucun classement géographique automatique.",
-      "source": null,
-      "checkedOn": null,
-      "published": true,
-      "status": "future"
-    },
-    {
-      "origin": "automatic",
-      "id": "e5b02197-14a9-42c2-8270-51e05f61d66b",
-      "title": "Le Goût des Lettres — Martine Rouhart",
-      "city": "Beauvechain",
-      "country": "BE",
-      "region": "Brabant wallon",
-      "start_date": "2027-04-16",
-      "end_date": "2027-04-16",
       "kind": "geography",
       "reason": "Pays ou territoire absent / hors référentiel. Aucun classement géographique automatique.",
       "source": null,
@@ -1977,8 +1948,8 @@
       "imageWidth": 1916,
       "imageHeight": 821,
       "editorial": "",
-      "total": 21,
-      "upcoming": 15,
+      "total": 23,
+      "upcoming": 17,
       "ongoing": 0,
       "past": 6,
       "undated": 0,
@@ -1993,6 +1964,7 @@
         "d1b97a71-5900-4ea1-af52-9d0b733974e9",
         "bfd24302-34a8-412a-b4ba-dc9120a48c59",
         "98419b21-1d1b-405b-af8b-73f18f1b4dd9",
+        "1c5fa308-82c8-4c4c-af61-ba1102bd428d",
         "f230e923-8047-40f7-a3a3-e1e3bdf3e145",
         "83d133c8-80b0-4e0d-a496-75209e14d13c",
         "fda0d000-8078-4d5f-a505-e9c468cfcd0f",
@@ -2004,6 +1976,7 @@
         "09bb249d-9e74-447f-b26b-8700c538a3ec",
         "208eebc1-4e61-416d-9225-8982a9e6abdb",
         "f12c95d9-6cab-4210-b25b-10aa3549dcff",
+        "e5b02197-14a9-42c2-8270-51e05f61d66b",
         "811e91ae-7e92-46b2-9513-63f0fd4fdc47",
         "24a9a7b1-5e99-4ead-a184-875e000546d5"
       ]
@@ -5449,8 +5422,8 @@
       "imageWidth": 1916,
       "imageHeight": 821,
       "editorial": "",
-      "total": 21,
-      "upcoming": 15,
+      "total": 23,
+      "upcoming": 17,
       "ongoing": 0,
       "past": 6,
       "undated": 0,
@@ -5465,6 +5438,7 @@
         "d1b97a71-5900-4ea1-af52-9d0b733974e9",
         "bfd24302-34a8-412a-b4ba-dc9120a48c59",
         "98419b21-1d1b-405b-af8b-73f18f1b4dd9",
+        "1c5fa308-82c8-4c4c-af61-ba1102bd428d",
         "f230e923-8047-40f7-a3a3-e1e3bdf3e145",
         "83d133c8-80b0-4e0d-a496-75209e14d13c",
         "fda0d000-8078-4d5f-a505-e9c468cfcd0f",
@@ -5476,6 +5450,7 @@
         "09bb249d-9e74-447f-b26b-8700c538a3ec",
         "208eebc1-4e61-416d-9225-8982a9e6abdb",
         "f12c95d9-6cab-4210-b25b-10aa3549dcff",
+        "e5b02197-14a9-42c2-8270-51e05f61d66b",
         "811e91ae-7e92-46b2-9513-63f0fd4fdc47",
         "24a9a7b1-5e99-4ead-a184-875e000546d5"
       ]
@@ -5536,6 +5511,168 @@
         "b3b77567-bf4b-4275-8819-70afb49ba18c",
         "b325a383-a04b-423f-adda-34dd4d22d223",
         "6e169ad4-8c13-4133-8a5e-c49d7d550393"
+      ]
+    },
+    {
+      "id": "BE-local-01",
+      "label": "Bruxelles-Capitale",
+      "country": "Belgique",
+      "code": "BE",
+      "kind": "region",
+      "file": "evenements-litteraires-bruxelles.html",
+      "countryUrl": "evenements-litteraires-belgique.html",
+      "canonical": "https://dedicalivres.fr/evenements-litteraires-bruxelles",
+      "creation": "",
+      "editorial": "",
+      "intro": "À Bruxelles et dans sa région, retrouvez les dédicaces, salons et rencontres avec des autrices et auteurs. Consultez les dates et les lieux indiqués sur chaque fiche.",
+      "heading": "Les rendez-vous du livre à Bruxelles",
+      "total": 26,
+      "upcoming": 23,
+      "ongoing": 0,
+      "past": 3,
+      "undated": 0,
+      "cancelled": 0,
+      "excluded": 0,
+      "ids": [
+        "1fb9347c-7fb1-4734-8cea-a37c178a1dbe",
+        "a9e84fea-5b7d-4f0f-8f80-ef1b98db8f27",
+        "f55bec3f-3ae5-4488-83a4-cfe50e3448a5",
+        "0f4cb878-2bec-4dfa-8df5-d0db1b23ba85",
+        "fd8b2d42-c93d-4902-b97b-330840b19885",
+        "35ad5eac-46d3-4766-adef-6e7e0f94f028",
+        "363b31a3-5eca-4bfb-a07b-e4bbf4593f5f",
+        "6c6b14aa-30a7-4b46-ac43-3e28999fa486",
+        "561ec617-6da5-4776-acf6-2dc80c4e35d6",
+        "3a5a096e-eb4a-430e-a721-8e0f2db6a15d",
+        "46fdbf78-7a0f-4d0d-81b0-a56780a92273",
+        "e7ab324d-866c-444d-9d5c-48d43fa55180",
+        "00f7995b-964b-4a0b-9002-f5d997b067b3",
+        "03a0b85f-3286-4f39-ac11-85159af19f12",
+        "37f3e220-32aa-41f0-8294-2315878dfc8c",
+        "0c9484b9-09da-408c-ae9b-6d3f9ddfd682",
+        "cc861d08-445e-4203-bd6c-c326d19b7606",
+        "57d339fc-0d0b-49fe-96e5-9dc932804028",
+        "c5f3e87b-407e-4a58-a4ae-097bfc19a283",
+        "9439914a-1f95-4366-b299-10ce84b875b1",
+        "b25f3c28-c41c-477b-83a0-52ebd137e823",
+        "aa31ddb0-cdc3-4f76-ad0b-9e52d05d53be",
+        "d96e8796-0bb3-4515-8744-9f8ded38c59a",
+        "564f4eec-6fcd-4a59-b4f1-daf1c6b0929b",
+        "cfca9af0-44a1-45c4-8dc6-c8c4934a8af8",
+        "af78027d-c6f0-48db-9ca4-c1aa661b1266"
+      ]
+    },
+    {
+      "id": "CH-local-08",
+      "label": "Genève",
+      "country": "Suisse",
+      "code": "CH",
+      "kind": "region",
+      "file": "evenements-litteraires-geneve.html",
+      "countryUrl": "evenements-litteraires-suisse.html",
+      "canonical": "https://dedicalivres.fr/evenements-litteraires-geneve",
+      "creation": "",
+      "editorial": "",
+      "intro": "Dans le canton de Genève, retrouvez les rencontres du livre, les salons et séances de dédicaces référencés par Dédicalivres. Chaque fiche présente la date, la commune et les informations disponibles.",
+      "heading": "Les rendez-vous du livre à Genève",
+      "total": 13,
+      "upcoming": 13,
+      "ongoing": 0,
+      "past": 0,
+      "undated": 0,
+      "cancelled": 0,
+      "excluded": 0,
+      "ids": [
+        "368edbde-58cd-46d4-af24-82b7b4fe01a2",
+        "817ab65d-5c12-4da7-a4bf-9bd87ec6a1d1",
+        "7dcc1f6d-f855-4ccd-a647-dd021d9e6144",
+        "4761e574-4cd8-4f13-b49d-d4d45623a9b8",
+        "404e09ed-7503-444d-92bc-37847740b81e",
+        "bce52c11-6425-4d0f-96f9-a1d88ae5bb03",
+        "c9f4ff43-f22b-4d70-a5e0-303c55952f26",
+        "fe88cc22-decf-4979-b7e1-0fdc38860d87",
+        "62de7698-e0f3-4c3d-8f1a-f3ff90cb40e9",
+        "2696239c-ed24-4233-89e2-d9802191e5fa",
+        "e04021af-1df7-4ae2-a441-d6d77a758569",
+        "5495037a-ff80-43ff-8ec7-70ae133060b8",
+        "333a6fcc-da1b-4f7d-9d3c-d8b1af4b8712"
+      ]
+    },
+    {
+      "id": "CH-local-06",
+      "label": "Berne",
+      "country": "Suisse",
+      "code": "CH",
+      "kind": "region",
+      "file": "evenements-litteraires-berne.html",
+      "countryUrl": "evenements-litteraires-suisse.html",
+      "canonical": "https://dedicalivres.fr/evenements-litteraires-berne",
+      "creation": "",
+      "editorial": "",
+      "intro": "Retrouvez les rencontres littéraires, salons du livre et séances de dédicaces dans le canton de Berne. Les fiches indiquent les communes, les dates et les renseignements disponibles.",
+      "heading": "Les rendez-vous du livre dans le canton de Berne",
+      "total": 2,
+      "upcoming": 2,
+      "ongoing": 0,
+      "past": 0,
+      "undated": 0,
+      "cancelled": 0,
+      "excluded": 0,
+      "ids": [
+        "e0a5bfd9-0766-4d3d-b9b5-b594b3f134e7",
+        "cf503c53-112e-4b98-b3ed-fb3d72741ecb"
+      ]
+    },
+    {
+      "id": "CH-local-11",
+      "label": "Jura",
+      "country": "Suisse",
+      "code": "CH",
+      "kind": "region",
+      "file": "evenements-litteraires-jura.html",
+      "countryUrl": "evenements-litteraires-suisse.html",
+      "canonical": "https://dedicalivres.fr/evenements-litteraires-jura",
+      "creation": "",
+      "editorial": "",
+      "intro": "Retrouvez les rencontres littéraires, salons du livre et séances de dédicaces dans le canton du Jura. Les fiches indiquent les communes, les dates et les renseignements disponibles.",
+      "heading": "Les rendez-vous du livre dans le canton du Jura",
+      "total": 3,
+      "upcoming": 3,
+      "ongoing": 0,
+      "past": 0,
+      "undated": 0,
+      "cancelled": 0,
+      "excluded": 0,
+      "ids": [
+        "787a4808-bd06-417d-b528-0c08a1ba8718",
+        "08db0636-25b2-4d90-88a8-f0cfad457a41",
+        "a56578bc-dabd-415f-954b-5e9f70acdfb9"
+      ]
+    },
+    {
+      "id": "CH-local-13",
+      "label": "Neuchâtel",
+      "country": "Suisse",
+      "code": "CH",
+      "kind": "region",
+      "file": "evenements-litteraires-neuchatel.html",
+      "countryUrl": "evenements-litteraires-suisse.html",
+      "canonical": "https://dedicalivres.fr/evenements-litteraires-neuchatel",
+      "creation": "",
+      "editorial": "",
+      "intro": "Retrouvez les rencontres littéraires, salons du livre et séances de dédicaces dans le canton de Neuchâtel. Les fiches indiquent les communes, les dates et les renseignements disponibles.",
+      "heading": "Les rendez-vous du livre dans le canton de Neuchâtel",
+      "total": 3,
+      "upcoming": 3,
+      "ongoing": 0,
+      "past": 0,
+      "undated": 0,
+      "cancelled": 0,
+      "excluded": 0,
+      "ids": [
+        "9815c1f9-04b6-417a-af29-91fa6ad06870",
+        "00117d3c-4b79-4946-8b4a-67760a125a70",
+        "b4bdf156-559e-472b-ba40-1f9eb7e4f785"
       ]
     }
   ]

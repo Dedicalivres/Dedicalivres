@@ -353,5 +353,76 @@ export const territories = [
     "imageWidth": 1916,
     "imageHeight": 821,
     "editorial": ""
+  },
+  {
+    "id": "BE-local-01",
+    "label": "Bruxelles-Capitale",
+    "country": "Belgique",
+    "code": "BE",
+    "kind": "region",
+    "file": "evenements-litteraires-bruxelles.html",
+    "countryUrl": "evenements-litteraires-belgique.html",
+    "canonical": "https://dedicalivres.fr/evenements-litteraires-bruxelles",
+    "creation": "",
+    "editorial": "",
+    "intro": "À Bruxelles et dans sa région, retrouvez les dédicaces, salons et rencontres avec des autrices et auteurs. Consultez les dates et les lieux indiqués sur chaque fiche.",
+    "heading": "Les rendez-vous du livre à Bruxelles"
+  },
+  {
+    "id": "CH-local-08",
+    "label": "Genève",
+    "country": "Suisse",
+    "code": "CH",
+    "kind": "region",
+    "file": "evenements-litteraires-geneve.html",
+    "countryUrl": "evenements-litteraires-suisse.html",
+    "canonical": "https://dedicalivres.fr/evenements-litteraires-geneve",
+    "creation": "",
+    "editorial": "",
+    "intro": "Dans le canton de Genève, retrouvez les rencontres du livre, les salons et séances de dédicaces référencés par Dédicalivres. Chaque fiche présente la date, la commune et les informations disponibles.",
+    "heading": "Les rendez-vous du livre à Genève"
   }
+,
+{
+  "id": "CH-local-06",
+  "label": "Berne",
+  "country": "Suisse",
+  "code": "CH",
+  "kind": "region",
+  "file": "evenements-litteraires-berne.html",
+  "countryUrl": "evenements-litteraires-suisse.html",
+  "canonical": "https://dedicalivres.fr/evenements-litteraires-berne",
+  "creation": "",
+  "editorial": "",
+  "intro": "Retrouvez les rencontres littéraires, salons du livre et séances de dédicaces dans le canton de Berne. Les fiches indiquent les communes, les dates et les renseignements disponibles.",
+  "heading": "Les rendez-vous du livre dans le canton de Berne"
+},
+{
+  "id": "CH-local-11",
+  "label": "Jura",
+  "country": "Suisse",
+  "code": "CH",
+  "kind": "region",
+  "file": "evenements-litteraires-jura.html",
+  "countryUrl": "evenements-litteraires-suisse.html",
+  "canonical": "https://dedicalivres.fr/evenements-litteraires-jura",
+  "creation": "",
+  "editorial": "",
+  "intro": "Retrouvez les rencontres littéraires, salons du livre et séances de dédicaces dans le canton du Jura. Les fiches indiquent les communes, les dates et les renseignements disponibles.",
+  "heading": "Les rendez-vous du livre dans le canton du Jura"
+},
+{
+  "id": "CH-local-13",
+  "label": "Neuchâtel",
+  "country": "Suisse",
+  "code": "CH",
+  "kind": "region",
+  "file": "evenements-litteraires-neuchatel.html",
+  "countryUrl": "evenements-litteraires-suisse.html",
+  "canonical": "https://dedicalivres.fr/evenements-litteraires-neuchatel",
+  "creation": "",
+  "editorial": "",
+  "intro": "Retrouvez les rencontres littéraires, salons du livre et séances de dédicaces dans le canton de Neuchâtel. Les fiches indiquent les communes, les dates et les renseignements disponibles.",
+  "heading": "Les rendez-vous du livre dans le canton de Neuchâtel"
+}
 ];

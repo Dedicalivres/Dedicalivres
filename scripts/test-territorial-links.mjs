@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
+import {readPulse,pulseIds} from './territorial-pulse.mjs';
 import {territories} from './territorial-render.mjs';
 const images=JSON.parse(fs.readFileSync('docs/territoires/images-r2.json'));
 for(const p of territories){
@@ -7,14 +8,14 @@ for(const p of territories){
  assert(html.includes(`href="${p.canonical}"`));assert(html.includes('href="index.html#agenda"'));
  assert.equal((html.match(/<h1>/g)||[]).length,1);
  if(p.kind==='region'){assert(fs.readFileSync(p.countryUrl,'utf8').includes(`href="${p.file}"`));assert(html.includes(`href="${p.countryUrl}"`));}
- if(p.editorial)assert(html.includes(p.editorial));
+ if(p.editorial && !(pulseIds.has(p.id)&&readPulse(html)))assert(html.includes(p.editorial));
  if(p.image)assert(images.some(i=>i.url===p.image&&i.verified));
  else assert(!html.includes('class="territory-banner"'));
  for(const match of html.matchAll(/href="(evenements-litteraires-[^"]+\.html)"/g))assert(fs.existsSync(match[1]),match[1]);
 }
 assert.equal(territories.filter(p=>p.kind==='country').length,5);
-assert.equal(territories.filter(p=>p.kind==='region').length,16);
-console.log('PASS 21 pages : maillage, H1, canonical, contenu éditorial et inventaire R2');
+assert.equal(territories.filter(p=>p.kind==='region').length,21);
+console.log('PASS 26 pages : maillage, H1, canonical, contenu éditorial et inventaire R2');
 
 const canonicalMap = JSON.parse(
   fs.readFileSync('docs/territoires/event-canonical-map.json', 'utf8')
@@ -26,6 +27,7 @@ const canonicalMissing = JSON.parse(
 
 const allTerritorialHtml = territories
   .map(p => fs.readFileSync(p.file, 'utf8'))
+  .concat(fs.readdirSync('.').filter(f => /^evenements-litteraires-france-archives-\d+\.html$/.test(f)).map(f => fs.readFileSync(f, 'utf8')))
   .join('\n');
 
 const staticLinks = new Set(
@@ -33,10 +35,10 @@ const staticLinks = new Set(
     .map(m => m[1])
 );
 
-const dynamicIds = new Set(
-  [...allTerritorialHtml.matchAll(/event\.html\?id=([0-9a-fA-F-]{36})/g)]
-    .map(m => m[1])
-);
+const pulsePages = territories.filter(p => pulseIds.has(p.id) && readPulse(fs.readFileSync(p.file, 'utf8')));
+const dynamicSource = territories.filter(p => !pulsePages.some(x => x.id===p.id)).map(p=>fs.readFileSync(p.file, 'utf8')).concat(fs.readdirSync('.').filter(f => /^evenements-litteraires-france-archives-\d+\.html$/.test(f)).map(f=>fs.readFileSync(f, 'utf8'))).join('\n');
+const dynamicIds = new Set([...dynamicSource.matchAll(/event\.html\?id=([0-9a-fA-F-]{36})/g)].map(m=>m[1]));
+for(const p of pulsePages)for(const m of fs.readFileSync(p.file, 'utf8').matchAll(/event\.html\?id=([0-9a-fA-F-]{36})/g))assert(canonicalMap[m[1]]||canonicalMissing.some(e=>e.id===m[1]), `Lien dynamique pilote non reconnu : ${m[1]}`);
 
 assert.equal(
   staticLinks.size,

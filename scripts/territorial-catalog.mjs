@@ -6,8 +6,10 @@ export function territoryFor(event, registry) {
   if(!country || !region)return null;
   // An alias typographique (d'Azur / d’Azur) ne doit pas produire une fausse alerte.
   // Le pays explicite reste obligatoire : aucune inférence à partir de la ville.
-  return country.territories.find(t=>t.label===region)
-    ?? country.territories.find(t=>normalize(t.label)===normalize(region))
+  // Exact Belgian province-to-region alias: government source, no inference from city.
+  const canonicalRegion=event.country_code==='BE' && normalize(region)==='brabantwallon' ? 'Wallonie' : region;
+  return country.territories.find(t=>t.label===canonicalRegion)
+    ?? country.territories.find(t=>normalize(t.label)===normalize(canonicalRegion))
     ?? null;
 }
 export function validDate(value) {

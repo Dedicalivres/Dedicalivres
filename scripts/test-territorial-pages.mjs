@@ -34,7 +34,7 @@ const audit=JSON.parse(fs.readFileSync('docs/territoires/audit.json'));
 const expectedTerritorialLastmod=audit.today;
 const livePilot=(p,html)=>pulseIds.has(p.id)?readPulse(html):null;
 const dateLimit=(p,html)=>livePilot(p,html)?parisDay():expectedTerritorialLastmod;
-assert.equal(territories.length,21,'21 territoires attendus');
+assert.equal(territories.length,26,'26 territoires attendus');
 for(const p of territories){
  const matches=sitemapEntries.filter(entry=>entry.loc===p.canonical);
  assert.equal(matches.length,1,`${p.canonical}: présence unique dans sitemap.xml`);
@@ -72,7 +72,7 @@ for(const p of audit.territorialPages){
  assert.equal((html.match(/rel="canonical"/g)||[]).length,1);
  canonicals.add(canonical);
  assert.equal((html.match(/<h1>/g)||[]).length,1);
- assert(html.includes(`<h1>Les rendez-vous du livre en ${p.label}</h1>`));
+ assert(html.includes(`<h1>${p.heading || `Les rendez-vous du livre en ${p.label}`}</h1>`));
  const structured=JSON.parse(html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
  assert.equal(structured['@type'],'CollectionPage');
  assert.equal(structured.url,p.canonical);
@@ -120,7 +120,7 @@ for(const p of audit.pilots){
  const description=html.match(/<meta name="description" content="([^"]+)"/)[1];
  for(const term of ['Dédicalivres','salons du livre','festivals','dédicaces','rencontres littéraires','à venir',p.label,p.country])assert(description.includes(term),`${p.label}: ${term}`);
  assert.equal((html.match(/<h1>/g)||[]).length,1);
- assert(html.includes(`<h1>Les rendez-vous du livre en ${p.label}</h1>`));
+ assert(html.includes(`<h1>${p.heading || `Les rendez-vous du livre en ${p.label}`}</h1>`));
  const structured=JSON.parse(html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
  assert.equal(structured['@type'],'CollectionPage');
  assert.equal(structured.url,p.canonical);
@@ -142,7 +142,7 @@ for(const p of audit.pilots){
  for(const id of ids){
  const e=source.get(id);
  assert.equal(e.country_code,p.code);
- assert.equal(e.region,p.label);
+ assert.equal(territoryFor(e,registry)?.id,p.id);
  assert(canonicalMap[id],`Canonical statique absent pour ${id}`);
  assert(
   html.includes(`href="${canonicalMap[id]}"`),
@@ -167,7 +167,7 @@ assert.equal(mons.start_date,'2026-09-26');assert.equal(mons.end_date,'2026-09-2
 assert(!analyzeQuality(snapshot.events,registry,observations,'2026-09-23').some(e=>e.id===mons.id));
 assert(analyzeQuality([{...mons,start_date:'2026-09-27'}],registry,observations,'2026-09-23').some(e=>e.id===mons.id));
 for(const p of audit.pilots){
- const published=snapshot.events.filter(e=>e.validated===true&&e.rejected===false&&e.country_code===p.code&&e.region===p.label);
+ const published=snapshot.events.filter(e=>e.validated===true&&e.rejected===false&&e.country_code===p.code&&territoryFor(e,registry)?.id===p.id);
  assert.deepEqual([...p.ids].sort(),published.map(e=>e.id).sort());
 }
 const invalid={...base,start_date:'invalid',end_date:null};
