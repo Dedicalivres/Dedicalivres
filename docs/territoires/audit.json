@@ -1,6 +1,6 @@
 {
-  "base": "aff4a68130b8367b4be51676f3dc78de9b8b8081",
-  "capturedAt": "2026-12-26T14:25:40.603Z",
+  "base": "802b73a73c4482aa135b95d1d664b16cef962cc3",
+  "capturedAt": "2026-12-26T14:31:54.390Z",
   "today": "2026-12-26",
   "total": 1538,
   "registryCountries": [
@@ -76,13 +76,13 @@
       "id": "FR-local-07",
       "label": "Hauts-de-France",
       "country": "FR",
-      "count": 88
+      "count": 86
     },
     {
       "id": "FR-local-08",
       "label": "Île-de-France",
       "country": "FR",
-      "count": 332
+      "count": 334
     },
     {
       "id": "FR-local-09",
@@ -4570,10 +4570,10 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Hauts-de-France</h2>\n    <p>Dans les Hauts-de-France, les salons du livre, festivals, librairies et médiathèques font vivre les rencontres entre autrices, auteurs et lectorat. Dédicalivres rassemble les événements littéraires de la région pour aider chacun à trouver son prochain rendez-vous.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Hauts-de-France</h2>\n  <p>La région Hauts-de-France regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-lille.html\">Lille</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Hauts-de-France. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Hauts-de-France</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Hauts-de-France ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 88,
+      "total": 86,
       "upcoming": 24,
       "ongoing": 0,
-      "past": 64,
+      "past": 62,
       "undated": 0,
       "cancelled": 0,
       "excluded": 0,
@@ -4590,7 +4590,6 @@
         "fb26413b-00b6-4372-8c23-f405d6c6c828",
         "f8790660-fcc5-465a-b202-b7b6998c60cd",
         "1677dbfe-6616-408c-9190-df6085024a27",
-        "4527f9f8-e769-45e0-b6bf-e17141c7f157",
         "f48a1091-89b2-4de9-8442-0985e3380ff1",
         "dec9b37b-90e5-4263-92f2-30e5c111a98b",
         "29f8b71d-f0a3-464b-8cfd-51c683f1eec6",
@@ -4614,7 +4613,6 @@
         "a0de7dac-b508-4c3b-a6b9-037b5f351fdf",
         "76c8c0d9-6d6e-4c48-989e-3860caf9c4dd",
         "4c8eb9e4-d09c-4aa1-b399-78c681dc8933",
-        "37e9ce42-7fcd-4c8f-bdc1-f09e7a2d4f50",
         "b30e0e81-5254-4e9a-a023-d37077bb3b05",
         "f66f6a44-28a7-4021-a081-a65d0e51bf0a",
         "10e71fba-065f-469e-af08-ff1dc863c967",
@@ -4682,10 +4680,10 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Île-de-France</h2>\n    <p>En Île-de-France, les rencontres littéraires se déploient entre Paris, les librairies indépendantes, les médiathèques, les salons spécialisés et les festivals culturels. Dédicalivres rassemble les événements franciliens pour aider les lecteurs à repérer les prochains rendez-vous autour du livre.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Île-de-France</h2>\n  <p>La région Île-de-France regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-paris.html\">Paris</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Île-de-France. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Île-de-France</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Île-de-France ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 332,
+      "total": 334,
       "upcoming": 119,
       "ongoing": 0,
-      "past": 213,
+      "past": 215,
       "undated": 0,
       "cancelled": 0,
       "excluded": 0,
@@ -4695,6 +4693,7 @@
         "e7b8647f-c99e-4146-aad6-f14da4bd2da9",
         "87ba796c-41ba-48a5-a1f7-b867535adc3f",
         "352a4601-5797-41f3-b677-09651047d3e1",
+        "4527f9f8-e769-45e0-b6bf-e17141c7f157",
         "ad1c1061-45ff-431a-9d3f-1fd27c792d78",
         "85ed0169-d8ab-467c-9da9-3043c9800f9f",
         "d4d21f8f-b7ad-42bd-a18b-10d6acc3f2ec",
@@ -4718,6 +4717,7 @@
         "0ca8d320-f4f6-4a44-a0e2-3ad6282828b7",
         "809bc8f1-0966-455c-9314-f36591eaa98e",
         "28c751f5-f192-4b16-8c85-3b1867dff8dd",
+        "37e9ce42-7fcd-4c8f-bdc1-f09e7a2d4f50",
         "c257c086-e80e-4b53-9ec6-7be8a1c96147",
         "104df8b2-f968-429f-aaa6-db6d1a51dede",
         "bae4c57d-d266-460c-bdd8-248db010710f",

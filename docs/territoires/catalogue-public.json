@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-26T14:25:40.603Z",
+  "capturedAt": "2026-12-26T14:31:54.390Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -4711,7 +4711,7 @@
       "title": "Séance de Dédicace du jeune auteur de Bourgogne - Cédric Leroux",
       "type": "Dédicace",
       "country_code": "FR",
-      "region": "Hauts-de-France",
+      "region": "Île-de-France",
       "city": "Varennes-sur-Seine",
       "start_date": "2026-10-03",
       "end_date": "2026-10-03",
@@ -5719,7 +5719,7 @@
       "title": "Nuit Blanche des Livres, 12ème édition",
       "type": "Salon",
       "country_code": "FR",
-      "region": "Hauts-de-France",
+      "region": "Île-de-France",
       "city": "La Garenne-Colombes",
       "start_date": "2026-06-26",
       "end_date": "2026-06-26",
