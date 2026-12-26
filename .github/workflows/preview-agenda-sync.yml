@@ -15,7 +15,6 @@ jobs:
     timeout-minutes: 10
     env:
       PYTHONDONTWRITEBYTECODE: '1'
-      AGENDA_REPORT: ${{ runner.temp }}/agenda-sync-report.json
     steps:
       - uses: actions/checkout@v4
         with:
@@ -26,7 +25,7 @@ jobs:
       - name: Test release guards
         run: python3 scripts/event-publisher/test-preview-agenda-sync.py
       - name: Preview the public validated catalogue only
-        run: python3 scripts/event-publisher/preview-agenda-sync.py
+        run: AGENDA_REPORT="$RUNNER_TEMP/agenda-sync-report.json" python3 scripts/event-publisher/preview-agenda-sync.py
       - name: Save audit result (public data only)
         if: always()
         uses: actions/upload-artifact@v4
