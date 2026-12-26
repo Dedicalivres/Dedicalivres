@@ -1,6 +1,6 @@
 {
-  "base": "84b4792bcf5c030bf89b3d79eff6201c9c22c322",
-  "capturedAt": "2026-12-26T20:00:48.920Z",
+  "base": "f684b434130f53ed90189354e87b214a2a9abe62",
+  "capturedAt": "2026-12-26T20:06:21.991Z",
   "today": "2026-12-26",
   "total": 1538,
   "registryCountries": [
@@ -46,7 +46,7 @@
       "id": "FR-local-02",
       "label": "Bourgogne-Franche-Comté",
       "country": "FR",
-      "count": 39
+      "count": 40
     },
     {
       "id": "FR-BRE",
@@ -82,7 +82,7 @@
       "id": "FR-local-08",
       "label": "Île-de-France",
       "country": "FR",
-      "count": 335
+      "count": 336
     },
     {
       "id": "FR-local-09",
@@ -1012,38 +1012,6 @@
       "status": "past"
     },
     {
-      "id": "99c7b7f8-4d18-4459-8c8b-13154d3c126b",
-      "title": "Salon du livre et de la BD",
-      "type": "Salon",
-      "country_code": "FR",
-      "region": "",
-      "city": "Mennecy",
-      "start_date": "2027-06-12",
-      "end_date": "2027-06-13",
-      "validated": true,
-      "rejected": false,
-      "registration_force_status": null,
-      "website": "https://www.salondulivreidf.com/infos-pratiques",
-      "territoryId": null,
-      "status": "future"
-    },
-    {
-      "id": "9bcdbe6e-2f62-4b55-a255-4535503efdd4",
-      "title": "Voyage en Livres",
-      "type": "Salon",
-      "country_code": "FR",
-      "region": "",
-      "city": "La Clayette",
-      "start_date": "2027-04-03",
-      "end_date": "2027-04-04",
-      "validated": true,
-      "rejected": false,
-      "registration_force_status": null,
-      "website": "https://www.voyageenlivres.com/",
-      "territoryId": null,
-      "status": "future"
-    },
-    {
       "id": "ae50c535-922b-4022-b798-7d0fe1c1fa62",
       "title": "Stars Books — 2e édition",
       "type": "Salon",
@@ -1304,22 +1272,6 @@
     },
     {
       "origin": "automatic",
-      "id": "9bcdbe6e-2f62-4b55-a255-4535503efdd4",
-      "title": "Voyage en Livres",
-      "city": "La Clayette",
-      "country": "FR",
-      "region": "",
-      "start_date": "2027-04-03",
-      "end_date": "2027-04-04",
-      "kind": "geography",
-      "reason": "Pays ou territoire absent / hors référentiel. Aucun classement géographique automatique.",
-      "source": null,
-      "checkedOn": null,
-      "published": true,
-      "status": "future"
-    },
-    {
-      "origin": "automatic",
       "id": "e5b02197-14a9-42c2-8270-51e05f61d66b",
       "title": "Le Goût des Lettres — Martine Rouhart",
       "city": "Beauvechain",
@@ -1327,22 +1279,6 @@
       "region": "Brabant wallon",
       "start_date": "2027-04-16",
       "end_date": "2027-04-16",
-      "kind": "geography",
-      "reason": "Pays ou territoire absent / hors référentiel. Aucun classement géographique automatique.",
-      "source": null,
-      "checkedOn": null,
-      "published": true,
-      "status": "future"
-    },
-    {
-      "origin": "automatic",
-      "id": "99c7b7f8-4d18-4459-8c8b-13154d3c126b",
-      "title": "Salon du livre et de la BD",
-      "city": "Mennecy",
-      "country": "FR",
-      "region": "",
-      "start_date": "2027-06-12",
-      "end_date": "2027-06-13",
       "kind": "geography",
       "reason": "Pays ou territoire absent / hors référentiel. Aucun classement géographique automatique.",
       "source": null,
@@ -3981,8 +3917,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Bourgogne-Franche-Comté</h2>\n    <p>La Bourgogne-Franche-Comté fait vivre le livre à travers ses librairies, médiathèques, salons, festivals et rencontres culturelles. Dédicalivres rassemble les rendez-vous littéraires de la région pour aider les lecteurs à découvrir les événements proches de chez eux.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Bourgogne-Franche-Comté</h2>\n  <p>La région Bourgogne-Franche-Comté regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-dijon.html\">Dijon</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Bourgogne-Franche-Comté. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Bourgogne-Franche-Comté</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Bourgogne-Franche-Comté ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 39,
-      "upcoming": 11,
+      "total": 40,
+      "upcoming": 12,
       "ongoing": 0,
       "past": 28,
       "undated": 0,
@@ -4027,7 +3963,8 @@
         "c789b145-920c-4ae8-a947-792318e64567",
         "6264160a-5cb3-445f-8bcc-3b1a786aa4b9",
         "a350e552-a6db-459c-bbd5-d9a805417e75",
-        "d1a73ec9-255f-49a5-9991-50e7f9c3ced9"
+        "d1a73ec9-255f-49a5-9991-50e7f9c3ced9",
+        "9bcdbe6e-2f62-4b55-a255-4535503efdd4"
       ]
     },
     {
@@ -4590,8 +4527,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Île-de-France</h2>\n    <p>En Île-de-France, les rencontres littéraires se déploient entre Paris, les librairies indépendantes, les médiathèques, les salons spécialisés et les festivals culturels. Dédicalivres rassemble les événements franciliens pour aider les lecteurs à repérer les prochains rendez-vous autour du livre.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Île-de-France</h2>\n  <p>La région Île-de-France regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-paris.html\">Paris</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Île-de-France. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Île-de-France</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Île-de-France ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 335,
-      "upcoming": 120,
+      "total": 336,
+      "upcoming": 121,
       "ongoing": 0,
       "past": 215,
       "undated": 0,
@@ -4932,6 +4869,7 @@
         "68b1321d-a7ad-4080-a694-da4aadea353d",
         "ebb4b30e-64f6-414c-b9cd-c6265c438daf",
         "91d65efb-ebf4-476e-a6a0-fd3532b208d5",
+        "99c7b7f8-4d18-4459-8c8b-13154d3c126b",
         "dcff7ee2-38be-4686-9a05-cd01b0ec86e5"
       ]
     },

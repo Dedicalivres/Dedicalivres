@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-26T20:00:48.920Z",
+  "capturedAt": "2026-12-26T20:06:21.991Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -12460,7 +12460,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.mobilis-paysdelaloire.fr/agenda/derangement-genres-claudine-galea-christopher-alexander"
+      "website": "https://maisondelapoesie-nantes.com/derangement-des-genres/"
     },
     {
       "id": "9815c1f9-04b6-417a-af29-91fa6ad06870",
@@ -12593,7 +12593,7 @@
       "title": "Salon du livre et de la BD",
       "type": "Salon",
       "country_code": "FR",
-      "region": "",
+      "region": "Île-de-France",
       "city": "Mennecy",
       "start_date": "2027-06-12",
       "end_date": "2027-06-13",
@@ -12817,7 +12817,7 @@
       "title": "Voyage en Livres",
       "type": "Salon",
       "country_code": "FR",
-      "region": "",
+      "region": "Bourgogne-Franche-Comté",
       "city": "La Clayette",
       "start_date": "2027-04-03",
       "end_date": "2027-04-04",
