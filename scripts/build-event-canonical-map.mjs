@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import {execFileSync} from "node:child_process";
 
 const ROOT = process.cwd();
 const EVENT_DIR = path.join(ROOT, "evenement");
@@ -134,7 +135,20 @@ if (fs.existsSync(SNAPSHOT_FILE)) {
     .filter((id) => !publicIds.has(id))
     .sort();
 
-  if (missing.length || extra.length) {
+  // Historical HTML retained outside the public sitemap is not a public event.
+  // Accept only an already tracked, byte-identical page that was not canonical.
+  if(extra.length) {
+    const oldMap=JSON.parse(execFileSync("git",["show","HEAD:docs/territoires/event-canonical-map.json"],{encoding:"utf8"}));
+    const indexed=new Set(Object.values(oldMap));
+    for(const id of extra) {
+      const file=discovered.get(id);
+      if(indexed.has(file))throw Error("Archive auparavant canonique non autorisée : "+file);
+      const old=execFileSync("git",["show","HEAD:"+file]);
+      if(!old.equals(fs.readFileSync(file)))throw Error("Archive hors catalogue modifiée : "+file);
+      delete output[id];
+    }
+  }
+  if (missing.length) {
     console.error(
       JSON.stringify(
         {
@@ -165,5 +179,5 @@ fs.writeFileSync(
 );
 
 console.log(
-  `PASS canonical map : ${discovered.size} événements, missing=${missing.length}, extra=${extra.length}`
+  `PASS canonical map : ${Object.keys(output).length} événements publics, missing=${missing.length}, archives préservées=${extra.length}`
 );
