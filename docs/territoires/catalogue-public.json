@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-26T16:31:01.210Z",
+  "capturedAt": "2026-12-26T16:37:49.760Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -18614,13 +18614,13 @@
       "type": "Salon",
       "country_code": "FR",
       "region": "Provence-Alpes-Côte d’Azur",
-      "city": "La Charité-sur-Loire",
+      "city": "Bormes-les-Mimosas",
       "start_date": "2026-08-05",
       "end_date": "2026-08-05",
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.ville-bormes.fr/agenda/la-nuit-du-livre/"
+      "website": "https://www.ville-bormes.fr/actualites/11e-nuit-du-livre-une-parenthese-litteraire-enchantee/"
     },
     {
       "id": "de97329f-1634-4e79-99c2-d46f94e0d465",
@@ -20126,7 +20126,7 @@
       "type": "Salon",
       "country_code": "FR",
       "region": "Auvergne-Rhône-Alpes",
-      "city": "Lyon 3e Arrondissement",
+      "city": "Lyon",
       "start_date": "2026-06-07",
       "end_date": "2026-06-07",
       "validated": true,
@@ -20518,7 +20518,7 @@
       "type": "Dédicace",
       "country_code": "FR",
       "region": "Île-de-France",
-      "city": "Éragny",
+      "city": "Éragny-sur-Oise",
       "start_date": "2026-11-09",
       "end_date": "2026-11-09",
       "validated": true,
