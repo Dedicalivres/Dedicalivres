@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-26T20:26:35.630Z",
+  "capturedAt": "2026-12-26T20:31:26.625Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -3500,7 +3500,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.editionsladecouverte.fr/agenda/rencontres"
+      "website": "https://librest.com/rencontres/60637/"
     },
     {
       "id": "28d9f5cf-3eb9-47c1-acdf-a191d3eb7186",
