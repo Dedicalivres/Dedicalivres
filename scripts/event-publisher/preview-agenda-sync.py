@@ -148,11 +148,19 @@ def main():
     changes={line[3:] for line in status}
     unexpected={p for p in changes if p not in allowed and p not in newpaths and not re.fullmatch(r'evenements-litteraires[a-z0-9-]*\.html',p)}
     if unexpected: raise ValueError('Out of scope: '+str(sorted(unexpected)))
+    if len(changes)>250: raise ValueError('Too many files for deployment verification')
     summary={'status':'preview_pass','public_events':len(raw),'new_event_pages':len(new),'existing_event_pages_preserved':len(old),'changed_files':sorted(changes),'date':day.isoformat(),'source_fingerprint':digest(hashes),'base':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()}
     dump(report,summary)
     print(json.dumps({k:v for k,v in summary.items() if k!='changed_files'},ensure_ascii=False))
 if __name__=='__main__':
-    try: main()
+    try:
+        if sys.argv[1:]==['--verify-source']:
+            url,key=credentials()
+            raw=rows_by_id(gen.charger_evenements_publics(url,key))
+            if digest({i:digest(r) for i,r in raw.items()})!=read(Path(os.environ['AGENDA_REPORT']))['source_fingerprint']:
+                raise ValueError('Public catalogue changed: stop before push')
+            print('PASS fresh public source')
+        else: main()
     except Exception as exc:
         dump(Path(os.environ['AGENDA_REPORT']),{'status':'blocked','reason':str(exc)[:4000]})
         raise

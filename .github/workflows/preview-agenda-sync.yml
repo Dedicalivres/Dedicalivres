@@ -1,9 +1,14 @@
-name: Agenda and sitemap — public sync preview
+name: Agenda and sitemap — public sync
 on:
   schedule:
     - cron: '30 2 * * *'
       timezone: Europe/Paris
   workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish only new already-validated event pages after successful preview
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -32,4 +37,92 @@ jobs:
         with:
           name: agenda-sync-report
           path: ${{ runner.temp }}/agenda-sync-report.json
+          if-no-files-found: warn
+
+
+  publish:
+    needs: preview
+    if: github.ref == 'refs/heads/main' && ((github.event_name == 'schedule' && vars.AGENDA_SYNC_AUTO_PUBLISH == 'true') || (github.event_name == 'workflow_dispatch' && inputs.publish == true))
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    permissions:
+      contents: write
+      pages: write
+      actions: read
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      GH_TOKEN: ${{ github.token }}
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/download-artifact@v4
+        with:
+          name: agenda-sync-report
+          path: ${{ runner.temp }}/agenda-preview
+      - name: Regenerate and verify exact fresh public source
+        run: |
+          set -euo pipefail
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$(git rev-parse HEAD)"
+          export AGENDA_REPORT="$RUNNER_TEMP/agenda-publish-report.json"
+          python3 scripts/event-publisher/preview-agenda-sync.py
+          python3 - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          tmp=Path(os.environ['RUNNER_TEMP'])
+          a=json.loads((tmp/'agenda-preview/agenda-sync-report.json').read_text())
+          b=json.loads((tmp/'agenda-publish-report.json').read_text())
+          assert a['status']==b['status']=='preview_pass'
+          for key in ('base','date','source_fingerprint','changed_files','public_events','new_event_pages'):
+              assert a[key]==b[key], key
+          if b['changed_files']:
+              subprocess.run(['git','add','--',*b['changed_files']],check=True)
+              staged=subprocess.check_output(['git','diff','--cached','--name-only'],text=True).splitlines()
+              assert set(staged)==set(b['changed_files'])
+          PY
+          git diff --cached --check
+          git diff --quiet
+          test -z "$(git ls-files --others --exclude-standard)"
+          python3 scripts/event-publisher/preview-agenda-sync.py --verify-source
+      - name: Publish only verified public projection
+        id: publication
+        run: |
+          set -euo pipefail
+          if git diff --cached --quiet; then
+            echo 'changed=false' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          gh api "repos/$GITHUB_REPOSITORY/pages" --jq '.build_type == "legacy" and .source.branch == "main" and .source.path == "/"' | grep -qx true
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$(git rev-parse HEAD)"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore(agenda): synchroniser les événements validés et le sitemap'
+          git push origin HEAD:main
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$(git rev-parse HEAD)"
+          echo 'changed=true' >> "$GITHUB_OUTPUT"
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+      - name: Prove exact deployment of all changed files
+        if: steps.publication.outputs.changed == 'true'
+        env:
+          PUBLICATION_SHA: ${{ steps.publication.outputs.sha }}
+        run: |
+          python3 - <<'PY'
+          import os,json
+          from pathlib import Path
+          tmp=Path(os.environ['RUNNER_TEMP'])
+          r=json.loads((tmp/'agenda-publish-report.json').read_text())
+          (tmp/'agenda-proof-input.json').write_text(json.dumps({'files':r['changed_files']}))
+          PY
+          node scripts/verify-temporal-deployment.mjs "$RUNNER_TEMP/agenda-proof-input.json"
+      - name: Save publication report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: agenda-publication-report
+          path: ${{ runner.temp }}/agenda-publish-report.json
           if-no-files-found: warn
