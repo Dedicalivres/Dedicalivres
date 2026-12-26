@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-26T08:02:05.673Z",
+  "capturedAt": "2026-12-26T10:29:36.193900+00:00",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -309,6 +309,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://var.fr/fr/web/fdlvar/edition-2026/presentation-g%C3%A9n%C3%A9rale"
+    },
+    {
+      "id": "04436a93-ead3-42ad-b1c1-1247d9f2a4b9",
+      "title": "Lecture avec Julie Luong – La Manucure",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-02-28",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://editions-corti.fr/agenda"
     },
     {
       "id": "046e879f-0b9e-4a91-9ca7-140720a592df",
@@ -969,6 +983,20 @@
       "website": "https://journalfr.com/culture/litterature/possds-le-roman-choc-de-laetitia-faure-en-lice-pour-le-prix-gisle-halimi.html"
     },
     {
+      "id": "0a9f92ea-ca88-43e2-9474-3e2930e77c71",
+      "title": "Rencontre avec Bruno Remaury – Les Fins dernières",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Montrouge",
+      "start_date": "2027-03-11",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://editions-corti.fr/agenda"
+    },
+    {
       "id": "0adb38ee-4abe-499c-9d31-da6df412bc8f",
       "title": "Dédicace Avant-Première Dana Blue",
       "type": "Dédicace",
@@ -1219,6 +1247,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://mairie.charols.fr/evenement/salon-du-livre-2/"
+    },
+    {
+      "id": "0d5547db-d597-4855-b497-b6da8ba70cdd",
+      "title": "Rencontre avec Benoit Jodoin",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-02-17",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://nouvelequipage.fr/evenement/les-rencontres-de-fevrier-2027/"
     },
     {
       "id": "0dc3dad3-f98d-425f-8901-fc67879fbda4",
@@ -3321,6 +3363,20 @@
       "website": ""
     },
     {
+      "id": "27829bd7-0cf2-4694-8e9d-f642737bb2ba",
+      "title": "Rencontre avec Julie Luong – La Manucure",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Auvergne-Rhône-Alpes",
+      "city": "Lyon",
+      "start_date": "2027-02-18",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://editions-corti.fr/agenda"
+    },
+    {
       "id": "2784cc6c-4327-4df5-a543-4f82fe94bf34",
       "title": "Festival La Semaine Acadienne : vente dédicace par Michel Charton du livre \"Saint-Aubin-sur-mer, la reine de l'iode\"",
       "type": "Festival",
@@ -3501,6 +3557,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.guide-tarn-aveyron.com/fr/agenda/foires-et-salons/lauzerte-414/20-eme-edition-du-festival-litteraire-place-aux-nouvelles-2026-30045.html"
+    },
+    {
+      "id": "299a7f83-323b-4b87-96bd-1a83cac6cf51",
+      "title": "Rencontre avec Yann Diener",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-20",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://nouvelequipage.fr/evenement/les-rencontres-au-nouvel-equipage/"
     },
     {
       "id": "29a1a532-bcea-4aea-92b6-880b6ca34179",
@@ -3727,6 +3797,20 @@
       "website": null
     },
     {
+      "id": "2d3bbcba-e3dd-4922-bcb9-53b30eff8192",
+      "title": "Rencontre avec Bertrand Legendre – Havre d’enfer",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Normandie",
+      "city": "Le Havre",
+      "start_date": "2027-02-12",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://editions-metailie.com/rencontre/rencontre-avec-bertrand-legendre-a-la-librairie-la-galerne-au-havre/"
+    },
+    {
       "id": "2d51bab7-a80d-4ef7-97fd-a35fc767d5a0",
       "title": "Les Mots au fil de l’eau – Fête du livre",
       "type": "Salon",
@@ -3811,6 +3895,20 @@
       "website": "https://www.livrelecturebretagne.fr/agenda-salons-festivals?art=3018&return=aHR0cHM6Ly93d3cubGl2cmVsZWN0dXJlYnJldGFnbmUuZnIvYWdlbmRhLXNhbG9ucy1mZXN0aXZhbHM="
     },
     {
+      "id": "2dd5f2dd-0c40-4df9-9c16-c215e7bca9f9",
+      "title": "Rencontre avec Boualem Sansal – La possibilité d’un miracle",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-07",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.grasset.fr/evenement/boualem-sansal-librairie-au-bonheur-des-livres-paris-17e-0/"
+    },
+    {
       "id": "2e47b1ea-42be-4f93-8729-1ed2ef6ce3ce",
       "title": "Festival international Le Goéland masqué – 25 ans",
       "type": "Festival",
@@ -3879,6 +3977,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.parislibrairies.fr/agenda-207292/serge-gleizes-maxime-d-angeac-orient-express-corinthian-le-palace-des-mers/"
+    },
+    {
+      "id": "2f19c7a2-a306-44f3-8436-7bb3ee539604",
+      "title": "Rencontre avec Boualem Sansal – La possibilité d’un miracle",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Saint-Germain-en-Laye",
+      "start_date": "2027-02-06",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.grasset.fr/evenement/boualem-sansal-gibert-joseph-saint-germain-en-laye/"
     },
     {
       "id": "2f91a079-942f-4aa7-b44e-6ca3d4dacfbb",
@@ -4537,6 +4649,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://data.datatourisme.fr/23/7932ffd7-6b0e-3084-9c1c-6ed3f04a66c0"
+    },
+    {
+      "id": "371b8047-3120-4d31-afa3-ed68a1ec3fff",
+      "title": "Rencontre avec Cécile Kovacshazy",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-02-02",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://nouvelequipage.fr/evenement/les-rencontres-de-fevrier-2027/"
     },
     {
       "id": "3790ead2-a312-41a8-9db7-438d6df362ca",
@@ -5449,6 +5575,20 @@
       "website": "https://optimales.fr/prochaine-edition/"
     },
     {
+      "id": "430f500a-7c15-437b-a321-88cf3a62af48",
+      "title": "Rencontre avec Carlo Grispello",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-14",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://nouvelequipage.fr/evenement/les-rencontres-au-nouvel-equipage/"
+    },
+    {
       "id": "433a1069-e745-4de8-bfc5-94ddbddb5b65",
       "title": "Salon du livre Thornslove : Romance sous tous ses genres",
       "type": "Salon",
@@ -5713,6 +5853,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://data.datatourisme.fr/23/3017b759-d2e8-3ed3-912f-cb4ed898f23f"
+    },
+    {
+      "id": "46d69d39-d535-4f75-b8ca-9d72e9e3685a",
+      "title": "Rencontre avec Solveig Touzé",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-19",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://nouvelequipage.fr/evenement/les-rencontres-au-nouvel-equipage/"
     },
     {
       "id": "46eff145-ea07-4fca-9be0-60b85d42fd56",
@@ -6345,6 +6499,20 @@
       "website": "https://bibliothequescab.dordogne.fr/agenda/584-rencontre-dedicace-lecture"
     },
     {
+      "id": "4e4b01db-98ec-403b-bf20-32e347025445",
+      "title": "Rencontre avec Hacène Belmessous",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-26",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://nouvelequipage.fr/evenement/les-rencontres-au-nouvel-equipage/"
+    },
+    {
       "id": "4e6596b3-9b24-4354-9f04-d800d05cd181",
       "title": "Rencontre et dédicace avec Anne Godard – Nous aussi",
       "type": "Autre",
@@ -6511,6 +6679,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.abbaye-st-jacut.com/programmation/detail/l-appel-du-large-2027"
+    },
+    {
+      "id": "5096ec99-67a5-4dc4-9776-090fac811793",
+      "title": "Rencontre croisée avec Maxime Decout, Raphaël Sigal et Léa Veinstein",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-02-28",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://editions-corti.fr/agenda"
     },
     {
       "id": "50e1c06c-0fb5-4561-b83e-31290d1ecd51",
@@ -8347,6 +8529,20 @@
       "website": "https://openagenda.com/fr/librairie-gallimard-pour-ses-rendez-vous-litteraires/events/49312417_colombe-schneck-presente-ecrire-le-roman-de-sa-famille"
     },
     {
+      "id": "685b9d84-227f-4d44-a740-58af81cacaf4",
+      "title": "Rencontre avec Zoé Besmond de Senneville",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-02-18",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://nouvelequipage.fr/evenement/les-rencontres-de-fevrier-2027/"
+    },
+    {
       "id": "6897f1bc-6445-47aa-bf3a-a24f954ff7dd",
       "title": "Littératures de l'imaginaire en Corée — rencontre avec trois écrivains",
       "type": "Rencontre",
@@ -8907,6 +9103,20 @@
       "website": "https://mysteriales.fr/reglement-interieur/"
     },
     {
+      "id": "6dd56f2b-4679-49d9-b42f-1a9f927de16b",
+      "title": "Rencontre avec Maxime Decout, Jean-Luc Joly et Claire Zalc",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Drancy",
+      "start_date": "2027-03-21",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://editions-corti.fr/agenda"
+    },
+    {
       "id": "6e169ad4-8c13-4133-8a5e-c49d7d550393",
       "title": "Pentathlon international de la poésie",
       "type": "Festival",
@@ -9019,6 +9229,20 @@
       "website": "https://www.calmann-levy.fr/evenement/johana-gustawsson-rencontres-et-dedicaces/"
     },
     {
+      "id": "6f5b1dc4-04e7-49cb-bdee-51c24db5087f",
+      "title": "Rencontre avec Barbara Glowczewski",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-29",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://nouvelequipage.fr/evenement/les-rencontres-au-nouvel-equipage/"
+    },
+    {
       "id": "6fae9861-1d63-46c1-b417-b1612f0e5aac",
       "title": "Saint Antoine sur livres",
       "type": "Salon",
@@ -9059,6 +9283,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.librairiedialogues.fr/rencontres/60664/"
+    },
+    {
+      "id": "703e978e-19cc-406b-ae65-a39e1d285a40",
+      "title": "Rencontre avec Hervé Hamon – Trajectoire de l’électron libre",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Le Plessis-Robinson",
+      "start_date": "2027-01-29",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://editions-metailie.com/rencontres/"
     },
     {
       "id": "704779eb-a231-4b45-ab9b-d6415aad73d3",
@@ -9283,6 +9521,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.normandielivre.fr/agenda-collaboratif/rencontre-lecture-avec-gerard-de-cortanze/"
+    },
+    {
+      "id": "74144ac2-2a40-4c02-9582-c27a23299de3",
+      "title": "Rencontre avec Amin Maalouf – Le siècle de notre métamorphose",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Nouvelle-Aquitaine",
+      "city": "Bordeaux",
+      "start_date": "2027-01-12",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.mollat.com/evenements/rencontre-amin-maalouf-metamorphose"
     },
     {
       "id": "749349aa-d673-4957-985f-7280556fbecc",
@@ -9775,6 +10027,20 @@
       "website": null
     },
     {
+      "id": "7b74688e-4b6a-450e-a765-c44a27a07632",
+      "title": "Rencontre avec Vladimir Safatle",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-02-25",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://nouvelequipage.fr/evenement/les-rencontres-de-fevrier-2027/"
+    },
+    {
       "id": "7b7ba277-ae7c-45d8-9209-3fee453d120c",
       "title": "Peut-on tout écrire ? – Yahia Belaskri, Sorj Chalandon et Carole Martinez",
       "type": "Autre",
@@ -9801,6 +10067,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.choisyleroi.fr/salon-du-livre-damour/"
+    },
+    {
+      "id": "7b9a5940-154b-4df0-ae5b-40b05f2761ab",
+      "title": "Rencontre avec Jean-Michel Vives",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-02-24",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://nouvelequipage.fr/evenement/les-rencontres-de-fevrier-2027/"
     },
     {
       "id": "7b9f0373-108a-4e47-b012-ba5fae5bec42",
@@ -11455,6 +11735,20 @@
       "website": "https://cosmopolis.nantes.fr/"
     },
     {
+      "id": "901223bf-bcbd-4f98-9818-52ac7cc5772c",
+      "title": "Rencontre avec Alexandre Jardin – La Nuit des héros",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Provence-Alpes-Côte d’Azur",
+      "city": "Cannes",
+      "start_date": "2027-01-27",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.grasset.fr/evenement/alexandre-jardin-librairie-autour-dun-livre-cannes/"
+    },
+    {
       "id": "90467c01-32c2-4c0b-acd3-e5af13497f5d",
       "title": "Festival du Polar corse et méditerranéen à Ajaccio",
       "type": "Festival",
@@ -11649,6 +11943,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://ericcoudert.fr/pages/agenda-des-dedicaces"
+    },
+    {
+      "id": "928d3540-366b-4a8c-bcca-709ed8511df7",
+      "title": "Rencontre avec Bruno Remaury – Les Fins dernières",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Provence-Alpes-Côte d’Azur",
+      "city": "Arles",
+      "start_date": "2027-02-18",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://editions-corti.fr/agenda"
     },
     {
       "id": "92adbfc5-0857-4453-b933-2fdae94d0b5f",
@@ -11875,6 +12183,20 @@
       "website": "https://encrage.pro"
     },
     {
+      "id": "95be23fe-e403-4a16-8a23-7136a0968199",
+      "title": "Rencontre avec Alexandre Jardin – La Nuit des héros",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Provence-Alpes-Côte d’Azur",
+      "city": "Nice",
+      "start_date": "2027-01-28",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.grasset.fr/evenement/alexandre-jardin-librairie-jean-jaures-nice/"
+    },
+    {
       "id": "95c1e34b-5ad6-45b2-b08c-4866459e94b6",
       "title": "Festival BD Aurillac Agglo",
       "type": "Festival",
@@ -12083,6 +12405,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://facebook.com/autoedition83"
+    },
+    {
+      "id": "976f870c-e369-4ac4-9a1d-f02f750dbaef",
+      "title": "Rencontre avec Boualem Sansal – La possibilité d’un miracle",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Occitanie",
+      "city": "Béziers",
+      "start_date": "2027-02-26",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.grasset.fr/evenement/boualem-sansal-mediatheque-andre-malraux-beziers/"
     },
     {
       "id": "97a19a08-95a4-4bd9-8fe2-b4131c5765ae",
@@ -12671,6 +13007,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://actes-sud.fr/agenda/modale/session/1206"
+    },
+    {
+      "id": "9e60391c-5d01-4086-a3b8-f5ba0020533f",
+      "title": "Rencontre avec Maxime Decout – Lire les fantômes",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Occitanie",
+      "city": "Toulouse",
+      "start_date": "2027-01-28",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://editions-corti.fr/agenda"
     },
     {
       "id": "9e664e42-9d5f-494b-b33b-367387c0014b",
@@ -13583,6 +13933,20 @@
       "website": "https://www.sortiraniort.fr/evenements/rencontre-marc-endeweld/?occurrence=2026-11-05"
     },
     {
+      "id": "a9976717-ef8f-4734-b3e2-f4e03b9bd63d",
+      "title": "Soirée autour d’Assia Djebar avec Kaouther Adimi et Faris Lounis",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-02-03",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://nouvelequipage.fr/evenement/les-rencontres-de-fevrier-2027/"
+    },
+    {
       "id": "a998acd0-8199-4e7c-85f2-f7e77a39c9ce",
       "title": "Rencontre avec Anne Laurichesse – Échappées",
       "type": "Autre",
@@ -14325,6 +14689,20 @@
       "website": null
     },
     {
+      "id": "b1b65afb-b17d-45e9-8fa2-aa280471920c",
+      "title": "Rencontre avec Boualem Sansal – La possibilité d’un miracle",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Provence-Alpes-Côte d’Azur",
+      "city": "Nice",
+      "start_date": "2027-01-22",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.grasset.fr/evenement/boualem-sansal-librairie-jean-jaures/"
+    },
+    {
       "id": "b257b95c-cd5c-4494-ae34-654fdf52bb2d",
       "title": "Festival BD de l’Alpe d’Huez",
       "type": "Festival",
@@ -14857,6 +15235,20 @@
       "website": "https://eurelien.fr/mes-actus/les-evenements/livrencontres-a-pierres/"
     },
     {
+      "id": "b7ecf556-edcf-4b1e-9f12-28a46c799f9b",
+      "title": "Rencontre avec Agathe Saint-Maur",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-16",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://nouvelequipage.fr/evenement/les-rencontres-au-nouvel-equipage/"
+    },
+    {
       "id": "b81ee247-030d-40fb-8f84-df43ac3ee3e6",
       "title": "Marché Artisanal",
       "type": "Autre",
@@ -14883,6 +15275,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.parislibrairies.fr/agenda-207189/lancement-et-dedicaces-de-la-bd-aktion-t4-meme-les-ombres-ont-une-histoire/"
+    },
+    {
+      "id": "b89d40dd-781b-401a-8142-b2e31b51dc99",
+      "title": "Rencontre avec Tom Newlands – Ici, maintenant",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Nouvelle-Aquitaine",
+      "city": "La Rochelle",
+      "start_date": "2027-01-26",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://editions-metailie.com/rencontre/rencontre-avec-tom-newlands-a-la-librairie-calligrammes-a-la-rochelle/"
     },
     {
       "id": "b8c623e1-87c0-48c6-a283-dcf6883eb6a8",
@@ -15109,6 +15515,20 @@
       "website": "https://openagenda.com/lagenda-litteraire-de-la-librairie-de-paris-place-de-clichy/events/amina-damerdji"
     },
     {
+      "id": "baf432ce-ba0b-4813-a96e-3355c581da1d",
+      "title": "Rencontre avec Bertrand Legendre – Havre d’enfer",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Normandie",
+      "city": "Rouen",
+      "start_date": "2027-01-19",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://editions-metailie.com/rencontre/rencontre-avec-bertrand-legendre-a-la-librairie-larmitiere-a-rouen/"
+    },
+    {
       "id": "bba2bff2-ef46-4a76-9c42-0057a48e573d",
       "title": "Rencontre et dédicace de Jean-Christophe Rufin – Les Volcans",
       "type": "Dédicace",
@@ -15291,6 +15711,20 @@
       "website": ""
     },
     {
+      "id": "bdb4f41f-f80a-4f2d-9e1d-3a2285283e34",
+      "title": "Rencontre avec Doan Bui – Mentions marginales",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-15",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.grasset.fr/evenement/doan-bui-librairie-les-nouveautes-paris-10e/"
+    },
+    {
       "id": "bdcee1d9-0838-4357-98c6-5ee8a1ed08a4",
       "title": "Rencontre avec Alice Raybaud – Nos solitudes",
       "type": "Autre",
@@ -15471,6 +15905,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.facebook.com/lairedebroca"
+    },
+    {
+      "id": "c0e731d3-946f-431f-8a33-4e079d3a3144",
+      "title": "Rencontre avec Manon Pignot",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-22",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://nouvelequipage.fr/evenement/les-rencontres-au-nouvel-equipage/"
     },
     {
       "id": "c0ee50f3-bdea-4f2d-8769-c3374f1221fd",
@@ -15737,6 +16185,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.cantal-destination.com/fiche/seance-de-dedicace-de-dominic-dernis/"
+    },
+    {
+      "id": "c472a864-a50f-48aa-a9ab-06cba242336a",
+      "title": "Rencontre avec Boualem Sansal – La possibilité d’un miracle",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Auvergne-Rhône-Alpes",
+      "city": "Poisy",
+      "start_date": "2027-01-14",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.lecerclebusinessclub.org/intervenant/boualem-sansal"
     },
     {
       "id": "c47f82c4-9ff7-4bb6-9992-6b0682641eaf",
@@ -16199,6 +16661,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.baiedemorlaix.bzh/fr/agenda/rencontre-et-dedicaces-avec-virginie-troussier-fmabre029v54pw0m-3/"
+    },
+    {
+      "id": "c8a513af-df6a-4d85-9f62-437f7945d4fa",
+      "title": "Rencontre avec Maxime Decout – Lire les fantômes",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-15",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://editions-corti.fr/agenda"
     },
     {
       "id": "c91ca7c7-50a6-49e1-8de4-3eca192e1acb",
@@ -17573,6 +18049,20 @@
       "website": "https://onidra.fr/calendrier/"
     },
     {
+      "id": "d7be45c9-6387-4852-b68d-09ac27e43e86",
+      "title": "Rencontre avec Claire Moyrand – Dangerous Ground",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-03-11",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://editions-corti.fr/agenda"
+    },
+    {
       "id": "d85c430d-a704-4f82-a7df-dc7806cb0f33",
       "title": "Rencontre et dédicaces avec Alain Emery",
       "type": "Dédicace",
@@ -17587,6 +18077,20 @@
       "website": "https://www.capderquy-valandre.com/agenda/rencontre-et-dedicaces-avec-alain-emery-6428750"
     },
     {
+      "id": "d8983945-c640-45bf-a784-279709654226",
+      "title": "Rencontre avec Alexandre Jardin – La Nuit des héros",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Auvergne-Rhône-Alpes",
+      "city": "Caluire-et-Cuire",
+      "start_date": "2027-01-23",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.grasset.fr/evenement/alexandre-jardin-librairie-cordelia-caluire-et-cuire/"
+    },
+    {
       "id": "d8a232ea-d1ac-46a8-98d2-cc07627ba8ba",
       "title": "Rencontre et dédicace avec Patricia Abadie",
       "type": "Dédicace",
@@ -17599,6 +18103,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://openagenda.com/fr/orleans-metropole/events/rencontre-dedicace-avec-patricia-abadie"
+    },
+    {
+      "id": "d8eed3e5-e34e-436c-9426-dfefdca1ac38",
+      "title": "Rencontre avec Paul Sévérac autour de Fernand Deligny",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-12",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://nouvelequipage.fr/evenement/les-rencontres-au-nouvel-equipage/"
     },
     {
       "id": "d908ae14-dcc1-42a8-b033-465eab3a243e",
@@ -18497,6 +19015,20 @@
       "website": ""
     },
     {
+      "id": "e3564903-3484-4f18-b901-4aec2ebc764a",
+      "title": "Rencontre avec Tom Newlands – Ici, maintenant",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-22",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://editions-metailie.com/rencontre/rencontre-avec-tom-newlands-a-la-librairie-linstant-a-paris/"
+    },
+    {
       "id": "e36a84d7-bd03-4d01-ab38-814be8f6e387",
       "title": "Books&Cie Fantasy et romance",
       "type": "Salon",
@@ -18537,6 +19069,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://noirsurormesson.gpsea.fr/"
+    },
+    {
+      "id": "e3fa59e8-687b-4bd3-9a9e-9b1db69c9b18",
+      "title": "Rencontre autour de L’expérience du rêve",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-25",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://nouvelequipage.fr/evenement/les-rencontres-au-nouvel-equipage/"
     },
     {
       "id": "e42c704d-49f3-467d-b905-9fc64892241d",
@@ -18861,6 +19407,20 @@
       "website": "https://www.salondulivreafricaindeparis.com/nous-contacter"
     },
     {
+      "id": "e7dbbaaa-69dc-44ec-8d49-ae051edc6799",
+      "title": "Rencontre avec Alexandre Jardin – La Nuit des héros",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-13",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.grasset.fr/evenement/alexandre-jardin-librairie-fontaine-haussmann-paris-8e/"
+    },
+    {
       "id": "e8095624-e6cc-457e-9d55-c13db678dadd",
       "title": "43e Fête de la BD d'Audincourt",
       "type": "Festival",
@@ -19055,6 +19615,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.salon-du-livre-chretien.org/blog/3480098_appel-aux-dons-le-salon-du-livre-chretien-a-besoin-de-vous"
+    },
+    {
+      "id": "ebbab7f5-0837-496e-9e26-aea43d3989c7",
+      "title": "Rencontre avec Ananda Devi – Chronique d’un royaume perdu",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Auvergne-Rhône-Alpes",
+      "city": "Ferney-Voltaire",
+      "start_date": "2027-01-21",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.grasset.fr/evenement/ananda-devi-librairie-du-centre-ferney-voltaire/"
     },
     {
       "id": "ebd61084-2fc0-42f9-956b-4dcb69610975",
@@ -19657,6 +20231,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.printempsdesarts.mc/programmation/samedi-13-mars-2027-16h"
+    },
+    {
+      "id": "f2c6f1e6-7c0d-4fdb-814a-16f516557ca6",
+      "title": "Rencontre avec Olivier Marboeuf",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-02-11",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://nouvelequipage.fr/evenement/les-rencontres-de-fevrier-2027/"
     },
     {
       "id": "f2d2368a-d1cb-4ce9-a914-c122a98d20e3",
@@ -20275,6 +20863,20 @@
       "website": "https://data.datatourisme.fr/23/953f007e-b671-3cd8-8aee-be0532ca9597"
     },
     {
+      "id": "f95d663c-ee59-4d71-b3e4-50eb5ff9d80a",
+      "title": "Rencontre avec Mohamed Amer Meziane",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-15",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://nouvelequipage.fr/evenement/les-rencontres-au-nouvel-equipage/"
+    },
+    {
       "id": "f9b86216-b30f-4e5b-8cdb-f246aac3f493",
       "title": "Dédicace avec Didier Meïr Long — Nos métamorphoses",
       "type": "Dédicace",
@@ -20287,6 +20889,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.parislibrairies.fr/agenda-206663/dedicace-didier-meir-long/"
+    },
+    {
+      "id": "f9da7677-f6b0-4b99-8a0f-19e1ccc1dd5a",
+      "title": "Rencontre autour de la revue Chimères – Le racisme",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-08",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://nouvelequipage.fr/evenement/les-rencontres-au-nouvel-equipage/"
     },
     {
       "id": "f9ff0489-c763-4463-8bd7-7e74e23841ef",
@@ -20469,6 +21085,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://data.datatourisme.fr/15/7098db8a-38f4-3bf4-80be-67ccb8bbe2db"
+    },
+    {
+      "id": "fb5d6fd6-695d-49c5-96fb-791d3525962c",
+      "title": "Rencontre avec Alexandre Jardin – La Nuit des héros",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Grand Est",
+      "city": "Metz",
+      "start_date": "2027-02-09",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.grasset.fr/evenement/alexandre-jardin-librairie-hisler-metz/"
     },
     {
       "id": "fb8356c3-fe1d-43ee-9c5b-6fa1a34756b9",
@@ -20889,6 +21519,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": null
+    },
+    {
+      "id": "fffc598e-7b78-4461-a591-f8e6572cb2c1",
+      "title": "Rencontre autour du livre collectif Réinventer la psychanalyse",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-02-22",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://nouvelequipage.fr/evenement/les-rencontres-de-fevrier-2027/"
     }
   ]
 }
