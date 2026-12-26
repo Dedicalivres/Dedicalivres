@@ -51,7 +51,15 @@ try {
  assert.equal(proof.deferred[T].page,map[T]);assert.equal(jobs[2].status,'PENDING');pass('canonical tiers et statut préservés');
  assertCatalog(catalogue,{events:effective.map(e=>Object.fromEntries(fields.map(k=>[k,e[k]])))},new Set([G,D]));
  assert.throws(()=>sealIsolation(source,jobs.slice(0,2),selected,fixture),/inexpliquée/);pass('divergence sans job STOP');
- for(const delta of [{reason:'validation'},{status:'RUNNING'},{batch_id:J},{commit_sha:'a'.repeat(40)},{target_event_id:G}]) {
+ const validationQueue=[...selected,{...jobs[2],reason:'validation'}];
+ const validationProof=sealIsolation(source,validationQueue,selected,fixture);
+ assert.equal(validationProof.deferred[T].page,map[T]);assert.equal(validationQueue[2].status,'PENDING');
+ fs.writeFileSync(file,JSON.stringify(validationProof));
+ assert.equal(isolatedRows(source,fixture).find(e=>e.id===T).city,'Puilboreau');
+ assertCatalog(catalogue,{events:isolatedRows(source,fixture).map(e=>Object.fromEntries(fields.map(k=>[k,e[k]])))},new Set([G,D]));
+ fs.writeFileSync(file,JSON.stringify(proof));
+ pass('validation tierce déjà publique différée sans modifier page, catalogue ni file');
+ for(const delta of [{reason:'delete'},{reason:'unpublish'},{status:'RUNNING'},{batch_id:J},{commit_sha:'a'.repeat(40)},{target_event_id:G}]) {
   assert.throws(()=>sealIsolation(source,[...selected,{...jobs[2],...delta}],selected,fixture));}
  pass('job tiers incohérent ou concurrent STOP');
  assert.throws(()=>sealIsolation([...source,source[0]],jobs,selected,fixture),/dupliquée/);

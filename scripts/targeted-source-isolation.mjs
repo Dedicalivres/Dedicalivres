@@ -50,7 +50,10 @@ export function sealIsolation(source,queue,selected,root=process.cwd(),base=git(
     if(!pending.length) {if(different)stop('divergence inexpliquée : '+id);continue;}
     if(pending.length!==1)stop('jobs tiers ambigus : '+id);
     const j=pending[0];
-    if(j.reason!=='edit'||j.status!=='PENDING'||j.event_id!==id||j.target_event_id!==id
+    // An already-public validation may be deferred, just like an edit, without claiming it.
+    // The existing UUID/canonical and page bytes are sealed below; the live catalogue's
+    // previous public fields are retained and the entire queue is rechecked before push.
+    if(!['edit','validation'].includes(j.reason)||j.status!=='PENDING'||j.event_id!==id||j.target_event_id!==id
         ||!Number.isInteger(j.attempt_count)||j.attempt_count<0||j.attempt_count>=3
         ||j.batch_id!==null||j.commit_sha!==null||!Number.isFinite(Date.parse(j.requested_at)))stop('job tiers incompatible : '+id);
     const page=map[id];
