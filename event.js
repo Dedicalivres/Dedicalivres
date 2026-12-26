@@ -79,9 +79,8 @@
     const registrationStatus = window.DEDICALIVRES_REGISTRATION?.getStatus(data);
     const registrationModule = renderRegistrationModule(data, registrationStatus);
     const primaryActions = renderPrimaryActions(data, registrationStatus);
-    const hasCoordinates = isProgressiveStaticPage
-      ? isValidProgressiveCoordinate(data.lat, -90, 90) && isValidProgressiveCoordinate(data.lng, -180, 180)
-      : Number.isFinite(Number(data.lat)) && Number.isFinite(Number(data.lng));
+    const location = await resolveMapLocation(data);
+    const hasCoordinates = Boolean(location);
 
     const detailHtml = `
       ${image}
@@ -115,10 +114,10 @@
         ${hasCoordinates ? `
               <div class="detail-map-block">
                 <h2>Localisation</h2>
-                <p>Repérez rapidement le lieu de cet événement littéraire.</p>
+                <p>${location.precision === "locality" ? "Repère communal approximatif : l’adresse exacte n’est pas géocodée." : "Repère du lieu géocodé à partir de l’adresse publiée."}</p>
                 <div id="detail-map"></div>
               </div>
-            ` : ""}
+            ` : `<div class="detail-map-block"><h2>Localisation</h2><p>Coordonnées non vérifiées. Consultez le lieu indiqué dans les informations ou le site officiel.</p></div>`}
       </div>
     `;
 
@@ -131,15 +130,29 @@
     bindDetailActions(data);
 
     if (hasCoordinates) {
-      initDetailMap(data);
+      initDetailMap({...data, lat:location.point[0], lng:location.point[1], precision:location.precision});
     }
   }
 
-  function isValidProgressiveCoordinate(value, min, max) {
-    if (typeof value !== "number" && typeof value !== "string") return false;
-    if (typeof value === "string" && !/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?$/i.test(value.trim())) return false;
-    const number = Number(value);
-    return Number.isFinite(number) && number >= min && number <= max;
+  function hasEventCoordinates(event) {
+    const numeric = v => (typeof v === "number" || (typeof v === "string" && v.trim() !== "")) && Number.isFinite(Number(v));
+    if (!numeric(event.lat) || !numeric(event.lng)) return false;
+    const lat = Number(event.lat), lng = Number(event.lng);
+    return lat >= 41 && lat <= 52 && lng >= -6 && lng <= 10 && !(lat === 0 && lng === 0);
+  }
+
+  async function resolveMapLocation(event) {
+    try {
+      const response=await fetch("/dedi27/cartographie/localities.json",{cache:"no-store"});
+      if(!response.ok)return null;
+      const registry=await response.json();
+      if(registry.schema!=="dedi27.localities/1")return null;
+      const valid=entry=>entry&&Array.isArray(entry.point)&&entry.point.length===2&&hasEventCoordinates({lat:entry.point[0],lng:entry.point[1]});
+      const exact=registry.verifiedEvents?.[event.id];
+      if(valid(exact)&&exact.country===event.country_code&&exact.area===event.region&&exact.town===event.city&&exact.date===event.start_date&&exact.description===(event.description||""))return exact;
+      const ref=registry.localities?.[JSON.stringify([event.country_code,event.region||"",event.city||""])];
+      return valid(ref)?{point:ref.point,precision:"locality"}:null;
+    } catch { return null; }
   }
 
   function updateProgressiveDetail(html) {
@@ -309,7 +322,7 @@
 
       const map = L.map("detail-map", { scrollWheelZoom: false }).setView(
         [Number(event.lat), Number(event.lng)],
-        11
+        event.precision === "locality" ? 11 : 15
       );
 
       L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
@@ -318,7 +331,7 @@
 
       L.marker([Number(event.lat), Number(event.lng)])
         .addTo(map)
-        .bindPopup(escapeHtml(event.title || "Événement"))
+        .bindPopup(escapeHtml((event.title || "Événement") + (event.precision === "locality" ? " · repère à la commune" : "")))
         .openPopup();
     } catch (error) {
       console.warn("Carte fiche événement indisponible :", error);

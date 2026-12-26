@@ -81,6 +81,7 @@
   let map;
   let markersLayer;
   let allEvents = [];
+  let qualifiedEventLocations = new Map();
   let restoringUrlFilters = false;
   let lastUpcomingCardsHtml = null;
   let lastPastCardsHtml = null;
@@ -789,6 +790,7 @@
     }
 
     allEvents = Array.isArray(data) ? data : [];
+    qualifiedEventLocations = await loadQualifiedEventLocations(allEvents);
     searchableText = new WeakMap();
     allEvents.forEach((event) => searchableText.set(event, eventSearchText(event)));
     catalogVersion += 1;
@@ -1594,14 +1596,9 @@
     const grouped = {};
 
     events.forEach((event) => {
-      if (
-        !Number.isFinite(Number(event.lat)) ||
-        !Number.isFinite(Number(event.lng))
-      ) {
-        return;
-      }
-
-      const key = `${event.lat},${event.lng}`;
+      const location=qualifiedEventLocations.get(event.id);
+      if (!location) return;
+      const key = location.point.join(",");
 
       if (!grouped[key]) {
         grouped[key] = [];
@@ -1612,8 +1609,7 @@
 
     Object.values(grouped).forEach((group) => {
       const first = group[0];
-      const lat = Number(first.lat);
-      const lng = Number(first.lng);
+      const [lat,lng] = qualifiedEventLocations.get(first.id).point;
       const typeMeta = TYPE_META[first.type] || TYPE_META.Autre;
 
       const marker = L.marker([lat, lng], {
@@ -1621,7 +1617,7 @@
         keyboard: true,
         title: group.length > 1
           ? `${group.length} événements`
-          : first.title || "Événement"
+          : (first.title || "Événement") + (qualifiedEventLocations.get(first.id).precision==="locality" ? " · repère à la commune" : "")
       });
 
       marker.on("click", () => {
@@ -1769,7 +1765,7 @@
           <h3>${escapeHtml(event.title || "Sans titre")}</h3>
 
           <p class="map-floating-meta">📅 ${escapeHtml(date)}</p>
-          <p class="map-floating-meta">📍 ${escapeHtml(place)}</p>
+          <p class="map-floating-meta">📍 ${escapeHtml(place)}${qualifiedEventLocations.get(event.id)?.precision==="locality" ? " · repère à la commune, adresse non géocodée" : ""}</p>
 
           ${
             description
@@ -3405,23 +3401,36 @@
     );
   }
 
+  function qualifyEventLocation(registry,event) {
+    const valid=entry=>entry&&Array.isArray(entry.point)&&entry.point.length===2&&entry.point.every(Number.isFinite)&&entry.point[0]>=41&&entry.point[0]<=52&&entry.point[1]>=-6&&entry.point[1]<=10;
+    if(registry?.schema!=="dedi27.localities/1")return null;
+    const exact=registry.verifiedEvents?.[event.id];
+    if(valid(exact)&&exact.country===event.country_code&&exact.area===event.region&&exact.town===event.city&&exact.date===event.start_date&&exact.description===(event.description||""))return exact;
+    const ref=registry.localities?.[JSON.stringify([event.country_code,event.region||"",event.city||""])];
+    return valid(ref)?{point:ref.point,precision:"locality"}:null;
+  }
+  async function loadQualifiedEventLocations(events) {
+    try{
+      const response=await fetch("/dedi27/cartographie/localities.json",{cache:"no-store"});
+      if(!response.ok)return new Map();
+      const registry=await response.json();
+      return new Map(events.map(event=>[event.id,qualifyEventLocation(registry,event)]).filter(([,location])=>location));
+    } catch {return new Map();}
+  }
+
   function findEventsWithinRadius(position, events, radiusKm = DEFAULT_LOCATION_RADIUS_KM) {
     if (!position) return [];
 
     const radius = Number(radiusKm) || DEFAULT_LOCATION_RADIUS_KM;
 
     return (Array.isArray(events) ? events : [])
-      .filter((event) => (
-        Number.isFinite(Number(event.lat)) &&
-        Number.isFinite(Number(event.lng))
-      ))
+      .filter((event) => qualifiedEventLocations.has(event.id))
       .map((event) => ({
         ...event,
         distanceKm: distanceInKm(
           Number(position.lat),
           Number(position.lng),
-          Number(event.lat),
-          Number(event.lng)
+          ...qualifiedEventLocations.get(event.id).point
         )
       }))
       .filter((event) => event.distanceKm <= radius)
