@@ -71,7 +71,13 @@ def main():
     new=guard(old,current,prev,hashes)
     if len(new)>250: raise ValueError('Unexpectedly large batch: review needed')
     events=[gen.normaliser_evenement_public(r) for r in raw.values()]
-    gen.verifier_absence_doublons_exacts(events)
+    # Preserve historical duplicates already public, but reject every new collision.
+    groups={}
+    for e in events:
+        k=gen.cle_doublon_exact(e)
+        if k: groups.setdefault(k,set()).add(e['id'])
+    if any(len(ids)>1 and ids & new for ids in groups.values()):
+        raise ValueError('New exact duplicate: human review required')
     for e in events:
         if e['id'] in mapping: e['_slug_override']=Path(mapping[e['id']]).stem
     gen.attribuer_slugs(events)
