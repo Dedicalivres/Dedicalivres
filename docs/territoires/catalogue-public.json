@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-26T14:15:34.622Z",
+  "capturedAt": "2026-12-26T14:25:40.603Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -18816,7 +18816,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://afberne.ch/wp-content/uploads/2026/12/02_Invitation_Vanessa.pdf"
+      "website": "https://afberne.ch/programme/"
     },
     {
       "id": "e0d67ae7-c291-481f-9eca-cdd7b26d2d8a",
