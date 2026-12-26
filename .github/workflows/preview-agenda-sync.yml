@@ -1,0 +1,34 @@
+name: Agenda and sitemap — public sync preview
+on:
+  schedule:
+    - cron: '30 2 * * *'
+      timezone: Europe/Paris
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: dedicalivres-event-publication
+  cancel-in-progress: false
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      AGENDA_REPORT: ${{ runner.temp }}/agenda-sync-report.json
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Preview the public validated catalogue only
+        run: python3 scripts/event-publisher/preview-agenda-sync.py
+      - name: Save audit result (public data only)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: agenda-sync-report
+          path: ${{ runner.temp }}/agenda-sync-report.json
+          if-no-files-found: warn
