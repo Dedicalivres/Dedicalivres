@@ -23,6 +23,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
+      - name: Test release guards
+        run: python3 scripts/event-publisher/test-preview-agenda-sync.py
       - name: Preview the public validated catalogue only
         run: python3 scripts/event-publisher/preview-agenda-sync.py
       - name: Save audit result (public data only)

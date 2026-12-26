@@ -46,6 +46,25 @@ def credentials():
     key=re.search(r'supabaseAnonKey:\s*["\']([^"\']+)',c)[1]
     if url!='https://pwyetrqyiaxpzjrafpvb.supabase.co': raise ValueError('Unexpected public origin')
     return url,key
+def material_markup(text):
+    text=re.sub(r'data-as-of="[^"]+"','data-as-of=""',text)
+    text=re.sub(r'"dateModified"\s*:\s*"[^"]+"','"dateModified":""',text)
+    return re.sub(r'Dernière actualisation de ce catalogue : <time[^>]*>.*?</time> \(capture publique à [^)]*\)', 'CATALOGUE_CAPTURE',text)
+def preserve_unchanged_territories(before):
+    sitemap=ROOT/'sitemap.xml'
+    xml=sitemap.read_text()
+    for path,old in before.items():
+        if not path.exists(): continue
+        new=path.read_text()
+        if old!=new and material_markup(old)==material_markup(new):
+            path.write_text(old)
+            can=re.search(r'<link rel="canonical" href="([^"]+)"',old)
+            last=re.search(r'"dateModified"\s*:\s*"([^"]+)"',old)
+            if can and last:
+                pattern=r'(<url>\s*<loc>'+re.escape(can[1])+r'</loc>\s*<lastmod>)[^<]+(</lastmod>)'
+                xml,count=re.subn(pattern,lambda m:m[1]+last[1]+m[2],xml)
+                if count!=1: raise ValueError('Missing canonical sitemap entry')
+    sitemap.write_text(xml)
 def main():
     report=Path(os.environ['AGENDA_REPORT']).resolve()
     day=dt.datetime.now(ZoneInfo('Europe/Paris')).date()
@@ -113,8 +132,10 @@ def main():
     if new: snapshot['capturedAt']=dt.datetime.now(dt.timezone.utc).isoformat()
     dump(SNAP,snapshot)
     dump(HASH,hashes)
+    before={p:p.read_text() for p in ROOT.glob('evenements-litteraires*.html')}
     for script in ('build-event-canonical-client.mjs','build-territorial-pages.mjs','build-static-agenda-previews.mjs'):
         subprocess.run(['node','scripts/'+script],cwd=ROOT,check=True,stdout=subprocess.DEVNULL)
+    preserve_unchanged_territories(before)
     for script in ('test-audit-public-diffusion.mjs','test-event-canonical-client.mjs','test-event-legacy-compat.mjs','test-public-event-canonical-links.mjs','test-static-agenda-previews.mjs','test-territorial-pages.mjs','audit-public-diffusion.mjs'):
         args=['node','scripts/'+script]
         if script=='audit-public-diffusion.mjs':args.append(str(SNAP))
@@ -130,4 +151,8 @@ def main():
     summary={'status':'preview_pass','public_events':len(raw),'new_event_pages':len(new),'existing_event_pages_preserved':len(old),'changed_files':sorted(changes),'date':day.isoformat(),'source_fingerprint':digest(hashes),'base':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()}
     dump(report,summary)
     print(json.dumps({k:v for k,v in summary.items() if k!='changed_files'},ensure_ascii=False))
-if __name__=='__main__':main()
+if __name__=='__main__':
+    try: main()
+    except Exception as exc:
+        dump(Path(os.environ['AGENDA_REPORT']),{'status':'blocked','reason':str(exc)[:4000]})
+        raise
