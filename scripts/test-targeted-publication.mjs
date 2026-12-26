@@ -274,3 +274,24 @@ run('28 statut transitoire vu par territoires STOP', () => {
   assert.throws(() => assertTerritorialSame(
     {events:[{id:ownId, title:'Titre', start_date:'2026-10-17', registration_force_status:'annule'}]}, captured), /pendant/);
 });
+
+// A missing French region can complete only the visible place of a selected city card.
+// No unselected card text, URL, markup or page content may change.
+import {selectedCityRegionCompletion} from './project-targeted-publication.mjs';
+const a569='a569bc24-ef77-42df-9d9a-b58f2788ce71', otherCity='58b4a32f-b800-43e8-be7a-6edf691549ad';
+const rr={id:a569,city:'Rouen',country_code:'FR',region:'',title:'Johana Gustawsson',type:'Dédicace',start_date:'2027-01-12',end_date:'2027-01-12',validated:true,rejected:false};
+const src=new Map([[a569,rr]]), dst=new Map([[a569,{...rr,region:'Normandie'}]]);
+const card=(id,place)=>`<article data-event-id="${id}" data-static-event-preview="true"><span>📍 ${place}</span><a href="/detail.html">Détail</a></article>`;
+const oldRouen=`<body data-city="Rouen">${card(a569,'Rouen · France')}${card(otherCity,'Rouen · France')}</body>`;
+const freshRouen=oldRouen.replace('Rouen · France','Rouen · Normandie · France');
+run('ville région manquante sélectionnée : ajout exact autorisé',()=>assert.equal(selectedCityRegionCompletion(oldRouen,freshRouen,src,dst,new Set([a569])),true));
+run('ville région manquante : événement tiers refusé',()=>assert.equal(selectedCityRegionCompletion(oldRouen,freshRouen,src,dst,new Set([otherCity])),false));
+run('ville : altération URL ou carte tierce refusée',()=>{
+ assert.equal(selectedCityRegionCompletion(oldRouen,freshRouen.replace('/detail.html','/autre.html'),src,dst,new Set([a569])),false);
+ assert.equal(selectedCityRegionCompletion(oldRouen,freshRouen.replace('Rouen · France','Rouen · Bretagne · France'),src,dst,new Set([a569])),false);
+});
+run('ville : région non prouvée, autre commune ou région déjà définie refusées',()=>{
+ assert.equal(selectedCityRegionCompletion(oldRouen,freshRouen,src,new Map([[a569,{...rr,region:'Bretagne'}]]),new Set([a569])),false);
+ assert.equal(selectedCityRegionCompletion(oldRouen,freshRouen,src,new Map([[a569,{...rr,city:'Caen',region:'Normandie'}]]),new Set([a569])),false);
+ assert.equal(selectedCityRegionCompletion(oldRouen,freshRouen,new Map([[a569,{...rr,region:'Bretagne'}]]),dst,new Set([a569])),false);
+});

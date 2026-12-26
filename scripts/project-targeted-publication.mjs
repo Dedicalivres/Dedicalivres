@@ -32,6 +32,38 @@ export const metadataOnlyAggregate = (old, fresh) =>
   && JSON.stringify(previewIds(old)) === JSON.stringify(previewIds(fresh))
   && normalizeMetadata(old) === normalizeMetadata(fresh);
 
+
+// A locale-only completion may change a city preview's visible place label
+// while keeping its selected event IDs and territorial list exactly unchanged.
+// This permits only adding the sealed French region to an authorized card.
+// Every other byte (apart from the existing normalized capture metadata) must match.
+export function selectedCityRegionCompletion(old, fresh, before, after, allowed) {
+  const city = field(old, /data-city="([^"]+)"/);
+  if (!city || field(fresh, /data-city="([^"]+)"/) !== city
+      || JSON.stringify(pageItems(old)) !== JSON.stringify(pageItems(fresh))
+      || JSON.stringify(previewIds(old)) !== JSON.stringify(previewIds(fresh))) return false;
+  const ids = previewIds(old);
+  if (!ids.length || new Set(ids).size !== ids.length) return false;
+  const regions = new Set(['Auvergne-Rhône-Alpes','Bourgogne-Franche-Comté','Bretagne','Centre-Val de Loire','Corse','Grand Est','Hauts-de-France','Île-de-France','Normandie','Nouvelle-Aquitaine','Occitanie','Pays de la Loire','Provence-Alpes-Côte d’Azur']);
+  const escape = value => String(value).trim().replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+  const normCity = value => String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('fr').trim();
+  let edits = 0;
+  const expected = old.replace(/<article\b[^>]*data-event-id="([^"]+)"[^>]*data-static-event-preview="true"[^>]*>[\s\S]*?<\/article>/g,(card,id)=>{
+    if (!allowed.has(id)) return card;
+    const a=before.get(id), b=after.get(id);
+    if (!a || !b || a.country_code!=='FR' || b.country_code!=='FR'
+        || a.validated!==true || b.validated!==true || a.rejected!==false || b.rejected!==false
+        || String(a.region||'').trim() || !regions.has(b.region)
+        || normCity(a.city)!==normCity(city) || ['city','title','type','start_date','end_date'].some(k=>a[k]!==b[k])) return card;
+    const oldPlace='<span>📍 '+escape(a.city)+' · France</span>';
+    const newPlace='<span>📍 '+escape(b.city)+' · '+escape(b.region)+' · France</span>';
+    if (card.split(oldPlace).length!==2) return card;
+    edits++;
+    return card.replace(oldPlace,newPlace);
+  });
+  return edits>0 && normalizeMetadata(expected)===normalizeMetadata(fresh);
+}
+
 export function temporalArchivePreview(old, fresh, before, after, oldDay, day) {
   const label = '<p class="static-event-preview-label">Événements récemment référencés</p>\n';
   const opening = '<div id="seo-events" class="events-grid">\n';
@@ -452,6 +484,7 @@ function projectAggregates(temporalOnly = false, frozenScope = null, exactLorien
     if (old && JSON.stringify(oldItems) === JSON.stringify(newItems)
         && JSON.stringify(previewIds(old)) === JSON.stringify(previewIds(fresh))) {
       if (temporalArchivePreview(old, fresh, before, after, oldDate, day)) { changed.add(file); continue; }
+      if (selectedCityRegionCompletion(old, fresh, before, after, allowed)) { changed.add(file); continue; }
       if (!metadataOnlyAggregate(old, fresh)) stop(`agrégat modifié sans événement : ${file}`);
       fs.writeFileSync(file, old); restored.add(file);
     } else changed.add(file);
