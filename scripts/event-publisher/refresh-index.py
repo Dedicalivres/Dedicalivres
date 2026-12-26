@@ -143,13 +143,18 @@ def rebuild(root, today):
             address = data['location']['address']
             badge = BADGE.findall(page)
             start, end = data['startDate'], data['endDate']
-            if not badge or not data['name'] or not address['addressLocality'] or not address['addressRegion']:
+            # Region is optional in the published Event schema. Preserve the locality,
+            # never infer a region, and keep the remaining data gates intact.
+            region = address.get('addressRegion', '')
+            if not isinstance(region, str):
+                raise ValueError('région mal formée')
+            if not badge or not data['name'] or not address['addressLocality']:
                 raise ValueError('informations de carte manquantes')
             if address['addressCountry'] not in generator.COUNTRY_NAMES:
                 raise ValueError('pays inconnu')
             event = {
                 '_slug': path.stem, 'titre': data['name'], 'type': html.unescape(badge[0]),
-                'ville': address['addressLocality'], 'departement': address['addressRegion'],
+                'ville': address['addressLocality'], 'departement': region,
                 'pays': generator.COUNTRY_NAMES[address['addressCountry']],
                 'date_debut': start, 'date_fin': end,
             }

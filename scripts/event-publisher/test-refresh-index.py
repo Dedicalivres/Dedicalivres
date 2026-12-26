@@ -80,6 +80,28 @@ class RefreshIndexTest(unittest.TestCase):
                              sitemap_text.replace('<lastmod>2026-10-09</lastmod>',
                                                   '<lastmod>2026-10-11</lastmod>', 1))
 
+    def test_optional_region_preserves_known_locality_without_inventing(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / 'evenement').mkdir()
+            ev = event('future', '2026-10-11', '2026-10-12')
+            detail(root, ev)
+            detail_path = root / 'evenement/future.html'
+            original_detail = detail_path.read_text()
+            detail_path.write_text(re.sub(r'"addressRegion": "[^"]+", ', '', original_detail))
+            detail_without_region = detail_path.read_text()
+            index = root / 'evenement/index.html'
+            index.write_text(refresh.generator.page_index([], BASE, dt.date(2026, 10, 10)))
+            (root / 'sitemap-evenements.xml').write_text(sitemap_xml('future'))
+            self.assertTrue(refresh.rebuild(root, dt.date(2026, 10, 10)))
+            self.assertIn('Salon · Paris ·', index.read_text())
+            self.assertNotIn('Île-de-France', index.read_text())
+            self.assertEqual(detail_path.read_text(), detail_without_region)
+            self.assertFalse(refresh.rebuild(root, dt.date(2026, 10, 10)))
+            detail_path.write_text(detail_without_region.replace('"addressLocality": "Paris", ', ''))
+            with self.assertRaises(ValueError):
+                refresh.rebuild(root, dt.date(2026, 10, 10))
+
     def test_invalid_detail_preserves_index(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
