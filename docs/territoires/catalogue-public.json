@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-26T17:55:13.458Z",
+  "capturedAt": "2026-12-26T18:36:35.492Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -2954,7 +2954,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://editions.flammarion.com/Agenda/Arnaud-Cathrine7"
+      "website": "https://maisondelapoesieparis.com/programme/arnaud-cathrine-hommes-perdus/"
     },
     {
       "id": "2373a077-a04e-48be-ac77-8118454fed3b",
