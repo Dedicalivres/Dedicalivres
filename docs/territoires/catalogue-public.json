@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-26T15:35:19.172Z",
+  "capturedAt": "2026-12-26T15:41:01.506Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -10522,7 +10522,7 @@
       "type": "Dédicace",
       "country_code": "FR",
       "region": "Île-de-France",
-      "city": "Éragny",
+      "city": "Éragny-sur-Oise",
       "start_date": "2026-11-15",
       "end_date": "2026-11-15",
       "validated": true,
@@ -10956,7 +10956,7 @@
       "type": "Salon",
       "country_code": "FR",
       "region": "Normandie",
-      "city": "Hôtel de Ville, Trouville-sur-Mer",
+      "city": "Trouville-sur-Mer",
       "start_date": "2026-10-24",
       "end_date": "2026-10-25",
       "validated": true,
@@ -12524,13 +12524,13 @@
       "type": "Festival",
       "country_code": "FR",
       "region": "Provence-Alpes-Côte d’Azur",
-      "city": "Auron",
+      "city": "Saint-Étienne-de-Tinée",
       "start_date": "2026-08-07",
       "end_date": "2026-08-08",
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "/agenda-201183/festival-du-livre-de-la-haute-tinee/"
+      "website": "https://www.livre-provencealpescotedazur.fr/media/pages/ressources/etudes-et-publications/manifestations-litteraires-2026/0f271b2524-1770131829/calendrier-manifestations-2026-ok.pdf#page=11"
     },
     {
       "id": "98d600e4-f6bc-4729-8424-58654a2fa5bf",
