@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-27T06:01:37.203Z",
+  "capturedAt": "2026-12-27T18:01:37.052Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -6314,7 +6314,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://editions-metailie.com/rencontres/"
+      "website": "https://editions-metailie.com/rencontre/rencontre-avec-herve-hamon-a-la-librairie-dialogues-a-morlaix/"
     },
     {
       "id": "4c70bd06-1a69-4dfb-ba60-e9376f444777",
