@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-27T05:01:19.168Z",
+  "capturedAt": "2026-12-27T06:01:37.203Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -13104,7 +13104,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.editionsladecouverte.fr/agenda"
+      "website": "https://www.lestive.com/evenement/nos-puissantes-amities-et-nos-solitudes/"
     },
     {
       "id": "9fcc2f9e-8b70-4600-aa55-690afa4148bd",
