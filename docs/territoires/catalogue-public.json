@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-27T21:30:56.186Z",
+  "capturedAt": "2026-12-27T22:08:33.937Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -560,7 +560,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.livre-provencealpescotedazur.fr/la-vie-du-livre/agenda/les-auteurs-au-jardin-3675"
+      "website": "https://www.villalescamelias.com/evenements/"
     },
     {
       "id": "067c0cc3-9cd8-4284-81df-ad07ac6f734a",
@@ -5936,7 +5936,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.livre-provencealpescotedazur.fr/la-vie-du-livre/agenda/ecoute-et-goute-3646"
+      "website": "https://www.ecoute-et-goute.com/"
     },
     {
       "id": "4761e574-4cd8-4f13-b49d-d4d45623a9b8",
