@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-27T18:01:37.052Z",
+  "capturedAt": "2026-12-27T18:32:05.473Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -3024,7 +3024,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.albin-michel.fr/madeleine-de-jessey"
+      "website": "https://collegesuperieur.mapado.com/event/878144-faut-il-sauver-leducation-nationale-rencontre-avec-madeleine-de-jessey-autour-de-lecole-des-illettres"
     },
     {
       "id": "24a1b3f8-9258-40c1-a7a7-2cac783252a5",
@@ -7350,7 +7350,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.pol-editeur.com/editions-pol-agenda.html"
+      "website": "https://www.pol-editeur.com/index.php?lg=fr&numcateg=&numpage=3&numpara=7998&numrub=1&numsscateg=&spec=editions-pol-agenda"
     },
     {
       "id": "5817248f-f1e3-45c1-87c7-d5d2649d6893",
