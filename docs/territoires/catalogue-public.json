@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-27T20:31:08.757Z",
+  "capturedAt": "2026-12-27T21:02:58.677Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -10220,7 +10220,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.editionsladecouverte.fr/agenda"
+      "website": "https://www.editionsladecouverte.fr/agenda/rencontres"
     },
     {
       "id": "7d2ca8a4-ac1b-4e22-ae41-623dc12d8bf9",
