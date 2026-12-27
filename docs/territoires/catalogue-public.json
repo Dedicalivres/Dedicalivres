@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-27T19:01:31.869Z",
+  "capturedAt": "2026-12-27T20:10:34.750Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -4970,7 +4970,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://auvergnerhonealpes-livre-lecture.org/annuaires/festivals/salon-litteraire-et-creatif-iserois"
+      "website": "https://auvergnerhonealpes-livre-lecture.org/agenda/festivals/salon-litteraire-et-creatif-iserois"
     },
     {
       "id": "3b83c375-b920-47b1-a957-7d9755806e28",
