@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-27T22:31:09.943Z",
+  "capturedAt": "2026-12-27T23:30:57.550Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -17304,7 +17304,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.editionsladecouverte.fr/agenda"
+      "website": "https://culture.service.univ-rennes2.fr/event/mardi-legalite-campagnes-aux-quartiers-populaires-geographie-mepris-classe-race"
     },
     {
       "id": "cfca9af0-44a1-45c4-8dc6-c8c4934a8af8",
