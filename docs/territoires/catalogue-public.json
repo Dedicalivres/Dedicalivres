@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-27T18:37:18.877Z",
+  "capturedAt": "2026-12-27T19:01:31.869Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -17430,7 +17430,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.editionsladecouverte.fr/agenda"
+      "website": "https://maisondelapoesie-nantes.com/litteratures-des-realites-politiques-et-sociales/"
     },
     {
       "id": "d193abe9-302c-47fb-93a2-dbb4cb7791e5",
