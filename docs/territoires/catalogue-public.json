@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-27T22:08:33.937Z",
+  "capturedAt": "2026-12-27T22:31:09.943Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -16044,7 +16044,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.livre-provencealpescotedazur.fr/la-vie-du-livre/agenda/fete-du-livre-jeunesse-a-manosque-et-forcalquier-3615"
+      "website": "https://eclatdelire.eu/fete-du-livre-jeunesse"
     },
     {
       "id": "c257c086-e80e-4b53-9ec6-7be8a1c96147",
@@ -18662,7 +18662,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.livre-provencealpescotedazur.fr/la-vie-du-livre/agenda/la-bd-se-livre-a-arles-3627"
+      "website": "https://opalebd.com/festivals/details/2046"
     },
     {
       "id": "deff2fce-d0d0-4b92-a307-5b6e47010ae2",
