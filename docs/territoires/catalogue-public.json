@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-27T21:02:58.677Z",
+  "capturedAt": "2026-12-27T21:30:56.186Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -1358,7 +1358,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.helloasso.com/associations/lapach/collectes/festival-la-vie-en-bulles-6"
+      "website": "https://lavieenbulles.com/organisation/"
     },
     {
       "id": "0e8ef4fc-0c8f-46e0-b0c2-510d03f31c89",
@@ -16870,7 +16870,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": ""
+      "website": "https://auvergnerhonealpes-livre-lecture.org/agenda/festivals/montchat-lit"
     },
     {
       "id": "cac0ff51-85c3-4302-8474-32e967ae171b",
