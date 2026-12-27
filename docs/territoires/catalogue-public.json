@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-27T18:32:05.473Z",
+  "capturedAt": "2026-12-27T18:37:18.877Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -11144,7 +11144,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.pol-editeur.com/editions-pol-agenda.html"
+      "website": "https://www.pol-editeur.com/index.php?lg=fr&numcateg=&numpage=3&numpara=7994&numrub=1&numsscateg=&spec=editions-pol-agenda"
     },
     {
       "id": "88206313-9de1-4656-abbe-08f3d0ce2dad",
@@ -12810,7 +12810,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://editions-metailie.com/rencontres/"
+      "website": "https://editions-metailie.com/rencontre/rencontre-avec-herve-hamon-a-la-librairie-gwalarn-a-lannion/"
     },
     {
       "id": "9bcdbe6e-2f62-4b55-a255-4535503efdd4",
