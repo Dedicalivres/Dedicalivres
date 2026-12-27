@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-26T20:31:26.625Z",
+  "capturedAt": "2026-12-27T04:00:52.359Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -588,7 +588,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://editions-metailie.com/rencontres/"
+      "website": "https://editions-metailie.com/rencontre/rencontre-avec-herve-hamon-a-la-librairie-de-beaux-lendemains-a-bagnoler/"
     },
     {
       "id": "06dd45b5-a616-4e73-abdf-e224a5b2dfc9",
