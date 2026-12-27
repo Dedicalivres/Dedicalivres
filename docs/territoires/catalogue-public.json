@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-27T04:00:52.359Z",
+  "capturedAt": "2026-12-27T05:01:19.168Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -64,7 +64,7 @@
       "type": "Dédicace",
       "country_code": "BE",
       "region": "Bruxelles-Capitale",
-      "city": "Bruxelles",
+      "city": "Saint-Gilles",
       "start_date": "2027-01-21",
       "end_date": "2027-01-21",
       "validated": true,
