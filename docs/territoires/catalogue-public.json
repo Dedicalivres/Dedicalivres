@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-27T20:10:34.750Z",
+  "capturedAt": "2026-12-27T20:31:08.757Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -14770,7 +14770,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": null
+      "website": "https://sleiplivre.wixsite.com/sleip-livre"
     },
     {
       "id": "b2f22fc3-3d2c-40c6-a665-725b9ea17a90",
