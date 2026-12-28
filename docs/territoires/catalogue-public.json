@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T11:01:07.518Z",
+  "capturedAt": "2026-12-28T11:06:07.139Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -15134,7 +15134,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://auvergnerhonealpes-livre-lecture.org/agenda/festivals/festival-bdecines"
+      "website": "https://www.bdecines.org/"
     },
     {
       "id": "b613ad88-8ebb-4df4-96a4-98d4f1bb0204",
