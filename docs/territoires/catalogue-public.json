@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T08:36:43.797Z",
+  "capturedAt": "2026-12-28T09:01:03.429Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -9114,7 +9114,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://editions-corti.fr/agenda"
+      "website": "https://editions-corti.fr/agenda/maxime-decout"
     },
     {
       "id": "6e169ad4-8c13-4133-8a5e-c49d7d550393",
