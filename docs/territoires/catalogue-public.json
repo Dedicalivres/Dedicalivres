@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T23:01:43.236Z",
+  "capturedAt": "2026-12-28T23:06:48.480Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -19978,7 +19978,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://lesdragonsdelimaginaire.com"
+      "website": "https://lesdragonsdelimaginaire.com/"
     },
     {
       "id": "f05eaf59-798b-4302-a2b7-f51b17c150fa",
