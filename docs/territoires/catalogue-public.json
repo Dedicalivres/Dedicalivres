@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T09:01:03.429Z",
+  "capturedAt": "2026-12-28T09:57:59.215Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -19992,7 +19992,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://chemindecriture.fr/"
+      "website": "https://www.livrelecturebretagne.fr/agenda-salons-festivals?art=3500&return=aHR0cHM6Ly93d3cubGl2cmVsZWN0dXJlYnJldGFnbmUuZnIvYWdlbmRhLXNhbG9ucy1mZXN0aXZhbHM%3D"
     },
     {
       "id": "f07e5854-5554-4d11-ac23-d9d7c484bf9c",
