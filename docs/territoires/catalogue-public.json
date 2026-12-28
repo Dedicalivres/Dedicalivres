@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T13:31:38.685Z",
+  "capturedAt": "2026-12-28T14:08:23.299Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -238,7 +238,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://auvergnerhonealpes-livre-lecture.org/agenda/festivals/le-moulin-a-bd-ambert-bd-festival"
+      "website": "https://www.moulin-de-nouara.fr/le-moulin-a-bd4-revivez-le-festival-en-video/"
     },
     {
       "id": "02f9c22b-2e1b-4283-8384-1bd221210815",
