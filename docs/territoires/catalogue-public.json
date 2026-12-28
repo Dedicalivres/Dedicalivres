@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T16:01:25.879Z",
+  "capturedAt": "2026-12-28T20:31:03.488Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -21196,7 +21196,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://auvergnerhonealpes-livre-lecture.org/annuaires/festivals/festival-les-intergalactiques"
+      "website": "https://intergalactiques.net/"
     },
     {
       "id": "fbf1d1eb-5301-4654-910d-a9a206c7f60d",
