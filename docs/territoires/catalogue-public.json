@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T08:31:30.423Z",
+  "capturedAt": "2026-12-28T08:36:43.797Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -4256,7 +4256,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.lauragais-tourisme.fr/fete-manifestation/lantabulles-festival-bd-et-jeunesse-de-lanta/"
+      "website": "https://lantabulles.com/festival-bd-lanta-2027/"
     },
     {
       "id": "33c6615f-a424-4479-86d5-86ae8573fcb5",
