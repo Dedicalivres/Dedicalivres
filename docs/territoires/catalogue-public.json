@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T11:31:20.962Z",
+  "capturedAt": "2026-12-28T12:05:31.790Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -19838,7 +19838,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.lelivreametz.com/presentation.html"
+      "website": "https://www.lelivreametz.com/"
     },
     {
       "id": "ef24f0a5-1625-4ae0-b8ec-6bb14bc898a1",
