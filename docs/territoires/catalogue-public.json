@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T03:02:17.124Z",
+  "capturedAt": "2026-12-28T03:06:41.704Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -9982,7 +9982,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.bpi.fr/le-dictionnaire-deffractions-et-si-on-inventait-le-mot-qui-manque/"
+      "website": "https://effractions.bpi.fr/"
     },
     {
       "id": "7b18a333-c3b5-4834-a74e-042f0c9987d8",
