@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T13:01:16.886Z",
+  "capturedAt": "2026-12-28T13:31:38.685Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -19040,7 +19040,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": null
+      "website": "https://www.grenoble-tourisme.com/fr/catalogue/detail/books-cie-8071749/"
     },
     {
       "id": "e380c538-2bc7-4ad4-b53e-22b601fb6381",
