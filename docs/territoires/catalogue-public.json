@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T23:06:48.480Z",
+  "capturedAt": "2026-12-28T23:30:54.491Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -21294,7 +21294,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://opalebd.com//festivals/details/1782"
+      "website": "https://opalebd.com/festivals/details/1782"
     },
     {
       "id": "fceaee92-ad0a-4b63-b7ea-fa97b8a76d8e",
