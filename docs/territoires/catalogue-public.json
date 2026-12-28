@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T06:01:16.172Z",
+  "capturedAt": "2026-12-28T06:05:32.927Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -11704,7 +11704,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.vivre-a-niort.com/actualites/dernieres-infos/regards-noirs-2027-vols-et-autres-appropriations-du-10-au-13-mars/index.html"
+      "website": "https://cdn.vivre-a-niort.com/actualites/dernieres-infos/regards-noirs-2027-vols-et-autres-appropriations-du-10-au-13-mars/index.html"
     },
     {
       "id": "8f6561f4-c734-4942-a64d-96c7094106c7",
