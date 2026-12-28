@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T08:05:36.528Z",
+  "capturedAt": "2026-12-28T08:31:30.423Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -14518,7 +14518,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://flb.be/etre-exposant/"
+      "website": "https://flb.be/"
     },
     {
       "id": "af929e76-6c10-4963-b282-b3f2b3cae26b",
@@ -15302,7 +15302,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.bouscat.fr/14-agenda/2334-salon-du-livre-jeunesse.html"
+      "website": "https://salondulivrejeunesse-bouscat.fr/"
     },
     {
       "id": "b92b7e36-d85e-418f-96b7-b84b5818746a",
