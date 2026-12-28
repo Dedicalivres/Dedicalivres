@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T07:31:01.074Z",
+  "capturedAt": "2026-12-28T08:01:06.540Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -3948,7 +3948,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://festival-ruedeslivres.org/accueil"
+      "website": "https://festival-ruedeslivres.org/festival/pratique"
     },
     {
       "id": "2e88a3a8-c722-4a18-aedd-e270284a76cf",
@@ -12348,7 +12348,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.magnifiques-livres.fr/candidature-benevole-magnifique-livre/"
+      "website": "https://www.magnifiques-livres.fr/2026/09/30/ouverture-des-pre-inscriptions-magnifique-livre-2027/"
     },
     {
       "id": "96e831e4-89c3-4771-a96e-73d88cda3a5a",
