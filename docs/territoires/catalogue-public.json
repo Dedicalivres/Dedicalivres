@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T09:57:59.215Z",
+  "capturedAt": "2026-12-28T10:30:30.235Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -11004,7 +11004,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://auvergnerhonealpes-livre-lecture.org/annuaires/festivals/quais-du-depart"
+      "website": "https://www.quaisdudepart.fr/fr"
     },
     {
       "id": "868ffb2c-d18e-4072-aff6-bf77c0a76422",
