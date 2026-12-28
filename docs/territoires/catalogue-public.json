@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T22:36:24.007Z",
+  "capturedAt": "2026-12-28T23:01:43.236Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -16450,7 +16450,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.jds.fr/tours/manifestations/festival/grim-loire-1903005_A"
+      "website": "https://www.cirkwi.com/fr/point-interet/5980196-grim-loire"
     },
     {
       "id": "c65f27f2-7d36-4b31-9466-f3457fd2fae0",
