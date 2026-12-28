@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T04:05:20.304Z",
+  "capturedAt": "2026-12-28T04:36:07.616Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -19292,7 +19292,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://agneauxmedievales.fr"
+      "website": "https://www.normandielivre.fr/agenda-collaboratif/medievalivres/"
     },
     {
       "id": "e7052295-d270-434a-9fee-9c08c199f006",
