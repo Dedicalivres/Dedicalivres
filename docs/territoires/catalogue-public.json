@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T11:06:07.139Z",
+  "capturedAt": "2026-12-28T11:31:20.962Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -6146,7 +6146,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://auvergnerhonealpes-livre-lecture.org/agenda/festivals/lire-a-pleine-voix"
+      "website": "https://www.frequence-lire.com/presentation-du-salon-2027"
     },
     {
       "id": "49d6050c-e472-4fb0-b6a1-9ef1ac81ac73",
@@ -10612,7 +10612,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.cotesdarmor.com/fr/fiche/fetes-et-manifestations/les-escales-de-binic-festival-de-litteratures-vagabondes-2027-binic-etables-sur-mer_TFOFMABRE022V54NNRL/"
+      "website": "https://les-escales-de-binic.fr/"
     },
     {
       "id": "81c50ba7-0051-4789-9c8e-b2b69e996ef8",
