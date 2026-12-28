@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T20:31:03.488Z",
+  "capturedAt": "2026-12-28T20:36:06.141Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -3234,7 +3234,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://auvergnerhonealpes-livre-lecture.org/agenda/festivals/festival-vivier-s-de-bd"
+      "website": "https://auvergnerhonealpes-livre-lecture.org/annuaires/festivals/festival-vivier-s-de-bd"
     },
     {
       "id": "26699867-fcdd-4f21-8018-ac80b979633b",
@@ -8358,7 +8358,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.imaginarys.fr/"
+      "website": "https://www.imaginarys.fr/accueil-et-programme"
     },
     {
       "id": "64f87590-fde2-4782-b012-ebb19f477e21",
