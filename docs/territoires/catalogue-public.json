@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T22:01:00.566Z",
+  "capturedAt": "2026-12-28T22:05:57.562Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -7434,7 +7434,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.normandie-tourisme.fr/agenda/festival-bd-gisors-30eme-edition/"
+      "website": "https://vexin-normand-tourisme.com/sejourner/agenda/festival-bd-gisors-30eme-edition-gisors-fr-6944616/"
     },
     {
       "id": "59054f7b-fd31-4951-bc5b-cedc3f354aad",
@@ -12054,7 +12054,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.instagram.com/les_editions_vagabondes/"
+      "website": "https://www.sortir-en-bretagne.fr/578748/saint-onen-la-chapelle/salon-du-livre-romance-and-fantasy-broceliande-romances.html"
     },
     {
       "id": "940a9364-06ee-4cf4-9d82-1a9abb4c7cd4",
