@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T06:05:32.927Z",
+  "capturedAt": "2026-12-28T07:31:01.074Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -17472,7 +17472,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.jura-tourism.com/evenements/evenements-culturels/festival-les-rendez-vous-de-laventure/"
+      "website": "https://www.rdv-aventure.fr/"
     },
     {
       "id": "d1b25ba4-4127-49f5-930d-e4226a920418",
