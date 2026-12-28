@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T03:06:41.704Z",
+  "capturedAt": "2026-12-28T03:36:17.280Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -14840,7 +14840,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.myswitzerland.com/fr-ch/decouvrir/manifestations/parenthese-avec-raphael-guillet/"
+      "website": "https://www.la-tour-de-peilz.ch/abcde/agenda/event-detail.php?id_agenda=1546"
     },
     {
       "id": "b34a2490-1e89-4a15-8cef-d6d8752c4c61",
