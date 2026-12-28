@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T05:30:48.197Z",
+  "capturedAt": "2026-12-28T06:01:16.172Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -3682,7 +3682,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.normandielivre.fr/agenda-collaboratif/festival-de-dessin-bd-dessinator/"
+      "website": "https://www.dessinator.fr/"
     },
     {
       "id": "2ab6bded-a2fd-41e6-8f56-4fe2b9e619be",
