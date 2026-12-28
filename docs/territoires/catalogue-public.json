@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T22:05:57.562Z",
+  "capturedAt": "2026-12-28T22:36:24.007Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -1610,7 +1610,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://auvergnerhonealpes-livre-lecture.org/agenda/festivals/festival-bd-des-volcans-et-des-bulles"
+      "website": "https://auvergnerhonealpes-livre-lecture.org/annuaires/festivals/festival-bd-des-volcans-et-des-bulles"
     },
     {
       "id": "10e71fba-065f-469e-af08-ff1dc863c967",
