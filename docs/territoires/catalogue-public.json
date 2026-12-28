@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T12:31:45.481Z",
+  "capturedAt": "2026-12-28T13:01:16.886Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -4522,7 +4522,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://fragmentsdebrume.fr/"
+      "website": "https://www.bordeaux-metropole.fr/agenda/73986358_fragments-de-brume"
     },
     {
       "id": "35cd0c28-8d8d-488a-ae50-885d8d3afc89",
@@ -9128,7 +9128,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://printempspoesie.ch/appel-a-projets-exposer/"
+      "website": "https://www.printempspoesie.ch/pentathlon-de-la-poesie/"
     },
     {
       "id": "6e312e1f-5b90-4fa0-b909-5b6c0ac119d1",
