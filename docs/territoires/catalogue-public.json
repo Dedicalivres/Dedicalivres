@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T14:08:23.299Z",
+  "capturedAt": "2026-12-28T14:37:30.415Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -16982,7 +16982,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://auvergnerhonealpes-livre-lecture.org/agenda/festivals/regards-croises"
+      "website": "https://www.grenoble.fr/agenda/6734/45-regards-croises-27e-edition-du-festival-des-dramaturgies-contemporaines.htm"
     },
     {
       "id": "cc7fe75a-2dd7-4fbd-a121-8d798ef514f6",
@@ -21280,7 +21280,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": null
+      "website": "https://estrade.io/evenements/occitanie/les-plumes-dans-les-vignes-argeliers-2027"
     },
     {
       "id": "fce4b972-5676-4c64-92f9-81eeab5c3395",
