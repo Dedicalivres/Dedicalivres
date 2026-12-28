@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T04:00:45.922Z",
+  "capturedAt": "2026-12-28T04:05:20.304Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -322,7 +322,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://editions-corti.fr/agenda"
+      "website": "https://maisondelapoesieparis.com/programme/sieste-acoustique-litteraire-20/"
     },
     {
       "id": "046e879f-0b9e-4a91-9ca7-140720a592df",
@@ -2338,7 +2338,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.tourisme-lot.com/offres/festival-scenes-de-crime-luzech-fr-6961031/"
+      "website": "https://www.tourisme-lot.com/offres/festival-du-polar-scenes-de-crime-luzech-fr-6977820/"
     },
     {
       "id": "1a4aa85f-153d-42b3-8644-04dda92d468d",
@@ -6692,7 +6692,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://editions-corti.fr/agenda"
+      "website": "https://billetterie.memorialdelashoah.org/fr/evenement/lire-ecrire-heritages-dhelene-cixous"
     },
     {
       "id": "50e1c06c-0fb5-4561-b83e-31290d1ecd51",
