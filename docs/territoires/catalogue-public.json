@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T20:36:06.141Z",
+  "capturedAt": "2026-12-28T21:01:17.047Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -4032,7 +4032,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.mairie-vannes.fr/br/node/6288"
+      "website": "https://www.livreavannes.fr/"
     },
     {
       "id": "302b9b9d-3fa8-403c-b8f1-16c80b38f868",
