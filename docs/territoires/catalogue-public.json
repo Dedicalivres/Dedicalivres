@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T21:06:13.236Z",
+  "capturedAt": "2026-12-28T21:31:11.048Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -8974,7 +8974,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://axelrivage.fr/event/axel-rivage-au-salon-du-livre-de-lart-de-la-rochelle-2027/"
+      "website": "https://axelrivage.fr/events/"
     },
     {
       "id": "6c6b14aa-30a7-4b46-ac43-3e28999fa486",
@@ -13678,7 +13678,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.j3l.ch/fr/P231470/a-faire/manifestations/fete-festival/jurassic-livre"
+      "website": "https://www.porrentruy.ch/agenda/7762411"
     },
     {
       "id": "a569bc24-ef77-42df-9d9a-b58f2788ce71",
@@ -18508,7 +18508,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://openagenda.com/issy-com/events/43540205_auteurs-dedicaces-conferences-rendez-vous-au-festival-du-livre"
+      "website": "https://sortir.issy.com/events/auteurs-dedicaces-conferences-rendez-vous-au-festival-du-livre"
     },
     {
       "id": "dd2c7459-f010-4666-80bb-920580960026",
