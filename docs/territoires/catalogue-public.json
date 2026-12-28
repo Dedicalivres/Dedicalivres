@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T21:31:11.048Z",
+  "capturedAt": "2026-12-28T21:36:05.411Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -10990,7 +10990,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.deconcarneauapontaven.com/fetes-manifestations/30eme-edition-du-festival-du-polar-du-chien-jaune/"
+      "website": "https://lechienjaune.fr/L-agenda-du-Chien-Jaune-1815.html"
     },
     {
       "id": "864f3945-085a-4eb1-a074-32103775afd0",
@@ -20986,7 +20986,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://roadromancefestival.carrd.co/"
+      "website": "https://erikaboyer.com/evenement/road-romance-festival/"
     },
     {
       "id": "fae678e1-747f-4e3b-9acf-824e11f88d0c",
