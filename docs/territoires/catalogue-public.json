@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T10:30:30.235Z",
+  "capturedAt": "2026-12-28T10:35:29.624Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -16506,7 +16506,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://auvergnerhonealpes-livre-lecture.org/agenda/festivals/litterature-au-centre"
+      "website": "https://litteratureaucentre.net/"
     },
     {
       "id": "c7477c54-63d6-498f-8285-d4f0f05fe5b9",
