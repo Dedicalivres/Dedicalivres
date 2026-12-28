@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T12:05:31.790Z",
+  "capturedAt": "2026-12-28T12:31:45.481Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -9856,7 +9856,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.helloasso.com/associations/vichy-se-livre-association-du-salon-du-livre-et-des-auteurs-a-vichy"
+      "website": "https://salondulivre-vichy.fr/"
     },
     {
       "id": "794dcc56-7323-4ff5-b5aa-9044948cf97a",
@@ -17178,7 +17178,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.admartel.com/evenements"
+      "website": "https://estrade.io/evenements/normandie/new-s-aly-romantasy-les-andelys-2027"
     },
     {
       "id": "ceae2c33-b409-4899-90a2-44c368820890",
