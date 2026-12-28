@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T08:01:06.540Z",
+  "capturedAt": "2026-12-28T08:05:36.528Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -12586,7 +12586,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://auvergnerhonealpes-livre-lecture.org/agenda/festivals/bulles-dans-le-lac"
+      "website": "https://opalebd.com//festivals/details/402"
     },
     {
       "id": "99c7b7f8-4d18-4459-8c8b-13154d3c126b",
