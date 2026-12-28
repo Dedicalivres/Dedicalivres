@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T04:36:07.616Z",
+  "capturedAt": "2026-12-28T05:30:48.197Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -13804,7 +13804,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.reims.fr/a-la-une/une/decouvrez-les-principaux-sujets-du-conseil-municipal-du-14-decembre"
+      "website": "https://www.popwomenfestival.com/"
     },
     {
       "id": "a766cfc0-46e1-4f91-a9b3-43492f76dcc2",
