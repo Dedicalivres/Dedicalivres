@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T21:36:05.411Z",
+  "capturedAt": "2026-12-28T22:01:00.566Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -18312,7 +18312,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://salondulivredemonaco.com/evenements"
+      "website": "https://salondulivredemonaco.com/"
     },
     {
       "id": "dae977f2-e656-4cf7-b7e0-b79d0d88629b",
@@ -19894,7 +19894,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://auvergnerhonealpes-livre-lecture.org/agenda/festivals/nouvelles-du-conte"
+      "website": "https://auvergnerhonealpes-livre-lecture.org/annuaires/festivals/nouvelles-du-conte"
     },
     {
       "id": "ef596387-3c0c-4ebc-a699-67c8172a4b00",
