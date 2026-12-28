@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T15:35:33.678Z",
+  "capturedAt": "2026-12-28T16:01:25.879Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -938,7 +938,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.legrandnarbonne.com/actualites/actualite/17-000-visiteurs-et-3-400-ouvrages-vendus-lors-de-ledition-2026-du-salon-du-livre-du-grand-narbonne"
+      "website": "https://www.legrandnarbonne.com/salon-du-livre"
     },
     {
       "id": "0a2b7f14-4274-4348-bfa8-1bf9f1f6b4f0",
@@ -13762,7 +13762,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://www.tarnetgaronne.fr/sites/default/files/2026-05/actions_educatives_2026_2027_.pdf"
+      "website": "https://www.livrejeunesse82.com/"
     },
     {
       "id": "a67e395b-6020-495b-9e74-9e0024d7815f",
