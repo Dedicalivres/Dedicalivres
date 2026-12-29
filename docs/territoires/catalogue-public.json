@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-29T07:00:41.991Z",
+  "capturedAt": "2026-12-29T14:59:51.849Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -14469,7 +14469,7 @@
       "title": "Stars Books — 2e édition",
       "type": "Salon",
       "country_code": "FR",
-      "region": "",
+      "region": "Centre-Val de Loire",
       "city": "Orléans",
       "start_date": "2027-01-09",
       "end_date": "2027-01-10",

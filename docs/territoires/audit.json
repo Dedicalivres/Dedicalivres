@@ -1,6 +1,6 @@
 {
-  "base": "b294764c89588eb39bfe6882d042d9424a92b562",
-  "capturedAt": "2026-12-29T07:00:41.991Z",
+  "base": "1d1db93f4cb6fe674481f9bfffadb549f6e6499b",
+  "capturedAt": "2026-12-29T14:59:51.849Z",
   "today": "2026-12-29",
   "total": 1541,
   "registryCountries": [
@@ -58,7 +58,7 @@
       "id": "FR-local-04",
       "label": "Centre-Val de Loire",
       "country": "FR",
-      "count": 58
+      "count": 59
     },
     {
       "id": "FR-local-05",
@@ -1031,22 +1031,6 @@
       "status": "past"
     },
     {
-      "id": "ae50c535-922b-4022-b798-7d0fe1c1fa62",
-      "title": "Stars Books — 2e édition",
-      "type": "Salon",
-      "country_code": "FR",
-      "region": "",
-      "city": "Orléans",
-      "start_date": "2027-01-09",
-      "end_date": "2027-01-10",
-      "validated": true,
-      "rejected": false,
-      "registration_force_status": null,
-      "website": "https://www.billetweb.fr/salon-stars-books-2eme-edition",
-      "territoryId": null,
-      "status": "future"
-    },
-    {
       "id": "beaa66d1-8c91-4335-8644-56b957901c76",
       "title": "Rencontre et dédicace avec Sabri Giroud — La Palestine en 50 portraits",
       "type": "Dédicace",
@@ -1209,22 +1193,6 @@
   ],
   "notPublic": [],
   "qualityIssues": [
-    {
-      "origin": "automatic",
-      "id": "ae50c535-922b-4022-b798-7d0fe1c1fa62",
-      "title": "Stars Books — 2e édition",
-      "city": "Orléans",
-      "country": "FR",
-      "region": "",
-      "start_date": "2027-01-09",
-      "end_date": "2027-01-10",
-      "kind": "geography",
-      "reason": "Pays ou territoire absent / hors référentiel. Aucun classement géographique automatique.",
-      "source": null,
-      "checkedOn": null,
-      "published": true,
-      "status": "future"
-    },
     {
       "origin": "automatic",
       "id": "37e9ce42-7fcd-4c8f-bdc1-f09e7a2d4f50",
@@ -4153,8 +4121,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Centre-Val de Loire</h2>\n    <p>Le Centre-Val de Loire accueille des événements littéraires dans ses villes, ses bibliothèques, ses salons et ses lieux culturels. Dédicalivres aide les lecteurs à repérer les dédicaces, festivals et rencontres avec des autrices et auteurs organisés dans la région.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Centre-Val de Loire</h2>\n  <p>La région Centre-Val de Loire regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-tours.html\">Tours</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Centre-Val de Loire. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Centre-Val de Loire</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Centre-Val de Loire ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 58,
-      "upcoming": 15,
+      "total": 59,
+      "upcoming": 16,
       "ongoing": 0,
       "past": 43,
       "undated": 0,
@@ -4205,6 +4173,7 @@
         "d59a5040-9c18-4ab7-9c1a-d26a275ac795",
         "e82fb57f-c1e7-4a0d-966d-5c18cafbaa15",
         "a1b48619-dbe4-47a4-b649-ca1dee46a016",
+        "ae50c535-922b-4022-b798-7d0fe1c1fa62",
         "13e2fbaa-84b7-4ba2-bf37-b199aa94092f",
         "17d1609e-e362-4b1a-a339-4de59a5a3b18",
         "ab3df9ff-0be3-444f-98ba-c9e08937b4f4",
