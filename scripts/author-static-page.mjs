@@ -120,6 +120,8 @@ function renderEventSection(id, heading, label, events) {
 export function renderAuthorStaticPage({ baseHtml, author, events, generatedAt }) {
   const name = clean(author.pseudo || "Profil littéraire");
   const slug = clean(author.slug);
+  const prefersAuteure = author.id === "b2b51db5-14a8-45ba-95df-9cef84597281" && slug === "dominique-jallon";
+  const directoryLabel = prefersAuteure ? "Auteures et auteurs" : "Autrices et auteurs";
   const canonical = canonicalUrl(slug);
   const groups = classifyEvents(events, generatedAt);
   const eventCount = groups.ongoing.length + groups.upcoming.length + groups.past.length;
@@ -144,18 +146,18 @@ export function renderAuthorStaticPage({ baseHtml, author, events, generatedAt }
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Accueil", item: `${SITE_URL}/` },
-      { "@type": "ListItem", position: 2, name: "Autrices et auteurs", item: authorIndexUrl() },
+      { "@type": "ListItem", position: 2, name: directoryLabel, item: authorIndexUrl() },
       { "@type": "ListItem", position: 3, name, item: canonical }
     ]
   };
   const initials = name.split(/\s+/).slice(0, 2).map((part) => part[0] || "").join("").toUpperCase();
-  const profileLabel = {
+  const profileLabel = prefersAuteure ? "Auteure" : {
     author: "Autrice ou auteur",
     artist_author: "Artiste-autrice ou artiste-auteur",
     hybrid: "Profil hybride"
   }[clean(author.profile_type)] || "Profil littéraire";
   const main = `<main class="container section" data-generated-author-page="true" data-author-slug="${escapeHtml(slug)}">
-    <nav class="detail-back-link" aria-label="Fil d’Ariane"><a href="/">Accueil</a><span aria-hidden="true"> › </span><a href="/auteurs/">Autrices et auteurs</a><span aria-hidden="true"> › </span><span>${escapeHtml(name)}</span></nav>
+    <nav class="detail-back-link" aria-label="Fil d’Ariane"><a href="/">Accueil</a><span aria-hidden="true"> › </span><a href="/auteurs/">${escapeHtml(directoryLabel)}</a><span aria-hidden="true"> › </span><span>${escapeHtml(name)}</span></nav>
     <article class="author-profile"><div class="author-profile-inner">
       <div class="author-visual">${portrait ? `<img class="author-avatar" src="${escapeHtml(portrait)}" alt="${escapeHtml(name)}" />` : `<div class="author-avatar-placeholder">${escapeHtml(initials)}</div>`}<div class="author-visual-wash" aria-hidden="true"></div></div>
       <div class="author-profile-content"><div class="author-editorial-heading"><p class="author-kicker">${escapeHtml(profileLabel)}</p><h1 class="author-title">${escapeHtml(name)}</h1>${author.location ? `<p class="author-location">📍 ${escapeHtml(author.location)}</p>` : ""}</div>

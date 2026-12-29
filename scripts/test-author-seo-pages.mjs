@@ -18,6 +18,11 @@ const author = {
   published: true,
   merged_into: null
 };
+const dominique = { ...author, id: "b2b51db5-14a8-45ba-95df-9cef84597281", slug: "dominique-jallon", pseudo: "Dominique JALLON" };
+const dominiquePage = renderAuthorStaticPage({ baseHtml, author: dominique, events: [], generatedAt: "2026-12-29" });
+assert.ok(dominiquePage.html.includes('class="author-kicker">Auteure</p>'));
+assert.ok(!dominiquePage.html.includes("Autrices et auteurs"));
+assert.ok(renderAuthorStaticPage({ baseHtml, author: { ...dominique, id: "different" }, events: [], generatedAt: "2026-12-29" }).html.includes('class="author-kicker">Autrice ou auteur</p>'));
 const norbert = {
   ...author,
   slug: "norbert-lafond-kempf",
@@ -61,6 +66,7 @@ assert.deepEqual(Object.fromEntries(Object.entries(groups).map(([key, rows]) => 
 const backofficeContext = {};
 vm.createContext(backofficeContext);
 vm.runInContext(fs.readFileSync("author-backoffice.js", "utf8"), backofficeContext);
+assert.equal(backofficeContext.DEDICALIVRES_AUTHOR_BACKOFFICE.buildAuthorDraft({ author: dominique, presences: [] }).profileLabel, "Auteure");
 const dynamicDraft = backofficeContext.DEDICALIVRES_AUTHOR_BACKOFFICE.buildAuthorDraft({
   author,
   presences: events.slice(0, 4).map((linkedEvent) => ({ validated: true, rejected: false, events: linkedEvent })),

@@ -257,7 +257,7 @@
       statusLabel,
       publishableLater: ready,
       profileType,
-      profileLabel: PROFILE_LABELS[profileType],
+      profileLabel: author.id === "b2b51db5-14a8-45ba-95df-9cef84597281" && author.slug === "dominique-jallon" ? "Auteure" : PROFILE_LABELS[profileType],
       identity,
       photo,
       bio,
