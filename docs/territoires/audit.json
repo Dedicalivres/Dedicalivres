@@ -1,8 +1,8 @@
 {
-  "base": "340992c380fab254fc72856e55a7c6f64239ed75",
-  "capturedAt": "2026-12-29T03:00:46.397Z",
+  "base": "9fd69c9ef9af8211ba944103e75f7279815d8ce3",
+  "capturedAt": "2026-12-29T06:54:25.913Z",
   "today": "2026-12-29",
-  "total": 1538,
+  "total": 1541,
   "registryCountries": [
     {
       "code": "FR",
@@ -94,7 +94,7 @@
       "id": "FR-local-10",
       "label": "Nouvelle-Aquitaine",
       "country": "FR",
-      "count": 119
+      "count": 120
     },
     {
       "id": "FR-local-11",
@@ -130,7 +130,7 @@
       "id": "BE-WAL",
       "label": "Wallonie",
       "country": "BE",
-      "count": 21
+      "count": 22
     },
     {
       "id": "LU-local-01",
@@ -340,7 +340,7 @@
       "id": "CH-local-23",
       "label": "Valais",
       "country": "CH",
-      "count": 1
+      "count": 2
     },
     {
       "id": "CH-local-24",
@@ -1948,8 +1948,8 @@
       "imageWidth": 1916,
       "imageHeight": 821,
       "editorial": "",
-      "total": 23,
-      "upcoming": 17,
+      "total": 24,
+      "upcoming": 18,
       "ongoing": 0,
       "past": 6,
       "undated": 0,
@@ -1976,6 +1976,7 @@
         "09bb249d-9e74-447f-b26b-8700c538a3ec",
         "208eebc1-4e61-416d-9225-8982a9e6abdb",
         "f12c95d9-6cab-4210-b25b-10aa3549dcff",
+        "4e58b3a1-bfd0-4a7a-824a-dd6c96ef5dcb",
         "e5b02197-14a9-42c2-8270-51e05f61d66b",
         "811e91ae-7e92-46b2-9513-63f0fd4fdc47",
         "24a9a7b1-5e99-4ead-a184-875e000546d5"
@@ -2009,8 +2010,8 @@
         "Provence-Alpes-Côte d’Azur"
       ],
       "editorial": "",
-      "total": 1444,
-      "upcoming": 502,
+      "total": 1445,
+      "upcoming": 503,
       "ongoing": 2,
       "past": 942,
       "undated": 0,
@@ -3189,6 +3190,7 @@
         "c856084b-7052-40a9-8fab-6e64a6a2ff13",
         "3b67efb1-08cb-4213-882e-2779fe0671e7",
         "c1e6258e-c03a-485e-a38f-d6d37e58adf5",
+        "c3356a7c-3564-40fe-8c96-f1f79f2c34ed",
         "e0d67ae7-c291-481f-9eca-cdd7b26d2d8a",
         "7c7bfcf2-ea3a-409b-a95e-28ac3c30b06b",
         "fb5d6fd6-695d-49c5-96fb-791d3525962c",
@@ -3479,8 +3481,8 @@
         "Wallonie"
       ],
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Belgique</p>\n    <h2>Événements littéraires en Belgique</h2>\n    <p>Retrouvez les salons du livre, festivals, séances de dédicace et rencontres avec des autrices et auteurs référencés à Bruxelles, en Wallonie et en Flandre.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Rencontres littéraires — Belgique</h2>\n  <p>Dédicalivres couvre l’espace francophone : France, Belgique, Luxembourg, Suisse et Monaco. Cette page rassemble les rencontres autour du livre — salons, festivals et dédicaces référencés pour Belgique, à partir de contributions vérifiées.</p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les événements proviennent de la communauté et sont vérifiés avant publication. Si aucune date n’apparaît pour Belgique, c’est qu’aucun événement n’y est encore référencé — vous pouvez en proposer un.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a></p>\n</section>\n<section class=\"seo-text-block\"><h2>Explorer les territoires</h2><p><a href=\"evenements-litteraires-wallonie.html\">Wallonie : rendez-vous à venir et archives</a></p></section>",
-      "total": 50,
-      "upcoming": 40,
+      "total": 51,
+      "upcoming": 41,
       "ongoing": 0,
       "past": 10,
       "undated": 0,
@@ -3534,6 +3536,7 @@
         "208eebc1-4e61-416d-9225-8982a9e6abdb",
         "af78027d-c6f0-48db-9ca4-c1aa661b1266",
         "f12c95d9-6cab-4210-b25b-10aa3549dcff",
+        "4e58b3a1-bfd0-4a7a-824a-dd6c96ef5dcb",
         "e5b02197-14a9-42c2-8270-51e05f61d66b",
         "811e91ae-7e92-46b2-9513-63f0fd4fdc47",
         "24a9a7b1-5e99-4ead-a184-875e000546d5"
@@ -3578,8 +3581,8 @@
         "Zurich"
       ],
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Suisse</p>\n    <h2>Événements littéraires en Suisse</h2>\n    <p>Retrouvez les salons du livre, festivals, séances de dédicace et rencontres avec des autrices et auteurs organisés dans les cantons suisses.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Rencontres littéraires — Suisse</h2>\n  <p>Dédicalivres couvre l’espace francophone : France, Belgique, Luxembourg, Suisse et Monaco. Cette page rassemble les rencontres autour du livre — salons, festivals et dédicaces référencés pour Suisse, à partir de contributions vérifiées.</p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les événements proviennent de la communauté et sont vérifiés avant publication. Si aucune date n’apparaît pour Suisse, c’est qu’aucun événement n’y est encore référencé — vous pouvez en proposer un.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a></p>\n</section>",
-      "total": 32,
-      "upcoming": 28,
+      "total": 33,
+      "upcoming": 29,
       "ongoing": 0,
       "past": 4,
       "undated": 0,
@@ -3615,6 +3618,7 @@
         "6e169ad4-8c13-4133-8a5e-c49d7d550393",
         "5495037a-ff80-43ff-8ec7-70ae133060b8",
         "00117d3c-4b79-4946-8b4a-67760a125a70",
+        "a342147d-9f2b-4095-ac31-a677bcdb4a37",
         "333a6fcc-da1b-4f7d-9d3c-d8b1af4b8712",
         "a56578bc-dabd-415f-954b-5e9f70acdfb9",
         "b4bdf156-559e-472b-ba40-1f9eb7e4f785"
@@ -4948,8 +4952,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Nouvelle-Aquitaine</h2>\n    <p>De Bordeaux au littoral atlantique, des villes universitaires aux villages culturels, la Nouvelle-Aquitaine accueille de nombreux rendez-vous autour du livre. Dédicalivres rassemble ces événements pour faciliter la découverte des salons, festivals et dédicaces.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Nouvelle-Aquitaine</h2>\n  <p>La région Nouvelle-Aquitaine regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-bordeaux.html\">Bordeaux</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Nouvelle-Aquitaine. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Nouvelle-Aquitaine</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Nouvelle-Aquitaine ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 119,
-      "upcoming": 24,
+      "total": 120,
+      "upcoming": 25,
       "ongoing": 0,
       "past": 95,
       "undated": 0,
@@ -5061,6 +5065,7 @@
         "d6bfcd0a-cb72-4cc9-806e-7cd6abdcb68d",
         "940a9364-06ee-4cf4-9d82-1a9abb4c7cd4",
         "ebf11019-0bd9-401b-81ee-095b8306aa75",
+        "c3356a7c-3564-40fe-8c96-f1f79f2c34ed",
         "8b6788ee-9641-49d2-a4cb-2d2e4190a81b",
         "444c7102-4946-4860-b831-a4af3e4ed219",
         "8f41b2dd-80f1-4261-9847-48b85aabc18b",
@@ -5422,8 +5427,8 @@
       "imageWidth": 1916,
       "imageHeight": 821,
       "editorial": "",
-      "total": 23,
-      "upcoming": 17,
+      "total": 24,
+      "upcoming": 18,
       "ongoing": 0,
       "past": 6,
       "undated": 0,
@@ -5450,6 +5455,7 @@
         "09bb249d-9e74-447f-b26b-8700c538a3ec",
         "208eebc1-4e61-416d-9225-8982a9e6abdb",
         "f12c95d9-6cab-4210-b25b-10aa3549dcff",
+        "4e58b3a1-bfd0-4a7a-824a-dd6c96ef5dcb",
         "e5b02197-14a9-42c2-8270-51e05f61d66b",
         "811e91ae-7e92-46b2-9513-63f0fd4fdc47",
         "24a9a7b1-5e99-4ead-a184-875e000546d5"

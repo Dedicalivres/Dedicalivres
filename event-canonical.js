@@ -1540,7 +1540,10 @@
   "f95d663c-ee59-4d71-b3e4-50eb5ff9d80a": "evenement/rencontre-avec-mohamed-amer-meziane-paris-f95d663c-ee59-4d71-b3e4-50eb5ff9d80a.html",
   "f9da7677-f6b0-4b99-8a0f-19e1ccc1dd5a": "evenement/rencontre-autour-de-la-revue-chimeres-le-racisme-paris-f9da7677-f6b0-4b99-8a0f-19e1ccc1dd5a.html",
   "fb5d6fd6-695d-49c5-96fb-791d3525962c": "evenement/rencontre-avec-alexandre-jardin-la-nuit-des-heros-metz-fb5d6fd6-695d-49c5-96fb-791d3525962c.html",
-  "fffc598e-7b78-4461-a591-f8e6572cb2c1": "evenement/rencontre-autour-du-livre-collectif-reinventer-la-psychanalyse-paris-fffc598e-7b78-4461-a591-f8e6572cb2c1.html"
+  "fffc598e-7b78-4461-a591-f8e6572cb2c1": "evenement/rencontre-autour-du-livre-collectif-reinventer-la-psychanalyse-paris-fffc598e-7b78-4461-a591-f8e6572cb2c1.html",
+  "4e58b3a1-bfd0-4a7a-824a-dd6c96ef5dcb": "evenement/spa-bd-festival-4e-edition-spa-4e58b3a1-bfd0-4a7a-824a-dd6c96ef5dcb.html",
+  "a342147d-9f2b-4095-ac31-a677bcdb4a37": "evenement/bdsierre-festival-de-bande-dessinee-sierre-a342147d-9f2b-4095-ac31-a677bcdb4a37.html",
+  "c3356a7c-3564-40fe-8c96-f1f79f2c34ed": "evenement/passage-salon-bd-et-jeunesse-bonneuil-matours-c3356a7c-3564-40fe-8c96-f1f79f2c34ed.html"
 });
 
   function eventId(value) {
