@@ -4,6 +4,7 @@ import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { authorIndexUrl, fetchPublicAuthorCatalog, renderAuthorIndexPage, renderAuthorStaticPage } from "./author-static-page.mjs";
 import {readIsolation, hash} from "./targeted-source-isolation.mjs";
+import {projectSelectedAuthorEvents} from "./project-selected-author-events.mjs";
 
 // Ignore only line-ending/trailing-space churn, never visible text or card order.
 const significant = html => html.replace(/\r\n/g, "\n").replace(/[ \t]+$/gm, "").trim();
@@ -128,6 +129,10 @@ export function buildAuthorPages({ root = process.cwd(), catalog, now = new Date
       const previous = fs.readFileSync(path.join(root, file), "utf8");
       const canonicals = [...previous.matchAll(/<link rel="canonical" href="([^"]+)"/g)].map(match => match[1]);
       if (canonicals.length !== 1 || canonicals[0] !== rendered.canonical) throw new Error("STOP auteurs ciblés : canonical existant incohérent.");
+      if (scope && process.env.PUBLICATION_SOURCE_ISOLATION) {
+        const canonicalMap = JSON.parse(fs.readFileSync(path.join(root, "docs/territoires/event-canonical-map.json"), "utf8"));
+        html = projectSelectedAuthorEvents(previous, html, scope.selected, canonicalMap);
+      }
       if (scope) assertAuthorEventScope(previous, html, scope.selected);
       if (significant(previous) !== significant(html)) changed.push(rendered.canonical);
       else html = previous;
