@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28T23:30:54.491Z",
+  "capturedAt": "2026-12-29T03:00:46.397Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -18270,7 +18270,7 @@
       "validated": true,
       "rejected": false,
       "registration_force_status": null,
-      "website": "https://portescristallines.fr"
+      "website": "https://portescristallines.fr/anciens-evenements-2026-2/"
     },
     {
       "id": "da8992a2-31c0-4a3d-b606-c6a0cb07d0c7",
