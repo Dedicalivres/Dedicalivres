@@ -175,11 +175,15 @@ export function authorizedStarsImageOmission(eventId,old,fresh,oldHtml,freshHtml
   const id='ae50c535-922b-4022-b798-7d0fe1c1fa62',jobId='08d61a60-e448-44f5-b510-0fda4d1bc658';
   const image='https://pub-45a59368068e48578d3b1a1bb519c543.r2.dev/event-images/2026/12/1797285521152-5a42f220-9d99-4bae-a1d2-685db4684c4e.jpg';
   const canonical='https://dedicalivres.fr/evenement/stars-books-2e-edition-orleans-'+id+'.html';
-  if(eventId!==id||!proof||!Array.isArray(proof.selected)||!Array.isArray(proof.source))return false;
-  const jobs=proof.selected.filter(j=>j.id===jobId&&j.event_id===id&&j.target_event_id===id&&j.reason==='edit');
+  if(eventId!==id||!proof||!Array.isArray(proof.selected)||!Array.isArray(proof.queue)||!Array.isArray(proof.source))return false;
+  // claimSelected emits the compact selected shape (no target_event_id).
+  // Bind the exact target to the independently sealed queue, never infer it.
+  const jobs=proof.selected.filter(j=>j.id===jobId&&j.event_id===id&&j.reason==='edit'&&(j.target_event_id===undefined||j.target_event_id===id));
+  const queued=proof.queue.filter(j=>j.id===jobId&&j.event_id===id&&j.target_event_id===id&&j.reason==='edit');
   const rows=proof.source.filter(r=>r.id===id);
-  if(jobs.length!==1||rows.length!==1)return false;
-  const r=rows[0];
+  if(jobs.length!==1||queued.length!==1||rows.length!==1)return false;
+  const j=jobs[0],q=queued[0],r=rows[0];
+  if(q.status!=='RUNNING'||!j.batch_id||q.batch_id!==j.batch_id||q.commit_sha!==null||!Number.isInteger(j.attempt_count)||j.attempt_count<1||j.attempt_count>2||q.attempt_count!==j.attempt_count)return false;
   const imgs=html=>[...html.matchAll(/<img\b[^>]*src="([^"]+)"/g)].map(m=>m[1]);
   const og=html=>field(html,/<meta property="og:image" content="([^"]*)"/);
   return r.validated===true&&r.rejected===false&&r.image_url===null&&r.start_date==='2027-01-09'&&r.end_date==='2027-01-10'
