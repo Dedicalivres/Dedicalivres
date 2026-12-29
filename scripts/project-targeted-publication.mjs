@@ -168,8 +168,28 @@ const schema = html => {
   try { return JSON.parse(field(html, /<script type="application\/ld\+json">([^<]*)<\/script>/)); }
   catch { stop('JSON-LD absent ou invalide : enrichissements non vérifiables'); }
 };
+// Exact editorial correction: the existing R2 image advertises the 2026 edition,
+// not the January 2027 event. Preserve asset/proof privately; remove only this reference.
+// Proof image SHA-256: 19c432f12cf542df3d4f7d281e1c97132413b72dfcd4163e355bed44e1682e5c
+export function authorizedStarsImageOmission(eventId,old,fresh,oldHtml,freshHtml,proof) {
+  const id='ae50c535-922b-4022-b798-7d0fe1c1fa62',jobId='08d61a60-e448-44f5-b510-0fda4d1bc658';
+  const image='https://pub-45a59368068e48578d3b1a1bb519c543.r2.dev/event-images/2026/12/1797285521152-5a42f220-9d99-4bae-a1d2-685db4684c4e.jpg';
+  const canonical='https://dedicalivres.fr/evenement/stars-books-2e-edition-orleans-'+id+'.html';
+  if(eventId!==id||!proof||!Array.isArray(proof.selected)||!Array.isArray(proof.source))return false;
+  const jobs=proof.selected.filter(j=>j.id===jobId&&j.event_id===id&&j.target_event_id===id&&j.reason==='edit');
+  const rows=proof.source.filter(r=>r.id===id);
+  if(jobs.length!==1||rows.length!==1)return false;
+  const r=rows[0];
+  const imgs=html=>[...html.matchAll(/<img\b[^>]*src="([^"]+)"/g)].map(m=>m[1]);
+  const og=html=>field(html,/<meta property="og:image" content="([^"]*)"/);
+  return r.validated===true&&r.rejected===false&&r.image_url===null&&r.start_date==='2027-01-09'&&r.end_date==='2027-01-10'
+    &&old.url===canonical&&fresh.url===canonical&&old.startDate===r.start_date&&fresh.startDate===r.start_date&&old.endDate===r.end_date&&fresh.endDate===r.end_date
+    &&old.image===image&&fresh.image===undefined&&og(oldHtml)===image&&!og(freshHtml)
+    &&imgs(oldHtml).length===1&&imgs(oldHtml)[0]===image&&imgs(freshHtml).length===0;
+}
 export function assertEnrichment(oldHtml, freshHtml, eventId) {
   const old = schema(oldHtml), fresh = schema(freshHtml);
+  const authorizedImage = eventId==='ae50c535-922b-4022-b798-7d0fe1c1fa62' && authorizedStarsImageOmission(eventId,old,fresh,oldHtml,freshHtml,readIsolation());
   const rich = value => value !== undefined && value !== null && value !== ''
     && !(Array.isArray(value) && value.length === 0);
   const oldAddress = old.location?.address || {};
@@ -204,9 +224,10 @@ export function assertEnrichment(oldHtml, freshHtml, eventId) {
     ['source', field(oldHtml, /Source : ([\s\S]*?)<br>/), field(freshHtml, /Source : ([\s\S]*?)<br>/)],
     ['image SEO', field(oldHtml, /<meta property="og:image" content="([^"]*)"/), field(freshHtml, /<meta property="og:image" content="([^"]*)"/)],
   ]) if (rich(before) && !rich(after)
-      && !(label === 'organisateur' && authorizedOrganizerOmission(eventId, old, fresh))) stop(`perte d'enrichissement : ${label}`);
+      && !(label === 'organisateur' && authorizedOrganizerOmission(eventId, old, fresh))
+      && !(authorizedImage && ['image JSON-LD','image SEO'].includes(label))) stop(`perte d'enrichissement : ${label}`);
   const images = html => new Set([...html.matchAll(/<img\b[^>]*src="([^"]+)"/g)].map(match => match[1]));
-  if (images(oldHtml).size && !images(freshHtml).size) stop('perte de portrait ou image');
+  if (images(oldHtml).size && !images(freshHtml).size && !authorizedImage) stop('perte de portrait ou image');
 }
 
 export function assertIndex(snapshot, manifest, html, day) {
