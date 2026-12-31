@@ -1,8 +1,8 @@
 {
-  "base": "0934619337df89baabb1244268feb3a05b7a7fd8",
-  "capturedAt": "2026-12-31T07:48:48.375Z",
+  "base": "7e4d73f5dd26b0ce8358129647a6d488208340d0",
+  "capturedAt": "2026-12-31T07:54:24.870Z",
   "today": "2026-12-31",
-  "total": 1556,
+  "total": 1559,
   "registryCountries": [
     {
       "code": "FR",
@@ -40,7 +40,7 @@
       "id": "FR-local-01",
       "label": "Auvergne-Rhône-Alpes",
       "country": "FR",
-      "count": 141
+      "count": 143
     },
     {
       "id": "FR-local-02",
@@ -100,7 +100,7 @@
       "id": "FR-local-11",
       "label": "Occitanie",
       "country": "FR",
-      "count": 107
+      "count": 108
     },
     {
       "id": "FR-local-12",
@@ -1978,8 +1978,8 @@
         "Provence-Alpes-Côte d’Azur"
       ],
       "editorial": "",
-      "total": 1458,
-      "upcoming": 512,
+      "total": 1461,
+      "upcoming": 515,
       "ongoing": 0,
       "past": 946,
       "undated": 0,
@@ -2956,6 +2956,7 @@
         "06f944f5-e6f3-45b5-8649-73cdf936c38b",
         "9b3a0adb-af05-428a-9a9a-fb30675a67a7",
         "7bcee205-500d-4f94-b56a-14f6120291cd",
+        "5f1e2ce8-4fd6-487d-8d83-3ef973801a11",
         "314339e7-3c9a-4c3b-ae74-5c7673105a14",
         "be7faab2-f6e7-4833-9ae7-c561027db6bb",
         "a1b48619-dbe4-47a4-b649-ca1dee46a016",
@@ -3112,6 +3113,7 @@
         "17d1609e-e362-4b1a-a339-4de59a5a3b18",
         "3d87190e-22be-4780-9394-7aeac41f6211",
         "db0c5746-cdb2-4753-9fb1-405f7fda2677",
+        "f0a71065-a1eb-420a-b9a9-89c71874bb7d",
         "5c99c9ed-1c7a-43d7-929b-4f5bf0545f85",
         "b0a432a5-9292-4c90-a53f-88f505a3dc1d",
         "6f5b1dc4-04e7-49cb-bdee-51c24db5087f",
@@ -3160,6 +3162,7 @@
         "7e399ace-e53c-4495-b048-e05c036325e5",
         "b36f54a0-fabf-4f34-ac64-7cfa9b6a20c9",
         "98d600e4-f6bc-4729-8424-58654a2fa5bf",
+        "a3556e1e-f775-408a-875a-2c4c3641168a",
         "941f451a-2de6-45e7-bc86-d820860323bf",
         "5236ed05-314b-47e6-8de8-0ad1a3f35ece",
         "b783fae9-3fba-4c20-ae48-0f11402f0778",
@@ -3683,8 +3686,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Auvergne-Rhône-Alpes</h2>\n    <p>L’Auvergne-Rhône-Alpes réunit de nombreux lieux de lecture, librairies, bibliothèques, salons et festivals, de Lyon aux territoires alpins et auvergnats. Dédicalivres aide les lecteurs à suivre les rencontres littéraires organisées dans la région.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Auvergne-Rhône-Alpes</h2>\n  <p>La région Auvergne-Rhône-Alpes regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-grenoble.html\">Grenoble</a> · <a href=\"evenements-litteraires-lyon.html\">Lyon</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Auvergne-Rhône-Alpes. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Auvergne-Rhône-Alpes</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Auvergne-Rhône-Alpes ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 141,
-      "upcoming": 90,
+      "total": 143,
+      "upcoming": 92,
       "ongoing": 0,
       "past": 51,
       "undated": 0,
@@ -3744,6 +3747,7 @@
         "a5da59f0-94fe-4212-a34f-b17fe8851cba",
         "35664c5e-1a5f-4bcf-9316-ab2529f4cd73",
         "7bcee205-500d-4f94-b56a-14f6120291cd",
+        "5f1e2ce8-4fd6-487d-8d83-3ef973801a11",
         "be7faab2-f6e7-4833-9ae7-c561027db6bb",
         "603b7dcc-ee3a-41da-a0a4-4e73ab671224",
         "13808409-097e-4dff-a2d8-b13703fd8ef9",
@@ -3770,6 +3774,7 @@
         "0d3978f4-d858-41d2-a98c-2790b5226614",
         "147759c6-7aaa-401a-8aee-fe69405627c6",
         "24699be5-79a3-4250-a24d-95df3011e547",
+        "a3556e1e-f775-408a-875a-2c4c3641168a",
         "3b67efb1-08cb-4213-882e-2779fe0671e7",
         "c1e6258e-c03a-485e-a38f-d6d37e58adf5",
         "19f1563b-f088-4898-9943-2e5a0de25fef",
@@ -5088,8 +5093,8 @@
       "canonical": "https://dedicalivres.fr/evenements-litteraires-occitanie",
       "creation": "",
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Occitanie</h2>\n    <p>L’Occitanie possède une vie culturelle riche, entre grandes villes, festivals, librairies, médiathèques et rendez-vous de proximité. Dédicalivres réunit les événements littéraires de la région pour aider chacun à préparer sa prochaine sortie autour du livre.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Occitanie</h2>\n  <p>La région Occitanie regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-montpellier.html\">Montpellier</a> · <a href=\"evenements-litteraires-toulouse.html\">Toulouse</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Occitanie. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Occitanie</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Occitanie ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 107,
-      "upcoming": 24,
+      "total": 108,
+      "upcoming": 25,
       "ongoing": 0,
       "past": 83,
       "undated": 0,
@@ -5185,6 +5190,7 @@
         "6119e197-f4ee-44b0-a91f-c0af3459f3b6",
         "92adbfc5-0857-4453-b933-2fdae94d0b5f",
         "9e60391c-5d01-4086-a3b8-f5ba0020533f",
+        "f0a71065-a1eb-420a-b9a9-89c71874bb7d",
         "b0a432a5-9292-4c90-a53f-88f505a3dc1d",
         "2fd65e38-0fc8-4664-80a5-e0ee0d696523",
         "7c7bfcf2-ea3a-409b-a95e-28ac3c30b06b",

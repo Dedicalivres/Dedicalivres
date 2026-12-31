@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T07:48:48.375Z",
+  "capturedAt": "2026-12-31T07:54:24.870Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -7983,6 +7983,20 @@
       "website": "https://www.tourisme-seine-et-marne.fr/visiter-decouvrir/7985122-salon-livre-imaginaire/"
     },
     {
+      "id": "5f1e2ce8-4fd6-487d-8d83-3ef973801a11",
+      "title": "Dédicace Nine Gorman",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Auvergne-Rhône-Alpes",
+      "city": "Annecy",
+      "start_date": "2027-01-09",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.billetweb.fr/nine-gorman-en-dedicace"
+    },
+    {
       "id": "5f2ca13a-8fb2-410d-bf57-f748d75c5378",
       "title": "LE TEMPS DU LOTUS",
       "type": "Dédicace",
@@ -13735,6 +13749,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://mediatheque.baume-les-dames.org/animations/agenda/salon/salon-du-livre-au-fil-des-mots-10"
+    },
+    {
+      "id": "a3556e1e-f775-408a-875a-2c4c3641168a",
+      "title": "Dédicace Mathilde Gonnet — Cours particuliers de druidesse débutante",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Auvergne-Rhône-Alpes",
+      "city": "Valence",
+      "start_date": "2027-02-06",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.billetweb.fr/dedicace-mathilde-gonnet-cours-particuliers-de-druidesse-debutante"
     },
     {
       "id": "a385558b-52b9-4186-ab45-25d2d8e8d95c",
@@ -20259,6 +20287,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.la-fee-verte.fr/"
+    },
+    {
+      "id": "f0a71065-a1eb-420a-b9a9-89c71874bb7d",
+      "title": "Rencontre et dédicace Marie Caudry",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Occitanie",
+      "city": "Samatan",
+      "start_date": "2027-01-28",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://festival-livre-jeunesse.fr/rencontres-dedicaces/"
     },
     {
       "id": "f0bc9daf-8848-41cf-8b45-615b5726fe51",

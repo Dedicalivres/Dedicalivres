@@ -1558,7 +1558,10 @@
   "efe24a07-aa7a-48ce-bf57-760b7f94364f": "evenement/dedicace-deric-lemasson-la-madone-paris-efe24a07-aa7a-48ce-bf57-760b7f94364f.html",
   "7405fddb-d29c-439c-b757-9b920d4ef314": "evenement/dedicace-herve-svoboda-la-magie-du-calcul-mental-antibes-7405fddb-d29c-439c-b757-9b920d4ef314.html",
   "7af7090a-d924-4b0a-8cb3-c03e50e992b6": "evenement/salon-du-livre-de-bousse-5e-edition-bousse-7af7090a-d924-4b0a-8cb3-c03e50e992b6.html",
-  "f6722e23-dbc5-48b6-9e23-4f9107cde205": "evenement/dedicace-georges-arpin-de-loyonnaxienne-a-la-maison-du-peuple-nantua-f6722e23-dbc5-48b6-9e23-4f9107cde205.html"
+  "f6722e23-dbc5-48b6-9e23-4f9107cde205": "evenement/dedicace-georges-arpin-de-loyonnaxienne-a-la-maison-du-peuple-nantua-f6722e23-dbc5-48b6-9e23-4f9107cde205.html",
+  "5f1e2ce8-4fd6-487d-8d83-3ef973801a11": "evenement/dedicace-nine-gorman-annecy-5f1e2ce8-4fd6-487d-8d83-3ef973801a11.html",
+  "a3556e1e-f775-408a-875a-2c4c3641168a": "evenement/dedicace-mathilde-gonnet-cours-particuliers-de-druidesse-debutante-val-a3556e1e-f775-408a-875a-2c4c3641168a.html",
+  "f0a71065-a1eb-420a-b9a9-89c71874bb7d": "evenement/rencontre-et-dedicace-marie-caudry-samatan-f0a71065-a1eb-420a-b9a9-89c71874bb7d.html"
 });
 
   function eventId(value) {
