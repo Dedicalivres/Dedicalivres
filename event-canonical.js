@@ -1543,7 +1543,10 @@
   "fffc598e-7b78-4461-a591-f8e6572cb2c1": "evenement/rencontre-autour-du-livre-collectif-reinventer-la-psychanalyse-paris-fffc598e-7b78-4461-a591-f8e6572cb2c1.html",
   "4e58b3a1-bfd0-4a7a-824a-dd6c96ef5dcb": "evenement/spa-bd-festival-4e-edition-spa-4e58b3a1-bfd0-4a7a-824a-dd6c96ef5dcb.html",
   "a342147d-9f2b-4095-ac31-a677bcdb4a37": "evenement/bdsierre-festival-de-bande-dessinee-sierre-a342147d-9f2b-4095-ac31-a677bcdb4a37.html",
-  "c3356a7c-3564-40fe-8c96-f1f79f2c34ed": "evenement/passage-salon-bd-et-jeunesse-bonneuil-matours-c3356a7c-3564-40fe-8c96-f1f79f2c34ed.html"
+  "c3356a7c-3564-40fe-8c96-f1f79f2c34ed": "evenement/passage-salon-bd-et-jeunesse-bonneuil-matours-c3356a7c-3564-40fe-8c96-f1f79f2c34ed.html",
+  "1e634c67-4393-4162-b383-7ef7edbed964": "evenement/conference-et-dedicace-alex-alice-amiens-1e634c67-4393-4162-b383-7ef7edbed964.html",
+  "dbf79533-210e-4d2d-8d6b-d05a11ffecb1": "evenement/dedicace-pascal-broulis-dialogues-aigle-dbf79533-210e-4d2d-8d6b-d05a11ffecb1.html",
+  "ec5109b0-97c2-4b87-b44a-de3850b75e44": "evenement/rencontre-carole-christen-la-fin-dun-monde-memoires-de-constantinople-ec5109b0-97c2-4b87-b44a-de3850b75e44.html"
 });
 
   function eventId(value) {

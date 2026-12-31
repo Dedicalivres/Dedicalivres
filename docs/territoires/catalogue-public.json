@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-29T14:59:51.849Z",
+  "capturedAt": "2026-12-31T07:22:24.838Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -2619,6 +2619,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.calmann-levy.fr/evenement/victor-dumiot-rencontres-et-dedicaces/"
+    },
+    {
+      "id": "1e634c67-4393-4162-b383-7ef7edbed964",
+      "title": "Conférence et dédicace Alex Alice",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Hauts-de-France",
+      "city": "Amiens",
+      "start_date": "2027-01-16",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.bulleenstock.com/events/details/conference-avec-alex-alice-310"
     },
     {
       "id": "1ea13be2-8125-4358-b6d6-c9a25df82d0b",
@@ -18455,6 +18469,20 @@
       "website": ""
     },
     {
+      "id": "dbf79533-210e-4d2d-8d6b-d05a11ffecb1",
+      "title": "Dédicace Pascal Broulis — Dialogues",
+      "type": "Dédicace",
+      "country_code": "CH",
+      "region": "Vaud",
+      "city": "Aigle",
+      "start_date": "2027-01-15",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.guidle.com/fr/evenements/ceci-cela/aigle/dedicace-de-pascal-broulis_ApX7CeP"
+    },
+    {
       "id": "dc155d97-0c40-412b-87ea-033f51958976",
       "title": "Généraliste Salon du livre à Plesidy 14 novembre 2026 au 15 novembre 2026 Plésidy (22)",
       "type": "Salon",
@@ -19727,6 +19755,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.instagram.com/"
+    },
+    {
+      "id": "ec5109b0-97c2-4b87-b44a-de3850b75e44",
+      "title": "Rencontre Carole Christen — La fin d’un monde, Mémoires de Constantinople (1908–1914)",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Normandie",
+      "city": "Le Havre",
+      "start_date": "2027-02-11",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.eventbrite.fr/e/rencontre-carole-christen-tickets-2006247416028"
     },
     {
       "id": "ec8ec360-b0c4-41ca-b400-87dd1ffde104",
