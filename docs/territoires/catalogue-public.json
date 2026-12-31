@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T09:35:42.556Z",
+  "capturedAt": "2026-12-31T09:41:27.715Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -5183,6 +5183,20 @@
       "website": "https://www.fiertespdc.org/salon-regional-du-livre-lgbti-arras"
     },
     {
+      "id": "3b4a7575-00f7-4a1b-8514-864041253322",
+      "title": "Dédicace Alex Alice — Les chants du cygne noir",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Hauts-de-France",
+      "city": "Amiens",
+      "start_date": "2027-01-16",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.bulleenstock.com/events/details/rencontre-avec-alex-alice-308"
+    },
+    {
       "id": "3b594425-2103-404d-a15a-9ad1187bf4fb",
       "title": "Rencontre et dédicace avec Anne Godard – Nous aussi",
       "type": "Autre",
@@ -5839,6 +5853,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://nouvelequipage.fr/evenement/les-rencontres-au-nouvel-equipage/"
+    },
+    {
+      "id": "4329810c-c08d-4a26-a5c4-404ea41d85d5",
+      "title": "Rencontre avec Sofia Andrukhovych — Amadoca",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Normandie",
+      "city": "Rouen",
+      "start_date": "2027-01-25",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.eventbrite.fr/e/rencontre-avec-sofia-andrukhovych-tickets-2005967700391"
     },
     {
       "id": "433a1069-e745-4de8-bfc5-94ddbddb5b65",
@@ -16339,6 +16367,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://editions-metailie.com/rencontre/rencontre-avec-bertrand-legendre-a-la-librairie-larmitiere-a-rouen/"
+    },
+    {
+      "id": "bb723a30-5951-489e-b7ac-6e99bb1ffb5e",
+      "title": "Rencontre Rima Hassan — Palestine errante",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-21",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://lafabrique.fr/meet/rima-hassan-a-la-librairie-le-pied-a-terre-paris/"
     },
     {
       "id": "bba2bff2-ef46-4a76-9c42-0057a48e573d",
