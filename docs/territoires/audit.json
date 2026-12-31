@@ -1,8 +1,8 @@
 {
-  "base": "4b540277db1532d9e2c2e583a923941c12e656e7",
-  "capturedAt": "2026-12-31T08:31:28.437Z",
+  "base": "045c1abb6fb4c84bbb229e8d3b661b772eb170ab",
+  "capturedAt": "2026-12-31T08:37:36.183Z",
   "today": "2026-12-31",
-  "total": 1577,
+  "total": 1580,
   "registryCountries": [
     {
       "code": "FR",
@@ -70,7 +70,7 @@
       "id": "FR-local-06",
       "label": "Grand Est",
       "country": "FR",
-      "count": 79
+      "count": 80
     },
     {
       "id": "FR-local-07",
@@ -88,7 +88,7 @@
       "id": "FR-local-09",
       "label": "Normandie",
       "country": "FR",
-      "count": 100
+      "count": 101
     },
     {
       "id": "FR-local-10",
@@ -100,7 +100,7 @@
       "id": "FR-local-11",
       "label": "Occitanie",
       "country": "FR",
-      "count": 109
+      "count": 110
     },
     {
       "id": "FR-local-12",
@@ -1979,8 +1979,8 @@
         "Provence-Alpes-Côte d’Azur"
       ],
       "editorial": "",
-      "total": 1478,
-      "upcoming": 532,
+      "total": 1481,
+      "upcoming": 535,
       "ongoing": 0,
       "past": 946,
       "undated": 0,
@@ -2936,6 +2936,7 @@
         "0e83267f-dd1a-46b7-aaee-b328bdfb65f3",
         "a81e6df4-1467-4ed6-bd15-a5aeedda006b",
         "269b38fd-76bb-44e6-9531-ebd775cceeb1",
+        "6b859a85-f15f-4a1b-bd0f-008b4b99af6b",
         "14d282db-8ea2-4edd-b76d-e98e29a1e15c",
         "b99d18a0-8cf1-43ce-81ab-fa8c0b136f91",
         "2dd5f2dd-0c40-4df9-9c16-c215e7bca9f9",
@@ -3061,6 +3062,7 @@
         "299a7f83-323b-4b87-96bd-1a83cac6cf51",
         "441f7f90-bc71-48c7-aa93-9a4f602d6edf",
         "27132195-2344-47fd-846c-d76924a38363",
+        "b6900fca-22d4-4bf5-a17b-6b7dcb435db1",
         "01eb042e-8ec9-4ad1-8256-d1b1ebed133f",
         "8641b4f8-3c7d-414d-8892-6bf5eea2ba83",
         "60ea1c53-2234-4e3a-a0e8-e0776f1684c1",
@@ -3141,6 +3143,7 @@
         "3790ead2-a312-41a8-9db7-438d6df362ca",
         "ed0b78af-10cf-4d20-91b9-722e25e2d3bf",
         "020c2e91-5c25-4fb0-baa0-fc57d54b70de",
+        "0f29313b-08fc-4e74-91c1-34365af4fd7e",
         "2fd65e38-0fc8-4664-80a5-e0ee0d696523",
         "9f1221ac-d480-451b-8c88-105d1688bbfd",
         "5d72d6ae-45e0-4346-ab54-d72b2badb36f",
@@ -4276,8 +4279,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Grand Est</h2>\n    <p>Le Grand Est bénéficie d’une vie littéraire riche, portée par ses librairies, salons, festivals, médiathèques et rendez-vous transfrontaliers. Dédicalivres centralise les événements de la région pour faciliter la découverte des prochaines rencontres autour du livre.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Grand Est</h2>\n  <p>La région Grand Est regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-metz.html\">Metz</a> · <a href=\"evenements-litteraires-nancy.html\">Nancy</a> · <a href=\"evenements-litteraires-reims.html\">Reims</a> · <a href=\"evenements-litteraires-strasbourg.html\">Strasbourg</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Grand Est. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Grand Est</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Grand Est ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 79,
-      "upcoming": 25,
+      "total": 80,
+      "upcoming": 26,
       "ongoing": 0,
       "past": 54,
       "undated": 0,
@@ -4346,6 +4349,7 @@
         "25217a99-74d9-411d-acdb-0086912f7e84",
         "7af7090a-d924-4b0a-8cb3-c03e50e992b6",
         "1054c16c-c505-44d7-810d-187781546412",
+        "0f29313b-08fc-4e74-91c1-34365af4fd7e",
         "941f451a-2de6-45e7-bc86-d820860323bf",
         "fb5d6fd6-695d-49c5-96fb-791d3525962c",
         "4ef963ee-9975-41af-a210-f360d4f3e9a9",
@@ -4855,8 +4859,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Normandie</h2>\n    <p>La Normandie accueille de nombreux rendez-vous autour du livre, entre salons, festivals, librairies, médiathèques et rencontres culturelles. Dédicalivres centralise ces événements pour aider les lecteurs à découvrir les prochaines sorties littéraires régionales.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Normandie</h2>\n  <p>La région Normandie regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-rouen.html\">Rouen</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Normandie. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Normandie</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Normandie ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 100,
-      "upcoming": 34,
+      "total": 101,
+      "upcoming": 35,
       "ongoing": 0,
       "past": 66,
       "undated": 0,
@@ -4929,6 +4933,7 @@
         "261029ff-6b85-4cf1-b68b-6065aabe0008",
         "0a2b7f14-4274-4348-bfa8-1bf9f1f6b4f0",
         "e51a9de7-a9bc-4b7f-9b30-de3418fc5fb3",
+        "6b859a85-f15f-4a1b-bd0f-008b4b99af6b",
         "a569bc24-ef77-42df-9d9a-b58f2788ce71",
         "543cf648-f52c-4640-8459-4bd85ef7a9c2",
         "e5f01a15-78a7-4edc-85d4-f37f6b424b84",
@@ -5125,8 +5130,8 @@
       "canonical": "https://dedicalivres.fr/evenements-litteraires-occitanie",
       "creation": "",
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Occitanie</h2>\n    <p>L’Occitanie possède une vie culturelle riche, entre grandes villes, festivals, librairies, médiathèques et rendez-vous de proximité. Dédicalivres réunit les événements littéraires de la région pour aider chacun à préparer sa prochaine sortie autour du livre.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Occitanie</h2>\n  <p>La région Occitanie regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-montpellier.html\">Montpellier</a> · <a href=\"evenements-litteraires-toulouse.html\">Toulouse</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Occitanie. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Occitanie</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Occitanie ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 109,
-      "upcoming": 26,
+      "total": 110,
+      "upcoming": 27,
       "ongoing": 0,
       "past": 83,
       "undated": 0,
@@ -5218,6 +5223,7 @@
         "6d24db69-37ef-426e-b154-a26d9e6b6ce0",
         "380edda7-1cde-45b0-b9d2-4727fa06b861",
         "28454948-1994-4e51-9aaa-2c1c95aba129",
+        "b6900fca-22d4-4bf5-a17b-6b7dcb435db1",
         "9fc7bde0-29c8-4f6a-a403-4ffd8a4e814d",
         "6119e197-f4ee-44b0-a91f-c0af3459f3b6",
         "92adbfc5-0857-4453-b933-2fdae94d0b5f",

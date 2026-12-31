@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T08:31:28.437Z",
+  "capturedAt": "2026-12-31T08:37:36.183Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -1485,6 +1485,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.plumesalasource.fr/salon-du-livre-vendee-2027-lancement/"
+    },
+    {
+      "id": "0f29313b-08fc-4e74-91c1-34365af4fd7e",
+      "title": "Dédicace Pauline Oltmanns — Les 3 Mousquechats",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Grand Est",
+      "city": "Thionville",
+      "start_date": "2027-01-30",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://les3mousquechats.com/event/dedicace-a-la-librairie-hisler-tome-5-thionville-2027/"
     },
     {
       "id": "0f4cb878-2bec-4dfa-8df5-d0db1b23ba85",
@@ -9131,6 +9145,20 @@
       "website": "https://www.parislibrairies.fr/agenda-198087/-l-harmonie-des-spheres-selon-les-anciens-de-pythagore-a-proclus-par-philippe-hoffmann/"
     },
     {
+      "id": "6b859a85-f15f-4a1b-bd0f-008b4b99af6b",
+      "title": "Rencontre Lisa Gardner — Comment te dire adieu",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Normandie",
+      "city": "Le Havre",
+      "start_date": "2027-01-06",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.eventbrite.fr/e/rencontre-lisa-gardner-tickets-2004376103883"
+    },
+    {
       "id": "6b9c46b2-e959-42df-b636-86c32e90f582",
       "title": "Rencontre et dédicaces avec l’auteur Romain Potocki",
       "type": "Dédicace",
@@ -15625,6 +15653,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.parislibrairies.fr/agenda-206591/rencontre-et-dedicace-avec-tamara-klink/"
+    },
+    {
+      "id": "b6900fca-22d4-4bf5-a17b-6b7dcb435db1",
+      "title": "Rencontre Marie-Claire Lacombe — Rafael et ses guerres",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Occitanie",
+      "city": "Varilhes",
+      "start_date": "2027-01-20",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.ariegepyrenees.com/agenda/rencontre-dauteur-marie-claire-lacombe/"
     },
     {
       "id": "b6d423e5-465c-4273-b3f6-4c0af9bb0aa2",
