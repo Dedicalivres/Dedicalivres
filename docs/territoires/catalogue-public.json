@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T10:40:22.966Z",
+  "capturedAt": "2026-12-31T10:46:21.068Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -6385,6 +6385,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.librest.com/nos-rendez-vous/novembre-2026"
+    },
+    {
+      "id": "47819c02-ba4b-4930-8e5f-f7cf41b80e57",
+      "title": "Dédicace Myah Elan — Clause interdite",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Auvergne-Rhône-Alpes",
+      "city": "Bellerive-sur-Allier",
+      "start_date": "2027-01-16",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.ville-bellerive-sur-allier.fr/evenement/myah-elan-seance-de-dedicace/"
     },
     {
       "id": "47bf7729-4278-4eb5-9c18-3c4f3492ee40",
@@ -15277,6 +15291,20 @@
       "website": ""
     },
     {
+      "id": "ab68cb91-128c-4b3f-a7de-f8960f20d943",
+      "title": "Bistrot littéraire et signatures — Aïko Solovkine et Alexis Alvarez",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-02-26",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://cwb.fr/agenda/bistrot-litteraire-avec-aiko-solovkine-et-alexis-alvarez-lisez-vous-le-belge"
+    },
+    {
       "id": "ab8ab4e8-c688-4f21-a4ae-5fbffe44a92a",
       "title": "Escape game horror",
       "type": "Autre",
@@ -17501,6 +17529,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.instagram.com/leclerc_quimperle_29?igsi=MXJ1Zm9tOWF5MGgwZA=="
+    },
+    {
+      "id": "c55c9802-59c3-4dbe-baaa-8e93a08b0ae4",
+      "title": "Dédicace Loïc Lobut — trois nouvelles",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Bourgogne-Franche-Comté",
+      "city": "Saint-Gengoux-le-National",
+      "start_date": "2027-01-23",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.helloasso.com/associations/desvies/evenements/rencontre-avec-loic-lobut-dedicaces-de-ses-trois-nouvelles-2"
     },
     {
       "id": "c55d3cad-5be3-48d5-a6ae-39e038ca6fef",

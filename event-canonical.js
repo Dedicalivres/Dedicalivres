@@ -1642,7 +1642,10 @@
   "dd9c3103-a991-4418-8deb-46401be227de": "evenement/dedicace-audrey-arnod-de-lecran-a-la-page-tome-3-lyon-dd9c3103-a991-4418-8deb-46401be227de.html",
   "08f9c0ec-6913-48c7-951a-6fa79b29a318": "evenement/dedicace-max-contre-attaque-memoires-dune-personne-en-relation-exclusi-08f9c0ec-6913-48c7-951a-6fa79b29a318.html",
   "41110bbc-743f-48db-8729-631a7fc6ac02": "evenement/rencontre-vanessa-de-senarclens-la-bibliotheque-retrouvee-geneve-41110bbc-743f-48db-8729-631a7fc6ac02.html",
-  "b76134c8-2207-4a22-a643-09d6016ab485": "evenement/rencontre-francoise-verges-leconomie-de-la-mort-paris-b76134c8-2207-4a22-a643-09d6016ab485.html"
+  "b76134c8-2207-4a22-a643-09d6016ab485": "evenement/rencontre-francoise-verges-leconomie-de-la-mort-paris-b76134c8-2207-4a22-a643-09d6016ab485.html",
+  "47819c02-ba4b-4930-8e5f-f7cf41b80e57": "evenement/dedicace-myah-elan-clause-interdite-bellerive-sur-allier-47819c02-ba4b-4930-8e5f-f7cf41b80e57.html",
+  "ab68cb91-128c-4b3f-a7de-f8960f20d943": "evenement/bistrot-litteraire-et-signatures-aiko-solovkine-et-alexis-alvarez-pari-ab68cb91-128c-4b3f-a7de-f8960f20d943.html",
+  "c55c9802-59c3-4dbe-baaa-8e93a08b0ae4": "evenement/dedicace-loic-lobut-trois-nouvelles-saint-gengoux-le-national-c55c9802-59c3-4dbe-baaa-8e93a08b0ae4.html"
 });
 
   function eventId(value) {
