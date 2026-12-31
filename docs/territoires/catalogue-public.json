@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T09:52:06.763Z",
+  "capturedAt": "2026-12-31T09:57:59.219Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -9831,6 +9831,20 @@
       "website": "https://www.eventbrite.fr/e/rencontre-et-dedicace-avec-chedli-ben-hassine-tickets-2003510615183"
     },
     {
+      "id": "71d0970d-2211-436c-8d6e-2e9f1cffe777",
+      "title": "Dédicace Mathieu Simonet — La pépite",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-12",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://motsbouche.com/content/6-agenda"
+    },
+    {
       "id": "71f484f2-b078-4e80-8216-3526e6c53e70",
       "title": "Rencontre avec Sylvain Prudhomme — De l'autre côté du lac (Charenton)",
       "type": "Rencontre",
@@ -11299,6 +11313,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.tourisme-fouesnant.fr/offres/salon-du-livre-lassassin-habite-dans-le-29-fouesnant-fr-6598200/"
+    },
+    {
+      "id": "826ba1b2-6641-4cb8-ae00-7d36117e562a",
+      "title": "Sortie de résidence d’écriture MAAD — Gloria Bonheur et Paul Mathieu",
+      "type": "Autre",
+      "country_code": "LU",
+      "region": "Luxembourg",
+      "city": "Esch-sur-Alzette",
+      "start_date": "2027-03-19",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://kulturfabrik.lu/news/maad-saison-2-2027"
     },
     {
       "id": "830eaba0-e1a5-42aa-a8a2-9df8db687fc0",
@@ -16857,6 +16885,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.livre-provencealpescotedazur.fr/la-vie-du-livre/agenda/salon-du-livre-corse-3629"
+    },
+    {
+      "id": "c18f1132-6b46-4929-9587-266f8af9e739",
+      "title": "Café littéraire avec Floriane Joseph",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Hauts-de-France",
+      "city": "Barlin",
+      "start_date": "2027-01-20",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.escalesdeslettres.com/copie-de-caf%C3%A9s-litt%C3%A9raires-1"
     },
     {
       "id": "c1962edb-015f-496b-9694-416f9c4134b5",
