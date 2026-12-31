@@ -1,8 +1,8 @@
 {
-  "base": "6a89f23f683ecc5b59db5bdf634fba595824f1e5",
-  "capturedAt": "2026-12-31T08:49:15.079Z",
+  "base": "4d85cacfd1408ba3ecb2e15a407e595737a34770",
+  "capturedAt": "2026-12-31T08:54:58.338Z",
   "today": "2026-12-31",
-  "total": 1586,
+  "total": 1589,
   "registryCountries": [
     {
       "code": "FR",
@@ -238,7 +238,7 @@
       "id": "CH-local-06",
       "label": "Berne",
       "country": "CH",
-      "count": 2
+      "count": 3
     },
     {
       "id": "CH-local-07",
@@ -250,7 +250,7 @@
       "id": "CH-local-08",
       "label": "Genève",
       "country": "CH",
-      "count": 16
+      "count": 18
     },
     {
       "id": "CH-local-09",
@@ -3591,8 +3591,8 @@
         "Zurich"
       ],
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Suisse</p>\n    <h2>Événements littéraires en Suisse</h2>\n    <p>Retrouvez les salons du livre, festivals, séances de dédicace et rencontres avec des autrices et auteurs organisés dans les cantons suisses.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Rencontres littéraires — Suisse</h2>\n  <p>Dédicalivres couvre l’espace francophone : France, Belgique, Luxembourg, Suisse et Monaco. Cette page rassemble les rencontres autour du livre — salons, festivals et dédicaces référencés pour Suisse, à partir de contributions vérifiées.</p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les événements proviennent de la communauté et sont vérifiés avant publication. Si aucune date n’apparaît pour Suisse, c’est qu’aucun événement n’y est encore référencé — vous pouvez en proposer un.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a></p>\n</section>",
-      "total": 37,
-      "upcoming": 33,
+      "total": 40,
+      "upcoming": 36,
       "ongoing": 0,
       "past": 4,
       "undated": 0,
@@ -3604,6 +3604,7 @@
         "c1e5f65f-1902-4d8f-967d-373218c4b7fa",
         "0a2f92ba-ad9a-41fe-96bc-ac7e2ad8669c",
         "e0a5bfd9-0766-4d3d-b9b5-b594b3f134e7",
+        "d55865bd-6355-4842-9508-97c2e23d7423",
         "787a4808-bd06-417d-b528-0c08a1ba8718",
         "9e318ad6-488a-4db1-97d7-8f7b914a23a1",
         "dbf79533-210e-4d2d-8d6b-d05a11ffecb1",
@@ -3622,6 +3623,7 @@
         "c9f4ff43-f22b-4d70-a5e0-303c55952f26",
         "98c17618-da81-426a-8e28-62b4465c53fb",
         "a168112b-c1a8-4809-b446-0e7fd3014e4d",
+        "725bbb28-748a-4ec1-9a7e-bd87d613742d",
         "08db0636-25b2-4d90-88a8-f0cfad457a41",
         "b3b77567-bf4b-4275-8819-70afb49ba18c",
         "b325a383-a04b-423f-adda-34dd4d22d223",
@@ -3630,6 +3632,7 @@
         "2696239c-ed24-4233-89e2-d9802191e5fa",
         "e04021af-1df7-4ae2-a441-d6d77a758569",
         "6e169ad4-8c13-4133-8a5e-c49d7d550393",
+        "7fe81c77-5de5-44b9-9cb8-ca57ac9f9734",
         "5495037a-ff80-43ff-8ec7-70ae133060b8",
         "00117d3c-4b79-4946-8b4a-67760a125a70",
         "a342147d-9f2b-4095-ac31-a677bcdb4a37",
@@ -5638,8 +5641,8 @@
       "editorial": "",
       "intro": "Dans le canton de Genève, retrouvez les rencontres du livre, les salons et séances de dédicaces référencés par Dédicalivres. Chaque fiche présente la date, la commune et les informations disponibles.",
       "heading": "Les rendez-vous du livre à Genève",
-      "total": 16,
-      "upcoming": 16,
+      "total": 18,
+      "upcoming": 18,
       "ongoing": 0,
       "past": 0,
       "undated": 0,
@@ -5656,10 +5659,12 @@
         "404e09ed-7503-444d-92bc-37847740b81e",
         "bce52c11-6425-4d0f-96f9-a1d88ae5bb03",
         "c9f4ff43-f22b-4d70-a5e0-303c55952f26",
+        "725bbb28-748a-4ec1-9a7e-bd87d613742d",
         "fe88cc22-decf-4979-b7e1-0fdc38860d87",
         "62de7698-e0f3-4c3d-8f1a-f3ff90cb40e9",
         "2696239c-ed24-4233-89e2-d9802191e5fa",
         "e04021af-1df7-4ae2-a441-d6d77a758569",
+        "7fe81c77-5de5-44b9-9cb8-ca57ac9f9734",
         "5495037a-ff80-43ff-8ec7-70ae133060b8",
         "333a6fcc-da1b-4f7d-9d3c-d8b1af4b8712"
       ]
@@ -5677,8 +5682,8 @@
       "editorial": "",
       "intro": "Retrouvez les rencontres littéraires, salons du livre et séances de dédicaces dans le canton de Berne. Les fiches indiquent les communes, les dates et les renseignements disponibles.",
       "heading": "Les rendez-vous du livre dans le canton de Berne",
-      "total": 2,
-      "upcoming": 2,
+      "total": 3,
+      "upcoming": 3,
       "ongoing": 0,
       "past": 0,
       "undated": 0,
@@ -5686,6 +5691,7 @@
       "excluded": 0,
       "ids": [
         "e0a5bfd9-0766-4d3d-b9b5-b594b3f134e7",
+        "d55865bd-6355-4842-9508-97c2e23d7423",
         "cf503c53-112e-4b98-b3ed-fb3d72741ecb"
       ]
     },

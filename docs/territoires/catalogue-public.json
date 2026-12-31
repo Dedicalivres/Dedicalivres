@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T08:49:15.079Z",
+  "capturedAt": "2026-12-31T08:54:58.338Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -9705,6 +9705,20 @@
       "website": "https://www.tourisme-valdegray.com/temps-fort/festival-du-livre-au-gray-des-mots/"
     },
     {
+      "id": "725bbb28-748a-4ec1-9a7e-bd87d613742d",
+      "title": "Rencontre Amélie Nothomb — L’adolescence du perroquet",
+      "type": "Autre",
+      "country_code": "CH",
+      "region": "Genève",
+      "city": "Genève",
+      "start_date": "2027-02-17",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.societe-de-lecture.ch/en/evenements/l-adolescence-du-perroquet-printemps-2027"
+    },
+    {
       "id": "72709fb9-5cdb-4b1d-ab29-7b8162b66e8e",
       "title": "Salon du livre spirituel des Rivieras",
       "type": "Salon",
@@ -10823,6 +10837,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://openagenda.com/nantesmetropole/events/rencontre-avec-diane-truc"
+    },
+    {
+      "id": "7fe81c77-5de5-44b9-9cb8-ca57ac9f9734",
+      "title": "Dédicace Nina Cataldo (Nina Story) — Fabio",
+      "type": "Dédicace",
+      "country_code": "CH",
+      "region": "Genève",
+      "city": "Vernier",
+      "start_date": "2027-05-08",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.fr.fnac.ch/RENCONTREZ-NINA-STORY-A-GENEVE/cp72911"
     },
     {
       "id": "8014d7f9-6066-4975-86a0-1df90726f6eb",
@@ -18383,6 +18411,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.instagram.com/lilot.ornans/"
+    },
+    {
+      "id": "d55865bd-6355-4842-9508-97c2e23d7423",
+      "title": "Dédicace Éric-Emmanuel Schmitt — Juste après Dieu, il y a papa",
+      "type": "Dédicace",
+      "country_code": "CH",
+      "region": "Berne",
+      "city": "Saanen",
+      "start_date": "2027-01-06",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://librairiedesalpages.ch/en/evenements"
     },
     {
       "id": "d59a5040-9c18-4ab7-9c1a-d26a275ac795",

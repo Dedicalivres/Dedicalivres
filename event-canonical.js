@@ -1588,7 +1588,10 @@
   "a5df3c5c-cbf1-461e-afec-c9679920c1b9": "evenement/dedicace-fanny-anderson-lauren-et-moi-paris-a5df3c5c-cbf1-461e-afec-c9679920c1b9.html",
   "782c130f-468c-47d4-9cdd-17991d87cac1": "evenement/rencontre-ilan-pappe-la-chute-disrael-paris-782c130f-468c-47d4-9cdd-17991d87cac1.html",
   "948e06b7-7f2e-4e49-8026-3cc74cd1817f": "evenement/dedicace-anita-rigins-touch-the-line-lyon-948e06b7-7f2e-4e49-8026-3cc74cd1817f.html",
-  "a61fe58d-1ad8-4206-919a-9ebfd79bc070": "evenement/dedicace-catherine-secq-aubigny-sur-nere-a61fe58d-1ad8-4206-919a-9ebfd79bc070.html"
+  "a61fe58d-1ad8-4206-919a-9ebfd79bc070": "evenement/dedicace-catherine-secq-aubigny-sur-nere-a61fe58d-1ad8-4206-919a-9ebfd79bc070.html",
+  "725bbb28-748a-4ec1-9a7e-bd87d613742d": "evenement/rencontre-amelie-nothomb-ladolescence-du-perroquet-geneve-725bbb28-748a-4ec1-9a7e-bd87d613742d.html",
+  "7fe81c77-5de5-44b9-9cb8-ca57ac9f9734": "evenement/dedicace-nina-cataldo-nina-story-fabio-vernier-7fe81c77-5de5-44b9-9cb8-ca57ac9f9734.html",
+  "d55865bd-6355-4842-9508-97c2e23d7423": "evenement/dedicace-eric-emmanuel-schmitt-juste-apres-dieu-il-y-a-papa-saanen-d55865bd-6355-4842-9508-97c2e23d7423.html"
 });
 
   function eventId(value) {
