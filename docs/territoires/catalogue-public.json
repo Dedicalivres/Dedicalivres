@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T07:28:59.188Z",
+  "capturedAt": "2026-12-31T07:35:42.668Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -2871,6 +2871,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.lesautomnhalles.fr/"
+    },
+    {
+      "id": "2145792f-0c16-4b78-9cb2-4a08e5e24529",
+      "title": "Dédicace Nicolas Keramidas — Mamie Luger, tome 2",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Auvergne-Rhône-Alpes",
+      "city": "Lyon",
+      "start_date": "2027-01-20",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://leclaireur.fnac.com/evenement/cp72579-mamie-luger-murder-party-et-dedicace-avec-nicolas-keramidas-a-la-fnac-lyon-bellecour/"
     },
     {
       "id": "21528c7e-c013-443e-b463-c988058ddadd",
@@ -6135,6 +6149,20 @@
       "website": "https://www.parislibrairies.fr/agenda-205453/sophie-ruffieux-en-dedicace/"
     },
     {
+      "id": "496fc3ad-f08a-4916-b067-4adfd3762e9f",
+      "title": "Rencontre et dédicace Camille Froidevaux-Metterie — Colosses",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Normandie",
+      "city": "Le Havre",
+      "start_date": "2027-01-15",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.eventbrite.fr/e/rencontre-camille-froidevaux-metterie-tickets-2006058816923"
+    },
+    {
       "id": "4975bc00-cdd3-4354-8520-a736030ae78d",
       "title": "Dédicace Anne Preden",
       "type": "Dédicace",
@@ -7071,6 +7099,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.parislibrairies.fr/agenda-206536/jean-mattern/"
+    },
+    {
+      "id": "543cf648-f52c-4640-8459-4bd85ef7a9c2",
+      "title": "Rencontre et dédicace Agnès Martin-Lugand — Retour à Folegandros",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Normandie",
+      "city": "Le Havre",
+      "start_date": "2027-01-13",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.eventbrite.fr/e/billets-rencontre-agnes-martin-lugand-2003711063730"
     },
     {
       "id": "5472e9da-e3ba-4202-b35a-465fe6a88292",
