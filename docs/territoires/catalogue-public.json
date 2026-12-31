@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T08:25:30.511Z",
+  "capturedAt": "2026-12-31T08:31:28.437Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -421,6 +421,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.parislibrairies.fr/agenda-205948/rencontre-avec-noham-selcer/"
+    },
+    {
+      "id": "04cafa48-b4d5-4789-8a1f-1f706132a4be",
+      "title": "Dédicace Bruno Salomon — Mon PSG",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Boulogne-Billancourt",
+      "start_date": "2027-01-23",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://leclaireur.fnac.com/evenement/cp73365-bruno-salomon-en-dedicace-a-la-fnac-boulogne/"
     },
     {
       "id": "0527af42-40b3-46e6-8819-d48a41d9f066",
@@ -2857,6 +2871,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": ""
+    },
+    {
+      "id": "20f3cd7e-c39e-42fc-88f5-ceba79526be1",
+      "title": "Rencontre avec Camille de Peretti",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Normandie",
+      "city": "Rouen",
+      "start_date": "2027-02-23",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.eventbrite.fr/e/rencontre-avec-camille-de-peretti-tickets-2005975633118"
     },
     {
       "id": "2105c82f-c011-493f-b693-72c3a96e5e62",
@@ -9283,6 +9311,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.parislibrairies.fr/agenda-206621/rencontre-avec-vincent-roux-fake/"
+    },
+    {
+      "id": "6d6135bf-ac8f-475c-8344-8fe979e65c1a",
+      "title": "Rencontre Pascal Rabaté — L’enfance des ruines",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Hauts-de-France",
+      "city": "Amiens",
+      "start_date": "2027-02-12",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.bulleenstock.com/events/details/rencontre-avec-pascal-rabate-309"
     },
     {
       "id": "6d6f8ae2-5e95-47db-acc2-91be11028e3b",

@@ -1576,7 +1576,10 @@
   "af811119-4e76-430e-bb9b-ab16831d079e": "evenement/rencontre-et-dedicace-eric-pfaff-le-bataillon-des-enfants-perdus-les-o-af811119-4e76-430e-bb9b-ab16831d079e.html",
   "3472c98d-bb73-4ac0-8197-e5972ecd8834": "evenement/dedicace-aurora-gonzales-valence-3472c98d-bb73-4ac0-8197-e5972ecd8834.html",
   "466b7a1a-8188-4840-ace1-e6e25c899113": "evenement/rencontre-et-dedicace-h-lenoir-toulouse-466b7a1a-8188-4840-ace1-e6e25c899113.html",
-  "b347a335-48c7-4212-9903-8dcd6ca0e921": "evenement/dedicace-eva-roussel-moi-aussi-paris-b347a335-48c7-4212-9903-8dcd6ca0e921.html"
+  "b347a335-48c7-4212-9903-8dcd6ca0e921": "evenement/dedicace-eva-roussel-moi-aussi-paris-b347a335-48c7-4212-9903-8dcd6ca0e921.html",
+  "04cafa48-b4d5-4789-8a1f-1f706132a4be": "evenement/dedicace-bruno-salomon-mon-psg-boulogne-billancourt-04cafa48-b4d5-4789-8a1f-1f706132a4be.html",
+  "20f3cd7e-c39e-42fc-88f5-ceba79526be1": "evenement/rencontre-avec-camille-de-peretti-rouen-20f3cd7e-c39e-42fc-88f5-ceba79526be1.html",
+  "6d6135bf-ac8f-475c-8344-8fe979e65c1a": "evenement/rencontre-pascal-rabate-lenfance-des-ruines-amiens-6d6135bf-ac8f-475c-8344-8fe979e65c1a.html"
 });
 
   function eventId(value) {
