@@ -1,8 +1,8 @@
 {
-  "base": "37cdc89acebbea379ed445ea48c1b366477507a6",
-  "capturedAt": "2026-12-31T10:03:51.078Z",
+  "base": "8ca0858d20667eca4f9e558b06263c67fd08acef",
+  "capturedAt": "2026-12-31T10:09:16.442Z",
   "today": "2026-12-31",
-  "total": 1622,
+  "total": 1625,
   "registryCountries": [
     {
       "code": "FR",
@@ -82,7 +82,7 @@
       "id": "FR-local-08",
       "label": "Île-de-France",
       "country": "FR",
-      "count": 351
+      "count": 352
     },
     {
       "id": "FR-local-09",
@@ -100,7 +100,7 @@
       "id": "FR-local-11",
       "label": "Occitanie",
       "country": "FR",
-      "count": 113
+      "count": 115
     },
     {
       "id": "FR-local-12",
@@ -1980,8 +1980,8 @@
         "Provence-Alpes-Côte d’Azur"
       ],
       "editorial": "",
-      "total": 1515,
-      "upcoming": 569,
+      "total": 1518,
+      "upcoming": 572,
       "ongoing": 0,
       "past": 946,
       "undated": 0,
@@ -3045,6 +3045,7 @@
         "d765f810-5e91-4682-a472-c65cba32dc43",
         "2ee71ba7-68ed-4cf9-9f17-f41b8d4fa6a1",
         "7405fddb-d29c-439c-b757-9b920d4ef314",
+        "9bfe52f5-f5ca-4db0-9bcf-b0c18d78ec95",
         "35cd0c28-8d8d-488a-ae50-885d8d3afc89",
         "0adc7764-f335-4ee9-952f-936d1811f7f6",
         "42bc075d-ca12-45a5-8467-68dd7c784c25",
@@ -3106,6 +3107,7 @@
         "2a77d14e-f682-4101-9fad-4c89e53e7f8c",
         "af811119-4e76-430e-bb9b-ab16831d079e",
         "5b6523bc-19b0-4a02-821c-d5111faf4ad7",
+        "b3dea40f-07b3-44c3-8539-5115519f4cec",
         "04cafa48-b4d5-4789-8a1f-1f706132a4be",
         "f328fce4-e275-412a-9e9e-a3a0f77ef345",
         "96e831e4-89c3-4771-a96e-73d88cda3a5a",
@@ -3152,6 +3154,7 @@
         "84005bcf-b564-40b8-8c66-efcc978e8560",
         "9e60391c-5d01-4086-a3b8-f5ba0020533f",
         "0af30b00-32ff-4e43-8c2e-24f72b94a99d",
+        "a81e26fc-6c3a-424c-ab7b-0dde6b817043",
         "7d2ca8a4-ac1b-4e22-ae41-623dc12d8bf9",
         "17d1609e-e362-4b1a-a339-4de59a5a3b18",
         "3d87190e-22be-4780-9394-7aeac41f6211",
@@ -4548,8 +4551,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Île-de-France</h2>\n    <p>En Île-de-France, les rencontres littéraires se déploient entre Paris, les librairies indépendantes, les médiathèques, les salons spécialisés et les festivals culturels. Dédicalivres rassemble les événements franciliens pour aider les lecteurs à repérer les prochains rendez-vous autour du livre.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Île-de-France</h2>\n  <p>La région Île-de-France regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-paris.html\">Paris</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Île-de-France. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Île-de-France</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Île-de-France ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 351,
-      "upcoming": 136,
+      "total": 352,
+      "upcoming": 137,
       "ongoing": 0,
       "past": 215,
       "undated": 0,
@@ -4815,6 +4818,7 @@
         "07a7c603-3435-4804-8ee3-251d9b6920e4",
         "c8a513af-df6a-4d85-9f62-437f7945d4fa",
         "f95d663c-ee59-4d71-b3e4-50eb5ff9d80a",
+        "9bfe52f5-f5ca-4db0-9bcf-b0c18d78ec95",
         "35cd0c28-8d8d-488a-ae50-885d8d3afc89",
         "b7ecf556-edcf-4b1e-9f12-28a46c799f9b",
         "4b9ec7ed-720e-4e15-9b17-47ca70036679",
@@ -5204,8 +5208,8 @@
       "canonical": "https://dedicalivres.fr/evenements-litteraires-occitanie",
       "creation": "",
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Occitanie</h2>\n    <p>L’Occitanie possède une vie culturelle riche, entre grandes villes, festivals, librairies, médiathèques et rendez-vous de proximité. Dédicalivres réunit les événements littéraires de la région pour aider chacun à préparer sa prochaine sortie autour du livre.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Occitanie</h2>\n  <p>La région Occitanie regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-montpellier.html\">Montpellier</a> · <a href=\"evenements-litteraires-toulouse.html\">Toulouse</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Occitanie. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Occitanie</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Occitanie ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 113,
-      "upcoming": 30,
+      "total": 115,
+      "upcoming": 32,
       "ongoing": 0,
       "past": 83,
       "undated": 0,
@@ -5299,11 +5303,13 @@
         "28454948-1994-4e51-9aaa-2c1c95aba129",
         "b6900fca-22d4-4bf5-a17b-6b7dcb435db1",
         "9fc7bde0-29c8-4f6a-a403-4ffd8a4e814d",
+        "b3dea40f-07b3-44c3-8539-5115519f4cec",
         "6119e197-f4ee-44b0-a91f-c0af3459f3b6",
         "19b651cf-745c-4b7a-9125-29553f992247",
         "92adbfc5-0857-4453-b933-2fdae94d0b5f",
         "90f1166f-42ab-4f48-8e81-654311cf654f",
         "9e60391c-5d01-4086-a3b8-f5ba0020533f",
+        "a81e26fc-6c3a-424c-ab7b-0dde6b817043",
         "f0a71065-a1eb-420a-b9a9-89c71874bb7d",
         "5c06c35b-6d1f-4e4d-85a6-5ff68bb99869",
         "b0a432a5-9292-4c90-a53f-88f505a3dc1d",

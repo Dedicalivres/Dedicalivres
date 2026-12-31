@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T10:03:51.078Z",
+  "capturedAt": "2026-12-31T10:09:16.442Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -13611,6 +13611,20 @@
       "website": "https://www.voyageenlivres.com/"
     },
     {
+      "id": "9bfe52f5-f5ca-4db0-9bcf-b0c18d78ec95",
+      "title": "Dédicace Mahuna Vigam — Comète",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-16",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://librairiemajo.com/blogs/agenda"
+    },
+    {
       "id": "9c07eae3-d8f8-4ce6-a267-119ecb0a7a24",
       "title": "Les rencontres de Francis Jammes",
       "type": "Dédicace",
@@ -14773,6 +14787,20 @@
       "website": "https://www.explore-calvados.com/en/event/rencontre-et-dedicace-avec-myriam-fregonese/"
     },
     {
+      "id": "a81e26fc-6c3a-424c-ab7b-0dde6b817043",
+      "title": "Rencontre créative et dédicace Fanny Dreyer et Carole Saturno",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Occitanie",
+      "city": "Colomiers",
+      "start_date": "2027-01-28",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://festival-livre-jeunesse.fr/rencontres-dedicaces/"
+    },
+    {
       "id": "a81e6df4-1467-4ed6-bd15-a5aeedda006b",
       "title": "Rencontre avec Brigitte Giraud – Je n’ai besoin de rien",
       "type": "Autre",
@@ -15849,6 +15877,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.parislibrairies.fr/agenda-206568/laurent-joly/"
+    },
+    {
+      "id": "b3dea40f-07b3-44c3-8539-5115519f4cec",
+      "title": "Dédicace Azra Reed",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Occitanie",
+      "city": "Montpellier",
+      "start_date": "2027-01-23",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.billetweb.fr/dedicace-azra-reed6"
     },
     {
       "id": "b3ead890-232b-4cf7-93a1-b2999eb15afd",

@@ -1624,7 +1624,10 @@
   "c18f1132-6b46-4929-9587-266f8af9e739": "evenement/cafe-litteraire-avec-floriane-joseph-barlin-c18f1132-6b46-4929-9587-266f8af9e739.html",
   "0d480fa2-e34c-4bdd-af64-7d5813d9d3b9": "evenement/odile-cornuz-prendre-forme-lecture-et-discussion-neuchatel-0d480fa2-e34c-4bdd-af64-7d5813d9d3b9.html",
   "5b57f209-10f6-48a3-a483-0e196fff2058": "evenement/rencontre-francoise-verges-leconomie-de-la-mort-grenoble-5b57f209-10f6-48a3-a483-0e196fff2058.html",
-  "5c06c35b-6d1f-4e4d-85a6-5ff68bb99869": "evenement/rencontre-et-dedicace-marie-aude-murail-et-constance-robert-murail-sai-5c06c35b-6d1f-4e4d-85a6-5ff68bb99869.html"
+  "5c06c35b-6d1f-4e4d-85a6-5ff68bb99869": "evenement/rencontre-et-dedicace-marie-aude-murail-et-constance-robert-murail-sai-5c06c35b-6d1f-4e4d-85a6-5ff68bb99869.html",
+  "9bfe52f5-f5ca-4db0-9bcf-b0c18d78ec95": "evenement/dedicace-mahuna-vigam-comete-paris-9bfe52f5-f5ca-4db0-9bcf-b0c18d78ec95.html",
+  "a81e26fc-6c3a-424c-ab7b-0dde6b817043": "evenement/rencontre-creative-et-dedicace-fanny-dreyer-et-carole-saturno-colomier-a81e26fc-6c3a-424c-ab7b-0dde6b817043.html",
+  "b3dea40f-07b3-44c3-8539-5115519f4cec": "evenement/dedicace-azra-reed-montpellier-b3dea40f-07b3-44c3-8539-5115519f4cec.html"
 });
 
   function eventId(value) {
