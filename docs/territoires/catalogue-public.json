@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T07:54:24.870Z",
+  "capturedAt": "2026-12-31T08:00:24.139Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -3405,6 +3405,20 @@
       "website": "https://www.parislibrairies.fr/agenda-205859/ukraine-le-mal-qui-reste-dedicace-de-guillaume-herbaut/"
     },
     {
+      "id": "27132195-2344-47fd-846c-d76924a38363",
+      "title": "Rencontre Françoise Vergès — L’économie de la mort",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "city": "Marseille",
+      "start_date": "2027-01-20",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://lafabrique.fr/meet/francoise-verges-a-la-librairie-maupetit-marseille/"
+    },
+    {
       "id": "2730a765-6fe3-4c74-b765-134becddd5e8",
       "title": "Salon du livre - La Chartreuse du Liget",
       "type": "Salon",
@@ -5995,6 +6009,20 @@
       "website": "https://www.ecoute-et-goute.com/"
     },
     {
+      "id": "475784b0-1aab-49bd-87ca-3c47c7e36faa",
+      "title": "Reading Party et dédicace Joël Dicker — Crash",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-22",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://leclaireur.fnac.com/evenement/cp73356-participez-a-une-reading-party-exceptionnelle-avec-joel-dicker/"
+    },
+    {
       "id": "4761e574-4cd8-4f13-b49d-d4d45623a9b8",
       "title": "Rencontre avec Philippe Lazzarini – Témoin de Gaza",
       "type": "Autre",
@@ -8401,6 +8429,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://openagenda.com/les-evenements-de-la-librairie-kleber-strasbourg/events/rencontre-avec-daria-marx"
+    },
+    {
+      "id": "63e89ecf-4f7c-4257-ac83-52a51216a4d4",
+      "title": "Dédicace Azra Reed — Ghost",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Auvergne-Rhône-Alpes",
+      "city": "Lyon",
+      "start_date": "2027-01-22",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.billetweb.fr/dedicace-azra-reed5"
     },
     {
       "id": "6439f67c-3f83-4cff-bbe6-0d1222fe54df",

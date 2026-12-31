@@ -1561,7 +1561,10 @@
   "f6722e23-dbc5-48b6-9e23-4f9107cde205": "evenement/dedicace-georges-arpin-de-loyonnaxienne-a-la-maison-du-peuple-nantua-f6722e23-dbc5-48b6-9e23-4f9107cde205.html",
   "5f1e2ce8-4fd6-487d-8d83-3ef973801a11": "evenement/dedicace-nine-gorman-annecy-5f1e2ce8-4fd6-487d-8d83-3ef973801a11.html",
   "a3556e1e-f775-408a-875a-2c4c3641168a": "evenement/dedicace-mathilde-gonnet-cours-particuliers-de-druidesse-debutante-val-a3556e1e-f775-408a-875a-2c4c3641168a.html",
-  "f0a71065-a1eb-420a-b9a9-89c71874bb7d": "evenement/rencontre-et-dedicace-marie-caudry-samatan-f0a71065-a1eb-420a-b9a9-89c71874bb7d.html"
+  "f0a71065-a1eb-420a-b9a9-89c71874bb7d": "evenement/rencontre-et-dedicace-marie-caudry-samatan-f0a71065-a1eb-420a-b9a9-89c71874bb7d.html",
+  "27132195-2344-47fd-846c-d76924a38363": "evenement/rencontre-francoise-verges-leconomie-de-la-mort-marseille-27132195-2344-47fd-846c-d76924a38363.html",
+  "475784b0-1aab-49bd-87ca-3c47c7e36faa": "evenement/reading-party-et-dedicace-joel-dicker-crash-paris-475784b0-1aab-49bd-87ca-3c47c7e36faa.html",
+  "63e89ecf-4f7c-4257-ac83-52a51216a4d4": "evenement/dedicace-azra-reed-ghost-lyon-63e89ecf-4f7c-4257-ac83-52a51216a4d4.html"
 });
 
   function eventId(value) {
