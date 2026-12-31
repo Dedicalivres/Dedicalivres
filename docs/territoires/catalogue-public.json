@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T08:00:24.139Z",
+  "capturedAt": "2026-12-31T08:06:42.464Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -11189,6 +11189,20 @@
       "website": "https://lechienjaune.fr/L-agenda-du-Chien-Jaune-1815.html"
     },
     {
+      "id": "8641b4f8-3c7d-414d-8892-6bf5eea2ba83",
+      "title": "Conférence et dédicace — Ceci n’est pas une Histoire de Bretagne. Un cabinet de curiosités — Daniel Le Couédic et Yvon Tranvouez",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Bretagne",
+      "city": "Brest",
+      "start_date": "2027-01-21",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.cahiersdeliroise.org/conf%C3%A9rences-mensuelles/"
+    },
+    {
       "id": "864f3945-085a-4eb1-a074-32103775afd0",
       "title": "Quais du Départ – 15e festival des films et des livres voyageurs",
       "type": "Festival",
@@ -14211,6 +14225,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.lysbleueditions.com/news/agenda-des-auteurs-de-janvier-2027/"
+    },
+    {
+      "id": "a9c49222-1d06-43cb-b5ae-47a73ab34a60",
+      "title": "Rencontre Christophe Gerrer — Itinéraire vagabond d’un éducateur nature",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "city": "Guillestre",
+      "start_date": "2027-01-21",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.lapagequeyras.fr/event-details/rencontre-christophe-gerrer-auteur-et-educateur-nature-pour-le-parc-naturel-regional-du-queyras"
     },
     {
       "id": "a9e84fea-5b7d-4f0f-8f80-ef1b98db8f27",
@@ -19531,6 +19559,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.paris.fr/evenements/marie-antoinette-les-premieres-notes-d-un-destin-royal-129332"
+    },
+    {
+      "id": "e5f01a15-78a7-4edc-85d4-f37f6b424b84",
+      "title": "Rencontre et dédicace Agnès Martin-Lugand",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Normandie",
+      "city": "Dieppe",
+      "start_date": "2027-01-14",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.eventbrite.fr/e/billets-agnes-martin-lugand-rencontrededicace-2005130344838"
     },
     {
       "id": "e68f6c87-d55c-4bfe-b6e0-46d8415dd5a3",
