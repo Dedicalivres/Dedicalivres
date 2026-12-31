@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T10:46:21.068Z",
+  "capturedAt": "2026-12-31T10:52:02.149Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -631,6 +631,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.instagram.com/festivalbddieppe/"
+    },
+    {
+      "id": "06df8e4b-7705-4bd8-a156-ad418530783b",
+      "title": "Dédicace Émilie Chani",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Égly",
+      "start_date": "2027-02-20",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.taurnada.fr/dedicaces/"
     },
     {
       "id": "06f944f5-e6f3-45b5-8649-73cdf936c38b",
@@ -3333,6 +3347,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://maisondelapoesie-nantes.com/deux-poetes-palestiniennes/"
+    },
+    {
+      "id": "25c8c705-ac36-40ec-92ee-cb3b9a03a874",
+      "title": "Dédicace Cyril Pedrosa — Nanbanjin",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Auvergne-Rhône-Alpes",
+      "city": "Lyon",
+      "start_date": "2027-01-08",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://librairie-experience.com/evenements/cyril-pedrosa-en-dedicace/"
     },
     {
       "id": "25f23204-d971-4a34-b483-7fc78792c77b",
@@ -9297,6 +9325,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.parislibrairies.fr/agenda-206409/rencontre-avec-camille-zabka/"
+    },
+    {
+      "id": "6a477eb7-6536-4412-a831-7308b6f3abda",
+      "title": "Rencontre-dédicace Azra Reed — Ghost, Acte 1 : Genesis",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-20",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://leclaireur.fnac.com/evenement/cp73334-rencontre-et-dedicace-avec-azra-reed-a-la-fnac-montparnasse/"
     },
     {
       "id": "6a5f32ec-1d8c-471c-b05b-be72629247ac",

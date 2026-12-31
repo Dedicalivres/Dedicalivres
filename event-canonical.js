@@ -1645,7 +1645,10 @@
   "b76134c8-2207-4a22-a643-09d6016ab485": "evenement/rencontre-francoise-verges-leconomie-de-la-mort-paris-b76134c8-2207-4a22-a643-09d6016ab485.html",
   "47819c02-ba4b-4930-8e5f-f7cf41b80e57": "evenement/dedicace-myah-elan-clause-interdite-bellerive-sur-allier-47819c02-ba4b-4930-8e5f-f7cf41b80e57.html",
   "ab68cb91-128c-4b3f-a7de-f8960f20d943": "evenement/bistrot-litteraire-et-signatures-aiko-solovkine-et-alexis-alvarez-pari-ab68cb91-128c-4b3f-a7de-f8960f20d943.html",
-  "c55c9802-59c3-4dbe-baaa-8e93a08b0ae4": "evenement/dedicace-loic-lobut-trois-nouvelles-saint-gengoux-le-national-c55c9802-59c3-4dbe-baaa-8e93a08b0ae4.html"
+  "c55c9802-59c3-4dbe-baaa-8e93a08b0ae4": "evenement/dedicace-loic-lobut-trois-nouvelles-saint-gengoux-le-national-c55c9802-59c3-4dbe-baaa-8e93a08b0ae4.html",
+  "06df8e4b-7705-4bd8-a156-ad418530783b": "evenement/dedicace-emilie-chani-egly-06df8e4b-7705-4bd8-a156-ad418530783b.html",
+  "25c8c705-ac36-40ec-92ee-cb3b9a03a874": "evenement/dedicace-cyril-pedrosa-nanbanjin-lyon-25c8c705-ac36-40ec-92ee-cb3b9a03a874.html",
+  "6a477eb7-6536-4412-a831-7308b6f3abda": "evenement/rencontre-dedicace-azra-reed-ghost-acte-1-genesis-paris-6a477eb7-6536-4412-a831-7308b6f3abda.html"
 });
 
   function eventId(value) {
