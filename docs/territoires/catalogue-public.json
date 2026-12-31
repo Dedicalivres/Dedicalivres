@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T10:26:40.493Z",
+  "capturedAt": "2026-12-31T10:33:54.630Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -11035,6 +11035,20 @@
       "website": "https://www.salonlivrelesessartsleroi.com/le-salon-2025"
     },
     {
+      "id": "7df85996-a79c-4971-940c-24158ac88107",
+      "title": "Dédicace Lucie Brunellière",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Occitanie",
+      "city": "Fonbeauzard",
+      "start_date": "2027-01-26",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://festival-livre-jeunesse.fr/rencontres-dedicaces/"
+    },
+    {
       "id": "7e2cc867-197e-4e8c-8100-c64c0e69efe4",
       "title": "Zinc Grenadine – Salon du livre jeunesse",
       "type": "Salon",
@@ -15459,6 +15473,20 @@
       "website": "https://www.bdcolomiers.com/les-evenements/le-festival"
     },
     {
+      "id": "ae35cfeb-c5fb-433c-91ac-b0ef8d474d4d",
+      "title": "Dédicace Benoit Crou — La couleur du vide",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-20",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://motsbouche.com/content/6-agenda"
+    },
+    {
       "id": "ae50c535-922b-4022-b798-7d0fe1c1fa62",
       "title": "Stars Books — 2e édition",
       "type": "Salon",
@@ -19783,6 +19811,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.lestive.com/evenement/sarah-biasini/"
+    },
+    {
+      "id": "dd9c3103-a991-4418-8deb-46401be227de",
+      "title": "Dédicace Audrey Arnod — De l’écran à la page, tome 3",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Auvergne-Rhône-Alpes",
+      "city": "Lyon",
+      "start_date": "2027-01-16",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://leclaireur.fnac.com/evenement/cp73316-audrey-arnod-en-dedicace-a-la-fnac-lyon-bellecour/"
     },
     {
       "id": "dde3b83f-589b-4759-9a16-91f1b5d9c0e9",
