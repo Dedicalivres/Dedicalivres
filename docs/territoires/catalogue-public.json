@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T09:57:59.219Z",
+  "capturedAt": "2026-12-31T10:03:51.078Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -1289,6 +1289,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://mairie.charols.fr/evenement/salon-du-livre-2/"
+    },
+    {
+      "id": "0d480fa2-e34c-4bdd-af64-7d5813d9d3b9",
+      "title": "Odile Cornuz — Prendre forme : lecture et discussion",
+      "type": "Autre",
+      "country_code": "CH",
+      "region": "Neuchâtel",
+      "city": "Neuchâtel",
+      "start_date": "2027-01-20",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.odilecornuz.ch/agenda/"
     },
     {
       "id": "0d5547db-d597-4855-b497-b6da8ba70cdd",
@@ -7969,6 +7983,20 @@
       "website": "https://www.instagram.com/salon.berry.romance/"
     },
     {
+      "id": "5b57f209-10f6-48a3-a483-0e196fff2058",
+      "title": "Rencontre Françoise Vergès — L’économie de la mort",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Auvergne-Rhône-Alpes",
+      "city": "Grenoble",
+      "start_date": "2027-01-21",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://lafabrique.fr/meet/francoise-verges-a-la-librairie-les-modernes-grenoble/"
+    },
+    {
       "id": "5b6523bc-19b0-4a02-821c-d5111faf4ad7",
       "title": "Atelier et dédicace avec Victoria Roussel – La Nuit des Ribambelles",
       "type": "Autre",
@@ -8009,6 +8037,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.neimenster.lu/evenements/ce-que-jai-vu-a-auschwitz-les-cahiers-dalter/"
+    },
+    {
+      "id": "5c06c35b-6d1f-4e4d-85a6-5ff68bb99869",
+      "title": "Rencontre et dédicace Marie-Aude Murail et Constance Robert-Murail",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Occitanie",
+      "city": "Saint-Jean",
+      "start_date": "2027-01-28",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://festival-livre-jeunesse.fr/rencontres-dedicaces/"
     },
     {
       "id": "5c1127e0-1891-4cd5-8e9b-ee2808bb0782",

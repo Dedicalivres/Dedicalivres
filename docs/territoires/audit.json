@@ -1,8 +1,8 @@
 {
-  "base": "f952bfa8a9fd67e4cb1de129eead34b1e5014ae5",
-  "capturedAt": "2026-12-31T09:57:59.219Z",
+  "base": "37cdc89acebbea379ed445ea48c1b366477507a6",
+  "capturedAt": "2026-12-31T10:03:51.078Z",
   "today": "2026-12-31",
-  "total": 1619,
+  "total": 1622,
   "registryCountries": [
     {
       "code": "FR",
@@ -40,7 +40,7 @@
       "id": "FR-local-01",
       "label": "Auvergne-Rhône-Alpes",
       "country": "FR",
-      "count": 148
+      "count": 149
     },
     {
       "id": "FR-local-02",
@@ -100,7 +100,7 @@
       "id": "FR-local-11",
       "label": "Occitanie",
       "country": "FR",
-      "count": 112
+      "count": 113
     },
     {
       "id": "FR-local-12",
@@ -280,7 +280,7 @@
       "id": "CH-local-13",
       "label": "Neuchâtel",
       "country": "CH",
-      "count": 3
+      "count": 4
     },
     {
       "id": "CH-local-14",
@@ -1980,8 +1980,8 @@
         "Provence-Alpes-Côte d’Azur"
       ],
       "editorial": "",
-      "total": 1513,
-      "upcoming": 567,
+      "total": 1515,
+      "upcoming": 569,
       "ongoing": 0,
       "past": 946,
       "undated": 0,
@@ -3090,6 +3090,7 @@
         "053c1d1c-b59b-49f4-a5ed-138250bbb49d",
         "8c7b1b68-ba49-4da9-9144-8ba18a9e89de",
         "a9c49222-1d06-43cb-b5ae-47a73ab34a60",
+        "5b57f209-10f6-48a3-a483-0e196fff2058",
         "bb723a30-5951-489e-b7ac-6e99bb1ffb5e",
         "53fa75f9-1f39-4fab-9569-78aa26a3876a",
         "63e89ecf-4f7c-4257-ac83-52a51216a4d4",
@@ -3156,6 +3157,7 @@
         "3d87190e-22be-4780-9394-7aeac41f6211",
         "db0c5746-cdb2-4753-9fb1-405f7fda2677",
         "f0a71065-a1eb-420a-b9a9-89c71874bb7d",
+        "5c06c35b-6d1f-4e4d-85a6-5ff68bb99869",
         "5c99c9ed-1c7a-43d7-929b-4f5bf0545f85",
         "b0a432a5-9292-4c90-a53f-88f505a3dc1d",
         "6f5b1dc4-04e7-49cb-bdee-51c24db5087f",
@@ -3619,8 +3621,8 @@
         "Zurich"
       ],
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Suisse</p>\n    <h2>Événements littéraires en Suisse</h2>\n    <p>Retrouvez les salons du livre, festivals, séances de dédicace et rencontres avec des autrices et auteurs organisés dans les cantons suisses.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Rencontres littéraires — Suisse</h2>\n  <p>Dédicalivres couvre l’espace francophone : France, Belgique, Luxembourg, Suisse et Monaco. Cette page rassemble les rencontres autour du livre — salons, festivals et dédicaces référencés pour Suisse, à partir de contributions vérifiées.</p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les événements proviennent de la communauté et sont vérifiés avant publication. Si aucune date n’apparaît pour Suisse, c’est qu’aucun événement n’y est encore référencé — vous pouvez en proposer un.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a></p>\n</section>",
-      "total": 40,
-      "upcoming": 36,
+      "total": 41,
+      "upcoming": 37,
       "ongoing": 0,
       "past": 4,
       "undated": 0,
@@ -3639,6 +3641,7 @@
         "9815c1f9-04b6-417a-af29-91fa6ad06870",
         "368edbde-58cd-46d4-af24-82b7b4fe01a2",
         "b0637d02-a77e-45ee-bc8b-4266d808c22d",
+        "0d480fa2-e34c-4bdd-af64-7d5813d9d3b9",
         "817ab65d-5c12-4da7-a4bf-9bd87ec6a1d1",
         "cf503c53-112e-4b98-b3ed-fb3d72741ecb",
         "403c90d5-b2e7-4d95-a8a1-5904fa79fec4",
@@ -3748,8 +3751,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Auvergne-Rhône-Alpes</h2>\n    <p>L’Auvergne-Rhône-Alpes réunit de nombreux lieux de lecture, librairies, bibliothèques, salons et festivals, de Lyon aux territoires alpins et auvergnats. Dédicalivres aide les lecteurs à suivre les rencontres littéraires organisées dans la région.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Auvergne-Rhône-Alpes</h2>\n  <p>La région Auvergne-Rhône-Alpes regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-grenoble.html\">Grenoble</a> · <a href=\"evenements-litteraires-lyon.html\">Lyon</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Auvergne-Rhône-Alpes. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Auvergne-Rhône-Alpes</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Auvergne-Rhône-Alpes ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 148,
-      "upcoming": 97,
+      "total": 149,
+      "upcoming": 98,
       "ongoing": 0,
       "past": 51,
       "undated": 0,
@@ -3826,6 +3829,7 @@
         "edd3c065-7cf8-412f-8d8b-f8592bdf0df5",
         "ebbab7f5-0837-496e-9e26-aea43d3989c7",
         "8c7b1b68-ba49-4da9-9144-8ba18a9e89de",
+        "5b57f209-10f6-48a3-a483-0e196fff2058",
         "63e89ecf-4f7c-4257-ac83-52a51216a4d4",
         "89d71e4e-2b57-47a4-92e2-c6afbed2cd60",
         "f6722e23-dbc5-48b6-9e23-4f9107cde205",
@@ -5200,8 +5204,8 @@
       "canonical": "https://dedicalivres.fr/evenements-litteraires-occitanie",
       "creation": "",
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Occitanie</h2>\n    <p>L’Occitanie possède une vie culturelle riche, entre grandes villes, festivals, librairies, médiathèques et rendez-vous de proximité. Dédicalivres réunit les événements littéraires de la région pour aider chacun à préparer sa prochaine sortie autour du livre.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Occitanie</h2>\n  <p>La région Occitanie regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-montpellier.html\">Montpellier</a> · <a href=\"evenements-litteraires-toulouse.html\">Toulouse</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Occitanie. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Occitanie</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Occitanie ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 112,
-      "upcoming": 29,
+      "total": 113,
+      "upcoming": 30,
       "ongoing": 0,
       "past": 83,
       "undated": 0,
@@ -5301,6 +5305,7 @@
         "90f1166f-42ab-4f48-8e81-654311cf654f",
         "9e60391c-5d01-4086-a3b8-f5ba0020533f",
         "f0a71065-a1eb-420a-b9a9-89c71874bb7d",
+        "5c06c35b-6d1f-4e4d-85a6-5ff68bb99869",
         "b0a432a5-9292-4c90-a53f-88f505a3dc1d",
         "466b7a1a-8188-4840-ace1-e6e25c899113",
         "2fd65e38-0fc8-4664-80a5-e0ee0d696523",
@@ -5792,8 +5797,8 @@
       "editorial": "",
       "intro": "Retrouvez les rencontres littéraires, salons du livre et séances de dédicaces dans le canton de Neuchâtel. Les fiches indiquent les communes, les dates et les renseignements disponibles.",
       "heading": "Les rendez-vous du livre dans le canton de Neuchâtel",
-      "total": 3,
-      "upcoming": 3,
+      "total": 4,
+      "upcoming": 4,
       "ongoing": 0,
       "past": 0,
       "undated": 0,
@@ -5801,6 +5806,7 @@
       "excluded": 0,
       "ids": [
         "9815c1f9-04b6-417a-af29-91fa6ad06870",
+        "0d480fa2-e34c-4bdd-af64-7d5813d9d3b9",
         "00117d3c-4b79-4946-8b4a-67760a125a70",
         "b4bdf156-559e-472b-ba40-1f9eb7e4f785"
       ]
