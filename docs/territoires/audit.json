@@ -1,8 +1,8 @@
 {
-  "base": "ae914eddbd9a14e1842cb02f4519a14203162f26",
-  "capturedAt": "2026-12-31T08:06:42.464Z",
+  "base": "e8c725663a3106c9b3eb3dd9cc32903e622c21be",
+  "capturedAt": "2026-12-31T08:12:45.686Z",
   "today": "2026-12-31",
-  "total": 1565,
+  "total": 1568,
   "registryCountries": [
     {
       "code": "FR",
@@ -94,7 +94,7 @@
       "id": "FR-local-10",
       "label": "Nouvelle-Aquitaine",
       "country": "FR",
-      "count": 122
+      "count": 124
     },
     {
       "id": "FR-local-11",
@@ -106,7 +106,7 @@
       "id": "FR-local-12",
       "label": "Pays de la Loire",
       "country": "FR",
-      "count": 60
+      "count": 61
     },
     {
       "id": "FR-local-13",
@@ -1979,8 +1979,8 @@
         "Provence-Alpes-Côte d’Azur"
       ],
       "editorial": "",
-      "total": 1467,
-      "upcoming": 521,
+      "total": 1470,
+      "upcoming": 524,
       "ongoing": 0,
       "past": 946,
       "undated": 0,
@@ -2958,12 +2958,14 @@
         "9b3a0adb-af05-428a-9a9a-fb30675a67a7",
         "7bcee205-500d-4f94-b56a-14f6120291cd",
         "5f1e2ce8-4fd6-487d-8d83-3ef973801a11",
+        "779fb037-1f3c-4c04-b2a2-35e813a08012",
         "314339e7-3c9a-4c3b-ae74-5c7673105a14",
         "be7faab2-f6e7-4833-9ae7-c561027db6bb",
         "a1b48619-dbe4-47a4-b649-ca1dee46a016",
         "b1751415-1d14-4c34-8d67-b15607675acc",
         "dcea97bd-27c5-4d1e-bd04-ba1730423cd1",
         "94d8e640-6957-4c30-ada1-556d8c2bc74e",
+        "d2d7899b-bfe3-42c9-bc8a-4afdd99e1167",
         "ae50c535-922b-4022-b798-7d0fe1c1fa62",
         "ca159dd9-9b9f-4808-a3d6-14fc372ac7f2",
         "540a49b0-0504-44c7-a8da-6549ab3897c6",
@@ -3132,6 +3134,7 @@
         "896b94d1-7061-4aa6-8ba7-ba43c4b7989a",
         "3790ead2-a312-41a8-9db7-438d6df362ca",
         "ed0b78af-10cf-4d20-91b9-722e25e2d3bf",
+        "020c2e91-5c25-4fb0-baa0-fc57d54b70de",
         "2fd65e38-0fc8-4664-80a5-e0ee0d696523",
         "9f1221ac-d480-451b-8c88-105d1688bbfd",
         "5d72d6ae-45e0-4346-ab54-d72b2badb36f",
@@ -4961,8 +4964,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Nouvelle-Aquitaine</h2>\n    <p>De Bordeaux au littoral atlantique, des villes universitaires aux villages culturels, la Nouvelle-Aquitaine accueille de nombreux rendez-vous autour du livre. Dédicalivres rassemble ces événements pour faciliter la découverte des salons, festivals et dédicaces.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Nouvelle-Aquitaine</h2>\n  <p>La région Nouvelle-Aquitaine regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-bordeaux.html\">Bordeaux</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Nouvelle-Aquitaine. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Nouvelle-Aquitaine</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Nouvelle-Aquitaine ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 122,
-      "upcoming": 26,
+      "total": 124,
+      "upcoming": 28,
       "ongoing": 0,
       "past": 96,
       "undated": 0,
@@ -5065,7 +5068,9 @@
         "f7b14e3f-7270-41eb-999a-9c372ec09460",
         "b6d423e5-465c-4273-b3f6-4c0af9bb0aa2",
         "8d56c457-b740-42fd-bb6b-a8ded69345d6",
+        "779fb037-1f3c-4c04-b2a2-35e813a08012",
         "314339e7-3c9a-4c3b-ae74-5c7673105a14",
+        "d2d7899b-bfe3-42c9-bc8a-4afdd99e1167",
         "ca159dd9-9b9f-4808-a3d6-14fc372ac7f2",
         "74144ac2-2a40-4c02-9582-c27a23299de3",
         "15b12113-bc25-4513-a65d-4893c9e3eec7",
@@ -5236,8 +5241,8 @@
       "imageWidth": 1916,
       "imageHeight": 821,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Pays de la Loire</h2>\n    <p>Les Pays de la Loire réunissent de nombreux rendez-vous littéraires dans les librairies, festivals, salons, médiathèques et événements culturels. Dédicalivres aide les lecteurs à suivre les rencontres avec des autrices et auteurs et les animations autour du livre dans la région.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Pays de la Loire</h2>\n  <p>La région Pays de la Loire regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-angers.html\">Angers</a> · <a href=\"evenements-litteraires-nantes.html\">Nantes</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Pays de la Loire. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Pays de la Loire</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Pays de la Loire ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 60,
-      "upcoming": 27,
+      "total": 61,
+      "upcoming": 28,
       "ongoing": 0,
       "past": 33,
       "undated": 0,
@@ -5282,6 +5287,7 @@
         "97e6d8df-05eb-4259-b213-ffc7f763b566",
         "2e88a3a8-c722-4a18-aedd-e270284a76cf",
         "96e831e4-89c3-4771-a96e-73d88cda3a5a",
+        "020c2e91-5c25-4fb0-baa0-fc57d54b70de",
         "7b7ba277-ae7c-45d8-9209-3fee453d120c",
         "d1836633-6338-40c4-a75f-458713e77843",
         "7e399ace-e53c-4495-b048-e05c036325e5",

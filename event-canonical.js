@@ -1567,7 +1567,10 @@
   "63e89ecf-4f7c-4257-ac83-52a51216a4d4": "evenement/dedicace-azra-reed-ghost-lyon-63e89ecf-4f7c-4257-ac83-52a51216a4d4.html",
   "8641b4f8-3c7d-414d-8892-6bf5eea2ba83": "evenement/conference-et-dedicace-ceci-nest-pas-une-histoire-de-bretagne-un-cabin-8641b4f8-3c7d-414d-8892-6bf5eea2ba83.html",
   "a9c49222-1d06-43cb-b5ae-47a73ab34a60": "evenement/rencontre-christophe-gerrer-itineraire-vagabond-dun-educateur-nature-g-a9c49222-1d06-43cb-b5ae-47a73ab34a60.html",
-  "e5f01a15-78a7-4edc-85d4-f37f6b424b84": "evenement/rencontre-et-dedicace-agnes-martin-lugand-dieppe-e5f01a15-78a7-4edc-85d4-f37f6b424b84.html"
+  "e5f01a15-78a7-4edc-85d4-f37f6b424b84": "evenement/rencontre-et-dedicace-agnes-martin-lugand-dieppe-e5f01a15-78a7-4edc-85d4-f37f6b424b84.html",
+  "020c2e91-5c25-4fb0-baa0-fc57d54b70de": "evenement/dedicace-du-grand-livre-des-sarthois-ida-lespagnol-et-gerard-ligaud-al-020c2e91-5c25-4fb0-baa0-fc57d54b70de.html",
+  "779fb037-1f3c-4c04-b2a2-35e813a08012": "evenement/dedicace-solveig-foucher-pourquoi-votre-ado-vous-deteste-parfois-limog-779fb037-1f3c-4c04-b2a2-35e813a08012.html",
+  "d2d7899b-bfe3-42c9-bc8a-4afdd99e1167": "evenement/rencontre-dedicace-louisa-lesage-angouleme-d2d7899b-bfe3-42c9-bc8a-4afdd99e1167.html"
 });
 
   function eventId(value) {

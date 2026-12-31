@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T08:06:42.464Z",
+  "capturedAt": "2026-12-31T08:12:45.686Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -183,6 +183,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.dignelesbains-tourisme.com/agenda-manifestation/salon-du-livre-a-chateau-arnoux/"
+    },
+    {
+      "id": "020c2e91-5c25-4fb0-baa0-fc57d54b70de",
+      "title": "Dédicace du Grand Livre des Sarthois — Ida Lespagnol et Gérard Ligaud",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Pays de la Loire",
+      "city": "Allonnes",
+      "start_date": "2027-01-30",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://infolocale.ouest-france.fr/associations/organisme-association-des-auteurs-du-maine-et-du-loir-353254/evenement-allonnes-litterature-dedicace-du-grand-livre-des-sarthois-9039039"
     },
     {
       "id": "02624d11-504d-482a-b0b0-037e532acfa3",
@@ -9915,6 +9929,20 @@
       "website": "https://zigzag.lahague.com/"
     },
     {
+      "id": "779fb037-1f3c-4c04-b2a2-35e813a08012",
+      "title": "Dédicace Solveig Foucher — Pourquoi votre ado vous déteste (parfois) ?",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Nouvelle-Aquitaine",
+      "city": "Limoges",
+      "start_date": "2027-01-09",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://sortir.limoges.fr/agenda/dedicace-solveig-foucher"
+    },
+    {
       "id": "77ccedcc-655f-424b-a8fe-829115b93ed6",
       "title": "Salon du Livre « Corneille »",
       "type": "Salon",
@@ -17879,6 +17907,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.instagram.com/levol_desmots/"
+    },
+    {
+      "id": "d2d7899b-bfe3-42c9-bc8a-4afdd99e1167",
+      "title": "Rencontre-dédicace Louisa Lesage",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Nouvelle-Aquitaine",
+      "city": "Angoulême",
+      "start_date": "2027-01-09",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.infiniment-charentes.com/fiche-sit/rencontre-avec-louisa-lesage-6942449"
     },
     {
       "id": "d2e1a4eb-838c-435d-a09d-b3f97689fac2",
