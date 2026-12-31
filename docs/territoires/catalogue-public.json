@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T08:43:09.635Z",
+  "capturedAt": "2026-12-31T08:49:15.079Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -10139,6 +10139,20 @@
       "website": "https://my.weezevent.com/36e-journee-de-la-culture-et-du-livre-juifs"
     },
     {
+      "id": "782c130f-468c-47d4-9cdd-17991d87cac1",
+      "title": "Rencontre Ilan Pappé — La chute d’Israël",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-27",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://lafabrique.fr/meet/ilan-pappe-a-la-librairie-latelier-paris/"
+    },
+    {
       "id": "785a77fc-a308-471b-b05c-e723cdf59aaa",
       "title": "Séance de dédicace - Espace culture E.Leclerc Saint Denis les Sens (89)",
       "type": "Dédicace",
@@ -12519,6 +12533,20 @@
       "website": "https://www.schaerbook.be/d-tails-et-inscription/rencontre-avec-antoine-wauters-autour-de-notes-pour-passer-lhiver-et-de-au-loin-sen-vont-les-braves-sortie-14-01"
     },
     {
+      "id": "948e06b7-7f2e-4e49-8026-3cc74cd1817f",
+      "title": "Dédicace Anita Rigins — Touch the Line",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Auvergne-Rhône-Alpes",
+      "city": "Lyon",
+      "start_date": "2027-01-09",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.billetweb.fr/dedicace-anita-rigins1"
+    },
+    {
       "id": "949dcbdc-97e1-423a-8455-0dda26d49097",
       "title": "Dédicace ",
       "type": "Dédicace",
@@ -14211,6 +14239,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://mabib.fr/saint-remy79410/"
+    },
+    {
+      "id": "a61fe58d-1ad8-4206-919a-9ebfd79bc070",
+      "title": "Dédicace Catherine Secq",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Centre-Val de Loire",
+      "city": "Aubigny-sur-Nère",
+      "start_date": "2027-01-09",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://catherinesecq.com/rendez-vous/"
     },
     {
       "id": "a6740740-4fac-4259-924f-59e71f76d593",

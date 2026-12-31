@@ -1585,7 +1585,10 @@
   "b6900fca-22d4-4bf5-a17b-6b7dcb435db1": "evenement/rencontre-marie-claire-lacombe-rafael-et-ses-guerres-varilhes-b6900fca-22d4-4bf5-a17b-6b7dcb435db1.html",
   "2bf45aa7-40ae-42d9-b64d-f85e4fe56fd7": "evenement/rencontre-florent-brayard-historiciser-le-mal-une-edition-critique-de-2bf45aa7-40ae-42d9-b64d-f85e4fe56fd7.html",
   "6e74e65f-af86-4481-aae2-eb5243d86312": "evenement/dedicace-diglee-demeure-lille-6e74e65f-af86-4481-aae2-eb5243d86312.html",
-  "a5df3c5c-cbf1-461e-afec-c9679920c1b9": "evenement/dedicace-fanny-anderson-lauren-et-moi-paris-a5df3c5c-cbf1-461e-afec-c9679920c1b9.html"
+  "a5df3c5c-cbf1-461e-afec-c9679920c1b9": "evenement/dedicace-fanny-anderson-lauren-et-moi-paris-a5df3c5c-cbf1-461e-afec-c9679920c1b9.html",
+  "782c130f-468c-47d4-9cdd-17991d87cac1": "evenement/rencontre-ilan-pappe-la-chute-disrael-paris-782c130f-468c-47d4-9cdd-17991d87cac1.html",
+  "948e06b7-7f2e-4e49-8026-3cc74cd1817f": "evenement/dedicace-anita-rigins-touch-the-line-lyon-948e06b7-7f2e-4e49-8026-3cc74cd1817f.html",
+  "a61fe58d-1ad8-4206-919a-9ebfd79bc070": "evenement/dedicace-catherine-secq-aubigny-sur-nere-a61fe58d-1ad8-4206-919a-9ebfd79bc070.html"
 });
 
   function eventId(value) {

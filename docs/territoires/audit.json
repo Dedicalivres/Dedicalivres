@@ -1,8 +1,8 @@
 {
-  "base": "a721ea68050b154f9b8e79bc4aac2d34a20b2361",
-  "capturedAt": "2026-12-31T08:43:09.635Z",
+  "base": "6a89f23f683ecc5b59db5bdf634fba595824f1e5",
+  "capturedAt": "2026-12-31T08:49:15.079Z",
   "today": "2026-12-31",
-  "total": 1583,
+  "total": 1586,
   "registryCountries": [
     {
       "code": "FR",
@@ -40,7 +40,7 @@
       "id": "FR-local-01",
       "label": "Auvergne-Rhône-Alpes",
       "country": "FR",
-      "count": 145
+      "count": 146
     },
     {
       "id": "FR-local-02",
@@ -58,7 +58,7 @@
       "id": "FR-local-04",
       "label": "Centre-Val de Loire",
       "country": "FR",
-      "count": 59
+      "count": 60
     },
     {
       "id": "FR-local-05",
@@ -82,7 +82,7 @@
       "id": "FR-local-08",
       "label": "Île-de-France",
       "country": "FR",
-      "count": 342
+      "count": 343
     },
     {
       "id": "FR-local-09",
@@ -1979,8 +1979,8 @@
         "Provence-Alpes-Côte d’Azur"
       ],
       "editorial": "",
-      "total": 1483,
-      "upcoming": 537,
+      "total": 1486,
+      "upcoming": 540,
       "ongoing": 0,
       "past": 946,
       "undated": 0,
@@ -2956,6 +2956,8 @@
         "26afd5af-9ba6-4465-9b05-70f8bcacbe5b",
         "5e3adeb4-18ba-45e1-9672-fd5acc0041d4",
         "ec164c39-1855-41e0-8d9e-44cf8f206282",
+        "948e06b7-7f2e-4e49-8026-3cc74cd1817f",
+        "a61fe58d-1ad8-4206-919a-9ebfd79bc070",
         "c2dad1ef-ab62-4cf1-a4dc-7d9af7fef0dd",
         "06f944f5-e6f3-45b5-8649-73cdf936c38b",
         "9b3a0adb-af05-428a-9a9a-fb30675a67a7",
@@ -3118,6 +3120,7 @@
         "901223bf-bcbd-4f98-9818-52ac7cc5772c",
         "92adbfc5-0857-4453-b933-2fdae94d0b5f",
         "9c23d3e8-a458-4dc4-93b8-3ac7c6e02b19",
+        "782c130f-468c-47d4-9cdd-17991d87cac1",
         "cbbc551f-e070-47cd-b476-5005b53c6a72",
         "d6bfcd0a-cb72-4cc9-806e-7cd6abdcb68d",
         "940a9364-06ee-4cf4-9d82-1a9abb4c7cd4",
@@ -3711,8 +3714,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Auvergne-Rhône-Alpes</h2>\n    <p>L’Auvergne-Rhône-Alpes réunit de nombreux lieux de lecture, librairies, bibliothèques, salons et festivals, de Lyon aux territoires alpins et auvergnats. Dédicalivres aide les lecteurs à suivre les rencontres littéraires organisées dans la région.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Auvergne-Rhône-Alpes</h2>\n  <p>La région Auvergne-Rhône-Alpes regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-grenoble.html\">Grenoble</a> · <a href=\"evenements-litteraires-lyon.html\">Lyon</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Auvergne-Rhône-Alpes. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Auvergne-Rhône-Alpes</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Auvergne-Rhône-Alpes ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 145,
-      "upcoming": 94,
+      "total": 146,
+      "upcoming": 95,
       "ongoing": 0,
       "past": 51,
       "undated": 0,
@@ -3771,6 +3774,7 @@
         "a3ef5e52-5d53-4e80-b462-1fd83d08e7bc",
         "a5da59f0-94fe-4212-a34f-b17fe8851cba",
         "35664c5e-1a5f-4bcf-9316-ab2529f4cd73",
+        "948e06b7-7f2e-4e49-8026-3cc74cd1817f",
         "7bcee205-500d-4f94-b56a-14f6120291cd",
         "5f1e2ce8-4fd6-487d-8d83-3ef973801a11",
         "be7faab2-f6e7-4833-9ae7-c561027db6bb",
@@ -4172,8 +4176,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Centre-Val de Loire</h2>\n    <p>Le Centre-Val de Loire accueille des événements littéraires dans ses villes, ses bibliothèques, ses salons et ses lieux culturels. Dédicalivres aide les lecteurs à repérer les dédicaces, festivals et rencontres avec des autrices et auteurs organisés dans la région.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Centre-Val de Loire</h2>\n  <p>La région Centre-Val de Loire regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-tours.html\">Tours</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Centre-Val de Loire. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Centre-Val de Loire</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Centre-Val de Loire ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 59,
-      "upcoming": 16,
+      "total": 60,
+      "upcoming": 17,
       "ongoing": 0,
       "past": 43,
       "undated": 0,
@@ -4223,6 +4227,7 @@
         "29d01d26-96aa-4da0-9898-025c489a45e3",
         "d59a5040-9c18-4ab7-9c1a-d26a275ac795",
         "e82fb57f-c1e7-4a0d-966d-5c18cafbaa15",
+        "a61fe58d-1ad8-4206-919a-9ebfd79bc070",
         "a1b48619-dbe4-47a4-b649-ca1dee46a016",
         "ae50c535-922b-4022-b798-7d0fe1c1fa62",
         "13e2fbaa-84b7-4ba2-bf37-b199aa94092f",
@@ -4498,8 +4503,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Île-de-France</h2>\n    <p>En Île-de-France, les rencontres littéraires se déploient entre Paris, les librairies indépendantes, les médiathèques, les salons spécialisés et les festivals culturels. Dédicalivres rassemble les événements franciliens pour aider les lecteurs à repérer les prochains rendez-vous autour du livre.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Île-de-France</h2>\n  <p>La région Île-de-France regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-paris.html\">Paris</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Île-de-France. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Île-de-France</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Île-de-France ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 342,
-      "upcoming": 127,
+      "total": 343,
+      "upcoming": 128,
       "ongoing": 0,
       "past": 215,
       "undated": 0,
@@ -4791,6 +4796,7 @@
         "62c4db85-c256-4a5f-8f01-815efe748910",
         "4e4b01db-98ec-403b-bf20-32e347025445",
         "102d75c7-c656-4098-8d23-4dcd2eee36bb",
+        "782c130f-468c-47d4-9cdd-17991d87cac1",
         "84005bcf-b564-40b8-8c66-efcc978e8560",
         "3d87190e-22be-4780-9394-7aeac41f6211",
         "6f5b1dc4-04e7-49cb-bdee-51c24db5087f",
