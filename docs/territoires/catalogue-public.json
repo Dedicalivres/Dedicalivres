@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T09:00:23.124Z",
+  "capturedAt": "2026-12-31T09:05:47.955Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -1823,6 +1823,20 @@
       "website": ""
     },
     {
+      "id": "12c54ac4-db0b-4eb6-b8dc-3f3a54b76767",
+      "title": "Dédicace Thomas Marty — Les aventures de Bikoubi",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Nouvelle-Aquitaine",
+      "city": "Bordeaux",
+      "start_date": "2027-01-23",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.mollat.com/evenements/dedicace-de-thomas-marty-mollat-2027"
+    },
+    {
       "id": "13808409-097e-4dff-a2d8-b13703fd8ef9",
       "title": "Rencontre et dédicace avec Anne Godard – Nous aussi",
       "type": "Autre",
@@ -3263,6 +3277,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://maisondelapoesie-nantes.com/deux-poetes-palestiniennes/"
+    },
+    {
+      "id": "25f23204-d971-4a34-b483-7fc78792c77b",
+      "title": "Rencontre Tanguy Viel — Sabotage",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Normandie",
+      "city": "Le Havre",
+      "start_date": "2027-03-11",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.eventbrite.fr/e/rencontre-tanguy-viel-tickets-2007060096778"
     },
     {
       "id": "2608d688-7c80-4f85-9362-7b309c148543",
@@ -11803,6 +11831,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://iran-petit-prince.blogspot.com/"
+    },
+    {
+      "id": "8a05d761-7ea9-4576-9d6d-6068002f04bc",
+      "title": "Rencontre Jérôme Leroy — L’Étrangère",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-27",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.lamanufacturedelivres.com/rencontres/la-librairie-la-montee-du-soir-recoit-jerome-leroy"
     },
     {
       "id": "8a11c2ba-9f86-48bd-92e0-136cc4d59403",
