@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T08:12:45.686Z",
+  "capturedAt": "2026-12-31T08:19:08.525Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -5449,6 +5449,20 @@
       "website": ""
     },
     {
+      "id": "403c90d5-b2e7-4d95-a8a1-5904fa79fec4",
+      "title": "Rencontre Ananda Devi — Chronique d’un royaume perdu",
+      "type": "Autre",
+      "country_code": "CH",
+      "region": "Genève",
+      "city": "Genève",
+      "start_date": "2027-01-26",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.societe-de-lecture.ch/en/evenements/chronique-d-un-royaume-perdu-printemps-2027"
+    },
+    {
       "id": "404e09ed-7503-444d-92bc-37847740b81e",
       "title": "Carouge fête la BD ! – 5e édition, année Töpffer",
       "type": "Festival",
@@ -9633,6 +9647,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://auvergnerhonealpes-livre-lecture.org/agenda/festivals/attignat-en-livres"
+    },
+    {
+      "id": "732e2fab-6ce9-4a4c-b6c1-dc90b46de822",
+      "title": "Dédicace M. A. Graff",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Villennes-sur-Seine",
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-24",
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.editions-ramses6.com/dedicaces/dedicaces-cultura-villennes-orgeval-10/"
     },
     {
       "id": "73362870-c65b-4b01-b500-1d037dddae7c",
@@ -14827,6 +14855,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://flb.be/"
+    },
+    {
+      "id": "af811119-4e76-430e-bb9b-ab16831d079e",
+      "title": "Rencontre et dédicace Éric Pfaff — Le bataillon des enfants perdus",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Nouvelle-Aquitaine",
+      "city": "Les Ormes",
+      "start_date": "2027-01-22",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://openagenda.com/mediatheques-grand-chatellerault/events/84634154_nuits-de-la-lecture-7469410"
     },
     {
       "id": "af929e76-6c10-4963-b282-b3f2b3cae26b",

@@ -1570,7 +1570,10 @@
   "e5f01a15-78a7-4edc-85d4-f37f6b424b84": "evenement/rencontre-et-dedicace-agnes-martin-lugand-dieppe-e5f01a15-78a7-4edc-85d4-f37f6b424b84.html",
   "020c2e91-5c25-4fb0-baa0-fc57d54b70de": "evenement/dedicace-du-grand-livre-des-sarthois-ida-lespagnol-et-gerard-ligaud-al-020c2e91-5c25-4fb0-baa0-fc57d54b70de.html",
   "779fb037-1f3c-4c04-b2a2-35e813a08012": "evenement/dedicace-solveig-foucher-pourquoi-votre-ado-vous-deteste-parfois-limog-779fb037-1f3c-4c04-b2a2-35e813a08012.html",
-  "d2d7899b-bfe3-42c9-bc8a-4afdd99e1167": "evenement/rencontre-dedicace-louisa-lesage-angouleme-d2d7899b-bfe3-42c9-bc8a-4afdd99e1167.html"
+  "d2d7899b-bfe3-42c9-bc8a-4afdd99e1167": "evenement/rencontre-dedicace-louisa-lesage-angouleme-d2d7899b-bfe3-42c9-bc8a-4afdd99e1167.html",
+  "403c90d5-b2e7-4d95-a8a1-5904fa79fec4": "evenement/rencontre-ananda-devi-chronique-dun-royaume-perdu-geneve-403c90d5-b2e7-4d95-a8a1-5904fa79fec4.html",
+  "732e2fab-6ce9-4a4c-b6c1-dc90b46de822": "evenement/dedicace-m-a-graff-villennes-sur-seine-732e2fab-6ce9-4a4c-b6c1-dc90b46de822.html",
+  "af811119-4e76-430e-bb9b-ab16831d079e": "evenement/rencontre-et-dedicace-eric-pfaff-le-bataillon-des-enfants-perdus-les-o-af811119-4e76-430e-bb9b-ab16831d079e.html"
 });
 
   function eventId(value) {
