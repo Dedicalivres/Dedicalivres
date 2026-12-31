@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T07:42:22.685Z",
+  "capturedAt": "2026-12-31T07:48:48.375Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -9607,6 +9607,20 @@
       "website": "https://www.librest.com/nos-rendez-vous/novembre-2026"
     },
     {
+      "id": "7405fddb-d29c-439c-b757-9b920d4ef314",
+      "title": "Dédicace Hervé Svoboda — La magie du calcul mental",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "city": "Antibes",
+      "start_date": "2027-01-16",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://lajoiedelire-antibes.fr/events/seance-de-dedicace-avec-herve-svoboda/"
+    },
+    {
       "id": "74113852-547f-4e33-a6c9-f45a0f52b25d",
       "title": "Rencontre-lecture avec Gérard de Cortanze – Don Juan à Prague",
       "type": "Autre",
@@ -10081,6 +10095,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://effractions.bpi.fr/"
+    },
+    {
+      "id": "7af7090a-d924-4b0a-8cb3-c03e50e992b6",
+      "title": "Salon du livre de Bousse — 5e édition",
+      "type": "Salon",
+      "country_code": "FR",
+      "region": "Grand Est",
+      "city": "Bousse",
+      "start_date": "2027-01-24",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.mairie-bousse.fr/la-commune/informations-communales/important/721-horaires-dete.html"
     },
     {
       "id": "7b18a333-c3b5-4834-a74e-042f0c9987d8",
@@ -20791,6 +20819,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": ""
+    },
+    {
+      "id": "f6722e23-dbc5-48b6-9e23-4f9107cde205",
+      "title": "Dédicace Georges Arpin — De l’Oyonnaxienne à la Maison du Peuple",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Auvergne-Rhône-Alpes",
+      "city": "Nantua",
+      "start_date": "2027-01-22",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.nantua.fr/les-nuits-de-la-lecture-a-la-mediatheque-dubouillon/"
     },
     {
       "id": "f68fc767-49b0-48e1-8b21-f4176ac101c5",
