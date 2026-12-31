@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T07:35:42.668Z",
+  "capturedAt": "2026-12-31T07:42:22.685Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -10279,6 +10279,20 @@
       "website": "https://www.mk2.com/evenements"
     },
     {
+      "id": "7bcee205-500d-4f94-b56a-14f6120291cd",
+      "title": "Dédicace Laura Sobral — Les entraves du pouvoir",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Auvergne-Rhône-Alpes",
+      "city": "Valence",
+      "start_date": "2027-01-09",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.billetweb.fr/dedicace-laura-sobral-les-entraves-du-pouvoir"
+    },
+    {
       "id": "7c01936f-42f9-450c-a2b7-dfd678dfccbf",
       "title": "Salon du livre de Cérences",
       "type": "Salon",
@@ -13119,6 +13133,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://actes-sud.fr/agenda/modale/session/1206"
+    },
+    {
+      "id": "9e318ad6-488a-4db1-97d7-8f7b914a23a1",
+      "title": "Rencontre Erri De Luca — L’âge expérimental",
+      "type": "Autre",
+      "country_code": "CH",
+      "region": "Genève",
+      "city": "Genève",
+      "start_date": "2027-01-12",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.societe-de-lecture.ch/en/evenements/l-age-experimental-printemps-2027"
     },
     {
       "id": "9e60391c-5d01-4086-a3b8-f5ba0020533f",
@@ -20077,6 +20105,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.parislibrairies.fr/agenda-207021/juliette-mancini-presente-devenir-falaise-editions-atrabile/"
+    },
+    {
+      "id": "efe24a07-aa7a-48ce-bf57-760b7f94364f",
+      "title": "Dédicace d’Éric Lemasson — La Madone",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-15",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.eventbrite.fr/e/rencontre-et-dedicace-avec-eric-lemasson-tickets-2006823209241"
     },
     {
       "id": "f0182ecd-7a17-4e80-963f-078a7466af50",

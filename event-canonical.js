@@ -1552,7 +1552,10 @@
   "8edb6386-5ce9-4126-90fb-d665c8b22e44": "evenement/rencontre-rima-hassan-palestine-errante-bordeaux-8edb6386-5ce9-4126-90fb-d665c8b22e44.html",
   "2145792f-0c16-4b78-9cb2-4a08e5e24529": "evenement/dedicace-nicolas-keramidas-mamie-luger-tome-2-lyon-2145792f-0c16-4b78-9cb2-4a08e5e24529.html",
   "496fc3ad-f08a-4916-b067-4adfd3762e9f": "evenement/rencontre-et-dedicace-camille-froidevaux-metterie-colosses-le-havre-496fc3ad-f08a-4916-b067-4adfd3762e9f.html",
-  "543cf648-f52c-4640-8459-4bd85ef7a9c2": "evenement/rencontre-et-dedicace-agnes-martin-lugand-retour-a-folegandros-le-havr-543cf648-f52c-4640-8459-4bd85ef7a9c2.html"
+  "543cf648-f52c-4640-8459-4bd85ef7a9c2": "evenement/rencontre-et-dedicace-agnes-martin-lugand-retour-a-folegandros-le-havr-543cf648-f52c-4640-8459-4bd85ef7a9c2.html",
+  "7bcee205-500d-4f94-b56a-14f6120291cd": "evenement/dedicace-laura-sobral-les-entraves-du-pouvoir-valence-7bcee205-500d-4f94-b56a-14f6120291cd.html",
+  "9e318ad6-488a-4db1-97d7-8f7b914a23a1": "evenement/rencontre-erri-de-luca-lage-experimental-geneve-9e318ad6-488a-4db1-97d7-8f7b914a23a1.html",
+  "efe24a07-aa7a-48ce-bf57-760b7f94364f": "evenement/dedicace-deric-lemasson-la-madone-paris-efe24a07-aa7a-48ce-bf57-760b7f94364f.html"
 });
 
   function eventId(value) {
