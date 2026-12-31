@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T08:37:36.183Z",
+  "capturedAt": "2026-12-31T08:43:09.635Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -3837,6 +3837,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.lecomptoirdesloisirs-evreux.fr/fetes-manifestation/26e-festival-bd-evreux/"
+    },
+    {
+      "id": "2bf45aa7-40ae-42d9-b64d-f85e4fe56fd7",
+      "title": "Rencontre Florent Brayard — Historiciser le mal, une édition critique de Mein Kampf",
+      "type": "Autre",
+      "country_code": "CH",
+      "region": "Genève",
+      "city": "Genève",
+      "start_date": "2027-01-28",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.societe-de-lecture.ch/en/evenements/historiciser-le-mal-une-edition-critique-de-mein-kampf-printemps-2027"
     },
     {
       "id": "2bf6e847-69ce-4dfd-b9a0-53f24b5a809d",
@@ -9467,6 +9481,20 @@
       "website": "https://www.instagram.com/salondulivrequeervendee"
     },
     {
+      "id": "6e74e65f-af86-4481-aae2-eb5243d86312",
+      "title": "Dédicace Diglee — Demeure",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Hauts-de-France",
+      "city": "Lille",
+      "start_date": "2027-01-07",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.eventbrite.fr/e/demeure-rencontre-avec-diglee-tickets-2007246523385"
+    },
+    {
       "id": "6ef46e3b-6bd8-46f0-ac77-52234a92810e",
       "title": "Rencontre - dédicace avec Romain Huet",
       "type": "Dédicace",
@@ -14155,6 +14183,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.facebook.com/SimonLarocheOfficiel"
+    },
+    {
+      "id": "a5df3c5c-cbf1-461e-afec-c9679920c1b9",
+      "title": "Dédicace Fanny Anderson — Lauren et moi",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-06",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://motsbouche.com/content/6-agenda"
     },
     {
       "id": "a5faeb6d-c721-4b31-9b39-900c60c6d0d7",
