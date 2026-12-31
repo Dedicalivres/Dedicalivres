@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T09:11:38.359Z",
+  "capturedAt": "2026-12-31T09:17:01.822Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -9957,6 +9957,20 @@
       "website": "https://www.mollat.com/evenements/rencontre-amin-maalouf-metamorphose"
     },
     {
+      "id": "74435d48-ae57-4d15-a4ba-50722aceb3ca",
+      "title": "Rencontre Luigi Critone — Les deux imbéciles du moulin aux oiseaux",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Hauts-de-France",
+      "city": "Amiens",
+      "start_date": "2027-01-09",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.bulleenstock.com/events/details/rencontre-avec-luigi-critone-303"
+    },
+    {
       "id": "749349aa-d673-4957-985f-7280556fbecc",
       "title": "Les romances du lac",
       "type": "Salon",
@@ -16929,6 +16943,20 @@
       "website": "https://openagenda.com/les-evenements-de-la-librairie-kleber-strasbourg/events/rencontre-avec-paul-andre-befort"
     },
     {
+      "id": "c4aa895d-48ca-41c4-85eb-6889fc13dff4",
+      "title": "Dédicace Antoine Mozziconacci et Jimmy Robert-Teyssier — LORE",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-14",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://motsbouche.com/content/6-agenda"
+    },
+    {
       "id": "c4beb4b6-ca0a-4000-87c7-329542158186",
       "title": "Salon du livre In-Libris à Sorèze",
       "type": "Salon",
@@ -20035,6 +20063,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.eventbrite.fr/e/billets-agnes-martin-lugand-rencontrededicace-2005130344838"
+    },
+    {
+      "id": "e625a91b-a74f-467f-976a-e49f03b6160d",
+      "title": "Dédicace Marcus Malte — Le garçon",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Auvergne-Rhône-Alpes",
+      "city": "Eybens",
+      "start_date": "2027-01-22",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.nuitsdelalecture.fr/programme/apero-rencontre-avec-marcus-malte"
     },
     {
       "id": "e68f6c87-d55c-4bfe-b6e0-46d8415dd5a3",
