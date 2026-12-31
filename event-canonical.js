@@ -1546,7 +1546,10 @@
   "c3356a7c-3564-40fe-8c96-f1f79f2c34ed": "evenement/passage-salon-bd-et-jeunesse-bonneuil-matours-c3356a7c-3564-40fe-8c96-f1f79f2c34ed.html",
   "1e634c67-4393-4162-b383-7ef7edbed964": "evenement/conference-et-dedicace-alex-alice-amiens-1e634c67-4393-4162-b383-7ef7edbed964.html",
   "dbf79533-210e-4d2d-8d6b-d05a11ffecb1": "evenement/dedicace-pascal-broulis-dialogues-aigle-dbf79533-210e-4d2d-8d6b-d05a11ffecb1.html",
-  "ec5109b0-97c2-4b87-b44a-de3850b75e44": "evenement/rencontre-carole-christen-la-fin-dun-monde-memoires-de-constantinople-ec5109b0-97c2-4b87-b44a-de3850b75e44.html"
+  "ec5109b0-97c2-4b87-b44a-de3850b75e44": "evenement/rencontre-carole-christen-la-fin-dun-monde-memoires-de-constantinople-ec5109b0-97c2-4b87-b44a-de3850b75e44.html",
+  "0c699df8-e975-4be1-b997-c0174bec6de7": "evenement/rencontre-et-dedicace-danielle-penicaud-chemins-de-terre-de-mer-et-de-0c699df8-e975-4be1-b997-c0174bec6de7.html",
+  "15b12113-bc25-4513-a65d-4893c9e3eec7": "evenement/lecture-musicale-et-dedicace-franck-bouysse-ne-daucune-femme-tarnos-15b12113-bc25-4513-a65d-4893c9e3eec7.html",
+  "8edb6386-5ce9-4126-90fb-d665c8b22e44": "evenement/rencontre-rima-hassan-palestine-errante-bordeaux-8edb6386-5ce9-4126-90fb-d665c8b22e44.html"
 });
 
   function eventId(value) {

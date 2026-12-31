@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T07:22:24.838Z",
+  "capturedAt": "2026-12-31T07:28:59.188Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -1165,6 +1165,20 @@
       "website": ""
     },
     {
+      "id": "0c699df8-e975-4be1-b997-c0174bec6de7",
+      "title": "Rencontre et dédicace Danielle Pénicaud — Chemins de terre, de mer et de ciel",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "city": "Sanary-sur-Mer",
+      "start_date": "2027-01-23",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.sanary-tourisme.com/je-suis-sur-place/agenda/tous-les-evenements/8106617_rencontre-dedicace-un-cafe-avec-danielle-penicaud-pour-son-recit-chemins-de-terre-de-mer-et-de-ciel/"
+    },
+    {
       "id": "0c9484b9-09da-408c-ae9b-6d3f9ddfd682",
       "title": "Rencontre avec Tom Newlands – Ici, maintenant",
       "type": "Autre",
@@ -1989,6 +2003,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://brest.fr/salon-du-livre-policier-de-brest-brest-en-noir"
+    },
+    {
+      "id": "15b12113-bc25-4513-a65d-4893c9e3eec7",
+      "title": "Lecture musicale et dédicace Franck Bouysse — Né d’aucune femme",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Nouvelle-Aquitaine",
+      "city": "Tarnos",
+      "start_date": "2027-01-23",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.ville-tarnos.fr/agenda/nuits-de-la-lecture-lecture-musicale-ne-daucune-femme/"
     },
     {
       "id": "15d0cd55-567c-485d-9edd-4a0b269de984",
@@ -11719,6 +11747,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.jardin-georgesdelaselle.bzh/"
+    },
+    {
+      "id": "8edb6386-5ce9-4126-90fb-d665c8b22e44",
+      "title": "Rencontre Rima Hassan — Palestine errante",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Nouvelle-Aquitaine",
+      "city": "Bordeaux",
+      "start_date": "2027-01-30",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://lafabrique.fr/meet/rima-hassan-a-la-librairie-les-400-coups-bordeaux/"
     },
     {
       "id": "8f41b2dd-80f1-4261-9847-48b85aabc18b",
