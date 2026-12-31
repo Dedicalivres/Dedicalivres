@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T08:54:58.338Z",
+  "capturedAt": "2026-12-31T09:00:23.124Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -4187,6 +4187,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://crocmillivre.wordpress.com/2026/09/16/accueil/"
+    },
+    {
+      "id": "30ca13c4-cfc1-436a-ab07-c1c0805c32b6",
+      "title": "Rencontre Nicolas Geibel — La Brûlure",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Grand Est",
+      "city": "Strasbourg",
+      "start_date": "2027-01-20",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.lamanufacturedelivres.com/rencontres/nicolas-geibel-en-rencontre-a-la-librairie-kleber"
     },
     {
       "id": "30f5559e-1fc4-451c-abd7-f0ae697826b8",
@@ -13429,6 +13443,20 @@
       "website": "https://www.parislibrairies.fr/agenda-204937/dedicace-avec-bruno-wennagel-/"
     },
     {
+      "id": "9dbe5aa3-1e21-4cf2-aed7-2138c2d626e1",
+      "title": "Rencontre Rima Hassan — Palestine errante",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Nouvelle-Aquitaine",
+      "city": "Bayonne",
+      "start_date": "2027-01-29",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://lafabrique.fr/meet/rima-hassan-a-la-librairie-chez-simone-bayonne/"
+    },
+    {
       "id": "9dcbdaed-1ba7-4e36-8b6e-1c96cdf358c4",
       "title": "Le Camion qui Livre",
       "type": "Festival",
@@ -13959,6 +13987,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://transversales.hypotheses.org/"
+    },
+    {
+      "id": "a2d47f51-dea7-4ad2-b2a1-17a145fb9c82",
+      "title": "Rencontre et dédicace Judith Duportail — En finir avec l’adulte-roi : l’adultisme, une domination ordinaire",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-14",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://icigrandsboulevards.fr/post/4197/rencontre-et-dedicace-avec-judith-duportail"
     },
     {
       "id": "a3038ab1-de17-4663-832d-067e76dc4b7b",

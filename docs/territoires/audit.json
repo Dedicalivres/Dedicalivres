@@ -1,8 +1,8 @@
 {
-  "base": "4d85cacfd1408ba3ecb2e15a407e595737a34770",
-  "capturedAt": "2026-12-31T08:54:58.338Z",
+  "base": "90652f3e0b17cc762444e64cf8b7e4af9bbc55f9",
+  "capturedAt": "2026-12-31T09:00:23.124Z",
   "today": "2026-12-31",
-  "total": 1589,
+  "total": 1592,
   "registryCountries": [
     {
       "code": "FR",
@@ -70,7 +70,7 @@
       "id": "FR-local-06",
       "label": "Grand Est",
       "country": "FR",
-      "count": 80
+      "count": 81
     },
     {
       "id": "FR-local-07",
@@ -82,7 +82,7 @@
       "id": "FR-local-08",
       "label": "Île-de-France",
       "country": "FR",
-      "count": 343
+      "count": 344
     },
     {
       "id": "FR-local-09",
@@ -94,7 +94,7 @@
       "id": "FR-local-10",
       "label": "Nouvelle-Aquitaine",
       "country": "FR",
-      "count": 125
+      "count": 126
     },
     {
       "id": "FR-local-11",
@@ -1979,8 +1979,8 @@
         "Provence-Alpes-Côte d’Azur"
       ],
       "editorial": "",
-      "total": 1486,
-      "upcoming": 540,
+      "total": 1489,
+      "upcoming": 543,
       "ongoing": 0,
       "past": 946,
       "undated": 0,
@@ -3010,6 +3010,7 @@
         "3a6d6844-54a5-4b2a-ac64-f88caf5646f0",
         "1fa8a5f6-229e-4607-b748-a5f3260c1561",
         "de97329f-1634-4e79-99c2-d46f94e0d465",
+        "a2d47f51-dea7-4ad2-b2a1-17a145fb9c82",
         "efe24a07-aa7a-48ce-bf57-760b7f94364f",
         "baa17ca8-309f-4f4a-883c-48b3380a660b",
         "4aeb18b9-a65e-498c-80c9-890e59125e75",
@@ -3067,6 +3068,7 @@
         "441f7f90-bc71-48c7-aa93-9a4f602d6edf",
         "27132195-2344-47fd-846c-d76924a38363",
         "b6900fca-22d4-4bf5-a17b-6b7dcb435db1",
+        "30ca13c4-cfc1-436a-ab07-c1c0805c32b6",
         "01eb042e-8ec9-4ad1-8256-d1b1ebed133f",
         "8641b4f8-3c7d-414d-8892-6bf5eea2ba83",
         "60ea1c53-2234-4e3a-a0e8-e0776f1684c1",
@@ -3143,6 +3145,7 @@
         "4e6596b3-9b24-4354-9f04-d800d05cd181",
         "d1b25ba4-4127-49f5-930d-e4226a920418",
         "466b7a1a-8188-4840-ace1-e6e25c899113",
+        "9dbe5aa3-1e21-4cf2-aed7-2138c2d626e1",
         "52c7d01b-5cb3-45e2-a36f-08ea06e1ea05",
         "896b94d1-7061-4aa6-8ba7-ba43c4b7989a",
         "3790ead2-a312-41a8-9db7-438d6df362ca",
@@ -4290,8 +4293,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Grand Est</h2>\n    <p>Le Grand Est bénéficie d’une vie littéraire riche, portée par ses librairies, salons, festivals, médiathèques et rendez-vous transfrontaliers. Dédicalivres centralise les événements de la région pour faciliter la découverte des prochaines rencontres autour du livre.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Grand Est</h2>\n  <p>La région Grand Est regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-metz.html\">Metz</a> · <a href=\"evenements-litteraires-nancy.html\">Nancy</a> · <a href=\"evenements-litteraires-reims.html\">Reims</a> · <a href=\"evenements-litteraires-strasbourg.html\">Strasbourg</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Grand Est. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Grand Est</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Grand Est ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 80,
-      "upcoming": 26,
+      "total": 81,
+      "upcoming": 27,
       "ongoing": 0,
       "past": 54,
       "undated": 0,
@@ -4358,6 +4361,7 @@
         "e5590170-a977-4799-b7b1-1042ca8bd1d4",
         "1e5191bb-48a1-4fdc-be01-4f78e0bfb05b",
         "25217a99-74d9-411d-acdb-0086912f7e84",
+        "30ca13c4-cfc1-436a-ab07-c1c0805c32b6",
         "7af7090a-d924-4b0a-8cb3-c03e50e992b6",
         "1054c16c-c505-44d7-810d-187781546412",
         "0f29313b-08fc-4e74-91c1-34365af4fd7e",
@@ -4506,8 +4510,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Île-de-France</h2>\n    <p>En Île-de-France, les rencontres littéraires se déploient entre Paris, les librairies indépendantes, les médiathèques, les salons spécialisés et les festivals culturels. Dédicalivres rassemble les événements franciliens pour aider les lecteurs à repérer les prochains rendez-vous autour du livre.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Île-de-France</h2>\n  <p>La région Île-de-France regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-paris.html\">Paris</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Île-de-France. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Île-de-France</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Île-de-France ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 343,
-      "upcoming": 128,
+      "total": 344,
+      "upcoming": 129,
       "ongoing": 0,
       "past": 215,
       "undated": 0,
@@ -4762,6 +4766,7 @@
         "28ceb412-2cc6-4e0c-bad4-46edad3ead11",
         "42413652-2c58-4809-b34d-ad8c21bcd653",
         "3a6d6844-54a5-4b2a-ac64-f88caf5646f0",
+        "a2d47f51-dea7-4ad2-b2a1-17a145fb9c82",
         "efe24a07-aa7a-48ce-bf57-760b7f94364f",
         "1dd126f7-0158-47e5-98ce-c18e5a7e48bc",
         "e89ac4d7-c8ec-4a29-ac22-7a85260f392b",
@@ -4998,8 +5003,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Nouvelle-Aquitaine</h2>\n    <p>De Bordeaux au littoral atlantique, des villes universitaires aux villages culturels, la Nouvelle-Aquitaine accueille de nombreux rendez-vous autour du livre. Dédicalivres rassemble ces événements pour faciliter la découverte des salons, festivals et dédicaces.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Nouvelle-Aquitaine</h2>\n  <p>La région Nouvelle-Aquitaine regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-bordeaux.html\">Bordeaux</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Nouvelle-Aquitaine. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Nouvelle-Aquitaine</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Nouvelle-Aquitaine ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 125,
-      "upcoming": 29,
+      "total": 126,
+      "upcoming": 30,
       "ongoing": 0,
       "past": 96,
       "undated": 0,
@@ -5114,6 +5119,7 @@
         "cbbc551f-e070-47cd-b476-5005b53c6a72",
         "d6bfcd0a-cb72-4cc9-806e-7cd6abdcb68d",
         "940a9364-06ee-4cf4-9d82-1a9abb4c7cd4",
+        "9dbe5aa3-1e21-4cf2-aed7-2138c2d626e1",
         "8edb6386-5ce9-4126-90fb-d665c8b22e44",
         "ebf11019-0bd9-401b-81ee-095b8306aa75",
         "c3356a7c-3564-40fe-8c96-f1f79f2c34ed",
