@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T10:52:02.149Z",
+  "capturedAt": "2026-12-31T10:58:12.444Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -2899,6 +2899,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://auvergnerhonealpes-livre-lecture.org/agenda/festivals/salon-de-litterature-jeunesse"
+    },
+    {
+      "id": "1fb82ad0-c0aa-4372-9938-02752c5e70b1",
+      "title": "Dédicace Violette Babocsay — Le Grand Guide de la nutrition et de la perte de poids",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "city": "Aix-en-Provence",
+      "start_date": "2027-01-23",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.marabout.com/evenement/dedicace-de-violette-babocsay-la-fnac-de-aix-en-provence/"
     },
     {
       "id": "1fb9347c-7fb1-4734-8cea-a37c178a1dbe",
@@ -11273,6 +11287,20 @@
       "website": null
     },
     {
+      "id": "7f9f0ca4-58eb-4841-8365-d49acc46c4c6",
+      "title": "Dédicace de Magali Lafourcade — Ingérences",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-13",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.eventbrite.fr/e/rencontre-et-dedicace-avec-magali-lafourcade-tickets-2006712070823"
+    },
+    {
       "id": "7fde851c-90e1-4326-b332-9b0f88c5df06",
       "title": "Rencontre avec Diane Truc",
       "type": "Dédicace",
@@ -19587,6 +19615,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.facebook.com/librairieprologue/"
+    },
+    {
+      "id": "d9ed56b9-ac4c-444c-a399-8aef19bdbc01",
+      "title": "Rencontre et dédicace Maria Jalibert",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Occitanie",
+      "city": "Saint-Orens-de-Gameville",
+      "start_date": "2027-01-29",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://festival-livre-jeunesse.fr/rencontres-dedicaces/"
     },
     {
       "id": "da0d06a3-933f-4027-b0a0-bde52d71dd46",

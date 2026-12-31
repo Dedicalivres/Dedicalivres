@@ -1648,7 +1648,10 @@
   "c55c9802-59c3-4dbe-baaa-8e93a08b0ae4": "evenement/dedicace-loic-lobut-trois-nouvelles-saint-gengoux-le-national-c55c9802-59c3-4dbe-baaa-8e93a08b0ae4.html",
   "06df8e4b-7705-4bd8-a156-ad418530783b": "evenement/dedicace-emilie-chani-egly-06df8e4b-7705-4bd8-a156-ad418530783b.html",
   "25c8c705-ac36-40ec-92ee-cb3b9a03a874": "evenement/dedicace-cyril-pedrosa-nanbanjin-lyon-25c8c705-ac36-40ec-92ee-cb3b9a03a874.html",
-  "6a477eb7-6536-4412-a831-7308b6f3abda": "evenement/rencontre-dedicace-azra-reed-ghost-acte-1-genesis-paris-6a477eb7-6536-4412-a831-7308b6f3abda.html"
+  "6a477eb7-6536-4412-a831-7308b6f3abda": "evenement/rencontre-dedicace-azra-reed-ghost-acte-1-genesis-paris-6a477eb7-6536-4412-a831-7308b6f3abda.html",
+  "1fb82ad0-c0aa-4372-9938-02752c5e70b1": "evenement/dedicace-violette-babocsay-le-grand-guide-de-la-nutrition-et-de-la-per-1fb82ad0-c0aa-4372-9938-02752c5e70b1.html",
+  "7f9f0ca4-58eb-4841-8365-d49acc46c4c6": "evenement/dedicace-de-magali-lafourcade-ingerences-paris-7f9f0ca4-58eb-4841-8365-d49acc46c4c6.html",
+  "d9ed56b9-ac4c-444c-a399-8aef19bdbc01": "evenement/rencontre-et-dedicace-maria-jalibert-saint-orens-de-gameville-d9ed56b9-ac4c-444c-a399-8aef19bdbc01.html"
 });
 
   function eventId(value) {
