@@ -1,8 +1,8 @@
 {
-  "base": "7011a1e67e182bfc18f6737a11bc2fa728e606e8",
-  "capturedAt": "2026-12-31T09:23:49.465Z",
+  "base": "5b15eda2f39f0fd1066c192e1adaaff59f82aef6",
+  "capturedAt": "2026-12-31T09:30:09.049Z",
   "today": "2026-12-31",
-  "total": 1604,
+  "total": 1607,
   "registryCountries": [
     {
       "code": "FR",
@@ -40,7 +40,7 @@
       "id": "FR-local-01",
       "label": "Auvergne-Rhône-Alpes",
       "country": "FR",
-      "count": 147
+      "count": 148
     },
     {
       "id": "FR-local-02",
@@ -94,7 +94,7 @@
       "id": "FR-local-10",
       "label": "Nouvelle-Aquitaine",
       "country": "FR",
-      "count": 129
+      "count": 130
     },
     {
       "id": "FR-local-11",
@@ -172,7 +172,7 @@
       "id": "LU-local-07",
       "label": "Luxembourg",
       "country": "LU",
-      "count": 10
+      "count": 11
     },
     {
       "id": "LU-local-08",
@@ -1979,8 +1979,8 @@
         "Provence-Alpes-Côte d’Azur"
       ],
       "editorial": "",
-      "total": 1500,
-      "upcoming": 554,
+      "total": 1502,
+      "upcoming": 556,
       "ongoing": 0,
       "past": 946,
       "undated": 0,
@@ -3076,6 +3076,7 @@
         "01eb042e-8ec9-4ad1-8256-d1b1ebed133f",
         "8641b4f8-3c7d-414d-8892-6bf5eea2ba83",
         "60ea1c53-2234-4e3a-a0e8-e0776f1684c1",
+        "edd3c065-7cf8-412f-8d8b-f8592bdf0df5",
         "84385dbe-9a58-42e4-b695-aa8224ddff2f",
         "4628aa38-4ba7-472b-b41e-7c7e2b374ff5",
         "7b9f0373-108a-4e47-b012-ba5fae5bec42",
@@ -3118,6 +3119,7 @@
         "80421238-d3d1-4778-8238-99a0e2d633f1",
         "62c4db85-c256-4a5f-8f01-815efe748910",
         "15d78213-a7c0-41a3-8f08-d895c658e6d7",
+        "fee28351-33d0-4f9a-b8f9-cf1be7a25b3f",
         "4e4b01db-98ec-403b-bf20-32e347025445",
         "f6a4f8fd-e32f-41df-b65a-92bd80270b59",
         "b89d40dd-781b-401a-8142-b2e31b51dc99",
@@ -3670,8 +3672,8 @@
       "imageWidth": 1774,
       "imageHeight": 887,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Luxembourg</p>\n    <h2>Événements littéraires au Luxembourg</h2>\n    <p>Retrouvez les salons du livre, festivals, séances de dédicace et rencontres avec des autrices et auteurs organisés dans les cantons luxembourgeois.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Rencontres littéraires — Luxembourg</h2>\n  <p>Dédicalivres couvre l’espace francophone : France, Belgique, Luxembourg, Suisse et Monaco. Cette page rassemble les rencontres autour du livre — salons, festivals et dédicaces référencés pour Luxembourg, à partir de contributions vérifiées.</p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les événements proviennent de la communauté et sont vérifiés avant publication. Si aucune date n’apparaît pour Luxembourg, c’est qu’aucun événement n’y est encore référencé — vous pouvez en proposer un.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a></p>\n</section>",
-      "total": 10,
-      "upcoming": 9,
+      "total": 11,
+      "upcoming": 10,
       "ongoing": 0,
       "past": 1,
       "undated": 0,
@@ -3687,6 +3689,7 @@
         "0f652b5d-8eae-45a1-a0cf-a56589892923",
         "ca7536e2-00b9-44d7-8faa-da6a876a88db",
         "c30d2bac-6ca6-4365-89bc-3cadd8b582e1",
+        "78956241-3250-4a5f-b389-d9147e9b8cc6",
         "e9e94f7a-1045-49e5-baca-591ee3dedcb4"
       ]
     },
@@ -3732,8 +3735,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Auvergne-Rhône-Alpes</h2>\n    <p>L’Auvergne-Rhône-Alpes réunit de nombreux lieux de lecture, librairies, bibliothèques, salons et festivals, de Lyon aux territoires alpins et auvergnats. Dédicalivres aide les lecteurs à suivre les rencontres littéraires organisées dans la région.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Auvergne-Rhône-Alpes</h2>\n  <p>La région Auvergne-Rhône-Alpes regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-grenoble.html\">Grenoble</a> · <a href=\"evenements-litteraires-lyon.html\">Lyon</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Auvergne-Rhône-Alpes. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Auvergne-Rhône-Alpes</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Auvergne-Rhône-Alpes ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 147,
-      "upcoming": 96,
+      "total": 148,
+      "upcoming": 97,
       "ongoing": 0,
       "past": 51,
       "undated": 0,
@@ -3807,6 +3810,7 @@
         "0c09b15d-9d5f-4cf5-a457-98d1a1a08300",
         "42bc075d-ca12-45a5-8467-68dd7c784c25",
         "2145792f-0c16-4b78-9cb2-4a08e5e24529",
+        "edd3c065-7cf8-412f-8d8b-f8592bdf0df5",
         "ebbab7f5-0837-496e-9e26-aea43d3989c7",
         "8c7b1b68-ba49-4da9-9144-8ba18a9e89de",
         "63e89ecf-4f7c-4257-ac83-52a51216a4d4",
@@ -5023,8 +5027,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Nouvelle-Aquitaine</h2>\n    <p>De Bordeaux au littoral atlantique, des villes universitaires aux villages culturels, la Nouvelle-Aquitaine accueille de nombreux rendez-vous autour du livre. Dédicalivres rassemble ces événements pour faciliter la découverte des salons, festivals et dédicaces.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Nouvelle-Aquitaine</h2>\n  <p>La région Nouvelle-Aquitaine regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-bordeaux.html\">Bordeaux</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Nouvelle-Aquitaine. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Nouvelle-Aquitaine</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Nouvelle-Aquitaine ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 129,
-      "upcoming": 33,
+      "total": 130,
+      "upcoming": 34,
       "ongoing": 0,
       "past": 96,
       "undated": 0,
@@ -5136,6 +5140,7 @@
         "af811119-4e76-430e-bb9b-ab16831d079e",
         "12c54ac4-db0b-4eb6-b8dc-3f3a54b76767",
         "15b12113-bc25-4513-a65d-4893c9e3eec7",
+        "fee28351-33d0-4f9a-b8f9-cf1be7a25b3f",
         "b89d40dd-781b-401a-8142-b2e31b51dc99",
         "4fb99e29-bbeb-42f9-a4d5-240c0edf4cc8",
         "cbbc551f-e070-47cd-b476-5005b53c6a72",

@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T09:23:49.465Z",
+  "capturedAt": "2026-12-31T09:30:09.049Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -10335,6 +10335,20 @@
       "website": "https://www.gallimard-bd.fr/agendas/2026/nos-auteurs-et-autrices-en-dedicace-en-2026-!.html"
     },
     {
+      "id": "78956241-3250-4a5f-b389-d9147e9b8cc6",
+      "title": "Sortie de résidence d’écriture MAAD — Guy-Régis Junior et Aude-Laurence Biwer",
+      "type": "Autre",
+      "country_code": "LU",
+      "region": "Luxembourg",
+      "city": "Esch-sur-Alzette",
+      "start_date": "2027-03-05",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://kulturfabrik.lu/news/maad-saison-2-2027"
+    },
+    {
       "id": "789e580f-c00f-4446-9bc4-bba829447574",
       "title": "Bulles et flocons – Rencontres BD",
       "type": "Festival",
@@ -20639,6 +20653,20 @@
       "website": ""
     },
     {
+      "id": "edd3c065-7cf8-412f-8d8b-f8592bdf0df5",
+      "title": "Dédicace Mélody L. Janvoie — Jeu de vilains",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Auvergne-Rhône-Alpes",
+      "city": "Valence",
+      "start_date": "2027-01-21",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.billetweb.fr/dedicace-melodie-janvoie-jeu-de-vilains"
+    },
+    {
       "id": "edde7d68-9dfb-4546-adf9-512263325079",
       "title": "Rencontre avec Norman Ajari — Technofascisme",
       "type": "Rencontre",
@@ -22373,6 +22401,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.festival-plumes-de-romance.com/"
+    },
+    {
+      "id": "fee28351-33d0-4f9a-b8f9-cf1be7a25b3f",
+      "title": "Dédicace Tim Cheng — La Librairie céleste",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Nouvelle-Aquitaine",
+      "city": "Bordeaux",
+      "start_date": "2027-01-26",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.mollat.com/evenements/dedicace-de-tim-cheng-mollat-2027"
     },
     {
       "id": "fefa7e41-21c5-4a64-a55f-e03fc21f051e",
