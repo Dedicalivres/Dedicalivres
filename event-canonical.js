@@ -1627,7 +1627,10 @@
   "5c06c35b-6d1f-4e4d-85a6-5ff68bb99869": "evenement/rencontre-et-dedicace-marie-aude-murail-et-constance-robert-murail-sai-5c06c35b-6d1f-4e4d-85a6-5ff68bb99869.html",
   "9bfe52f5-f5ca-4db0-9bcf-b0c18d78ec95": "evenement/dedicace-mahuna-vigam-comete-paris-9bfe52f5-f5ca-4db0-9bcf-b0c18d78ec95.html",
   "a81e26fc-6c3a-424c-ab7b-0dde6b817043": "evenement/rencontre-creative-et-dedicace-fanny-dreyer-et-carole-saturno-colomier-a81e26fc-6c3a-424c-ab7b-0dde6b817043.html",
-  "b3dea40f-07b3-44c3-8539-5115519f4cec": "evenement/dedicace-azra-reed-montpellier-b3dea40f-07b3-44c3-8539-5115519f4cec.html"
+  "b3dea40f-07b3-44c3-8539-5115519f4cec": "evenement/dedicace-azra-reed-montpellier-b3dea40f-07b3-44c3-8539-5115519f4cec.html",
+  "46d8d8ab-7178-4786-8363-57160caa6712": "evenement/dedicace-pierre-jovanovic-rouen-46d8d8ab-7178-4786-8363-57160caa6712.html",
+  "47bf7729-4278-4eb5-9c18-3c4f3492ee40": "evenement/rencontre-emma-cambier-notre-dame-des-laves-bruxelles-47bf7729-4278-4eb5-9c18-3c4f3492ee40.html",
+  "bcf679dd-4835-4194-984f-7a648a9c7d1b": "evenement/rencontre-alexandre-gefen-histoire-culturelle-de-lia-uccle-bcf679dd-4835-4194-984f-7a648a9c7d1b.html"
 });
 
   function eventId(value) {

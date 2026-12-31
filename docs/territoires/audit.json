@@ -1,8 +1,8 @@
 {
-  "base": "8ca0858d20667eca4f9e558b06263c67fd08acef",
-  "capturedAt": "2026-12-31T10:09:16.442Z",
+  "base": "5bdf3a6ca7db5ec6a593037d2a15370b300cc850",
+  "capturedAt": "2026-12-31T10:15:32.074Z",
   "today": "2026-12-31",
-  "total": 1625,
+  "total": 1628,
   "registryCountries": [
     {
       "code": "FR",
@@ -88,7 +88,7 @@
       "id": "FR-local-09",
       "label": "Normandie",
       "country": "FR",
-      "count": 105
+      "count": 106
     },
     {
       "id": "FR-local-10",
@@ -118,7 +118,7 @@
       "id": "BE-local-01",
       "label": "Bruxelles-Capitale",
       "country": "BE",
-      "count": 26
+      "count": 28
     },
     {
       "id": "BE-local-02",
@@ -1980,8 +1980,8 @@
         "Provence-Alpes-Côte d’Azur"
       ],
       "editorial": "",
-      "total": 1518,
-      "upcoming": 572,
+      "total": 1519,
+      "upcoming": 573,
       "ongoing": 0,
       "past": 946,
       "undated": 0,
@@ -3177,6 +3177,7 @@
         "020c2e91-5c25-4fb0-baa0-fc57d54b70de",
         "14669828-8ae5-40b9-8f55-df7f8d57bccb",
         "0f29313b-08fc-4e74-91c1-34365af4fd7e",
+        "46d8d8ab-7178-4786-8363-57160caa6712",
         "2fd65e38-0fc8-4664-80a5-e0ee0d696523",
         "9f1221ac-d480-451b-8c88-105d1688bbfd",
         "5d72d6ae-45e0-4346-ab54-d72b2badb36f",
@@ -3524,8 +3525,8 @@
         "Wallonie"
       ],
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Belgique</p>\n    <h2>Événements littéraires en Belgique</h2>\n    <p>Retrouvez les salons du livre, festivals, séances de dédicace et rencontres avec des autrices et auteurs référencés à Bruxelles, en Wallonie et en Flandre.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Rencontres littéraires — Belgique</h2>\n  <p>Dédicalivres couvre l’espace francophone : France, Belgique, Luxembourg, Suisse et Monaco. Cette page rassemble les rencontres autour du livre — salons, festivals et dédicaces référencés pour Belgique, à partir de contributions vérifiées.</p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les événements proviennent de la communauté et sont vérifiés avant publication. Si aucune date n’apparaît pour Belgique, c’est qu’aucun événement n’y est encore référencé — vous pouvez en proposer un.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a></p>\n</section>\n<section class=\"seo-text-block\"><h2>Explorer les territoires</h2><p><a href=\"evenements-litteraires-wallonie.html\">Wallonie : rendez-vous à venir et archives</a></p></section>",
-      "total": 51,
-      "upcoming": 41,
+      "total": 53,
+      "upcoming": 43,
       "ongoing": 0,
       "past": 10,
       "undated": 0,
@@ -3543,6 +3544,7 @@
         "d1b97a71-5900-4ea1-af52-9d0b733974e9",
         "cd98fb6a-12e2-4fd9-934d-28371f0e24a7",
         "0f4cb878-2bec-4dfa-8df5-d0db1b23ba85",
+        "bcf679dd-4835-4194-984f-7a648a9c7d1b",
         "fd8b2d42-c93d-4902-b97b-330840b19885",
         "35ad5eac-46d3-4766-adef-6e7e0f94f028",
         "363b31a3-5eca-4bfb-a07b-e4bbf4593f5f",
@@ -3552,6 +3554,7 @@
         "46fdbf78-7a0f-4d0d-81b0-a56780a92273",
         "e7ab324d-866c-444d-9d5c-48d43fa55180",
         "bfd24302-34a8-412a-b4ba-dc9120a48c59",
+        "47bf7729-4278-4eb5-9c18-3c4f3492ee40",
         "98419b21-1d1b-405b-af8b-73f18f1b4dd9",
         "1c5fa308-82c8-4c4c-af61-ba1102bd428d",
         "f230e923-8047-40f7-a3a3-e1e3bdf3e145",
@@ -4927,8 +4930,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Normandie</h2>\n    <p>La Normandie accueille de nombreux rendez-vous autour du livre, entre salons, festivals, librairies, médiathèques et rencontres culturelles. Dédicalivres centralise ces événements pour aider les lecteurs à découvrir les prochaines sorties littéraires régionales.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Normandie</h2>\n  <p>La région Normandie regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-rouen.html\">Rouen</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Normandie. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Normandie</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Normandie ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 105,
-      "upcoming": 39,
+      "total": 106,
+      "upcoming": 40,
       "ongoing": 0,
       "past": 66,
       "undated": 0,
@@ -5016,6 +5019,7 @@
         "4329810c-c08d-4a26-a5c4-404ea41d85d5",
         "db0c5746-cdb2-4753-9fb1-405f7fda2677",
         "896b94d1-7061-4aa6-8ba7-ba43c4b7989a",
+        "46d8d8ab-7178-4786-8363-57160caa6712",
         "98d600e4-f6bc-4729-8424-58654a2fa5bf",
         "c856084b-7052-40a9-8fab-6e64a6a2ff13",
         "7641a0e5-a1d7-4cc2-a4ed-fc3e109e7419",
@@ -5661,8 +5665,8 @@
       "editorial": "",
       "intro": "À Bruxelles et dans sa région, retrouvez les dédicaces, salons et rencontres avec des autrices et auteurs. Consultez les dates et les lieux indiqués sur chaque fiche.",
       "heading": "Les rendez-vous du livre à Bruxelles",
-      "total": 26,
-      "upcoming": 23,
+      "total": 28,
+      "upcoming": 25,
       "ongoing": 0,
       "past": 3,
       "undated": 0,
@@ -5673,6 +5677,7 @@
         "a9e84fea-5b7d-4f0f-8f80-ef1b98db8f27",
         "f55bec3f-3ae5-4488-83a4-cfe50e3448a5",
         "0f4cb878-2bec-4dfa-8df5-d0db1b23ba85",
+        "bcf679dd-4835-4194-984f-7a648a9c7d1b",
         "fd8b2d42-c93d-4902-b97b-330840b19885",
         "35ad5eac-46d3-4766-adef-6e7e0f94f028",
         "363b31a3-5eca-4bfb-a07b-e4bbf4593f5f",
@@ -5681,6 +5686,7 @@
         "3a5a096e-eb4a-430e-a721-8e0f2db6a15d",
         "46fdbf78-7a0f-4d0d-81b0-a56780a92273",
         "e7ab324d-866c-444d-9d5c-48d43fa55180",
+        "47bf7729-4278-4eb5-9c18-3c4f3492ee40",
         "00f7995b-964b-4a0b-9002-f5d997b067b3",
         "03a0b85f-3286-4f39-ac11-85159af19f12",
         "37f3e220-32aa-41f0-8294-2315878dfc8c",

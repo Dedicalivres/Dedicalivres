@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T10:09:16.442Z",
+  "capturedAt": "2026-12-31T10:15:32.074Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -6205,6 +6205,20 @@
       "website": "https://nouvelequipage.fr/evenement/les-rencontres-au-nouvel-equipage/"
     },
     {
+      "id": "46d8d8ab-7178-4786-8363-57160caa6712",
+      "title": "Dédicace Pierre Jovanovic",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Normandie",
+      "city": "Rouen",
+      "start_date": "2027-01-30",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://openagenda.com/fr/lesdedicaces/events/35905601_dedicace-de-pierre-jovanovic-samedi-30-janvier-2027-a-rouen"
+    },
+    {
       "id": "46eff145-ea07-4fca-9be0-60b85d42fd56",
       "title": "Frisson festival",
       "type": "Festival",
@@ -6315,6 +6329,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.librest.com/nos-rendez-vous/novembre-2026"
+    },
+    {
+      "id": "47bf7729-4278-4eb5-9c18-3c4f3492ee40",
+      "title": "Rencontre Emma Cambier — Notre-Dame-des-Laves",
+      "type": "Autre",
+      "country_code": "BE",
+      "region": "Bruxelles-Capitale",
+      "city": "Bruxelles",
+      "start_date": "2027-01-15",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.tropismes.com/agenda/dans-nos-murs"
     },
     {
       "id": "47d85977-1142-4bba-bb6e-2e43eb259480",
@@ -16689,6 +16717,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.livre-provencealpescotedazur.fr/la-vie-du-livre/agenda/lire-au-temps-des-cerises-3619"
+    },
+    {
+      "id": "bcf679dd-4835-4194-984f-7a648a9c7d1b",
+      "title": "Rencontre Alexandre Gefen — Histoire culturelle de l’IA",
+      "type": "Autre",
+      "country_code": "BE",
+      "region": "Bruxelles-Capitale",
+      "city": "Uccle",
+      "start_date": "2027-01-07",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.cnrseditions.fr/actualites/alexandre-gefen-a-la-librairie-quartier-libre-a-bruxelles/"
     },
     {
       "id": "bd6a71cf-0429-4ac7-8568-f59c4c769520",
