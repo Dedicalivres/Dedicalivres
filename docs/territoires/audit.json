@@ -1,8 +1,8 @@
 {
-  "base": "92ce8adafac43c64c8d4f4984f32d3911ba4b736",
-  "capturedAt": "2026-12-31T09:17:01.822Z",
+  "base": "7011a1e67e182bfc18f6737a11bc2fa728e606e8",
+  "capturedAt": "2026-12-31T09:23:49.465Z",
   "today": "2026-12-31",
-  "total": 1601,
+  "total": 1604,
   "registryCountries": [
     {
       "code": "FR",
@@ -88,7 +88,7 @@
       "id": "FR-local-09",
       "label": "Normandie",
       "country": "FR",
-      "count": 102
+      "count": 104
     },
     {
       "id": "FR-local-10",
@@ -172,7 +172,7 @@
       "id": "LU-local-07",
       "label": "Luxembourg",
       "country": "LU",
-      "count": 9
+      "count": 10
     },
     {
       "id": "LU-local-08",
@@ -1979,8 +1979,8 @@
         "Provence-Alpes-Côte d’Azur"
       ],
       "editorial": "",
-      "total": 1498,
-      "upcoming": 552,
+      "total": 1500,
+      "upcoming": 554,
       "ongoing": 0,
       "past": 946,
       "undated": 0,
@@ -3211,6 +3211,7 @@
         "c3356a7c-3564-40fe-8c96-f1f79f2c34ed",
         "e0d67ae7-c291-481f-9eca-cdd7b26d2d8a",
         "7c7bfcf2-ea3a-409b-a95e-28ac3c30b06b",
+        "7641a0e5-a1d7-4cc2-a4ed-fc3e109e7419",
         "fb5d6fd6-695d-49c5-96fb-791d3525962c",
         "4ef963ee-9975-41af-a210-f360d4f3e9a9",
         "19f1563b-f088-4898-9943-2e5a0de25fef",
@@ -3380,6 +3381,7 @@
         "02f9c22b-2e1b-4283-8384-1bd221210815",
         "78df6aa7-d611-4a85-ab9a-b47ede4de7f0",
         "ce68251d-cac3-4cef-bbc5-9a13c30daa6f",
+        "27ca32b5-5a8c-48da-bab8-91f25bd81d07",
         "25a60fcf-2965-46af-b47a-467abd7e3886",
         "1c413d18-a906-4067-8363-4221362fffd1",
         "7e2cc867-197e-4e8c-8100-c64c0e69efe4",
@@ -3668,8 +3670,8 @@
       "imageWidth": 1774,
       "imageHeight": 887,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Luxembourg</p>\n    <h2>Événements littéraires au Luxembourg</h2>\n    <p>Retrouvez les salons du livre, festivals, séances de dédicace et rencontres avec des autrices et auteurs organisés dans les cantons luxembourgeois.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Rencontres littéraires — Luxembourg</h2>\n  <p>Dédicalivres couvre l’espace francophone : France, Belgique, Luxembourg, Suisse et Monaco. Cette page rassemble les rencontres autour du livre — salons, festivals et dédicaces référencés pour Luxembourg, à partir de contributions vérifiées.</p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les événements proviennent de la communauté et sont vérifiés avant publication. Si aucune date n’apparaît pour Luxembourg, c’est qu’aucun événement n’y est encore référencé — vous pouvez en proposer un.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a></p>\n</section>",
-      "total": 9,
-      "upcoming": 8,
+      "total": 10,
+      "upcoming": 9,
       "ongoing": 0,
       "past": 1,
       "undated": 0,
@@ -3679,6 +3681,7 @@
         "c55d3cad-5be3-48d5-a6ae-39e038ca6fef",
         "f86542d2-28e0-455c-8eeb-2d227285d6f7",
         "febe733b-7666-4bfd-a69e-6abae662e2ba",
+        "4584c50c-2fba-4ba0-8d4b-88c1807721b8",
         "5be7a8cf-cd7c-4b42-a254-f5800133c6d6",
         "f71cb2f1-348c-48bb-9d27-a4eb0a17d196",
         "0f652b5d-8eae-45a1-a0cf-a56589892923",
@@ -4892,8 +4895,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Normandie</h2>\n    <p>La Normandie accueille de nombreux rendez-vous autour du livre, entre salons, festivals, librairies, médiathèques et rencontres culturelles. Dédicalivres centralise ces événements pour aider les lecteurs à découvrir les prochaines sorties littéraires régionales.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Normandie</h2>\n  <p>La région Normandie regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-rouen.html\">Rouen</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Normandie. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Normandie</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Normandie ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 102,
-      "upcoming": 36,
+      "total": 104,
+      "upcoming": 38,
       "ongoing": 0,
       "past": 66,
       "undated": 0,
@@ -4982,6 +4985,7 @@
         "896b94d1-7061-4aa6-8ba7-ba43c4b7989a",
         "98d600e4-f6bc-4729-8424-58654a2fa5bf",
         "c856084b-7052-40a9-8fab-6e64a6a2ff13",
+        "7641a0e5-a1d7-4cc2-a4ed-fc3e109e7419",
         "ec5109b0-97c2-4b87-b44a-de3850b75e44",
         "2d3bbcba-e3dd-4922-bcb9-53b30eff8192",
         "29a1a532-bcea-4aea-92b6-880b6ca34179",
@@ -4996,6 +5000,7 @@
         "9cbd9481-59a9-469b-ad45-f9e59122f27f",
         "56e2b62d-f85a-4ff6-b4a9-aecd0a40e19a",
         "ce68251d-cac3-4cef-bbc5-9a13c30daa6f",
+        "27ca32b5-5a8c-48da-bab8-91f25bd81d07",
         "b02efd7f-77ac-4027-961e-b33f940cdeb3",
         "1759e2fa-e277-45be-8214-8e625ff460c2",
         "58c97af0-a636-415b-af2c-bea9866276a0",

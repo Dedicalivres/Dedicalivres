@@ -1603,7 +1603,10 @@
   "d7a6e64a-2a05-4352-ab99-30ae9d280833": "evenement/dedicace-de-marie-christine-vitte-lherbe-repoussera-paris-d7a6e64a-2a05-4352-ab99-30ae9d280833.html",
   "74435d48-ae57-4d15-a4ba-50722aceb3ca": "evenement/rencontre-luigi-critone-les-deux-imbeciles-du-moulin-aux-oiseaux-amien-74435d48-ae57-4d15-a4ba-50722aceb3ca.html",
   "c4aa895d-48ca-41c4-85eb-6889fc13dff4": "evenement/dedicace-antoine-mozziconacci-et-jimmy-robert-teyssier-lore-paris-c4aa895d-48ca-41c4-85eb-6889fc13dff4.html",
-  "e625a91b-a74f-467f-976a-e49f03b6160d": "evenement/dedicace-marcus-malte-le-garcon-eybens-e625a91b-a74f-467f-976a-e49f03b6160d.html"
+  "e625a91b-a74f-467f-976a-e49f03b6160d": "evenement/dedicace-marcus-malte-le-garcon-eybens-e625a91b-a74f-467f-976a-e49f03b6160d.html",
+  "27ca32b5-5a8c-48da-bab8-91f25bd81d07": "evenement/rencontre-gaelle-josse-tout-est-desordre-sauf-ton-nom-le-havre-27ca32b5-5a8c-48da-bab8-91f25bd81d07.html",
+  "4584c50c-2fba-4ba0-8d4b-88c1807721b8": "evenement/sortie-de-residence-decriture-maad-maxime-ahouemadjehouegni-tchibozo-e-4584c50c-2fba-4ba0-8d4b-88c1807721b8.html",
+  "7641a0e5-a1d7-4cc2-a4ed-fc3e109e7419": "evenement/rencontre-andrei-kourkov-le-chant-souterrain-des-oiseaux-le-havre-7641a0e5-a1d7-4cc2-a4ed-fc3e109e7419.html"
 });
 
   function eventId(value) {

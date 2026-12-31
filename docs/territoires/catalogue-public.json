@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T09:17:01.822Z",
+  "capturedAt": "2026-12-31T09:23:49.465Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -3573,6 +3573,20 @@
       "website": ""
     },
     {
+      "id": "27ca32b5-5a8c-48da-bab8-91f25bd81d07",
+      "title": "Rencontre Gaëlle Josse — Tout est désordre, sauf ton nom",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Normandie",
+      "city": "Le Havre",
+      "start_date": "2027-04-13",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.eventbrite.fr/e/rencontre-gaelle-josse-tickets-2007203547844"
+    },
+    {
       "id": "27fd0092-dd7e-4b48-bec9-16225c5185ea",
       "title": "Rencontre avec Marlène Benquet, Sylvain Bourmeau et Hugues Jallon — Qui fait l’extrême droite ?",
       "type": "Rencontre",
@@ -5979,6 +5993,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.jds.fr/foires-et-salons/foires/fete-du-livre-1816397_A"
+    },
+    {
+      "id": "4584c50c-2fba-4ba0-8d4b-88c1807721b8",
+      "title": "Sortie de résidence d’écriture MAAD — Maxime Ahouèmadjèhouégni Tchibozo et Frank Lemaire",
+      "type": "Autre",
+      "country_code": "LU",
+      "region": "Luxembourg",
+      "city": "Esch-sur-Alzette",
+      "start_date": "2027-01-22",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://kulturfabrik.lu/news/maad-saison-2-2027"
     },
     {
       "id": "4586b73f-c599-457a-861e-ef59e8f5b7d7",
@@ -10095,6 +10123,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": null
+    },
+    {
+      "id": "7641a0e5-a1d7-4cc2-a4ed-fc3e109e7419",
+      "title": "Rencontre Andreï Kourkov — Le Chant souterrain des oiseaux",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Normandie",
+      "city": "Le Havre",
+      "start_date": "2027-02-09",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.eventbrite.fr/e/rencontre-andrei-kourkov-tickets-2006245776123"
     },
     {
       "id": "766d62dd-a8e6-4b3c-84a4-00dc1062c83f",
