@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T08:19:08.525Z",
+  "capturedAt": "2026-12-31T08:25:30.511Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -4385,6 +4385,20 @@
       "website": ""
     },
     {
+      "id": "3472c98d-bb73-4ac0-8197-e5972ecd8834",
+      "title": "Dédicace Aurora Gonzales",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Auvergne-Rhône-Alpes",
+      "city": "Valence",
+      "start_date": "2027-01-16",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.billetweb.fr/dedicace-aurora-gonzales"
+    },
+    {
       "id": "347c1ec7-8215-4aea-93f5-ee418d124219",
       "title": "Lancement et dédicace avec Jérôme Adam — Tout pour être heureux ?",
       "type": "Dédicace",
@@ -5937,6 +5951,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": null
+    },
+    {
+      "id": "466b7a1a-8188-4840-ace1-e6e25c899113",
+      "title": "Rencontre et dédicace H. Lenoir",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Occitanie",
+      "city": "Toulouse",
+      "start_date": "2027-01-29",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://festival-livre-jeunesse.fr/rencontres-dedicaces/"
     },
     {
       "id": "468975a7-7d64-473d-9b63-8c05af94d90f",
@@ -15191,6 +15219,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.la-tour-de-peilz.ch/abcde/agenda/event-detail.php?id_agenda=1546"
+    },
+    {
+      "id": "b347a335-48c7-4212-9903-8dcd6ca0e921",
+      "title": "Dédicace Eva Roussel — Moi aussi",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-09",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://motsbouche.com/content/6-agenda"
     },
     {
       "id": "b34a2490-1e89-4a15-8cef-d6d8752c4c61",
