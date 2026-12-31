@@ -1,8 +1,8 @@
 {
-  "base": "645ce1eda13190938e47c5e6a57ccf8c7457b24c",
-  "capturedAt": "2026-12-31T11:04:46.677Z",
+  "base": "f5fcd7357ad508a7970c621e53583381b62d29d8",
+  "capturedAt": "2026-12-31T11:10:41.489Z",
   "today": "2026-12-31",
-  "total": 1652,
+  "total": 1654,
   "registryCountries": [
     {
       "code": "FR",
@@ -76,13 +76,13 @@
       "id": "FR-local-07",
       "label": "Hauts-de-France",
       "country": "FR",
-      "count": 93
+      "count": 94
     },
     {
       "id": "FR-local-08",
       "label": "Île-de-France",
       "country": "FR",
-      "count": 360
+      "count": 361
     },
     {
       "id": "FR-local-09",
@@ -1980,8 +1980,8 @@
         "Provence-Alpes-Côte d’Azur"
       ],
       "editorial": "",
-      "total": 1541,
-      "upcoming": 595,
+      "total": 1543,
+      "upcoming": 597,
       "ongoing": 0,
       "past": 946,
       "undated": 0,
@@ -3063,6 +3063,7 @@
         "e8f19414-4dd3-440b-954c-b945bb288207",
         "25217a99-74d9-411d-acdb-0086912f7e84",
         "72e1b031-39d5-44b3-9d22-3ab7d7bd9622",
+        "d6166a40-c972-43c1-90a1-c3bf0224bac6",
         "fba92533-458d-4a18-a86b-a383a2ead09a",
         "a22078c8-d93f-40cf-960b-ad74119057e9",
         "c98072e6-dcf4-433e-8ad1-b51b5073f5af",
@@ -3092,6 +3093,7 @@
         "01eb042e-8ec9-4ad1-8256-d1b1ebed133f",
         "8641b4f8-3c7d-414d-8892-6bf5eea2ba83",
         "60ea1c53-2234-4e3a-a0e8-e0776f1684c1",
+        "a67ac501-79d8-47ab-a5c6-d6675e7ab167",
         "edd3c065-7cf8-412f-8d8b-f8592bdf0df5",
         "84385dbe-9a58-42e4-b695-aa8224ddff2f",
         "4628aa38-4ba7-472b-b41e-7c7e2b374ff5",
@@ -4468,8 +4470,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Hauts-de-France</h2>\n    <p>Dans les Hauts-de-France, les salons du livre, festivals, librairies et médiathèques font vivre les rencontres entre autrices, auteurs et lectorat. Dédicalivres rassemble les événements littéraires de la région pour aider chacun à trouver son prochain rendez-vous.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Hauts-de-France</h2>\n  <p>La région Hauts-de-France regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-lille.html\">Lille</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Hauts-de-France. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Hauts-de-France</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Hauts-de-France ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 93,
-      "upcoming": 32,
+      "total": 94,
+      "upcoming": 33,
       "ongoing": 0,
       "past": 61,
       "undated": 0,
@@ -4545,6 +4547,7 @@
         "1e634c67-4393-4162-b383-7ef7edbed964",
         "3b4a7575-00f7-4a1b-8514-864041253322",
         "a0579a8e-1383-44d7-96cb-fcee88f2f476",
+        "d6166a40-c972-43c1-90a1-c3bf0224bac6",
         "c98072e6-dcf4-433e-8ad1-b51b5073f5af",
         "c18f1132-6b46-4929-9587-266f8af9e739",
         "d2086350-fa07-413a-92a9-dfef39115d90",
@@ -4585,8 +4588,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Île-de-France</h2>\n    <p>En Île-de-France, les rencontres littéraires se déploient entre Paris, les librairies indépendantes, les médiathèques, les salons spécialisés et les festivals culturels. Dédicalivres rassemble les événements franciliens pour aider les lecteurs à repérer les prochains rendez-vous autour du livre.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Île-de-France</h2>\n  <p>La région Île-de-France regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-paris.html\">Paris</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Île-de-France. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Île-de-France</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Île-de-France ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 360,
-      "upcoming": 145,
+      "total": 361,
+      "upcoming": 146,
       "ongoing": 0,
       "past": 215,
       "undated": 0,
@@ -4875,6 +4878,7 @@
         "6a477eb7-6536-4412-a831-7308b6f3abda",
         "01eb042e-8ec9-4ad1-8256-d1b1ebed133f",
         "60ea1c53-2234-4e3a-a0e8-e0776f1684c1",
+        "a67ac501-79d8-47ab-a5c6-d6675e7ab167",
         "bb723a30-5951-489e-b7ac-6e99bb1ffb5e",
         "53fa75f9-1f39-4fab-9569-78aa26a3876a",
         "475784b0-1aab-49bd-87ca-3c47c7e36faa",

@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T11:04:46.677Z",
+  "capturedAt": "2026-12-31T11:10:41.489Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -14927,6 +14927,20 @@
       "website": "https://www.livrejeunesse82.com/"
     },
     {
+      "id": "a67ac501-79d8-47ab-a5c6-d6675e7ab167",
+      "title": "Dédicace Jason Muscillo — Transfuge de la colère",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-21",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://motsbouche.com/content/6-agenda"
+    },
+    {
       "id": "a67e395b-6020-495b-9e74-9e0024d7815f",
       "title": "Dédicaces et murder party",
       "type": "Dédicace",
@@ -19237,6 +19251,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.raimbeaucourt.fr/communication/agenda/2026-novembre/8521-festilivre"
+    },
+    {
+      "id": "d6166a40-c972-43c1-90a1-c3bf0224bac6",
+      "title": "Café littéraire avec Floriane Joseph",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Hauts-de-France",
+      "city": "Arras",
+      "start_date": "2027-01-18",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.escalesdeslettres.com/copie-de-caf%C3%A9s-litt%C3%A9raires-1"
     },
     {
       "id": "d6203a77-16fc-4ccb-8b84-851034c79963",
