@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T09:41:27.715Z",
+  "capturedAt": "2026-12-31T09:52:06.763Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -2381,6 +2381,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.helloasso.com/associations/thouars-se-livre"
+    },
+    {
+      "id": "19b651cf-745c-4b7a-9125-29553f992247",
+      "title": "Rencontre Elsa Marcel — « État de droit », ordre bourgeois",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Occitanie",
+      "city": "Rabastens",
+      "start_date": "2027-01-26",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://lafabrique.fr/meet/elsa-marcel-a-la-librairie-la-confiserie-rabastens/"
     },
     {
       "id": "19f1563b-f088-4898-9943-2e5a0de25fef",
@@ -6553,6 +6567,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://rolandemoreau.fr/calendrier/"
+    },
+    {
+      "id": "4aef4dea-8450-4d92-b64d-0ca23d0edbcd",
+      "title": "Dédicace de Charlotte Pudlowski — La beauté ne sera plus interdite",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-20",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.eventbrite.fr/e/rencontre-et-dedicace-avec-charlotte-pudlowski-tickets-2006823858182"
     },
     {
       "id": "4b20accd-869d-452c-937c-dc3fc12bb765",
@@ -13861,6 +13889,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://my.weezevent.com/conference-bernard-werber-marseille"
+    },
+    {
+      "id": "a04e4523-1dcb-4d2c-b181-d21968cf1861",
+      "title": "Rencontre et dédicace Vincent Message — La Folie Océan",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Bretagne",
+      "city": "Bruz",
+      "start_date": "2027-02-02",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.ville-bruz.fr/agenda/rencontre-avec-vincent-message/"
     },
     {
       "id": "a0579a8e-1383-44d7-96cb-fcee88f2f476",
