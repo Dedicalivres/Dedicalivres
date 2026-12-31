@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T10:21:18.319Z",
+  "capturedAt": "2026-12-31T10:26:40.493Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -6009,6 +6009,20 @@
       "website": "https://www.facebook.com/SimonLarocheOfficiel"
     },
     {
+      "id": "44ff72ef-c195-4642-a866-3beac8fcfdab",
+      "title": "Dédicace Pascal Chabaud — L’Ombre de Jean Moulin",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Auvergne-Rhône-Alpes",
+      "city": "Clermont-Ferrand",
+      "start_date": "2027-01-30",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://editionsducolporteur.fr/pascal-chabaud-a-la-rencontre-des-amateurs-de-polar/"
+    },
+    {
       "id": "450301db-766e-4577-9bfd-e14de801a8fa",
       "title": "Rencontre autour de la revue Savoirs et clinique — De l’association libre",
       "type": "Rencontre",
@@ -11397,6 +11411,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": ""
+    },
+    {
+      "id": "824db795-4b56-4385-92dc-34a79d78a2c3",
+      "title": "Rencontre et dédicace Sylvain Nacio-Casalies — Le son des souvenirs",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "city": "La Roque-d'Anthéron",
+      "start_date": "2027-01-23",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://ville-la-roque-d-antheron.fr/agenda/rencontre-auteur-sylvain-nacio-casalies/"
     },
     {
       "id": "8253c7e9-56a7-4368-b963-060a84ddcd68",
@@ -17865,6 +17893,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.takeabreizh.com"
+    },
+    {
+      "id": "c98072e6-dcf4-433e-8ad1-b51b5073f5af",
+      "title": "Café littéraire avec Floriane Joseph",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Hauts-de-France",
+      "city": "Lille",
+      "start_date": "2027-01-19",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.escalesdeslettres.com/copie-de-caf%C3%A9s-litt%C3%A9raires-1"
     },
     {
       "id": "c995ea23-528f-4c13-a795-d30f029dea27",

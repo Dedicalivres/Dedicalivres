@@ -1633,7 +1633,10 @@
   "bcf679dd-4835-4194-984f-7a648a9c7d1b": "evenement/rencontre-alexandre-gefen-histoire-culturelle-de-lia-uccle-bcf679dd-4835-4194-984f-7a648a9c7d1b.html",
   "467c3c90-d029-47a2-85b9-24db0f5a06a9": "evenement/dedicace-hugo-blanchet-les-mots-pour-dire-le-quotidien-limoges-467c3c90-d029-47a2-85b9-24db0f5a06a9.html",
   "52b8e557-d85f-4e50-b73d-31645a200036": "evenement/dedicace-club-de-bridge-valentin-amour-paris-52b8e557-d85f-4e50-b73d-31645a200036.html",
-  "d9777994-04d9-4591-a6bc-3608446dc225": "evenement/dedicace-anita-rigins-bordeaux-d9777994-04d9-4591-a6bc-3608446dc225.html"
+  "d9777994-04d9-4591-a6bc-3608446dc225": "evenement/dedicace-anita-rigins-bordeaux-d9777994-04d9-4591-a6bc-3608446dc225.html",
+  "44ff72ef-c195-4642-a866-3beac8fcfdab": "evenement/dedicace-pascal-chabaud-lombre-de-jean-moulin-clermont-ferrand-44ff72ef-c195-4642-a866-3beac8fcfdab.html",
+  "824db795-4b56-4385-92dc-34a79d78a2c3": "evenement/rencontre-et-dedicace-sylvain-nacio-casalies-le-son-des-souvenirs-la-r-824db795-4b56-4385-92dc-34a79d78a2c3.html",
+  "c98072e6-dcf4-433e-8ad1-b51b5073f5af": "evenement/cafe-litteraire-avec-floriane-joseph-lille-c98072e6-dcf4-433e-8ad1-b51b5073f5af.html"
 });
 
   function eventId(value) {
