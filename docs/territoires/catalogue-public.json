@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T10:33:54.630Z",
+  "capturedAt": "2026-12-31T10:40:22.966Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -883,6 +883,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": ""
+    },
+    {
+      "id": "08f9c0ec-6913-48c7-951a-6fa79b29a318",
+      "title": "Dédicace Max contre-attaque — Mémoires d’une personne en relation exclusive avec le placard",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Hauts-de-France",
+      "city": "Lille",
+      "start_date": "2027-04-10",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.exemplaire-editions.fr/exemplaire/evenements/max-en-dedicace-lille"
     },
     {
       "id": "0982ef50-733c-4319-8e5a-d7dcb9fb2230",
@@ -5713,6 +5727,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.souterrainsdebetzlechateau.com/"
+    },
+    {
+      "id": "41110bbc-743f-48db-8729-631a7fc6ac02",
+      "title": "Rencontre Vanessa de Senarclens — La bibliothèque retrouvée",
+      "type": "Autre",
+      "country_code": "CH",
+      "region": "Genève",
+      "city": "Genève",
+      "start_date": "2027-02-08",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.societe-de-lecture.ch/en/evenements/la-bibliotheque-retrouvee-printemps-2027"
     },
     {
       "id": "41240e20-1d18-46a6-bf5d-60165c9dbb20",
@@ -16325,6 +16353,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "http://www.lebouquetdesbibliotheques.fr/chambery"
+    },
+    {
+      "id": "b76134c8-2207-4a22-a643-09d6016ab485",
+      "title": "Rencontre Françoise Vergès — L’économie de la mort",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-27",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://lafabrique.fr/meet/francoise-verges-a-lusage-du-monde-paris/"
     },
     {
       "id": "b783fae9-3fba-4c20-ae48-0f11402f0778",

@@ -1,8 +1,8 @@
 {
-  "base": "5d9698a20666549b36697fdb2c92140493c6208f",
-  "capturedAt": "2026-12-31T10:33:54.630Z",
+  "base": "2db9baa83f59d112705d5c4c14942445e7bcd939",
+  "capturedAt": "2026-12-31T10:40:22.966Z",
   "today": "2026-12-31",
-  "total": 1637,
+  "total": 1640,
   "registryCountries": [
     {
       "code": "FR",
@@ -76,13 +76,13 @@
       "id": "FR-local-07",
       "label": "Hauts-de-France",
       "country": "FR",
-      "count": 92
+      "count": 93
     },
     {
       "id": "FR-local-08",
       "label": "Île-de-France",
       "country": "FR",
-      "count": 354
+      "count": 355
     },
     {
       "id": "FR-local-09",
@@ -250,7 +250,7 @@
       "id": "CH-local-08",
       "label": "Genève",
       "country": "CH",
-      "count": 18
+      "count": 19
     },
     {
       "id": "CH-local-09",
@@ -1980,8 +1980,8 @@
         "Provence-Alpes-Côte d’Azur"
       ],
       "editorial": "",
-      "total": 1528,
-      "upcoming": 582,
+      "total": 1530,
+      "upcoming": 584,
       "ongoing": 0,
       "past": 946,
       "undated": 0,
@@ -3149,6 +3149,7 @@
         "901223bf-bcbd-4f98-9818-52ac7cc5772c",
         "92adbfc5-0857-4453-b933-2fdae94d0b5f",
         "9c23d3e8-a458-4dc4-93b8-3ac7c6e02b19",
+        "b76134c8-2207-4a22-a643-09d6016ab485",
         "782c130f-468c-47d4-9cdd-17991d87cac1",
         "8a05d761-7ea9-4576-9d6d-6068002f04bc",
         "90f1166f-42ab-4f48-8e81-654311cf654f",
@@ -3405,6 +3406,7 @@
         "d3c67fba-6535-482e-8643-d146dd967e55",
         "b257b95c-cd5c-4494-ae34-654fdf52bb2d",
         "eef82883-5cdf-4529-a84b-0cfdc859a82e",
+        "08f9c0ec-6913-48c7-951a-6fa79b29a318",
         "a13244ad-8b8e-4ef7-a48c-ed8603825996",
         "bc9b5203-51de-4ba6-8f90-3dc2884ee8f8",
         "02f9c22b-2e1b-4283-8384-1bd221210815",
@@ -3636,8 +3638,8 @@
         "Zurich"
       ],
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Suisse</p>\n    <h2>Événements littéraires en Suisse</h2>\n    <p>Retrouvez les salons du livre, festivals, séances de dédicace et rencontres avec des autrices et auteurs organisés dans les cantons suisses.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Rencontres littéraires — Suisse</h2>\n  <p>Dédicalivres couvre l’espace francophone : France, Belgique, Luxembourg, Suisse et Monaco. Cette page rassemble les rencontres autour du livre — salons, festivals et dédicaces référencés pour Suisse, à partir de contributions vérifiées.</p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les événements proviennent de la communauté et sont vérifiés avant publication. Si aucune date n’apparaît pour Suisse, c’est qu’aucun événement n’y est encore référencé — vous pouvez en proposer un.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a></p>\n</section>",
-      "total": 41,
-      "upcoming": 37,
+      "total": 42,
+      "upcoming": 38,
       "ongoing": 0,
       "past": 4,
       "undated": 0,
@@ -3665,6 +3667,7 @@
         "2bf45aa7-40ae-42d9-b64d-f85e4fe56fd7",
         "404e09ed-7503-444d-92bc-37847740b81e",
         "0982ef50-733c-4319-8e5a-d7dcb9fb2230",
+        "41110bbc-743f-48db-8729-631a7fc6ac02",
         "bce52c11-6425-4d0f-96f9-a1d88ae5bb03",
         "c9f4ff43-f22b-4d70-a5e0-303c55952f26",
         "98c17618-da81-426a-8e28-62b4465c53fb",
@@ -4450,8 +4453,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Hauts-de-France</h2>\n    <p>Dans les Hauts-de-France, les salons du livre, festivals, librairies et médiathèques font vivre les rencontres entre autrices, auteurs et lectorat. Dédicalivres rassemble les événements littéraires de la région pour aider chacun à trouver son prochain rendez-vous.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Hauts-de-France</h2>\n  <p>La région Hauts-de-France regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-lille.html\">Lille</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Hauts-de-France. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Hauts-de-France</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Hauts-de-France ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 92,
-      "upcoming": 31,
+      "total": 93,
+      "upcoming": 32,
       "ongoing": 0,
       "past": 61,
       "undated": 0,
@@ -4547,6 +4550,7 @@
         "e813cfc4-5c7b-4bf9-985a-c40d02bb8308",
         "3af81bc5-7214-4177-88be-177a7f7b4a75",
         "b64325b3-742b-49b4-b310-88593fb850d8",
+        "08f9c0ec-6913-48c7-951a-6fa79b29a318",
         "a7a75926-f877-4ff3-bc57-381d25c2843e",
         "87117694-8ee9-40fc-a660-7e6f1b8a39c4",
         "a179f891-ffb5-4a92-806d-b840a09d8122"
@@ -4566,8 +4570,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Île-de-France</h2>\n    <p>En Île-de-France, les rencontres littéraires se déploient entre Paris, les librairies indépendantes, les médiathèques, les salons spécialisés et les festivals culturels. Dédicalivres rassemble les événements franciliens pour aider les lecteurs à repérer les prochains rendez-vous autour du livre.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Île-de-France</h2>\n  <p>La région Île-de-France regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-paris.html\">Paris</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Île-de-France. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Île-de-France</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Île-de-France ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 354,
-      "upcoming": 139,
+      "total": 355,
+      "upcoming": 140,
       "ongoing": 0,
       "past": 215,
       "undated": 0,
@@ -4868,6 +4872,7 @@
         "62c4db85-c256-4a5f-8f01-815efe748910",
         "4e4b01db-98ec-403b-bf20-32e347025445",
         "102d75c7-c656-4098-8d23-4dcd2eee36bb",
+        "b76134c8-2207-4a22-a643-09d6016ab485",
         "782c130f-468c-47d4-9cdd-17991d87cac1",
         "8a05d761-7ea9-4576-9d6d-6068002f04bc",
         "84005bcf-b564-40b8-8c66-efcc978e8560",
@@ -5734,8 +5739,8 @@
       "editorial": "",
       "intro": "Dans le canton de Genève, retrouvez les rencontres du livre, les salons et séances de dédicaces référencés par Dédicalivres. Chaque fiche présente la date, la commune et les informations disponibles.",
       "heading": "Les rendez-vous du livre à Genève",
-      "total": 18,
-      "upcoming": 18,
+      "total": 19,
+      "upcoming": 19,
       "ongoing": 0,
       "past": 0,
       "undated": 0,
@@ -5750,6 +5755,7 @@
         "4761e574-4cd8-4f13-b49d-d4d45623a9b8",
         "2bf45aa7-40ae-42d9-b64d-f85e4fe56fd7",
         "404e09ed-7503-444d-92bc-37847740b81e",
+        "41110bbc-743f-48db-8729-631a7fc6ac02",
         "bce52c11-6425-4d0f-96f9-a1d88ae5bb03",
         "c9f4ff43-f22b-4d70-a5e0-303c55952f26",
         "725bbb28-748a-4ec1-9a7e-bd87d613742d",
