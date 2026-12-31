@@ -1,8 +1,8 @@
 {
-  "base": "5bdf3a6ca7db5ec6a593037d2a15370b300cc850",
-  "capturedAt": "2026-12-31T10:15:32.074Z",
+  "base": "4b9bcdc828a8c6f55ef6e08210fd7f0690bec002",
+  "capturedAt": "2026-12-31T10:21:18.319Z",
   "today": "2026-12-31",
-  "total": 1628,
+  "total": 1631,
   "registryCountries": [
     {
       "code": "FR",
@@ -82,7 +82,7 @@
       "id": "FR-local-08",
       "label": "Île-de-France",
       "country": "FR",
-      "count": 352
+      "count": 353
     },
     {
       "id": "FR-local-09",
@@ -94,7 +94,7 @@
       "id": "FR-local-10",
       "label": "Nouvelle-Aquitaine",
       "country": "FR",
-      "count": 131
+      "count": 133
     },
     {
       "id": "FR-local-11",
@@ -1980,8 +1980,8 @@
         "Provence-Alpes-Côte d’Azur"
       ],
       "editorial": "",
-      "total": 1519,
-      "upcoming": 573,
+      "total": 1522,
+      "upcoming": 576,
       "ongoing": 0,
       "past": 946,
       "undated": 0,
@@ -2991,6 +2991,8 @@
         "a569bc24-ef77-42df-9d9a-b58f2788ce71",
         "0c17cd25-826f-46c5-866a-bd62f09ab118",
         "1b9fbee3-4f3f-4f2c-9665-9e8c54353736",
+        "d9777994-04d9-4591-a6bc-3608446dc225",
+        "52b8e557-d85f-4e50-b73d-31645a200036",
         "da5b8d46-3e9b-4e2f-b9f5-8037487083c5",
         "97e6d8df-05eb-4259-b213-ffc7f763b566",
         "1739b4ab-782b-4e0b-a0ce-d03c73348a42",
@@ -3176,6 +3178,7 @@
         "ed0b78af-10cf-4d20-91b9-722e25e2d3bf",
         "020c2e91-5c25-4fb0-baa0-fc57d54b70de",
         "14669828-8ae5-40b9-8f55-df7f8d57bccb",
+        "467c3c90-d029-47a2-85b9-24db0f5a06a9",
         "0f29313b-08fc-4e74-91c1-34365af4fd7e",
         "46d8d8ab-7178-4786-8363-57160caa6712",
         "2fd65e38-0fc8-4664-80a5-e0ee0d696523",
@@ -4554,8 +4557,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Île-de-France</h2>\n    <p>En Île-de-France, les rencontres littéraires se déploient entre Paris, les librairies indépendantes, les médiathèques, les salons spécialisés et les festivals culturels. Dédicalivres rassemble les événements franciliens pour aider les lecteurs à repérer les prochains rendez-vous autour du livre.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Île-de-France</h2>\n  <p>La région Île-de-France regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-paris.html\">Paris</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Île-de-France. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Île-de-France</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Île-de-France ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 352,
-      "upcoming": 137,
+      "total": 353,
+      "upcoming": 138,
       "ongoing": 0,
       "past": 215,
       "undated": 0,
@@ -4802,6 +4805,7 @@
         "ef279c1c-ff4c-431c-ba92-10132cad8680",
         "0c17cd25-826f-46c5-866a-bd62f09ab118",
         "1b9fbee3-4f3f-4f2c-9665-9e8c54353736",
+        "52b8e557-d85f-4e50-b73d-31645a200036",
         "1739b4ab-782b-4e0b-a0ce-d03c73348a42",
         "e7dbbaaa-69dc-44ec-8d49-ae051edc6799",
         "0cf3889e-5c87-4fa2-9efa-4883dca9d2cb",
@@ -5060,8 +5064,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Nouvelle-Aquitaine</h2>\n    <p>De Bordeaux au littoral atlantique, des villes universitaires aux villages culturels, la Nouvelle-Aquitaine accueille de nombreux rendez-vous autour du livre. Dédicalivres rassemble ces événements pour faciliter la découverte des salons, festivals et dédicaces.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Nouvelle-Aquitaine</h2>\n  <p>La région Nouvelle-Aquitaine regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-bordeaux.html\">Bordeaux</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Nouvelle-Aquitaine. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Nouvelle-Aquitaine</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Nouvelle-Aquitaine ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 131,
-      "upcoming": 35,
+      "total": 133,
+      "upcoming": 37,
       "ongoing": 0,
       "past": 96,
       "undated": 0,
@@ -5169,6 +5173,7 @@
         "d2d7899b-bfe3-42c9-bc8a-4afdd99e1167",
         "ca159dd9-9b9f-4808-a3d6-14fc372ac7f2",
         "74144ac2-2a40-4c02-9582-c27a23299de3",
+        "d9777994-04d9-4591-a6bc-3608446dc225",
         "2ee71ba7-68ed-4cf9-9f17-f41b8d4fa6a1",
         "af811119-4e76-430e-bb9b-ab16831d079e",
         "12c54ac4-db0b-4eb6-b8dc-3f3a54b76767",
@@ -5182,6 +5187,7 @@
         "940a9364-06ee-4cf4-9d82-1a9abb4c7cd4",
         "9dbe5aa3-1e21-4cf2-aed7-2138c2d626e1",
         "14669828-8ae5-40b9-8f55-df7f8d57bccb",
+        "467c3c90-d029-47a2-85b9-24db0f5a06a9",
         "8edb6386-5ce9-4126-90fb-d665c8b22e44",
         "ebf11019-0bd9-401b-81ee-095b8306aa75",
         "c3356a7c-3564-40fe-8c96-f1f79f2c34ed",

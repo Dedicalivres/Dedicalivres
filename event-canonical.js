@@ -1630,7 +1630,10 @@
   "b3dea40f-07b3-44c3-8539-5115519f4cec": "evenement/dedicace-azra-reed-montpellier-b3dea40f-07b3-44c3-8539-5115519f4cec.html",
   "46d8d8ab-7178-4786-8363-57160caa6712": "evenement/dedicace-pierre-jovanovic-rouen-46d8d8ab-7178-4786-8363-57160caa6712.html",
   "47bf7729-4278-4eb5-9c18-3c4f3492ee40": "evenement/rencontre-emma-cambier-notre-dame-des-laves-bruxelles-47bf7729-4278-4eb5-9c18-3c4f3492ee40.html",
-  "bcf679dd-4835-4194-984f-7a648a9c7d1b": "evenement/rencontre-alexandre-gefen-histoire-culturelle-de-lia-uccle-bcf679dd-4835-4194-984f-7a648a9c7d1b.html"
+  "bcf679dd-4835-4194-984f-7a648a9c7d1b": "evenement/rencontre-alexandre-gefen-histoire-culturelle-de-lia-uccle-bcf679dd-4835-4194-984f-7a648a9c7d1b.html",
+  "467c3c90-d029-47a2-85b9-24db0f5a06a9": "evenement/dedicace-hugo-blanchet-les-mots-pour-dire-le-quotidien-limoges-467c3c90-d029-47a2-85b9-24db0f5a06a9.html",
+  "52b8e557-d85f-4e50-b73d-31645a200036": "evenement/dedicace-club-de-bridge-valentin-amour-paris-52b8e557-d85f-4e50-b73d-31645a200036.html",
+  "d9777994-04d9-4591-a6bc-3608446dc225": "evenement/dedicace-anita-rigins-bordeaux-d9777994-04d9-4591-a6bc-3608446dc225.html"
 });
 
   function eventId(value) {

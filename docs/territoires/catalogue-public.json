@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T10:15:32.074Z",
+  "capturedAt": "2026-12-31T10:21:18.319Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -6177,6 +6177,20 @@
       "website": "https://festival-livre-jeunesse.fr/rencontres-dedicaces/"
     },
     {
+      "id": "467c3c90-d029-47a2-85b9-24db0f5a06a9",
+      "title": "Dédicace Hugo Blanchet — Les mots pour dire le quotidien",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Nouvelle-Aquitaine",
+      "city": "Limoges",
+      "start_date": "2027-01-30",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://sortir.limoges.fr/agenda/dedicace-hugo-blanchet"
+    },
+    {
       "id": "468975a7-7d64-473d-9b63-8c05af94d90f",
       "title": "Salon du livre et de l'édition",
       "type": "Salon",
@@ -7239,6 +7253,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.indeauville.fr/festival/12eme-salon-du-livre-de-villers-sur-mer/"
+    },
+    {
+      "id": "52b8e557-d85f-4e50-b73d-31645a200036",
+      "title": "Dédicace Club de Bridge — Valentin Amour",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Paris",
+      "start_date": "2027-01-13",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.pointephemere.org/event/rendez-vous-le-mercredi-15-janvier-a-19h30-au-poin"
     },
     {
       "id": "52c7d01b-5cb3-45e2-a36f-08ea06e1ea05",
@@ -19293,6 +19321,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://leclaireur.fnac.com/evenement/cp73359-cyrille-meyer-en-dedicace-a-la-fnac-la-defense/"
+    },
+    {
+      "id": "d9777994-04d9-4591-a6bc-3608446dc225",
+      "title": "Dédicace Anita Rigins",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Nouvelle-Aquitaine",
+      "city": "Bordeaux",
+      "start_date": "2027-01-13",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.billetweb.fr/dedicace-anita-rigins"
     },
     {
       "id": "d9816534-9779-4cbe-a743-79807b3e5685",
