@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T09:30:09.049Z",
+  "capturedAt": "2026-12-31T09:35:42.556Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -9929,6 +9929,20 @@
       "website": "https://www.parislibrairies.fr/agenda-204058/bande-dessinee-gaelle-geniller/"
     },
     {
+      "id": "73c27ef8-765a-4400-a3cb-db7099b792dd",
+      "title": "Séance de dédicaces",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Île-de-France",
+      "city": "Meaux",
+      "start_date": "2027-02-13",
+      "end_date": "2027-02-13",
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://www.lansaribook.fr/"
+    },
+    {
       "id": "73e52226-d36a-42ee-b5a8-42bf286d755e",
       "title": "Rencontre avec Marie Goupy — Derrida : Force de loi, Voyous, Fichus",
       "type": "Rencontre",
@@ -10921,6 +10935,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.fest.fr/dedicace-marjorie-levasseur-2553977.html"
+    },
+    {
+      "id": "7ee66910-5cb7-4fa6-a33f-681761b67e4b",
+      "title": "Rencontre Françoise Vergès — L’économie de la mort",
+      "type": "Autre",
+      "country_code": "FR",
+      "region": "Nouvelle-Aquitaine",
+      "city": "Bordeaux",
+      "start_date": "2027-01-26",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://lafabrique.fr/meet/francoise-verges-a-la-librairie-les-400-coups-bordeeaux/"
     },
     {
       "id": "7f6d4b92-ee7c-46aa-b4dd-e576cab3dfbd",
@@ -12405,6 +12433,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.lorient-agglo.bzh/index.php?L=2&cHash=59552449d0386bc135197e56be06e471&id=254&tx_news_pi1%5Bnews%5D=239306"
+    },
+    {
+      "id": "90f1166f-42ab-4f48-8e81-654311cf654f",
+      "title": "Vernissage et dédicace Vincent Pianina — Les règles du jeu",
+      "type": "Dédicace",
+      "country_code": "FR",
+      "region": "Occitanie",
+      "city": "Toulouse",
+      "start_date": "2027-01-27",
+      "end_date": null,
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://festival-livre-jeunesse.fr/rencontres-dedicaces/"
     },
     {
       "id": "9177f3bc-e97a-41e3-bdde-abbbf215d819",
