@@ -1,0 +1,38 @@
+name: Event Watch hosted preview
+on:
+  workflow_dispatch:
+    inputs:
+      offset:
+        description: Début de lot
+        required: true
+        default: '0'
+      limit:
+        description: Nombre maximum de fiches (1 à 19)
+        required: true
+        default: '10'
+permissions:
+  contents: read
+concurrency:
+  group: event-watch-preview
+  cancel-in-progress: false
+jobs:
+  scan:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: PYTHONDONTWRITEBYTECODE=1 python3 scripts/test-event-watch-hosted.py -v
+      - name: Observe public sources without writes
+        env:
+          OFFSET: ${{ inputs.offset }}
+          LIMIT: ${{ inputs.limit }}
+        run: python3 scripts/event-watch-hosted.py --offset "$OFFSET" --limit "$LIMIT" --output "$RUNNER_TEMP/event-watch.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: event-watch-report
+          path: ${{ runner.temp }}/event-watch.json
+          retention-days: 7
+          if-no-files-found: error
