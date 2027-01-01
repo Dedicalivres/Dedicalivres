@@ -186,7 +186,20 @@ assert.doesNotMatch(generatedIndex, /supabase-js|config\.js|author\.js/);
 const presenceSource = fs.readFileSync("authors-presence.js", "utf8");
 assert.match(presenceSource, /`\/auteurs\/\$\{encodeURIComponent\(participant\.public_author_slug\)\}\/`/);
 assert.doesNotMatch(presenceSource, /`author\.html\?slug=\$\{encodeURIComponent\(participant\.public_author_slug\)\}`/);
-const home = fs.readFileSync("index.html", "utf8");
+const currentHome = fs.readFileSync("index.html", "utf8");
+const dedi27 = /<html\s[^>]*data-dedi27-release="1"(?:\s|>)/.test(currentHome);
+// DEDI27 uses its own accessible in-page author route. Keep the legacy
+// route and guide assertions against the retained classic page as well.
+if (dedi27) {
+  const directory = currentHome.match(/<a\b[^>]*\bhref="#autrices-auteurs"[^>]*>([^<]+)<\/a>/);
+  assert.ok(directory && /Autrices et auteurs/.test(directory[1]), "DEDI27 conserve un accès libellé à l’annuaire.");
+  assert.match(currentHome, /else if\(next==='autrices-auteurs'\)authorsPage\(\)/);
+  assert.match(currentHome, /function authorsPage\(\)[\s\S]*?id="author-grid"[\s\S]*?authorRows\(authorQuery\)/);
+  assert.match(currentHome, /href="#autrice-auteur\//);
+  assert.match(currentHome, /const officialAuthors='https:\/\/dedicalivres\.fr\/auteurs\/';/);
+  assert.match(currentHome, /officialAuthors\+encodeURIComponent\(a\.slug\)/);
+}
+const home = dedi27 ? fs.readFileSync("agenda-classique.html", "utf8") : currentHome;
 // This route contract also runs against the pinned historical publication
 // fixture. The current visible label is checked by test-inclusive-public-labels.
 const homeDirectoryLink = home.match(/<a\b[^>]*\bhref="\/auteurs\/"[^>]*>([\s\S]*?)<\/a>/);
