@@ -403,7 +403,7 @@ elif [[ "${PUBLICATION_TARGETED:-false}" == "true" ]]; then
   if [[ "$MODE" == "--apply" ]]; then
     node scripts/dedi27-publication.mjs --apply
     if grep -q 'data-dedi27-release="1"' index.html; then
-      node scripts/audit-dedi27-release.mjs
+      DEDI27_HISTORICAL_PUBLISHED_BASE="$(git rev-parse HEAD)" node scripts/audit-dedi27-release-preservation.mjs
     fi
   fi
 fi
