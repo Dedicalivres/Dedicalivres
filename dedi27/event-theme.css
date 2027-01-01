@@ -1,0 +1,79 @@
+/* DEDI27 official event skin, opt-in by the canonical route guard in accessibilite.js.
+   No event data, link, registration, consent or presence logic is changed. */
+@font-face{font-family:"DEDI Atkinson";src:url('/dedi27/identite/polices/Atkinson-Regular.woff') format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:"DEDI Atkinson";src:url('/dedi27/identite/polices/Atkinson-Bold.woff') format('woff');font-weight:700 900;font-display:swap}
+@font-face{font-family:"DEDI Garamond";src:url('/dedi27/identite/polices/EBGaramond.woff') format('woff');font-weight:400 700;font-display:swap}
+html.dedi27-event{color-scheme:light;--surface:#fff;--paper:#f8f6f9;--cream:#f3edf6;--ink:#22182b;--muted:#53465e;--accent:#532c75;--brand:var(--accent);--line:#cfc2d9;--white:var(--surface);--accent-border:var(--line);--focus:#126373;--button:#532c75;--button-text:white;--input:#fff;--sans:"DEDI Atkinson",system-ui,sans-serif;--serif:"DEDI Garamond",Georgia,serif}
+html.dedi27-event[data-tone="night"]{color-scheme:dark;--paper:#19151e;--surface:#282131;--cream:#221b29;--ink:#f7f1f8;--muted:#d5c9da;--accent:#e4c3fb;--line:#64536e;--accent-border:#a28caf;--focus:#96e7de;--button:#e5c7f5;--button-text:#321e3c;--input:#201925}
+html.dedi27-event[data-contrast="1"]{--paper:#fff;--surface:#fff;--cream:#eef1f5;--ink:#13151a;--muted:#30343b;--accent:#174c74;--line:#76808d;--focus:#182fbd;--button:#174c74;--button-text:#fff;--input:#fff}
+html.dedi27-event[data-tone="night"][data-contrast="1"]{--paper:#14161a;--surface:#1e2128;--cream:#23262e;--ink:#fff;--muted:#edeef5;--accent:#bbdcff;--line:#9299a6;--focus:#c3ddff;--button:#bbdcff;--button-text:#14161a;--input:#171b22}
+html.dedi27-event[data-reading="1"]{--sans:Verdana,Arial,sans-serif;--serif:Verdana,Arial,sans-serif}
+html.dedi27-event[data-text="large"]{font-size:112.5%}
+html.dedi27-event[data-text="larger"]{font-size:125%}
+html.dedi27-event body{--purple:var(--accent);--purple-dark:var(--ink);--text:var(--ink);--border:var(--line);--shadow:none;background:var(--paper)!important;color:var(--ink)!important;font-family:var(--sans)!important;line-height:1.55}
+html.dedi27-event body::before,html.dedi27-event body::after{display:none!important}
+html.dedi27-event[data-reading="1"] body{letter-spacing:.025em;word-spacing:.065em;line-height:1.75}
+html.dedi27-event body>.mast .brand{font-family:var(--serif)!important}
+html.dedi27-event body>.mast .brand img{object-fit:contain}
+html.dedi27-event body>.mast .wrap{padding-inline:0;padding-bottom:0}
+html.dedi27-event body>.mast .discover-mobile{color:inherit}
+html.dedi27-event body>.wrap{width:min(1120px,calc(100% - 48px));max-width:1120px;margin:0 auto;padding:18px 0 42px}
+html.dedi27-event body>.wrap .crumb{color:var(--muted);font-size:.875rem;overflow-wrap:anywhere}
+html.dedi27-event body>.wrap .crumb a,html.dedi27-event body>.wrap footer a{color:var(--accent);text-underline-offset:2px}
+html.dedi27-event body>.wrap #event-detail,html.dedi27-event body>.wrap .authors-presence{max-width:none;background:var(--surface)!important;color:var(--ink)!important;border:1px solid var(--line)!important;border-radius:10px!important;box-shadow:none!important;backdrop-filter:none;padding:clamp(16px,2.4vw,27px);overflow:visible}
+html.dedi27-event body>.wrap #event-detail .detail-body{padding:0;min-width:0}
+html.dedi27-event body>.wrap #event-detail:has(.detail-body){display:grid;grid-template-columns:minmax(0, .66fr) minmax(0,1.34fr);gap:clamp(20px,3vw,34px);align-items:start}
+html.dedi27-event body>.wrap #event-detail:has(.detail-body):not(:has(.detail-image-frame,.detail-image-placeholder,.detail-image)){grid-template-columns:1fr}
+html.dedi27-event body>.wrap #event-detail .detail-image-frame,html.dedi27-event body>.wrap #event-detail .detail-image-placeholder{width:100%;min-width:0;min-height:0;border-radius:8px;overflow:hidden;background:var(--cream)}
+html.dedi27-event body>.wrap #event-detail .detail-image{min-height:0;background:var(--cream);max-height:520px;object-fit:contain}
+html.dedi27-event body>.wrap #event-detail .affiche{display:block;width:auto;max-width:min(100%,520px);max-height:540px;object-fit:contain;margin:16px auto}
+html.dedi27-event body>.wrap :is(h1,h2,h3){font-family:var(--serif)!important;line-height:1.16;color:var(--ink)!important;letter-spacing:-.025em}
+html.dedi27-event body>.wrap #event-detail h1{font-size:clamp(2rem,4vw,3.8rem);margin:.35em 0;overflow-wrap:anywhere}
+html.dedi27-event body>.wrap :is(.meta,.detail-info-grid p,.detail-description,.detail-map-block,.registration-detail,.author-presence-form .author-consent-card){background:var(--cream)!important;color:var(--ink)!important;border:1px solid var(--line)!important;border-radius:8px!important;box-shadow:none!important}
+html.dedi27-event body>.wrap :is(.meta b,.detail-meta,.detail-description,.detail-description p,.desc,.authors-presence-eyebrow,.author-presence-note,.author-presence-form-help){color:var(--ink)!important;font-weight:400;line-height:1.55}
+html.dedi27-event body>.wrap :is(.detail-description,.desc){white-space:pre-line;overflow-wrap:anywhere;padding:14px}
+html.dedi27-event body>.wrap :is(.author-presence-form label,.detail-meta strong,.author-presence-grid label span){color:var(--ink)!important}
+html.dedi27-event body>.wrap .detail-info-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+html.dedi27-event body>.wrap .detail-info-grid p{padding:9px 10px;font-weight:400;overflow-wrap:anywhere}
+html.dedi27-event body>.wrap :is(a,button).btn-primary,html.dedi27-event body>.wrap .cta{background:var(--button)!important;color:var(--button-text)!important;border:1px solid var(--button)!important;border-radius:8px;box-shadow:none!important;font-family:var(--sans)}
+html.dedi27-event body>.wrap :is(a,button).btn-secondary{background:var(--surface)!important;color:var(--accent)!important;border:1px solid var(--accent-border)!important;border-radius:8px;box-shadow:none!important;font-family:var(--sans)}
+html.dedi27-event body>.wrap .badge:not(.registration-badge){background:var(--cream)!important;color:var(--accent)!important;border:1px solid var(--line)}
+html.dedi27-event body>.wrap :is(input,textarea,select):not([type=checkbox]):not([type=radio]),html.dedi27-event .dedi-event-pref-selects select{background:var(--input)!important;color:var(--ink)!important;border:1px solid var(--line)!important;border-radius:8px!important;font:inherit;max-width:100%;min-width:0}
+html.dedi27-event body>.wrap :is(input,textarea)::placeholder{color:var(--muted)!important}
+html.dedi27-event body>.wrap :is(button,input,textarea,select,summary,a):focus-visible,html.dedi27-event .dedi-event-pref-selects select:focus-visible{outline:3px solid var(--focus)!important;outline-offset:3px}
+html.dedi27-event body>.wrap .authors-presence a:not(.btn-primary):not(.btn-secondary){color:var(--accent)}
+html.dedi27-event body>.wrap :is(.author-presence-card,.author-consent-card){background:var(--cream)!important;color:var(--ink)!important;border-color:var(--line)!important;border-radius:8px}
+html.dedi27-event body>.wrap .author-presence-card a{background:var(--surface)!important;color:var(--accent)!important;border-color:var(--line)}
+html.dedi27-event body>.wrap .author-presence-card :is(strong,small){color:var(--ink)!important}
+html.dedi27-event body>.wrap .detail-primary-actions{grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr))}
+html.dedi27-event body>.wrap footer{color:var(--muted);border-top-color:var(--line)}
+html.dedi27-event .a11y-panel .a11y-menu{background:var(--surface)!important;color:var(--ink);border-color:var(--line)}
+html.dedi27-event .a11y-panel .a11y-menu h2{color:var(--ink)!important;font-family:var(--serif)!important}
+html.dedi27-event .a11y-panel .a11y-menu p{color:var(--muted)}
+html.dedi27-event .dedi-event-pref-selects{display:grid;gap:8px;margin:12px 0}
+html.dedi27-event .dedi-event-pref-selects label{display:grid;gap:3px;color:var(--ink);font:700 .88rem/1.35 var(--sans)}
+html.dedi27-event .dedi-event-pref-selects select{min-height:42px}
+@media(max-width:760px){html.dedi27-event body>.wrap{width:calc(100% - 30px);padding-top:12px}html.dedi27-event body>.wrap #event-detail:has(.detail-body){grid-template-columns:minmax(0,1fr)}html.dedi27-event body>.wrap #event-detail .detail-image{max-height:360px}html.dedi27-event body>.wrap .detail-info-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html.dedi27-event *{scroll-behavior:auto!important}}
+/* A missing poster is an empty decorative block, not a feature. Keep the
+   title and practical information visible in the first screen. */
+html.dedi27-event body>.wrap #event-detail:has(.detail-body):has(>.detail-image-placeholder){grid-template-columns:minmax(0,1fr)}
+html.dedi27-event body>.wrap #event-detail>.detail-image-placeholder{display:none}
+html.dedi27-event body>.wrap #event-detail>.detail-image-frame{margin:0}
+html.dedi27-event body>.wrap #event-detail .registration-badge-open{background:#e6f7ed;color:#147a40}
+html.dedi27-event body>.wrap #event-detail .registration-badge-last-days{background:#fff1df;color:#8b4d00}
+html.dedi27-event body>.wrap #event-detail .registration-badge-soon{background:#e9f0ff;color:#315592}
+html.dedi27-event body>.wrap #event-detail :is(.registration-badge-full,.registration-badge-closed){background:#f3edf0;color:#6b5260}
+html.dedi27-event[data-tone="night"] body>.wrap #event-detail .registration-badge-open{background:#143b25;color:#91e6af}
+html.dedi27-event[data-tone="night"] body>.wrap #event-detail .registration-badge-last-days{background:#4c310e;color:#ffd18d}
+html.dedi27-event[data-tone="night"] body>.wrap #event-detail .registration-badge-soon{background:#172f59;color:#aecbff}
+html.dedi27-event[data-tone="night"] body>.wrap #event-detail :is(.registration-badge-full,.registration-badge-closed){background:#392d34;color:#e1cbd7}
+html.dedi27-event body>.wrap #event-detail .registration-badge-cancelled{background:#fdecef;color:#a12d3d}
+html.dedi27-event[data-tone="night"] body>.wrap #event-detail .registration-badge-cancelled{background:#55202a;color:#ffb2bd}
+/* The declaration form keeps the existing required consent and fields,
+   with legible day/night colors and comfortable touch targets. */
+html.dedi27-event body>.wrap #author-presence-form :is(input:not([type=checkbox]):not([type=radio]),select,textarea){min-height:44px;padding:8px 11px}
+html.dedi27-event body>.wrap #author-presence-form input[type=checkbox]{width:19px;height:19px;min-width:19px;accent-color:var(--button);flex:none}
+html.dedi27-event body>.wrap #author-presence-form .legal-consent{background:var(--cream)!important;color:var(--ink)!important;border:1px solid var(--line)!important;border-radius:8px;align-items:flex-start}
+html.dedi27-event body>.wrap #author-presence-form .legal-consent span{color:var(--ink)!important}
+html.dedi27-event body>.wrap #author-presence-form .legal-consent a{color:var(--accent)!important}

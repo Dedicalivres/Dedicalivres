@@ -22,6 +22,55 @@
       state.ambiance = saved.ambiance;
     }
   } catch (e) { /* stockage indisponible : modes non mémorisés */ }
+  // DEDI27 canonical event pages. Do not alter unrelated or historical routes.
+  var event = document.querySelector('article#event-detail[data-event-id]');
+  var canonical = document.querySelector('link[rel="canonical"]');
+  var legacyHeader = document.querySelector('body > header.site');
+  var historical = ['006b3ed2-a845-44d7-8c07-df47ff5e908d','87b344f6-f500-4b87-b19f-5b9e49e4b7f4','db6a095b-b493-4493-bbd8-4e389f48d09b','e4b829d4-5ba5-4082-b16f-5bfaffad5dbe'];
+  var dediEvent = Boolean(event && legacyHeader && canonical && /^\/evenement\/[^/]+\.html$/.test(location.pathname)
+    && new URL(canonical.href).pathname === location.pathname && !historical.includes(event.dataset.eventId));
+  var sharedKey = 'dedi27-13:prefs';
+  var shared = {};
+  var nightQuery = dediEvent && matchMedia('(prefers-color-scheme: dark)');
+  function readShared() {
+    try {
+      var value = JSON.parse(localStorage.getItem(sharedKey) || '{}');
+      if (value && typeof value === 'object' && !Array.isArray(value)) shared = value;
+    } catch (e) {}
+  }
+  function applyShared() {
+    var theme = ['day','night','auto'].includes(shared.theme) ? shared.theme : 'auto';
+    var text = ['normal','large','larger'].includes(shared.text) ? shared.text : 'normal';
+    var tone = theme === 'auto' ? (nightQuery.matches ? 'night' : 'day') : theme;
+    state.soir = tone === 'night';
+    state.dyslexie = shared.reading === true;
+    state.daltonien = shared.contrast === true;
+    Object.assign(document.documentElement.dataset, {tone:tone,text:text,reading:state.dyslexie?'1':'0',contrast:state.daltonien?'1':'0'});
+  }
+  function updateShared(key, value) {
+    shared[key] = value;
+    try { localStorage.setItem(sharedKey, JSON.stringify(shared)); } catch (e) {}
+  }
+  if (dediEvent) {
+    readShared(); applyShared();
+    document.documentElement.classList.add('dedi27-event');
+    // Keep the content and the canonical markup intact. Reuse the live shared navigation CSS.
+    for (var href of ['/dedi27/visuels/canva/menu-vignette.css?v=menu-unifie-01','/dedi27/event-theme.css?v=1']) {
+      var styleLink = document.createElement('link');styleLink.rel='stylesheet';styleLink.href=href;document.head.appendChild(styleLink);
+    }
+    legacyHeader.className = 'mast menu-canva dedi-unified';
+    legacyHeader.innerHTML = "<p class=\"dedi-site-notice\"><strong>Agenda littéraire associatif</strong> · France et francophonie</p><div class=\"wrap mast-in\"><a class=\"brand\" href=\"/#agenda\" aria-label=\"Dédicalivres, accueil\"><img class=\"dedi-brand-logo\" src=\"/assets/brand/logo-3d-clair.webp\" width=\"93\" height=\"76\" alt=\"\" decoding=\"async\"><span>Dédicalivres</span></a><nav aria-label=\"Navigation principale\"><a class=\"mast-action\" data-nav=\"agenda\" aria-current=\"page\" href=\"/#agenda\">Agenda</a><a class=\"mast-action radar-nav\" href=\"/radar/?vue=site\" aria-label=\"Mon Radar\"><svg class=\"radar-target\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 12L19.1 4.9A10 10 0 0 1 22 12Z\" fill=\"currentColor\" fill-opacity=\".12\" stroke=\"none\"/><circle cx=\"12\" cy=\"12\" r=\"10\"/><circle cx=\"12\" cy=\"12\" r=\"6.4\"/><circle cx=\"12\" cy=\"12\" r=\"2.6\"/><path d=\"M12 12L19.1 4.9\"/><circle cx=\"16.9\" cy=\"14.9\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/></svg>Mon Radar</a><a class=\"optional\" data-nav=\"candidatures\" href=\"/#candidatures\">Candidater à un salon</a><a class=\"mast-action\" data-nav=\"contribuer\" href=\"/#contribuer\">Contribuer</a><a data-nav=\"autrices-auteurs\" data-nav-discover href=\"/#autrices-auteurs\">Autrices et auteurs</a><a data-nav=\"partenaires\" data-nav-discover href=\"/#partenaires\">Partenaires</a><button type=\"button\" class=\"access-button mast-action a11y-nav-btn\" aria-controls=\"a11y-menu\" aria-expanded=\"false\">Accessibilité</button></nav></div><div class=\"wrap discover-mobile\"><a href=\"/#reperes\">Mes repères</a><a href=\"/#archives\">Archives 2026</a></div>";
+    // The local Radar receives the same theme but its existing installer links are retained.
+    document.addEventListener('click', function(e) {
+      var a = e.target.closest && e.target.closest('a[href]');
+      if (!a) return;
+      var u = new URL(a.href, location.href);
+      if (u.origin===location.origin && u.pathname.startsWith('/radar/')) {
+        u.searchParams.set('dtheme', shared.theme||'auto');
+        a.href = u.href;
+      }
+    });
+  }
   applyState();
 
   function applyState() {
@@ -102,7 +151,8 @@
 
     /* Entr\u00e9e \u00ab Confort \u00bb dans le menu du header ; le bouton
        flottant ne sert que de repli si le header est absent. */
-    var nav = document.querySelector(".header nav");
+    var header = dediEvent ? legacyHeader : document.querySelector(".header");
+    var nav = header && header.querySelector("nav");
     var navBtn = nav && nav.querySelector(".a11y-nav-btn");
     if (nav) {
       panel.classList.add("a11y-panel--nav");
@@ -144,6 +194,27 @@
         chip.setAttribute("aria-pressed", chip.dataset.ambiance === state.ambiance ? "true" : "false");
       });
     }
+    var themeSelect, textSelect, syncEventPrefs;
+    if (dediEvent) {
+      var selectors = document.createElement('div');
+      selectors.className = 'dedi-event-pref-selects';
+      selectors.innerHTML = '<label>Ambiance<select id="dedi-event-theme"><option value="auto">Automatique (appareil)</option><option value="day">Jour</option><option value="night">Nuit</option></select></label><label>Taille du texte<select id="dedi-event-text"><option value="normal">Normale</option><option value="large">Agrandie</option><option value="larger">Très grande</option></select></label>';
+      menu.insertBefore(selectors,menu.querySelector('.a11y-option'));
+      themeSelect = selectors.querySelector('#dedi-event-theme');
+      textSelect = selectors.querySelector('#dedi-event-text');
+      // Keep the older comfort modes, and align their stored equivalents with DEDI27.
+      themeSelect.addEventListener('change', function(){updateShared('theme',themeSelect.value);syncEventPrefs();});
+      textSelect.addEventListener('change', function(){updateShared('text',textSelect.value);syncEventPrefs();});
+      syncEventPrefs = function(){
+        applyShared();applyState();refreshButtons();
+        themeSelect.value = ['auto','day','night'].includes(shared.theme)?shared.theme:'auto';
+        textSelect.value = ['normal','large','larger'].includes(shared.text)?shared.text:'normal';
+      };
+      nightQuery.addEventListener && nightQuery.addEventListener('change',syncEventPrefs);
+      window.addEventListener('storage',function(e){if(e.key===sharedKey||e.key===null){readShared();syncEventPrefs();}});
+      window.addEventListener('pageshow',function(){readShared();syncEventPrefs();});
+      syncEventPrefs();
+    }
     refreshButtons();
 
     chips.forEach(function (chip) {
@@ -167,12 +238,12 @@
     }
     function positionMenu() {
       if (!navBtn) return;
-      var bottom = document.querySelector(".header").getBoundingClientRect().bottom;
+      var bottom = header.getBoundingClientRect().bottom;
       var top = Math.max(8, bottom + 8);
       panel.style.top = top + "px";
       menu.style.maxHeight = Math.max(80, window.innerHeight - top - 12) + "px";
     }
-    if (navBtn && "ResizeObserver" in window) new ResizeObserver(function () { if (!menu.hidden) positionMenu(); }).observe(document.querySelector(".header"));
+    if (navBtn && "ResizeObserver" in window) new ResizeObserver(function () { if (!menu.hidden) positionMenu(); }).observe(header);
     window.addEventListener("resize", function () { if (!menu.hidden) positionMenu(); });
     window.addEventListener("scroll", function () { if (!menu.hidden) positionMenu(); }, { passive: true });
     function flip() { setOpen(!panel.classList.contains("is-open")); }
@@ -223,6 +294,12 @@
       btn.addEventListener("click", function () {
         var mode = btn.dataset.mode;
         state[mode] = !state[mode];
+        if (dediEvent) {
+          if (mode === 'soir') updateShared('theme',state.soir?'night':'day');
+          if (mode === 'dyslexie') updateShared('reading',state.dyslexie);
+          if (mode === 'daltonien') updateShared('contrast',state.daltonien);
+          syncEventPrefs();
+        }
         applyState();
         save();
         refreshButtons();
