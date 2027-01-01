@@ -1365,8 +1365,9 @@ function profile(slug){
  const a=discoveryState?.authors.find(a=>a.slug===slug);
  if(!a){main.innerHTML=discoveryHeader(discoveryState===null?'Chargement du profil…':'Profil introuvable','Consulte les profils de l’annuaire.')+'<a class="text-link" href="#autrices-auteurs">← Revenir à l’annuaire</a>';return;}
  main.innerHTML='<div class="author-page"><p><a class="back" href="#autrices-auteurs">← Autrices et auteurs</a></p><article class="author-magazine">'+
- (a.portrait?'<div class="author-visual"><img class="author-avatar" src="'+esc(a.portrait)+'" alt="'+esc('Portrait de '+a.name)+'" decoding="async" referrerpolicy="no-referrer"></div>':'')+
+ (a.portrait?'<div class="author-visual"><img class="author-avatar" src="'+esc(a.portrait)+'" alt="'+esc(typeof a.visualLabel==='string'&&a.visualLabel?a.visualLabel:'Portrait de '+a.name)+'" decoding="async" referrerpolicy="no-referrer"></div>':'')+
  '<div class="author-profile-content"><p class="kicker">Portrait littéraire</p><h1>'+esc(a.name)+'</h1>'+
+ (typeof a.visualLabel==='string'&&a.visualLabel?'<p class="note-mini">'+esc(a.visualLabel)+'</p>':'')+
  (a.bio?'<section class="author-bio"><h2>À propos</h2><p>'+esc(a.bio)+'</p></section>':'<p class="note-mini">Biographie non renseignée dans l’annuaire public.</p>')+
  '<p class="note-mini">Sélection des rencontres concordantes avec les fiches publiques. D’autres présences peuvent être en cours de vérification.</p>'+
  '<a class="text-link" href="'+officialAuthors+encodeURIComponent(a.slug)+'/" target="_blank" rel="noopener noreferrer">Voir la fiche officielle et ses liens →</a><div class="actions">'+bookmarkButton('author',a.slug,savedAuthors.has(a.slug))+'</div>'+bookmarkStatus()+'</div></article>'+
