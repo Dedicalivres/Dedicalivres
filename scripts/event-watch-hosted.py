@@ -1,4 +1,4 @@
-import argparse, base64, datetime as dt, hashlib, http.client, ipaddress, json, re, socket, ssl, unicodedata
+import argparse, base64, datetime as dt, hashlib, http.client, ipaddress, json, re, socket, ssl, unicodedata, time
 from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
@@ -6,7 +6,7 @@ from urllib.parse import urlsplit, urlencode
 from zoneinfo import ZoneInfo
 from event_watch_adapters import observe
 UTC=dt.timezone.utc
-VERSION="event-watch-hosted-2"
+VERSION="event-watch-hosted-3"
 DB="pwyetrqyiaxpzjrafpvb.supabase.co"
 MAX_BYTES=2_000_000
 MAX_HTTP=20
@@ -32,14 +32,47 @@ def public_ips(host):
     addresses=sorted({x[4][0] for x in socket.getaddrinfo(host,443,type=socket.SOCK_STREAM)})
     if not addresses or any(not ipaddress.ip_address(a).is_global or ipaddress.ip_address(a).is_multicast for a in addresses): raise ValueError("DNS non public")
     return addresses
+def connection_candidates(addresses):
+    """Prefer IPv4 on runners; use at most two validated numeric endpoints."""
+    parsed=[ipaddress.ip_address(a) for a in addresses]
+    if not parsed or any(not x.is_global or x.is_multicast for x in parsed):raise ValueError("DNS non public")
+    v4=sorted({str(x) for x in parsed if x.version==4})
+    v6=sorted({str(x) for x in parsed if x.version==6})
+    if v4 and v6:return [v4[0],v6[0]]
+    return (v4 or v6)[:2]
 class PinnedHTTPS(http.client.HTTPSConnection):
+    def __init__(self,*args,**kwargs):
+        super().__init__(*args,**kwargs)
+        self.tcp_attempts=0;self.tcp_failures=0;self.connected_family=None
     def connect(self):
-        addr=public_ips(self.host)[0]
-        sock=socket.create_connection((addr,443), self.timeout)
-        try: self.sock=ssl.create_default_context().wrap_socket(sock,server_hostname=self.host)
-        except Exception: sock.close(); raise
+        candidates=connection_candidates(public_ips(self.host))
+        deadline=time.monotonic()+float(self.timeout)
+        last=None
+        for i,addr in enumerate(candidates):
+            remaining=deadline-time.monotonic()
+            if remaining<=0:break
+            # Numeric IP from the *single* validated DNS snapshot. No HTTP request
+            # has been sent yet; retry only failure to establish the TCP socket.
+            self.tcp_attempts+=1
+            try:
+                sock=socket.create_connection((addr,443), min(remaining,4.0) if i+1<len(candidates) else remaining)
+            except OSError as err:
+                self.tcp_failures+=1; last=err;continue
+            self.connected_family=ipaddress.ip_address(addr).version
+            try:
+                sock.settimeout(max(.1,deadline-time.monotonic()))
+                self.sock=ssl.create_default_context().wrap_socket(sock,server_hostname=self.host)
+                self.sock.settimeout(self.timeout)
+                return
+            except Exception:
+                sock.close()
+                # TLS/certificate errors are authoritative; do not retry an
+                # alternate address, downgrade, or disable verification.
+                raise
+        if last is not None:raise last
+        raise TimeoutError("budget connexion épuisé")
 class Reader:
-    def __init__(self): self.count=0
+    def __init__(self): self.count=0;self.transport=Counter()
     def get(self,url,headers=None,kind="html",trusted_db=False):
         if self.count>=MAX_HTTP: raise ValueError("budget HTTP atteint")
         u=urlsplit(url)
@@ -57,7 +90,11 @@ class Reader:
             b=r.read(MAX_BYTES+1)
             if len(b)>MAX_BYTES: raise ValueError("réponse trop volumineuse")
             return b.decode(r.headers.get_content_charset() or "utf-8",errors="replace")
-        finally: conn.close()
+        finally:
+            self.transport['tcp_attempts']+=conn.tcp_attempts
+            self.transport['tcp_failures']+=conn.tcp_failures
+            if conn.connected_family:self.transport['connected_ipv'+str(conn.connected_family)]+=1
+            conn.close()
 class LD(HTMLParser):
     def __init__(self): super().__init__(convert_charrefs=False); self.active=False; self.buf=[]; self.objects=[]
     def handle_starttag(self,tag,attrs):
@@ -209,7 +246,7 @@ def scan(reader,rows,public_ids,today,limit,offset,started):
             signals,status=analyze(e,cache[url],now()); changes.extend(signals)
         except (ValueError,OSError,http.client.HTTPException,ssl.SSLError,RecursionError,LookupError) as err: status="lecture non concluante : "+str(err)[:160]
         results.append({"id":e["id"],"title":e["title"],"date":e["start_date"],"source":url,"result":status})
-    return dict(ok=True,mode="controlled",started_at=started,finished_at=now(),publication=False,sqlite_write=False,network_http=reader.count,summary=dict(changes=len(changes),monitored=len(results),catalogue_public=len(public_ids),catalogue_db=len(rows),eligible=len(eligible),excluded=dict(excluded),offset=offset,outcomes=dict(Counter(x["result"].split(" : ")[0] for x in results)),strict_scope="Annulation, report, nouvelle date, JSON-LD exact, titre explicite avec date/commune, ou adaptateurs de sources identifiées"),changes=changes,coverage=results)
+    return dict(ok=True,mode="controlled",started_at=started,finished_at=now(),publication=False,sqlite_write=False,network_http=reader.count,summary=dict(changes=len(changes),monitored=len(results),catalogue_public=len(public_ids),catalogue_db=len(rows),eligible=len(eligible),excluded=dict(excluded),offset=offset,transport=dict(getattr(reader,"transport",{})),outcomes=dict(Counter(x["result"].split(" : ")[0] for x in results)),strict_scope="Annulation, report, nouvelle date, JSON-LD exact, titre explicite avec date/commune, ou adaptateurs de sources identifiées"),changes=changes,coverage=results)
 def main():
     p=argparse.ArgumentParser();p.add_argument("--config",default="config.js");p.add_argument("--catalogue",default="dedi27/catalogue-index.json");p.add_argument("--limit",type=int,default=10);p.add_argument("--offset",type=int,default=0);p.add_argument("--output",required=True);a=p.parse_args()
     if not 1<=a.limit<=19 or a.offset<0: p.error("limite 1..19 et offset positif")
