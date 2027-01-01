@@ -1,0 +1,29 @@
+name: REL-04 superviseur des validations humaines
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '*/5 * * * *'
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: dedicalivres-rel04-supervisor
+  cancel-in-progress: false
+jobs:
+  supervise:
+    if: github.ref == 'refs/heads/main' && vars.REL04_ENABLED == 'true' && vars.PUBLICATION_AUTOMATION_ENABLED == 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+      SUPABASE_URL: https://pwyetrqyiaxpzjrafpvb.supabase.co
+      SUPABASE_SECRET_KEY: ${{ secrets.DEDICALIVRES_SUPABASE_SECRET_KEY }}
+      REL04_ENABLED: ${{ vars.REL04_ENABLED }}
+      PUBLICATION_AUTOMATION_ENABLED: ${{ vars.PUBLICATION_AUTOMATION_ENABLED }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - run: node scripts/rel04-supervisor.mjs
+

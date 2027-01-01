@@ -7,6 +7,7 @@ import {
 } from "node:crypto";
 
 import fs from "node:fs";
+import {execFileSync} from "node:child_process";
 
 
 const SUPABASE_URL =
@@ -32,6 +33,7 @@ const MANUAL_MODE = process.env.PUBLICATION_MANUAL_MODE || "";
 const MANUAL_IDS = process.env.PUBLICATION_MANUAL_JOB_IDS || "";
 const MANUAL_FINGERPRINT = process.env.PUBLICATION_MANUAL_FINGERPRINT || "";
 const MANUAL_CONFIRMATION = process.env.PUBLICATION_MANUAL_CONFIRMATION || "";
+const REL04_TICKET = process.env.PUBLICATION_REL04_TICKET || "";
 
 const DOUAI_JOB = {
   id: "af1a386a-1b9d-4eeb-b162-6b34c32d667b",
@@ -447,7 +449,33 @@ async function canaryIncident() {
   console.log(`CANARY : incident enregistré pour le run ${runId}`);
 }
 
+async function rel04Check() {
+  if (!REL04_TICKET) return;
+  if (!/^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/.test(REL04_TICKET)
+      || process.env.GITHUB_EVENT_NAME !== "workflow_dispatch"
+      || process.env.GITHUB_RUN_ATTEMPT !== "1" || MANUAL_MODE !== "execute"
+      || process.env.PUBLICATION_AUTOMATION_ENABLED !== "false" || process.env.REL04_ENABLED !== "true"
+      || PREACTIVATION_TEST || P0_RECOVERY || DOUAI_MANUAL
+      || process.env.PUBLICATION_BRIVE_EDIT_AUTHORIZATION || process.env.PUBLICATION_TEST_UNPUBLISH_AUTHORIZATION
+      || !Number.isSafeInteger(Number(process.env.GITHUB_RUN_ID))) throw Error("STOP REL04 : contexte invalide");
+  // Child can start before dispatch response has been persisted by supervisor.
+  for (let i=0;i<15;i++) {
+    const s=await rpc("rel04_status",{}), b=s?.active;
+    if (!s?.armed || s.halted || b?.ticket!==REL04_TICKET) throw Error("STOP REL04 : ticket non actif");
+    if (b.phase==="execute_running" && b.execute_run===Number(process.env.GITHUB_RUN_ID)
+        && b.fingerprint===MANUAL_FINGERPRINT && JSON.stringify(b.ids)===JSON.stringify(selectedIds())) {
+      const head=execFileSync("git",["rev-parse","HEAD"],{encoding:"utf8"}).trim();
+      if(head!==b.head_sha || process.env.GITHUB_SHA!==b.head_sha) throw Error("STOP REL04 : HEAD checkouté différent");
+      return;
+    }
+    if (b.phase!=="execute_dispatching") break;
+    await new Promise(resolve=>setTimeout(resolve,2000));
+  }
+  throw Error("STOP REL04 : identité run ou empreinte incompatible");
+}
+
 async function preflight() {
+  await rel04Check();
   if (MANUAL_MODE === "execute") {
     await selectedBatch(true);
     setOutput("has_pending", "true");
@@ -582,12 +610,13 @@ async function claimSelected() {
     const {approval}=await import('./dedi27-publication.mjs');
     fs.appendFileSync(process.env.GITHUB_ENV,'DEDI27_APPROVED='+approval(events)+'\n');
   }
-  const batchId = brive?.batch_id || retirement?.retry?.new_batch_id || randomUUID();
+  if (REL04_TICKET) await rel04Check();
+  const batchId = REL04_TICKET || brive?.batch_id || retirement?.retry?.new_batch_id || randomUUID();
   let claimed;
   try {
-    claimed = await rpc("claim_event_publication_batch", {
-      p_expected: jobs, p_batch_id: batchId,
-    });
+    claimed = REL04_TICKET
+      ? await rpc("rel04_claim", {p_ticket:REL04_TICKET,p_run:Number(process.env.GITHUB_RUN_ID),p_fingerprint:MANUAL_FINGERPRINT,p_expected:jobs})
+      : await rpc("claim_event_publication_batch", {p_expected: jobs, p_batch_id: batchId});
   } catch {
     throw new Error("STOP manuel : réservation RPC refusée ; vérifier les statuts avant toute reprise");
   }

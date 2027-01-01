@@ -50,6 +50,11 @@ on:
         required: false
         type: string
 
+      rel04_ticket:
+        description: "REL-04 autonomous admitted batch ticket; reserved by supervisor only"
+        required: false
+        type: string
+
       manual_confirmation:
         description: "Type EXECUTE to confirm real publication (EXECUTE only)"
         required: false
@@ -150,6 +155,12 @@ jobs:
 
       PUBLICATION_MANUAL_FINGERPRINT:
         ${{ inputs.manual_preview_fingerprint }}
+
+      PUBLICATION_REL04_TICKET:
+        ${{ inputs.rel04_ticket }}
+
+      REL04_ENABLED:
+        ${{ vars.REL04_ENABLED }}
 
       PUBLICATION_MANUAL_CONFIRMATION:
         ${{ inputs.manual_confirmation }}
