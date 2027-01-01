@@ -1418,13 +1418,8 @@ function refreshAgendaDay(){
  for(const e of events)e.week=e.startISO<=sun&&e.endISO>=sat;
 }
 function catalogueStatus(asOf,count,now=new Date(),cached=false){
- const received=new Date(asOf);
- if(!Number.isFinite(received.getTime()))return 'Date du relevé indisponible. Vérifie la fiche officielle avant tout déplacement.';
- const moment=new Intl.DateTimeFormat('fr-FR',{dateStyle:'short',timeStyle:'short',timeZone:'Europe/Paris'}).format(received);
- const stale=now-received>=86400000;
- const prefix=cached?'Copie hors connexion':'Copie locale · catalogue non actualisé en direct';
- return prefix+' · relevé du '+moment+' (Paris) · '+count+' rencontre'+(count===1?'':'s')+' dans le relevé.'+
- (cached||stale?' Vérifie la fiche officielle avant tout déplacement.':'');
+ if(!Number.isFinite(new Date(asOf).getTime()))return 'Date du dernier relevé indisponible. Consulte la fiche officielle avant de te déplacer.';
+ return cached?'Connexion indisponible : les dernières rencontres connues restent affichées. Consulte la fiche officielle avant de te déplacer.':'';
 }
 function aroundWeekend(today){
  const d=civil(today), wd=d.getUTCDay();
@@ -1544,8 +1539,10 @@ async function loadCatalogue(){
   const cached=response.headers.get('X-DEDI27-Origine')==='cache';
   status.dataset.cache=cached?'1':'0';
   status.textContent=catalogueStatus(doc.asOf,doc.events.length,new Date(),cached);
+  status.hidden=!status.textContent;
   ready=true;route(false);loadDiscovery();
  }catch{
+  status.hidden=false;
   status.dataset.cache='1';
   if(ready&&events.length){
    status.textContent='Actualisation indisponible. Le dernier relevé vérifié reste affiché. Consulte la fiche officielle avant de te déplacer.';
