@@ -28,6 +28,21 @@ function publicPortrait(author) {
   return author.avatar_url;
 }
 
+// Visual metadata belongs to the exact reference; a later V11 edit must never
+// inherit the label of an earlier cover. The known authorized legacy cover is
+// kept until its reference changes, without describing the book as a portrait.
+const melissaLegacyCover = "https://pub-45a59368068e48578d3b1a1bb519c543.r2.dev/author-portraits/2027/01/1798823473865-cd302e19-78fa-4df3-b319-81a2728517c2.jpg";
+export function publicVisual(author) {
+  const url = publicPortrait(author);
+  const matching = author.avatar_url && author.avatar_visual_ref === author.avatar_url
+    && ["portrait","oeuvre"].includes(author.avatar_visual_kind)
+    && clean(author.avatar_visual_alt);
+  if (matching) return { url, kind:author.avatar_visual_kind, label:clean(author.avatar_visual_alt) };
+  if (author.slug === "melissa-van" && url === melissaLegacyCover)
+    return { url, kind:"oeuvre", label:"Illustration : Chroniques d’une survivante, de Mélissa Van" };
+  return { url, kind:"portrait", label:null };
+}
+
 export function canonicalUrl(slug) {
   return `${SITE_URL}/auteurs/${encodeURIComponent(clean(slug))}/`;
 }
@@ -127,7 +142,8 @@ export function renderAuthorStaticPage({ baseHtml, author, events, generatedAt }
   const eventCount = groups.ongoing.length + groups.upcoming.length + groups.past.length;
   const description = seoDescription(author, eventCount);
   const title = `${name} — dédicaces, salons et rencontres | Dédicalivres`;
-  const portrait = publicPortrait(author);
+  const visual = publicVisual(author);
+  const portrait = visual.url;
   const image = validPublicUrl(portrait) ? portrait : `${SITE_URL}/logo.png`;
   const sameAs = [...new Set([author.website, author.shop_url].filter(validPublicUrl))];
   const person = {
@@ -138,7 +154,7 @@ export function renderAuthorStaticPage({ baseHtml, author, events, generatedAt }
     url: canonical,
     description
   };
-  if (image) person.image = image;
+  if (image && visual.kind !== "oeuvre") person.image = image;
   if (clean(author.location)) person.homeLocation = clean(author.location);
   if (sameAs.length) person.sameAs = sameAs;
   const breadcrumb = {
@@ -159,8 +175,8 @@ export function renderAuthorStaticPage({ baseHtml, author, events, generatedAt }
   const main = `<main class="container section" data-generated-author-page="true" data-author-slug="${escapeHtml(slug)}">
     <nav class="detail-back-link" aria-label="Fil d’Ariane"><a href="/">Accueil</a><span aria-hidden="true"> › </span><a href="/auteurs/">${escapeHtml(directoryLabel)}</a><span aria-hidden="true"> › </span><span>${escapeHtml(name)}</span></nav>
     <article class="author-profile"><div class="author-profile-inner">
-      <div class="author-visual">${portrait ? `<img class="author-avatar" src="${escapeHtml(portrait)}" alt="${escapeHtml(name)}" />` : `<div class="author-avatar-placeholder">${escapeHtml(initials)}</div>`}<div class="author-visual-wash" aria-hidden="true"></div></div>
-      <div class="author-profile-content"><div class="author-editorial-heading"><p class="author-kicker">${escapeHtml(profileLabel)}</p><h1 class="author-title">${escapeHtml(name)}</h1>${author.location ? `<p class="author-location">📍 ${escapeHtml(author.location)}</p>` : ""}</div>
+      <div class="author-visual">${portrait ? `<img class="author-avatar" src="${escapeHtml(portrait)}" alt="${escapeHtml(visual.label || name)}" />` : `<div class="author-avatar-placeholder">${escapeHtml(initials)}</div>`}<div class="author-visual-wash" aria-hidden="true"></div></div>
+      <div class="author-profile-content"><div class="author-editorial-heading"><p class="author-kicker">${escapeHtml(profileLabel)}</p><h1 class="author-title">${escapeHtml(name)}</h1>${author.location ? `<p class="author-location">📍 ${escapeHtml(author.location)}</p>` : ""}</div>${visual.label && visual.kind === "oeuvre" ? `<p class="author-note" data-author-visual-label="true">${escapeHtml(visual.label)}</p>` : ""}
       <div class="author-bio">${author.bio ? `<p>${escapeHtml(author.bio)}</p>` : `<p>Biographie à enrichir.</p>`}</div>
       <div class="author-actions">${sameAs.map((url, index) => `<a class="${index ? "btn-secondary" : "btn-primary author-action-primary"}" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${index ? "Boutique / précommande" : "Vitrine / profil"}</a>`).join("")}<a class="btn-secondary" href="/#agenda">Voir l’agenda</a></div>
       <p class="author-note"><span>Historique des présences indiquées sur Dédicalivres, sous contrôle de modération.</span></p></div>
@@ -183,7 +199,7 @@ export function renderAuthorStaticPage({ baseHtml, author, events, generatedAt }
     .replace(/<meta id="author-twitter-title"[^>]*>/, `<meta name="twitter:title" content="${escapeHtml(title)}" />`)
     .replace(/<meta id="author-twitter-description"[^>]*>/, `<meta name="twitter:description" content="${escapeHtml(description)}" />`)
     .replace(/<meta id="author-twitter-image"[^>]*>/, `<meta name="twitter:image" content="${escapeHtml(image)}" />`)
-    .replace("</head>", `<script type="application/ld+json">${JSON.stringify(person)}</script>\n<script type="application/ld+json">${JSON.stringify(breadcrumb)}</script>\n</head>`)
+    .replace("</head>", `<script type="application/ld+json">${JSON.stringify(person).replace(/</g,"\\u003c")}</script>\n<script type="application/ld+json">${JSON.stringify(breadcrumb).replace(/</g,"\\u003c")}</script>\n</head>`)
     .replace(/<main[\s\S]*?<\/main>/, main)
     .replace(/<script\b[^>]*src="[^"]+"[^>]*><\/script>/g, "")
     .replace(/\s+(href|src|srcset)="(?!https?:|mailto:|#|\/)([^"]+)"/g, ' $1="/$2"')
@@ -202,11 +218,12 @@ export function renderAuthorIndexPage({ baseHtml, authors }) {
     .filter((author) => author?.validated === true && author?.published === true && !author?.merged_into && clean(author?.slug))
     .sort((a, b) => clean(a.pseudo).localeCompare(clean(b.pseudo), "fr", { sensitivity: "base" }));
   const cards = publishedAuthors.map((author) => {
-    const portrait = publicPortrait(author);
+    const visual = publicVisual(author);
+    const portrait = visual.url;
     const name = clean(author.pseudo || "Profil littéraire");
     const initials = name.split(/\s+/).slice(0, 2).map((part) => part[0] || "").join("").toUpperCase();
     return `<article class="event-card author-index-card">
-      ${portrait ? `<img class="card-image" src="${escapeHtml(portrait)}" alt="Portrait de ${escapeHtml(name)}" loading="lazy" />` : `<div class="card-image author-avatar-placeholder" aria-hidden="true">${escapeHtml(initials)}</div>`}
+      ${portrait ? `<img class="card-image" src="${escapeHtml(portrait)}" alt="${escapeHtml(visual.label || ("Portrait de " + name))}" loading="lazy" />` : `<div class="card-image author-avatar-placeholder" aria-hidden="true">${escapeHtml(initials)}</div>`}
       <div class="card-body">
         <h2 class="card-title">${escapeHtml(name)}</h2>
         ${clean(author.location) ? `<div class="card-meta"><span>📍 ${escapeHtml(author.location)}</span></div>` : ""}
@@ -238,7 +255,7 @@ export function renderAuthorIndexPage({ baseHtml, authors }) {
     .replace(/<meta property="og:type" content="profile" \/>/, `<meta property="og:type" content="website" />`)
     .replace(/<meta id="author-twitter-title"[^>]*>/, `<meta name="twitter:title" content="${escapeHtml(title)}" />`)
     .replace(/<meta id="author-twitter-description"[^>]*>/, `<meta name="twitter:description" content="${escapeHtml(description)}" />`)
-    .replace("</head>", `<script type="application/ld+json">${JSON.stringify(breadcrumb)}</script>\n</head>`)
+    .replace("</head>", `<script type="application/ld+json">${JSON.stringify(breadcrumb).replace(/</g,"\\u003c")}</script>\n</head>`)
     .replace(/<main[\s\S]*?<\/main>/, main)
     .replace(/<script\b[^>]*src="[^"]+"[^>]*><\/script>/g, "")
     .replace(/\s+(href|src|srcset)="(?!https?:|mailto:|#|\/)([^"]+)"/g, ' $1="/$2"')
@@ -251,7 +268,7 @@ export function renderAuthorIndexPage({ baseHtml, authors }) {
 export async function fetchPublicAuthorCatalog({ supabaseUrl, supabaseAnonKey, fetchImpl = fetch }) {
   const headers = { apikey: supabaseAnonKey, Authorization: `Bearer ${supabaseAnonKey}` };
   const authorQuery = new URLSearchParams({
-    select: "id,pseudo,slug,website,bio,avatar_url,location,shop_url,profile_type,validated,published,published_at,merged_into",
+    select: "id,pseudo,slug,website,bio,avatar_url,avatar_visual_kind,avatar_visual_alt,avatar_visual_ref,location,shop_url,profile_type,validated,published,published_at,merged_into",
     validated: "eq.true",
     published: "eq.true",
     merged_into: "is.null",

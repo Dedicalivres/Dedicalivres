@@ -1,0 +1,27 @@
+import assert from 'node:assert/strict';import fs from 'node:fs';import {projectAuthorEditorial} from './project-author-editorial.mjs';
+const read=p=>fs.readFileSync(p,'utf8');
+const baseHtml=read('author.html'),canonicalHtml=read('auteurs/melissa-van/index.html'),indexHtml=read('auteurs/index.html'),discoveryJson=read('dedi27/decouvrir-public.json');
+const catalog=JSON.parse(discoveryJson),orig=catalog.authors.find(a=>a.slug==='melissa-van');
+const before={id:'71000000-0000-4000-8000-000000000010',slug:orig.slug,pseudo:orig.name,bio:orig.bio,location:'Cholet',website:'https://www.lelivre-et-laplume.com/product-page/chronique-dune-survivante',shop_url:null,profile_type:'author',avatar_url:orig.portrait,validated:true,published:true,merged_into:null,published_at:'2026-12-01T10:00:00Z',updated_at:'2027-01-01T10:00:00Z'};
+const after={...before,pseudo:'Zelda Test Fictif',bio:'Texte de correction fictif <sans HTML>',location:'Ville fictive',website:'https://auteur.example/nouveau',shop_url:'https://boutique.example/livre',profile_type:'hybrid',updated_at:'2027-01-01T11:00:00Z'};
+const args={baseHtml,canonicalHtml,indexHtml,discoveryJson,before,after,referenceDate:'2027-01-01'};
+const out=projectAuthorEditorial(args);assert.deepEqual(Object.keys(out),['auteurs/melissa-van/index.html','auteurs/index.html','dedi27/decouvrir-public.json']);
+const page=out['auteurs/melissa-van/index.html'],index=out['auteurs/index.html'],data=JSON.parse(out['dedi27/decouvrir-public.json']);
+assert.ok(page.includes('Zelda Test Fictif'));assert.ok(page.includes('Texte de correction fictif &lt;sans HTML&gt;'));assert.ok(!page.includes('Texte de correction fictif <sans HTML>'));assert.ok(page.includes('https://auteur.example/nouveau'));assert.ok(page.includes('https://boutique.example/livre'));assert.ok(page.includes('Profil hybride'));assert.ok(page.includes('Ville fictive'));assert.ok(page.includes('href="https://dedicalivres.fr/auteurs/melissa-van/"'));
+const image=s=>s.match(/<div class="author-visual">[\s\S]*?<div class="author-visual-wash" aria-hidden="true"><\/div><\/div>/)[0];
+assert.equal(image(page),image(canonicalHtml));assert.ok(page.includes(orig.visualLabel));assert.equal(page.slice(page.indexOf('<section id="author-ongoing-section"')),canonicalHtml.slice(canonicalHtml.indexOf('<section id="author-ongoing-section"')));
+const cards=s=>[...s.matchAll(/<article class="event-card author-index-card">[\s\S]*?<\/article>/g)].map(m=>m[0]);assert.deepEqual(cards(index).filter(c=>!c.includes('/auteurs/melissa-van/')),cards(indexHtml).filter(c=>!c.includes('/auteurs/melissa-van/')));assert.ok(cards(index).at(-1).includes('/auteurs/melissa-van/'));
+assert.deepEqual(data.authors.filter(x=>x.slug!==before.slug),catalog.authors.filter(x=>x.slug!==before.slug));assert.deepEqual(data.links,catalog.links);assert.deepEqual(data.campaigns,catalog.campaigns);assert.equal(data.authors.at(-1).slug,before.slug);assert.equal(data.authors.at(-1).visualLabel,orig.visualLabel);
+console.log('PASS cible exacte, SEO, bio, identité, liens, localisation, ordre annuaire, visualLabel et autres auteurs/présences préservés');
+for(const variant of [{...args,after:{...after,slug:'autre-slug'}},{...args,after:{...after,avatar_url:'https://exemple.invalid/image'}},{...args,after:{...after,published:false}},{...args,before:{...before,bio:'Ancienne valeur contradictoire'}}])assert.throws(()=>projectAuthorEditorial(variant),/STOP/);
+console.log('PASS changement de slug, visuel ou état hors portée et ancienne source contradictoire bloqués');
+const back=projectAuthorEditorial({...args,canonicalHtml:page,indexHtml:index,discoveryJson:out['dedi27/decouvrir-public.json'],before:after,after:before});
+assert.equal(back['auteurs/melissa-van/index.html'],canonicalHtml);assert.equal(back['auteurs/index.html'],indexHtml);assert.equal(back['dedi27/decouvrir-public.json'],discoveryJson);
+console.log('PASS retour exact trois fichiers, sans réécriture des autres profils');
+const onlyBio={...before,bio:'Bio seule fictive'};const standalone=projectAuthorEditorial({...args,after:onlyBio});
+assert.equal(standalone['auteurs/index.html'],indexHtml);assert.equal(JSON.parse(standalone['dedi27/decouvrir-public.json']).authors.find(a=>a.slug===before.slug).bio,onlyBio.bio);
+console.log('PASS correction bio seule : index byte-identique');
+
+const hostile=projectAuthorEditorial({...args,after:{...before,bio:'Texte </script><img src=x> de test'}});
+assert.ok(!hostile['auteurs/melissa-van/index.html'].includes('</script><img src=x>'));
+assert.ok(hostile['auteurs/melissa-van/index.html'].includes('\\u003c/script>\\u003cimg src=x>'));console.log('PASS JSON-LD texte hostile neutralisé dans la projection ciblée');

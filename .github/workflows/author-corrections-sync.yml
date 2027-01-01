@@ -1,0 +1,34 @@
+name: Synchroniser corrections auteurs validées (pilote OFF)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+permissions:
+  contents: read
+concurrency:
+  group: dedicalivres-event-publication
+  cancel-in-progress: false
+jobs:
+  publish-author-correction:
+    if: github.ref == 'refs/heads/main' && vars.AUTHOR_SYNC_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+      pages: write
+      actions: read
+    env:
+      AUTHOR_SYNC_ENABLED: ${{ vars.AUTHOR_SYNC_ENABLED }}
+      SUPABASE_URL: https://pwyetrqyiaxpzjrafpvb.supabase.co
+      SUPABASE_SECRET_KEY: ${{ secrets.DEDICALIVRES_SUPABASE_SECRET_KEY }}
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Exécuter un seul dossier auteur autorisé
+        run: node scripts/author-sync-supervisor.mjs
