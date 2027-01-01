@@ -13,6 +13,7 @@ async function charger(i=0,msg=''){
   page=i;q('statut').textContent=msg||(r.data.length?'Demandes · page '+(i+1):'Aucune demande à rattacher ni ancienne demande non traitée.');q('precedent').hidden=!i;q('suivant').hidden=r.data.length<=20;
   for(const row of r.data.slice(0,20)){
     const card=add(q('fiches'),'article');card.className='fiche';add(card,'h2',row.nom);add(card,'p',[row.rencontre,row.a_partir,row.passee?'Rencontre passée':'Rencontre à venir ou sans date'].filter(Boolean).join(' · '));
+    const correction=add(card,'a','Corriger la présence');correction.href='./presences-correction.html?'+new URLSearchParams({id:row.id,revision:row.revision});
     const status=add(card,'p');status.setAttribute('role','status');let locked=false;
     const run=async(name,args,confirmation)=>{if(g!==gen||locked||!confirm(confirmation))return;locked=true;for(const b of card.querySelectorAll('button'))b.disabled=true;status.textContent='Enregistrement…';try{const result=await client.rpc(name,args);if(g!==gen)return;if(result.error||result.data!==row.id){status.textContent=result.error?.code==='PT409'?'Conflit ou dossier modifié : actualise avant de réessayer.':'Écriture non confirmée. Actualise avant de réessayer.';return;}await charger(page,name==='v12_presences_rattacher'?'Auteur rattaché. Demande toujours en attente.':'Décision ancienne enregistrée.');}catch{if(g===gen)status.textContent='Connexion interrompue ; actualise avant de réessayer.';}};
     if(!row.auteur_lie&&!row.eligible_retro){

@@ -39,6 +39,7 @@ function demarrer(){
   const selected=new Map(), photos=[];
   for(const item of lignes){
    const line=add(group,'p');const label=add(line,'label');
+   const edit=lien(line,'Corriger cette déclaration','./presences-correction.html?'+new URLSearchParams({id:item.id,revision:item.revision}));
    if(pending.includes(item)){const check=add(label,'input');check.type='checkbox';check.checked=false;selected.set(item.id,{check,row:item});}
    add(label,'span', [item.rencontre,item.a_partir,item.deja_validee?'Déjà validée (historique conservé)':item.auteur_lie?'Déjà rattachée':item.evenement_valide?'À valider après rattachement':'Rencontre à vérifier'].filter(Boolean).join(' · '));
    if(portraitOk(item.author_portrait_url)){const im=add(line,'img');im.src=item.author_portrait_url;im.alt='Portrait transmis pour cette déclaration';im.width=72;im.height=72;im.loading='lazy';im.referrerPolicy='no-referrer';if(pending.includes(item))photos.push(item);}
@@ -108,6 +109,7 @@ function demarrer(){
     }
     const c=add(liste,'article');c.className='fiche';add(c,'h2',row.nom);
     add(c,'p',[row.rencontre,row.a_partir,row.passee?'Rencontre passée':'Rencontre à venir ou sans date'].filter(Boolean).join(' · '));
+    lien(c,'Corriger la présence','./presences-correction.html?'+new URLSearchParams({id:row.id,revision:row.revision}));
     const msg=add(c,'p');msg.setAttribute('role','status');let locked=false;
     const run=async(name,args,ask,success)=>{
      if(loc!==gen||locked||!confirm(ask))return;

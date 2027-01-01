@@ -11,7 +11,7 @@ async function charger(i=0,scope=mode,msg=''){
  if(!Array.isArray(r.data)||r.data.length>21)throw Error('Liste indisponible.');if(!r.data.length&&i>0)return charger(i-1,scope,msg);
  page=i;mode=scope;q('statut').textContent=msg||(r.data.length?'Présences · page '+(i+1):'Aucune présence correspondante.');q('precedent').hidden=!i;q('suivant').hidden=r.data.length<=20;
  for(const row of r.data.slice(0,20)){const card=add(q('fiches'),'article');card.className='fiche';add(card,'h2',row.pseudo||'Sans pseudonyme');add(card,'p',labels[row.etat]||'État inconnu');if(row.rencontre)add(card,'p',[row.rencontre,row.jour].filter(Boolean).join(' · '));if(row.archive_motif)add(card,'p','Motif privé de l’archive : '+row.archive_motif);
- const buttons=add(card,'div');const mk=(label,action)=>{const b=add(buttons,'button',label);b.type='button';b.onclick=()=>decider(row,g,b,action);};
+ const buttons=add(card,'div');const correction=add(buttons,'a',row.etat==='archivee'||row.etat==='refusee'?'Consulter la déclaration':'Corriger la présence');correction.href='./presences-correction.html?'+new URLSearchParams({id:row.id,revision:row.revision});const mk=(label,action)=>{const b=add(buttons,'button',label);b.type='button';b.onclick=()=>decider(row,g,b,action);};
  if(row.etat==='archivee')mk('Restaurer la présence','restore');else mk('Archiver sans supprimer','archive');
  }
  }catch(e){if(gen===g)q('statut').textContent=e.message;}finally{if(gen===g)q('actualiser').disabled=false;}
