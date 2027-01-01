@@ -11,3 +11,5 @@
 .oeuf-bulle p{margin:6px 0 0}.oeuf-bulle .oeuf-releve{font-size:.73rem;color:#e3cce9}.oeuf-acquis{color:#a7e6bd}.oeuf-next{color:#ffe09f}
 .oeuf-piste{height:6px;border-radius:6px;background:#6c537a;overflow:hidden;margin:9px 0 6px}.oeuf-piste span{display:block;height:100%;background:#c9a6f2;border-radius:inherit}.oeuf-piste.phase-1 span{background:#a4e1b5}.oeuf-piste.phase-2 span{background:#ffda8b}
 @media(max-width:350px){.oeuf-toggle{grid-template-columns:46px minmax(0,1fr) 19px;gap:6px}.oeuf-toggle svg{width:46px}}
+
+.oeuf-toggle .oeuf-earn-count{color:#a7e6bd;font-weight:600}.oeuf-acquis-list{list-style:none;padding:0;margin:6px 0 10px;display:grid;gap:4px}.oeuf-acquis-list li{display:grid;grid-template-columns:1rem max-content minmax(0,1fr);gap:6px;align-items:start;padding:5px 6px;background:#233e35;border:1px solid #547f6c;border-radius:6px;overflow-wrap:anywhere}.oeuf-acquis-list li>strong,.oeuf-acquis-check{color:#a7e6bd}.oeuf-acquis-list li>span:last-child{color:#faeefb}

@@ -31,20 +31,24 @@ function markup(slug, data=window.DediOeufDonnees){
  const pct=valid?collected/target*100:null;
  const ts=Array.isArray(row.tiers)?row.tiers.filter(t=>Number.isFinite(t.at)&&t.at>100&&typeof t.name==='string'&&t.name.trim()).slice().sort((a,b)=>a.at-b.at):[];
  const s=phase(pct,ts),id='oeuf-'+(++seq);
+ const acquired=valid?ts.filter(t=>pct>=t.at):[];
+ const earned=acquired.length?fm.format(acquired.length)+' super-pouvoir'+(acquired.length===1?' débloqué':'s débloqués'):'';
  let details='';
  if(!valid)details='<p>Les montants Ulule n’ont pas pu être vérifiés. Aucun chiffre n’est affiché.</p>';
  else details='<p>'+money(collected)+' collectés sur '+money(target)+'.</p>';
  if(valid&&collected<target)details+='<p>Encore <strong>'+money(target-collected)+'</strong> pour financer le livre.</p>';
  else if(valid){
   details+='<p class="oeuf-acquis">Livre financé.</p>';
-  if(s.prev)details+='<p><strong>Super-pouvoir débloqué :</strong> '+tx(s.prev.name)+' à '+fm.format(s.prev.at)+' %.</p>';
+  if(acquired.length){
+   details+='<p class="oeuf-acquis"><strong>Super-pouvoir'+(acquired.length===1?' débloqué':'s débloqués')+'</strong></p><ul class="oeuf-acquis-list">'+acquired.map(t=>'<li><span class="oeuf-acquis-check" aria-hidden="true">✓</span><strong>'+fm.format(t.at)+' %</strong><span>'+tx(t.name)+'</span></li>').join('')+'</ul>';
+  }
   if(s.next)details+='<p class="oeuf-next"><strong>Super-pouvoir en cours :</strong> '+tx(s.next.name)+' à '+fm.format(s.next.at)+' %.</p>';
   if(s.next)details+='<p>Encore <strong>'+money(Math.max(0,Math.ceil(target*s.next.at/100-1e-8)-collected))+'</strong> pour débloquer ce bonus.</p>';
   else details+='<p>Aucun prochain palier vérifié.</p>';
   if(row.scope&&(s.next||s.prev))details+='<p class="oeuf-releve">'+tx(row.scope)+'</p>';
  }
  const percent=valid?fm.format(pct)+' %':'';
- return '<div class="dedi-oeuf" data-oeuf><button type="button" class="oeuf-toggle" aria-expanded="false" aria-controls="'+id+'">'+egg(s.stage,pct??0,id,!valid)+'<span><strong>'+tx(s.title)+'</strong><small>'+tx(s.hint)+'</small></span><i aria-hidden="true">i</i></button><div class="oeuf-bulle" hidden id="'+id+'"><div class="oeuf-metric"><strong>'+tx(s.label)+'</strong>'+(valid?'<b>'+percent+'</b>':'')+'</div>'+
+ return '<div class="dedi-oeuf" data-oeuf><button type="button" class="oeuf-toggle" aria-expanded="false" aria-controls="'+id+'">'+egg(s.stage,pct??0,id,!valid)+'<span><strong>'+tx(s.title)+'</strong><small>'+tx(s.hint)+'</small>'+(earned?'<small class="oeuf-earn-count">'+tx(earned)+'</small>':'')+'</span><i aria-hidden="true">i</i></button><div class="oeuf-bulle" hidden id="'+id+'"><div class="oeuf-metric"><strong>'+tx(s.label)+'</strong>'+(valid?'<b>'+percent+'</b>':'')+'</div>'+
  (valid?'<div class="oeuf-piste phase-'+s.stage+'" role="progressbar" aria-label="'+tx(s.label)+'" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+s.level+'"><span style="width:'+s.level+'%"></span></div>':'')+details+
  (valid?'<p class="oeuf-releve">Relevé Ulule du '+tx(date)+' · Pas en direct.</p>':'')+'</div></div>';
 }

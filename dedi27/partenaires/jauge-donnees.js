@@ -1,17 +1,46 @@
 window.DediOeufDonnees=Object.freeze({
   "le-chien-du-forgeron": {
-    "collectedCents": 265000,
+    "collectedCents": 285500,
     "targetCents": 200000,
     "tiers": [
       {
+        "at": 125,
+        "name": "Trois stickers : classique, holographique et fantasy"
+      },
+      {
         "at": 150,
         "name": "Argenture de la couverture"
+      },
+      {
+        "at": 175,
+        "name": "Un porte-clés"
+      },
+      {
+        "at": 200,
+        "name": "Une illustration spicy détaillée"
+      },
+      {
+        "at": 250,
+        "name": "Un overlay"
+      },
+      {
+        "at": 300,
+        "name": "Deuxième et troisième pages en couleur"
+      },
+      {
+        "at": 350,
+        "name": "Une illustration supplémentaire en noir et blanc dans le broché"
+      },
+      {
+        "at": 400,
+        "name": "Un marque-page avec argenture"
       }
     ],
-    "checkedAt": "2026-12-29T04:30:00+01:00"
+    "scope": "Les bonus concernent uniquement les packs physiques.",
+    "checkedAt": "2027-01-01T12:44:45+01:00"
   },
   "orpheus-down": {
-    "collectedCents": 326200,
+    "collectedCents": 355100,
     "targetCents": 200000,
     "tiers": [
       {
@@ -20,9 +49,30 @@ window.DediOeufDonnees=Object.freeze({
       },
       {
         "at": 150,
-        "name": "Un tirage illustré"
+        "name": "Une illustration imprimée"
+      },
+      {
+        "at": 175,
+        "name": "Un marque-page holographique"
+      },
+      {
+        "at": 200,
+        "name": "Un overlay"
+      },
+      {
+        "at": 250,
+        "name": "Une illustration bonus par Gdeliarte"
+      },
+      {
+        "at": 300,
+        "name": "Vernis sélectif sur la couverture"
+      },
+      {
+        "at": 400,
+        "name": "Surprise"
       }
     ],
-    "checkedAt": "2026-12-29T04:30:00+01:00"
+    "scope": "Les bonus concernent uniquement les packs physiques.",
+    "checkedAt": "2027-01-01T12:44:45+01:00"
   }
 });
