@@ -10200,8 +10200,9 @@
       "town": "Bénodet",
       "date": "2027-05-30",
       "end": "2027-05-30",
-      "description": "Salon du livre organisé par l’association littéraire À Demi-Mots.\n\nDimanche 30 mai 2027, de 10 h 30 à 19 h.\nSalle L’Albatros, 31 route de Poulpry, 29950 Bénodet.\nEntrée libre.\n\nPréinscriptions : contacter l’association À Demi-Mots à ademimots.asso29@gmail.com. Droit de table : 15 € après validation de la participation. Priorité aux autrices et auteurs autoédités. Genres de fiction : roman, romance, polar, thriller, BD, jeunesse, fantastique ; biographies et autobiographies exclues. Artistes liés à l’écriture avec démonstration sur place. Aucune date limite communiquée ; places sous réserve de confirmation.\n\nInformations et liste des participants à compléter lors des prochaines annonces.",
-      "registration": false,
+      "description": "Salon du livre organisé par l’association littéraire À Demi-Mots.\n\nDimanche 30 mai 2027, de 10 h 30 à 19 h.\nSalle L’Albatros, 31 route de Poulpry, 29950 Bénodet.\nEntrée libre.\n\nPréinscriptions : contacter l’association À Demi-Mots à ademimots.asso29@gmail.com. Droit de table : 15 € après validation de la participation. Priorité aux autrices et auteurs autoédités. Genres de fiction : roman, romance, polar, thriller, BD, jeunesse, fantastique ; biographies et autobiographies exclues. Artistes liés à l’écriture avec démonstration sur place. Il reste peu de places. Candidatures jusqu’à fin mars 2027, sous réserve d’une clôture anticipée par l’organisatrice selon le nombre de candidatures. Places sous réserve de confirmation.\n\nInformations et liste des participants à compléter lors des prochaines annonces.",
+      "registration": true,
+      "registrationEnd": "2027-03-31",
       "point": [
         47.8762,
         -4.0743
