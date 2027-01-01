@@ -1,0 +1,53 @@
+{
+  "events": {
+    "5a079c05-62bf-47bc-88cc-fb86dcf1b075": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-08-28",
+      "description": "Rendez-vous pour un moment convivial de dédicaces, autour du livre le Canal des secrets.\nL'auteur Bruno Hayotte vous présentera son second roman où il a choisi de placer l' action sur le canal des Vosges, entre Le réservoir de Bouzey et Fontenoy le Château. Un décor local pour un récit intimiste. A découvrir!\nAttention le 24 juillet de 15h à 18h évènement à la crêperie le coin du Seb\nPrésence de l'auteur dans la salle de convivialité.",
+      "end": "2026-08-28",
+      "id": "5a079c05-62bf-47bc-88cc-fb86dcf1b075",
+      "point": [
+        48.017,
+        6.2543
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace - Bruno Hayotte",
+      "town": "La Vôge-les-Bains",
+      "type": "Dédicace"
+    },
+    "5a66369e-33ef-4726-a772-524194924f5f": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-10-13",
+      "description": "Douce Dibondo est journaliste, poètesse et autrice d'un 1er roman \"Le mouvement\" : après la mort de sa sœur jumelle, une jeune femme refuse le silence et l’impunité. Avec ses amies, elles vont agir...",
+      "end": "2026-10-13",
+      "id": "5a66369e-33ef-4726-a772-524194924f5f",
+      "point": [
+        43.4407,
+        1.2987
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Douce Dibondo, à l'occasion de la parution de son roman \"Le Mouvement\" (Rivages)",
+      "town": "Muret",
+      "type": "Dédicace"
+    },
+    "5acdc5d0-cdd8-48c9-ad73-2c7d00af4523": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-19",
+      "description": "Rencontre et dédicaces avec Mathilde Bédouet. \nAutrice, illustratrice et réalisatrice de films d'animation, Mathilde réalise en 2024 le court-métrage \"été 96\" qui reçoit un César. Quelques mois après, ce court-métrage d'animation est adapté en album jeunesse : \"Le Grand Large\". \n\nC'est un souvenir d'enfance que Mathilde nous partage, en famille, sur l'île Callot, à Carantec, entre 2 marées. \n\nEntrée libre, réservation conseillée.",
+      "end": "2026-08-19",
+      "id": "5acdc5d0-cdd8-48c9-ad73-2c7d00af4523",
+      "point": [
+        48.6693,
+        -3.9118
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicaces avec Mathilde Bédouet",
+      "town": "Carantec",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

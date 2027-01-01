@@ -323,6 +323,9 @@ jobs:
 
       - name: Commit and push publication
         id: publish
+        env:
+          PUBLICATION_TARGETED: "true"
+          PUBLICATION_JOBS: ${{ steps.claim.outputs.publication_jobs }}
 
         if: steps.claim.outputs.has_jobs == 'true'
 
@@ -354,6 +357,7 @@ jobs:
           fi
 
           git add -A
+          node scripts/dedi27-publication.mjs staged
 
           git diff \
             --cached \
@@ -368,6 +372,7 @@ jobs:
 
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
+          node scripts/dedi27-publication.mjs committed
           git push \
             origin \
             HEAD:main
@@ -462,6 +467,7 @@ jobs:
         if: steps.claim.outputs.has_jobs == 'true'
 
         env:
+          PUBLICATION_TARGETED: "true"
           PUBLICATION_SHA:
             ${{ steps.publish.outputs.sha }}
 
@@ -483,6 +489,7 @@ jobs:
         if: steps.claim.outputs.has_jobs == 'true'
 
         env:
+          PUBLICATION_SHA: ${{ steps.publish.outputs.sha }}
           PUBLICATION_TARGETED: "true"
           PUBLICATION_JOBS: ${{ steps.claim.outputs.publication_jobs }}
           EVENT_PUBLISHER_EXPORT_DIR:

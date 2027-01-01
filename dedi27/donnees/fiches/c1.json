@@ -1,0 +1,136 @@
+{
+  "events": {
+    "c131a35a-8f7b-45be-8e5b-13172921b014": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-09-05",
+      "description": "Les 5 et 6 septembre 2026, de 10h à 18h, le Centre culturel André Gallois...",
+      "end": "2026-09-06",
+      "id": "c131a35a-8f7b-45be-8e5b-13172921b014",
+      "point": [
+        48.955353,
+        4.324609
+      ],
+      "registration": false,
+      "title": "Salon du Livre 2026 - Département de la Marne",
+      "town": "Fagnières",
+      "type": "Salon"
+    },
+    "c1601790-a77f-4bc4-8fe4-a6fa7ca7f633": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-05-22",
+      "description": "Salon consacré à la littérature corse, avec une vingtaine d'auteurs et une vingtaine de maisons d'édition annoncées, conférences, dédicaces, exposition et concert.\n\nLieu : Pôle culturel de l’Usine électrique, 164 avenue du Général de Gaulle, 13190 Allauch",
+      "end": "2027-05-23",
+      "id": "c1601790-a77f-4bc4-8fe4-a6fa7ca7f633",
+      "point": [
+        43.338606,
+        5.484503
+      ],
+      "registration": false,
+      "title": "Salon du livre corse",
+      "town": "Allauch",
+      "type": "Salon",
+      "venue": "Pôle culturel de l’Usine électrique, 164 avenue du Général de Gaulle, 13190 Allauch"
+    },
+    "c1962edb-015f-496b-9694-416f9c4134b5": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-07-25",
+      "description": "Depuis près de 30 ans, le bourg de La Fouillade se tient à la page tous les étés. La 28e édition aura lieu samedi 25 juillet 2026.",
+      "end": "2026-07-25",
+      "id": "c1962edb-015f-496b-9694-416f9c4134b5",
+      "point": [
+        44.2346,
+        2.0517
+      ],
+      "registration": false,
+      "title": "Plus de 75 auteurs le 25 juillet en Aveyron, à la 28e édition du festival des livres et BD de La Fouillade",
+      "town": "La Fouillade",
+      "type": "Festival"
+    },
+    "c1e5f65f-1902-4d8f-967d-373218c4b7fa": {
+      "area": "Valais",
+      "country": "CH",
+      "date": "2026-06-26",
+      "description": "Pour cette 30e édition, la station balnéaire haut-valaisanne vous invite du 26 au 28 juin 2026 au Festival international de littérature de Loèche-les-Bains. Une quarantaine d’auteur·rice·s, scientifiques, traducteur·rice·s et journalistes proposeront des lectures et des débats de haut vol à Loèche-les-Bains et dans ses environs : tout ce qu’il faut pour voir plus loin en littérature ! En guise d’ouverture du festival, nous vous accompagnons à nouveau le jeudi (25 juin) précédant le festival pour une randonnée litt…",
+      "end": "2026-06-28",
+      "id": "c1e5f65f-1902-4d8f-967d-373218c4b7fa",
+      "point": [
+        46.383,
+        7.633
+      ],
+      "registration": false,
+      "title": "Festival international de littérature de Loèche-les-Bains",
+      "town": "loèche-les-bains",
+      "type": "Festival"
+    },
+    "c1e6258e-c03a-485e-a38f-d6d37e58adf5": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-02-07",
+      "description": "Fête du livre organisée conjointement par les Éditeurs solidaires en Auvergne-Rhône-Alpes et la municipalité d’Ambérieu-en-Bugey, consacrée à l’édition indépendante régionale. Programme et horaires à confirmer.\n\nLieu : Espace 1500, rue du Savoir, 01500 Ambérieu-en-Bugey",
+      "end": "2027-02-07",
+      "id": "c1e6258e-c03a-485e-a38f-d6d37e58adf5",
+      "point": [
+        45.960676,
+        5.348931
+      ],
+      "registration": false,
+      "title": "Livres en M’Ain",
+      "town": "Ambérieu-en-Bugey",
+      "type": "Salon",
+      "venue": "Espace 1500, rue du Savoir, 01500 Ambérieu-en-Bugey"
+    },
+    "c1ee2709-33bc-4077-9a55-d3f74ac8a116": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "11e Salon du polar « Du sang sur les volcans », samedi 14 novembre 2026 de 10 h à 18 h à la salle des fêtes, 2 rue des Écoles, 15310 Saint-Cernin (Cantal). Environ trente auteurs de romans policiers, rencontres et dédicaces. Sylvie Baron annoncée par Calmann-Lévy et sur son agenda. Entrée libre.",
+      "end": "2026-11-14",
+      "id": "c1ee2709-33bc-4077-9a55-d3f74ac8a116",
+      "point": [
+        45.058611,
+        2.420833
+      ],
+      "registration": false,
+      "title": "11e Salon du polar Du sang sur les volcans – Saint-Cernin",
+      "town": "Saint-Cernin",
+      "type": "Salon"
+    },
+    "c1fdee8f-9c23-4b7d-8ce9-ff53d971e755": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-30",
+      "description": "Rencontre avec Faïza Guène à l’occasion de Salam Manifesto (Ex-Empire), dans le cadre de La Voix des Indés. De 16 h à 18 h, gratuit, sur réservation obligatoire auprès de la bibliothèque. Public à partir de 16 ans.\n\nLieu : Bibliothèque Aimé Césaire, 5 rue de Ridder, 75014 Paris\n\nHoraire annoncé : 16:00",
+      "end": "2027-01-30",
+      "id": "c1fdee8f-9c23-4b7d-8ce9-ff53d971e755",
+      "point": [
+        48.831231,
+        2.311662
+      ],
+      "practical": "Gratuit ; Obligatoire auprès de la bibliothèque ; pas de lien de réservation spécifique renseigné",
+      "registration": false,
+      "time": "16:00",
+      "title": "Rencontre littéraire avec Faïza Guène – Salam Manifesto",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Bibliothèque Aimé Césaire, 5 rue de Ridder, 75014 Paris"
+    },
+    "c18f1132-6b46-4929-9587-266f8af9e739": {
+      "id": "c18f1132-6b46-4929-9587-266f8af9e739",
+      "title": "Café littéraire avec Floriane Joseph",
+      "type": "Autre",
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "town": "Barlin",
+      "date": "2027-01-20",
+      "end": "2027-01-20",
+      "description": "Rencontre tout public avec la poétesse et romancière Floriane Joseph, dans le cycle Escales des lettres. Réservation auprès de l’organisateur. Fin, tarif et dédicace non annoncés.\n\nLieu : Médiathèque, rue Victor Hugo, 62620 Barlin\n\nHoraire annoncé : 18:30",
+      "registration": false,
+      "venue": "Médiathèque, rue Victor Hugo, 62620 Barlin",
+      "time": "18:30"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

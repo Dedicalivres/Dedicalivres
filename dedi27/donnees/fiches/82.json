@@ -1,0 +1,65 @@
+{
+  "events": {
+    "822cfa3a-3f16-49e3-966f-1dc43eb1dd74": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-01",
+      "description": "La Fête et Salon du Livre de la Préhistoire de La Chapelle-aux-Saints est un événement original qui célèbre à la fois le patrimoine préhistorique et la littérature consacrée aux origines de l'humanité. Organisée dans le village mondialement connu pour la découverte de l'un des premiers squelettes de Néandertal, cette manifestation attire chaque année des passionnés de préhistoire, des chercheurs, des auteurs et un large public.\n\nLe salon du livre met à l'honneur les ouvrages scientifiques, historiques, pédagogiques et les romans inspirés de la Préhistoire. Les visiteurs peuvent rencontrer les auteurs, assister à des séances de dédicaces et échanger avec des spécialistes de cette période fascinante de l'histoire humaine. Des conférences, tables rondes et animations complètent généralement le programme.\n\nEn parallèle, la fête propose de nombreuses activités autour de la Préhistoire : ateliers de démonstration, artisanat, expositions, visites, reconstitutions, marché et animations familiales. Cet événement offre une immersion ludique et culturelle dans le quotidien de nos ancêtres, tout en valorisant le patrimoine exceptionnel de La Chapelle-aux-Saints.\n\nSur cette page, retrouvez les dates de la prochaine édition, le programme, les auteurs invités lorsqu'ils sont annoncés, ainsi que toutes les informations pratiques pour préparer votre visite. Les informations sont régulièrement mises à jour afin de vous tenir informé des dernières nouveautés.",
+      "end": "2026-08-02",
+      "id": "822cfa3a-3f16-49e3-966f-1dc43eb1dd74",
+      "point": [
+        44.9818,
+        1.7205
+      ],
+      "registration": false,
+      "title": "Fête et Salon du Livre de la Préhistoire de La Chapelle-aux-Saints",
+      "town": "La Chapelle-aux-Saints",
+      "type": "Salon"
+    },
+    "8253c7e9-56a7-4368-b963-060a84ddcd68": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-06",
+      "description": "Ce salon est une occasion de découvrir des auteurs locaux ou résidents du Finistère, avec une diversité de styles et de genres liés au polar. Le collectif met en avant la richesse du genre policier.",
+      "end": "2026-08-06",
+      "id": "8253c7e9-56a7-4368-b963-060a84ddcd68",
+      "point": [
+        47.8444,
+        -4.0403
+      ],
+      "registration": false,
+      "title": "SALON DU LIVRE L'ASSASSIN HABITE DANS LE 29",
+      "town": "Fouesnant",
+      "type": "Salon"
+    },
+    "826ba1b2-6641-4cb8-ae00-7d36117e562a": {
+      "id": "826ba1b2-6641-4cb8-ae00-7d36117e562a",
+      "title": "Sortie de résidence d’écriture MAAD — Gloria Bonheur et Paul Mathieu",
+      "type": "Autre",
+      "area": "Luxembourg",
+      "country": "LU",
+      "town": "Esch-sur-Alzette",
+      "date": "2027-03-19",
+      "end": "2027-03-19",
+      "description": "À 17 h, présentation publique de textes développés dans le cadre de la Maison des Auteurs et Autrices Dramatiques. Une sortie de résidence ouverte au public ; fin, tarif et réservation non annoncés.\n\nLieu : Ratelach, Kulturfabrik, 116 rue de Luxembourg, L-4221 Esch-sur-Alzette\n\nHoraire annoncé : 17:00",
+      "registration": false,
+      "venue": "Ratelach, Kulturfabrik, 116 rue de Luxembourg, L-4221 Esch-sur-Alzette",
+      "time": "17:00"
+    },
+    "824db795-4b56-4385-92dc-34a79d78a2c3": {
+      "id": "824db795-4b56-4385-92dc-34a79d78a2c3",
+      "title": "Rencontre et dédicace Sylvain Nacio-Casalies — Le son des souvenirs",
+      "type": "Dédicace",
+      "area": "Provence-Alpes-Côte d'Azur",
+      "country": "FR",
+      "town": "La Roque-d'Anthéron",
+      "date": "2027-01-23",
+      "end": "2027-01-23",
+      "description": "Rencontre d’auteur aux Nuits de la lecture, 15h, durée 1h30, suivie d’une dédicace avec Malolivres. Sur réservation ; tarif non annoncé.\n\nLieu : Auditorium de la médiathèque Anne-Sylvestre, place Voltaire, 13640 La Roque-d'Anthéron\n\nHoraire annoncé : 15:00",
+      "registration": false,
+      "venue": "Auditorium de la médiathèque Anne-Sylvestre, place Voltaire, 13640 La Roque-d'Anthéron",
+      "time": "15:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

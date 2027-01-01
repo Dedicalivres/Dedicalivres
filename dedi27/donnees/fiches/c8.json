@@ -1,0 +1,150 @@
+{
+  "events": {
+    "c8074f46-5a81-4219-bd9f-1b32123d866b": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-05-22",
+      "description": "Festival jeunesse autour de l'imaginaire, avec des rencontres d'écrivains et d'illustrateurs, des spectacles, des séances de signature et des activités pour le jeune public. De 10 h à 18 h.\n\nLieu : Village Charlot, 42 avenue du Maréchal Foch, 06240 Beausoleil\n\nHoraire annoncé : 10:00",
+      "end": "2027-05-22",
+      "id": "c8074f46-5a81-4219-bd9f-1b32123d866b",
+      "point": [
+        43.742942,
+        7.423736
+      ],
+      "registration": false,
+      "time": "10:00",
+      "title": "16e Festival du livre jeunesse de Beausoleil",
+      "town": "Beausoleil",
+      "type": "Festival",
+      "venue": "Village Charlot, 42 avenue du Maréchal Foch, 06240 Beausoleil"
+    },
+    "c8168a5a-e4f7-4e98-8623-c74ae9e7f0cb": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-07-17",
+      "description": "Treizième salon du polar Noir Vézère, au Bugue (24).\nDu vendredi après-midi 17 juillet au samedi 18 jullet 18h00.\n33 auteurs présents.\nLe prix Noir Vézère sera remis le vendredi soir à 1 des 5 finalistes encore en lisse.",
+      "end": "2026-07-18",
+      "id": "c8168a5a-e4f7-4e98-8623-c74ae9e7f0cb",
+      "point": [
+        44.9249,
+        0.9198
+      ],
+      "registration": false,
+      "title": "Salon du polar  Noir Vézère, au Bugue (24)",
+      "town": "Le Bugue",
+      "type": "Salon"
+    },
+    "c8215ded-360f-493d-8bdd-f255cd6fab8f": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-09-25",
+      "description": "Journée littéraire au château avec une trentaine d'auteurs attendus, notamment dans les genres policier, fantasy, jeunesse, BD et manga. Rencontres et signatures de livres.\n\nLieu : Château des Remparts, place Audric, 13530 Trets",
+      "end": "2027-09-25",
+      "id": "c8215ded-360f-493d-8bdd-f255cd6fab8f",
+      "registration": false,
+      "title": "Salon du livre et de la BD – 33e édition",
+      "town": "Trets",
+      "type": "Salon",
+      "venue": "Château des Remparts, place Audric, 13530 Trets"
+    },
+    "c856084b-7052-40a9-8fab-6e64a6a2ff13": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2027-02-06",
+      "description": "Cinquième édition du Salon Les Dévoreuses de Livres à la salle des fêtes de Thiberville, rue de Lisieux. Les deux jours de 10 h à 18 h, entrée gratuite.",
+      "end": "2027-02-07",
+      "id": "c856084b-7052-40a9-8fab-6e64a6a2ff13",
+      "point": [
+        49.133,
+        0.4403
+      ],
+      "registration": false,
+      "title": "Salon Les Dévoreuses de Livres de Thiberville",
+      "town": "Thiberville",
+      "type": "Salon"
+    },
+    "c856135b-d9c1-4b96-85ef-50e597b052c0": {
+      "area": "Provence-Alpes-Côte d'Azur",
+      "country": "FR",
+      "date": "2026-11-22",
+      "description": "Salon du livre de Colomars le dimanche 22 novembre 2026 de 10 h à 18 h, au Fort Casal, salle Baouma, 06670 Colomars. Auteurs locaux, bande dessinée, mangas, cafés littéraires, débats et conférences. Source : affiche fournie le 30 octobre 2026.",
+      "end": "2026-11-22",
+      "id": "c856135b-d9c1-4b96-85ef-50e597b052c0",
+      "point": [
+        43.76594,
+        7.22413
+      ],
+      "registration": false,
+      "title": "Salon du livre de Colomars (4e édition)",
+      "town": "Colomars",
+      "type": "Salon"
+    },
+    "c8605cd4-6db3-41a8-a34e-abe335d8f27a": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Séance de dédicaces avec Agnès Desarthe et Juanjo Guarnido. Tirage au sort pour l'accès aux dédicaces, ex-libris exclusifs en quantité limitée et participation conditionnée à l'achat du livre sur place, selon l'organisateur. Informations et inscription : https://www.eventbrite.fr/e/billets-jeunesse-agnes-desarthe-et-juanjo-guarnido-2003657414263\n\nLe 14/11/2026 de 11 h à 13 h.\nLieu : Librairie de Paris, 7–11 place de Clichy, 75017 Paris.\n\nCrédit visuel : Librairie Mollat — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Source : https://commons.wikimedia.org/wiki/File:Agn%C3%A8s_Desarthe_(2018)_mollat.jpg. Portrait d’Agnès Desarthe uniquement ; Juanjo Guarnido n’est pas représenté. Image extraite d’une rencontre de 2018. Portrait documentaire d’archive, ne représentant pas la séance annoncée. Miniature de 500 pixels fournie par Wikimedia ; aucun recadrage ni retouche par Dédicalivres.",
+      "end": "2026-11-14",
+      "id": "c8605cd4-6db3-41a8-a34e-abe335d8f27a",
+      "point": [
+        48.883799,
+        2.326878
+      ],
+      "registration": false,
+      "title": "Dédicace jeunesse avec Agnès Desarthe et Juanjo Guarnido — Librairie de Paris",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "c862dbce-396d-47b3-b02b-e5b7d98e9f21": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-10-10",
+      "description": "Lire en Chalosse Tursan vous donne rendez-vous à Geaune pour un week-end dédié au livre, à la littérature et aux rencontres avec les auteurs. Sous chapiteau, retrouvez de nombreux écrivains, éditeurs et libraires pour des rencontres, dédicaces et échanges, avec notamment Jacques Dallest, Philippe Lescarret, Laurent Philipparie et Maxbarteam, autour du polar et du crime réel. Une table ronde et la remise du Prix Lire en Chalosse Tursan 2026 viendront ponctuer le salon. Au programme également : ateliers créatifs pour les enfants dès 8 ans, dont un atelier espionnage et un atelier quilling, ainsi qu'une exposition interactive à la médiathèque de Geaune. Un week-end culturel et convivial pour tous les passionnés de lecture, les curieux et les familles, avec la possibilité de découvrir de nombr",
+      "end": "2026-10-11",
+      "id": "c862dbce-396d-47b3-b02b-e5b7d98e9f21",
+      "point": [
+        43.6322,
+        -0.3698
+      ],
+      "registration": false,
+      "title": "29ème  Salon du livre \"Lire en Tursan\"",
+      "town": "Geaune",
+      "type": "Salon"
+    },
+    "c87ab098-7b5c-4212-b1da-06b3a95b776d": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-05",
+      "description": "Rencontre et dédicaces avec Virginie Troussier, autrice, windsurfeuse, skieuse et chroniqueuse du France Inter. \nAprès le succès de son roman \"Au milieu de l'été un invincibles hiver\" aux éditions Paulsen, Virginie nous met la tête dans les nuages, examinant les grains, les tempêtes, les brumes. Une invitation au voyage, poétique et empirique. \nUn \"ennuagement\", dirait-elle, intime et philosophique. \n\nEntrée libre, réservation conseillée.",
+      "end": "2026-08-05",
+      "id": "c87ab098-7b5c-4212-b1da-06b3a95b776d",
+      "point": [
+        48.6693,
+        -3.9118
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicaces avec Virginie Troussier",
+      "town": "Carantec",
+      "type": "Dédicace"
+    },
+    "c8a513af-df6a-4d85-9f62-437f7945d4fa": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-15",
+      "description": "Échange autour de Lire les fantômes, consacré à Georges Perec.\n\nLieu : Librairie Le Delta, 1 rue Cassette, 75006 Paris\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-15",
+      "id": "c8a513af-df6a-4d85-9f62-437f7945d4fa",
+      "point": [
+        48.85094,
+        2.330825
+      ],
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre avec Maxime Decout – Lire les fantômes",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Le Delta, 1 rue Cassette, 75006 Paris"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

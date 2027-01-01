@@ -1,0 +1,133 @@
+{
+  "events": {
+    "da0d06a3-933f-4027-b0a0-bde52d71dd46": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-04-01",
+      "description": "Gijé présente sa série de bande dessinée Mitsuo : séance de dédicaces suivie d’une rencontre dessinée. L’éditeur distingue les deux créneaux, de 17 h à 19 h puis de 19 h à 20 h. Conditions de réservation à vérifier auprès de la librairie.\n\nLieu : Librairie Momie, 23 boulevard du Musée, 73000 Chambéry\n\nHoraire annoncé : Dédicace 17 h–19 h ; rencontre dessinée 19 h–20 h",
+      "end": "2027-04-01",
+      "id": "da0d06a3-933f-4027-b0a0-bde52d71dd46",
+      "point": [
+        45.568232,
+        5.920424
+      ],
+      "registration": false,
+      "time": "Dédicace 17 h–19 h ; rencontre dessinée 19 h–20 h",
+      "title": "Dédicace et rencontre dessinée avec Gijé – Mitsuo",
+      "town": "Chambéry",
+      "type": "Dédicace",
+      "venue": "Librairie Momie, 23 boulevard du Musée, 73000 Chambéry"
+    },
+    "da3c55d6-cc98-420f-9351-87e5c4cf26f0": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-08-08",
+      "description": "Venez à la rencontre de l'écrivain Claude Carré pour la présentation de sont dernier roman \"La fille des collines de Sahorle\" un ouvrage mêlant thriller psychologique, roman de moeurs et récit littéraire contemporain. Présentation suivie d'une dédicace.",
+      "end": "2026-08-08",
+      "id": "da3c55d6-cc98-420f-9351-87e5c4cf26f0",
+      "point": [
+        42.6431,
+        2.5225
+      ],
+      "registration": false,
+      "title": "PRÉSENTATION ET DÉDICACE",
+      "town": "Vinça",
+      "type": "Dédicace"
+    },
+    "da5b8d46-3e9b-4e2f-b9f5-8037487083c5": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2027-01-13",
+      "description": "Séance de signature annoncée de 15h à 19h.\n\nLieu : Librairie Coiffard, 8 rue de la Fosse, 44000 Nantes\n\nHoraire annoncé : 15:00",
+      "end": "2027-01-13",
+      "id": "da5b8d46-3e9b-4e2f-b9f5-8037487083c5",
+      "point": [
+        47.213802,
+        -1.558871
+      ],
+      "registration": false,
+      "time": "15:00",
+      "title": "Dédicaces d’Amélie Nothomb – L’Adolescence du perroquet / Tant mieux",
+      "town": "Nantes",
+      "type": "Dédicace",
+      "venue": "Librairie Coiffard, 8 rue de la Fosse, 44000 Nantes"
+    },
+    "da82e2c3-29d5-47af-90b7-2fbe67b5fe5a": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-12-05",
+      "description": "Cédric Leroux est annoncé en dédicace le samedi 5 décembre 2026 à l’Espace culturel E.Leclerc de Coulanges-lès-Nevers (boulevard Beauregard). L’archive 2026 de l’auteur confirme cette étape ; l’horaire de la séance et les ouvrages présentés précisément ne sont pas documentés. Source : agenda des anciens événements de l’auteur.",
+      "end": "2026-12-05",
+      "id": "da82e2c3-29d5-47af-90b7-2fbe67b5fe5a",
+      "point": [
+        47.0157,
+        3.2005
+      ],
+      "registration": false,
+      "title": "Séance de dédicace - Espace culture E.Leclerc Coulanges lès Nevers (58)",
+      "town": "Coulanges-lès-Nevers",
+      "type": "Dédicace"
+    },
+    "da8992a2-31c0-4a3d-b606-c6a0cb07d0c7": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-12-02",
+      "description": "Une conférence exclusive où Sylvain Tesson vous partagera sa vision du voyage, de la liberté et vous présentera son dernier livre « Les piliers de la mer », édité aux éditions Albin Michel.",
+      "end": "2026-12-02",
+      "id": "da8992a2-31c0-4a3d-b606-c6a0cb07d0c7",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "Sylvain Tesson - Conférence-Rencontre littéraire autour de son œuvre « Les piliers de la mer »",
+      "town": "Mérignac",
+      "type": "Dédicace"
+    },
+    "da89d42c-9c3f-4b7d-aa7f-1e1cee52bc9c": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-12-04",
+      "description": "Salon de la bande dessinée à la Halle des Blancs-Manteaux, 48 rue Vieille-du-Temple. Dédicaces, conférences et ateliers. Vendredi de 16 h à 20 h ; samedi et dimanche de 11 h à 19 h. Entrée gratuite ; badge requis pour certaines activités.",
+      "end": "2026-12-06",
+      "id": "da89d42c-9c3f-4b7d-aa7f-1e1cee52bc9c",
+      "point": [
+        48.858261,
+        2.358392
+      ],
+      "registration": false,
+      "title": "SoBD 2026 — Salon de la bande dessinée au cœur de Paris",
+      "town": "Paris",
+      "type": "Salon"
+    },
+    "da9e89ff-28a9-44b6-97df-e7d179647384": {
+      "area": "Monaco",
+      "country": "MC",
+      "date": "2027-09-04",
+      "description": "Deux journées de rencontres avec des écrivains, dédicaces, discussions littéraires et prix. Le programme des invités 2027 reste à paraître.\n\nLieu : Grimaldi Forum, Espace Diaghilev, 10 avenue Princesse Grace, Monaco\n\nHoraire annoncé : 10:00–18:00\n\nEntrée libre et gratuite.\n\nLe Grimaldi Forum publie des informations d’accès PMR.",
+      "end": "2027-09-05",
+      "id": "da9e89ff-28a9-44b6-97df-e7d179647384",
+      "practical": "Entrée libre et gratuite. · Le Grimaldi Forum publie des informations d’accès PMR.",
+      "registration": false,
+      "time": "10:00–18:00",
+      "title": "Salon International du Livre de Monaco – 16e édition",
+      "town": "Monaco",
+      "type": "Salon",
+      "venue": "Grimaldi Forum, Espace Diaghilev, 10 avenue Princesse Grace, Monaco"
+    },
+    "dae977f2-e656-4cf7-b7e0-b79d0d88629b": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-22",
+      "description": "Retrouvez-moi en dédicace le 22 août à l'espace culturel E Leclerc de quimperlé, de 10h à 18h ! ",
+      "end": "2026-08-22",
+      "id": "dae977f2-e656-4cf7-b7e0-b79d0d88629b",
+      "point": [
+        47.861737,
+        -3.559902
+      ],
+      "registration": false,
+      "title": "dédicace Katell POQUET",
+      "town": "Quimperlé",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

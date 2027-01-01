@@ -1,0 +1,98 @@
+{
+  "events": {
+    "1a0e8e2d-8e67-4e06-8369-e3079b6599cf": {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-04",
+      "description": "Rencontre avec Salomé Saqué autour de son livre C’est dans votre tête, publié chez Payot, consacré à la prise en compte de la douleur des femmes. Rendez-vous à la Station Ausone (8 rue de la Vieille Tour, Bordeaux), de 18 h à 19 h 30. Entrée libre et gratuite, selon les places disponibles. Crédit du visuel annoncé : Emma Briski.",
+      "end": "2026-12-04",
+      "id": "1a0e8e2d-8e67-4e06-8369-e3079b6599cf",
+      "point": [
+        44.841346,
+        -0.579448
+      ],
+      "registration": false,
+      "title": "Rencontre avec Salomé Saqué — C’est dans votre tête",
+      "town": "Bordeaux",
+      "type": "Autre"
+    },
+    "1a22d79c-b451-40e2-a5fd-239bad34631e": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-11-15",
+      "description": "6e Salon du livre de Saint-Clair-de-la-Tour, dimanche 15 novembre 2026 de 10h à 18h à la salle polyvalente, avenue du Stade, 38110 Saint-Clair-de-la-Tour. Entrée gratuite. Plus de 50 auteurs sont annoncés pour des rencontres et dédicaces ; concours de dictée à 11h, conte pour adultes avec la troupe Les Rats Conteurs à 15h, remise des prix à 16h. Le samedi 14 novembre, des animations préparatoires distinctes sont organisées à la Salle du Canal : atelier créatif pour enfants dès 6 ans le matin (15 places, inscription en mairie) et rencontre avec les auteurs en soirée. Programme municipal : https://www.stclairdelatour.com/agenda/evenement/salon-du-livre-2/",
+      "end": "2026-11-15",
+      "id": "1a22d79c-b451-40e2-a5fd-239bad34631e",
+      "point": [
+        45.572419,
+        5.481596
+      ],
+      "registration": false,
+      "title": "6e Salon du livre de Saint-Clair-de-la-Tour",
+      "town": "Saint-Clair-de-la-Tour",
+      "type": "Salon"
+    },
+    "1a303459-82af-47e5-a91c-4f41d11f597c": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2027-02-27",
+      "description": "Troisième édition du festival consacré aux romans policiers, avec notamment des rencontres et des animations autour du genre. Le prix Cuvée noire sera remis à la Maison des Consuls. Le programme et les horaires détaillés restent à préciser.\n\nLieu : Maison des Consuls et médiathèque, 61 Grande Rue de la Ville, 46140 Luzech (festival multisite)",
+      "end": "2027-02-27",
+      "id": "1a303459-82af-47e5-a91c-4f41d11f597c",
+      "registration": false,
+      "title": "Festival Scènes de crime",
+      "town": "Luzech",
+      "type": "Festival",
+      "venue": "Maison des Consuls et médiathèque, 61 Grande Rue de la Ville, 46140 Luzech (festival multisite)"
+    },
+    "1a4aa85f-153d-42b3-8644-04dda92d468d": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Présentation du livre Le Bureau des audacieuses, sur l'émancipation des femmes dans le Paris de la fin du XIXe siècle. Date : 05/11/2026, début annoncé à 19 h 00. Lieu : Librairie SMD Books, 1 rue Nicolas-Roret, 75013 Paris. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "1a4aa85f-153d-42b3-8644-04dda92d468d",
+      "point": [
+        48.83617,
+        2.353453
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Mélanie Sadler — Le Bureau des audacieuses",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "1a605452-4449-4c70-b9ec-0ed89e54e2b1": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-07-21",
+      "description": "Danièle Massardi fera une séance dédicace de ses deux livres : La vie jusqu'à la dernière goutte & Léontine, mardi 21 juillet de 16h à 18h, à l'office de tourisme de Bagnols-les-Bains. N'hésitez pas à venir la rencontrer, échanger avec elle de ses deux histoires de vie, histoires de femmes, de douleur, de courage.",
+      "end": "2026-07-21",
+      "id": "1a605452-4449-4c70-b9ec-0ed89e54e2b1",
+      "point": [
+        44.5099,
+        3.749
+      ],
+      "registration": false,
+      "title": "SÉANCE DÉDICACE DANIÈLE MASSARDI",
+      "town": "Mont Lozère et Goulet",
+      "type": "Dédicace"
+    },
+    "1ac6eba5-9b68-46e4-84cf-68c58aac4d00": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-10-02",
+      "description": "Au crépuscule, alors que tous fuient un pays en proie à l’apocalypse, Joseph fait du stop à la frontière sud. Maryam s’arrête. Ensemble, le temps d’une nuit, ils filent vers le nord, traversent un De…",
+      "end": "2026-10-02",
+      "id": "1ac6eba5-9b68-46e4-84cf-68c58aac4d00",
+      "point": [
+        43.2803,
+        5.3806
+      ],
+      "registration": false,
+      "title": "Festival actoral / Soirée lectures avec Mascare et Karim Kattan",
+      "town": "Marseille",
+      "type": "Festival"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

@@ -1,0 +1,114 @@
+{
+  "events": {
+    "450301db-766e-4577-9bfd-e14de801a8fa": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Mercredi 4 novembre 2026 à 20 h, rencontre avec les auteurs, autrices et la rédaction de « Savoirs et clinique », revue de psychanalyse, pour la sortie du numéro 34 « De l’association libre. Censure et vérité en psychanalyse et dans la société » (Érès), à la Librairie Le Nouvel Équipage, 104 rue Alexandre-Dumas, 75020 Paris. Cette rencontre est distincte de celle d’Isabelle Zyserman programmée le 3 novembre. Tarif, réservation et heure de fin non précisés.",
+      "end": "2026-11-04",
+      "id": "450301db-766e-4577-9bfd-e14de801a8fa",
+      "point": [
+        48.855284,
+        2.39962
+      ],
+      "registration": false,
+      "title": "Rencontre autour de la revue Savoirs et clinique — De l’association libre",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "4527f9f8-e769-45e0-b6bf-e17141c7f157": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-06-26",
+      "description": "La prochaine Nuit Blanche des Livres aura lieu vendredi 26 juin 2026 de 18 heures à 23 heures, sous le parrainage d’Erik Orsenna accompagné pour l’occasion de la pianiste Claire-Marie Le Guay.\nNous sommes très heureux de pouvoir vous proposer de rencontrer des « stars » de la littérature aussi bien que des auteurs et autrices dont la notoriété croît de livre en livre.\n\nSeront présents, en invités d’honneur, Olivia Ruiz, Marc Levy et Laurent Gounelle. Vous pourrez aussi rencontrer David Foenkinos, Melissa Da Costa, Marie Vareille, Olivier Bourdeaut, des auteurs de romans policiers, de récits historiques, d’histoires de vies, etc.\n\nPour les plus jeunes, ARE viendra avec ses BD « CIZO ». Anne Goscinny signera sa série « Le monde de Lucrèce » aux côtés d’autres autrices jeunesse très talentueuse.\n\nComme tous les ans cette soirée promet d’être inoubliable !",
+      "end": "2026-06-26",
+      "id": "4527f9f8-e769-45e0-b6bf-e17141c7f157",
+      "point": [
+        48.907164,
+        2.244406
+      ],
+      "registration": false,
+      "title": "Nuit Blanche des Livres, 12ème édition",
+      "town": "La Garenne-Colombes",
+      "type": "Salon"
+    },
+    "456552f0-e472-442f-b7e2-48476af91a9c": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-15",
+      "description": "Deuxième édition de la Fête du livre d’Échauffour, organisée par l’association Calech’, le dimanche 15 novembre 2026, de 9 h 30 à 18 h, à la salle des fêtes Amazone, 1 avenue des Marronniers, 61370 Échauffour (Orne). Entrée libre.\n\nRencontres et dédicaces d'auteurs de romans, polar, thriller, science-fiction, bande dessinée et littérature jeunesse. L'agenda JDS annonce 17 participants : Fred Coconut, Laurent Kiefer, Edwige Louvet, Annick Talard, Anne de Guerville, Jean-Michel Adde, Jacques Finidori, Thierry Leplat, Marie-Anne Thomas, Yvan Michotte, Nathalie Sauvage, Pascal Croci, Pascal Lelièvre, Alice Le Quiniat, Nathalie Faulliot-Hauchard, Jean-Paul Paris, Popiz. Marie-Anne Thomas sera présente pour dédicacer son roman de science-fiction « Nixium », selon le visuel partagé. Animations, atelier d'écriture pour adolescents et adultes animé par Anne de Guerville, caricature avec Fred Coconut, livres d'occasion, buvette et restauration sur place.\n\nLe nombre de participants varie selon les affiches et annonces ; se référer aux dernières communications de l'organisateur.",
+      "end": "2026-11-15",
+      "id": "456552f0-e472-442f-b7e2-48476af91a9c",
+      "point": [
+        48.740002,
+        0.387199
+      ],
+      "registration": false,
+      "title": "2e Fête du livre d’Échauffour — 2026",
+      "town": "Échauffour",
+      "type": "Salon"
+    },
+    "4586b73f-c599-457a-861e-ef59e8f5b7d7": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2027-07-14",
+      "description": "La médiathèque propose une journée littéraire dans le cadre de Chapitre28, avec échanges, dédicaces et ateliers pour enfants.\n\nLieu : Cloître de l’Abbatiale, rue de l’Abbaye, 28480 Thiron-Gardais\n\nHoraire annoncé : 10:00–18:00\n\nEntrée gratuite.",
+      "end": "2027-07-14",
+      "id": "4586b73f-c599-457a-861e-ef59e8f5b7d7",
+      "practical": "Entrée gratuite.",
+      "registration": false,
+      "time": "10:00–18:00",
+      "title": "Salon du livre de Thiron-Gardais – 16e édition",
+      "town": "Thiron-Gardais",
+      "type": "Salon",
+      "venue": "Cloître de l’Abbatiale, rue de l’Abbaye, 28480 Thiron-Gardais"
+    },
+    "45f8b737-88ca-4b90-83a1-d671c3d50e7c": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Mercredi 4 novembre 2026 à 19 h, rencontre-dédicace avec Marijosé Alie autour de son roman « Pont Gueydon » (Mémoire d’Encrier) à la librairie Calypso, 32 rue Gassendi, 75014 Paris. L’organisateur annonce des échanges autour d’un roman consacré aux réalités et à l’espoir au sein de la société martiniquaise. Tarif et conditions de réservation non précisés.",
+      "end": "2026-11-04",
+      "id": "45f8b737-88ca-4b90-83a1-d671c3d50e7c",
+      "point": [
+        48.8343202466303,
+        2.32626631074056
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Marijosé Alie — Pont Gueydon",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "45fde68b-8656-48e0-bd81-1d91b2a8f741": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-10-23",
+      "description": "Événement gratuit sur inscription via notre site internet, billetterie ci-dessus Céline dirige des pompes funèbres de gauche, s’interroge sur son corps et le monde qui changent, et essaie d ...",
+      "end": "2026-10-23",
+      "id": "45fde68b-8656-48e0-bd81-1d91b2a8f741",
+      "point": [
+        48.5691,
+        7.7621
+      ],
+      "registration": false,
+      "title": "Rencontre avec Titiou Lecoq",
+      "town": "Strasbourg",
+      "type": "Dédicace"
+    },
+    "4584c50c-2fba-4ba0-8d4b-88c1807721b8": {
+      "id": "4584c50c-2fba-4ba0-8d4b-88c1807721b8",
+      "title": "Sortie de résidence d’écriture MAAD — Maxime Ahouèmadjèhouégni Tchibozo et Frank Lemaire",
+      "type": "Autre",
+      "area": "Luxembourg",
+      "country": "LU",
+      "town": "Esch-sur-Alzette",
+      "date": "2027-01-22",
+      "end": "2027-01-22",
+      "description": "À 17 h, présentation publique de textes développés dans le cadre de la Maison des Auteurs et Autrices Dramatiques. Une sortie de résidence ouverte au public ; fin, tarif et réservation non annoncés.\n\nLieu : Ratelach, Kulturfabrik, 116 rue de Luxembourg, L-4221 Esch-sur-Alzette\n\nHoraire annoncé : 17:00",
+      "registration": false,
+      "venue": "Ratelach, Kulturfabrik, 116 rue de Luxembourg, L-4221 Esch-sur-Alzette",
+      "time": "17:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

@@ -1,0 +1,69 @@
+{
+  "events": {
+    "df14bb87-24c3-4e83-ac50-9b37d160c161": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Rencontre avec l'essayiste Georges Didi-Huberman ; ouvrage à préciser. Date : 05/11/2026, début annoncé à 19 h 00. Lieu : Librairie Compagnie, 58 rue des Écoles, 75005 Paris. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "df14bb87-24c3-4e83-ac50-9b37d160c161",
+      "point": [
+        48.8501,
+        2.34357
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Georges Didi-Huberman",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "df341655-3fce-46a3-a838-9ed9fbe5744d": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "df341655-3fce-46a3-a838-9ed9fbe5744d",
+      "point": [
+        43.8414,
+        4.8423
+      ],
+      "registration": false,
+      "title": "Salon Du Livre Et Ateliers Lecture, Écriture",
+      "town": "Eyragues",
+      "type": "Salon"
+    },
+    "df93981b-5d16-4527-a3bd-35c88403fcdb": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-09-20",
+      "description": "Atelier \"Le métier d'auteur-Illustrateur\"",
+      "end": "2026-09-20",
+      "id": "df93981b-5d16-4527-a3bd-35c88403fcdb",
+      "point": [
+        48.931,
+        2.1052
+      ],
+      "registration": false,
+      "title": "Présentation du travail de l’auteur-illustrateur d’albums jeunesse Pierre Cornuel à son atelier",
+      "town": "Saint-Germain-en-Laye",
+      "type": "Dédicace"
+    },
+    "dfe0030d-a47c-49ac-9a71-c20247c6293d": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-17",
+      "description": "Si vous êtes à Roscoff ou aux alentours le samedi 17 de ce mois, n'hésitez pas à passer à la librairie :  \nle chant de la marée, j'y serai à partir de 14h30 jusqu'en fin d'après-midi, pour vous faire découvrir et dédicacer la saga Imagine machine !",
+      "end": "2026-10-17",
+      "id": "dfe0030d-a47c-49ac-9a71-c20247c6293d",
+      "point": [
+        48.7135,
+        -3.9866
+      ],
+      "registration": false,
+      "title": "Séance dédicace à Roscoff.",
+      "town": "Roscoff",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

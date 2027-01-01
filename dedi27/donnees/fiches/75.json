@@ -1,0 +1,71 @@
+{
+  "events": {
+    "751881f1-ac07-494a-a944-c24f8c757de6": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-10",
+      "description": "François Sureau présente son nouveau roman L'Heure française (Gallimard) dans le cadre des Idylles de L'Écume. L'échange animé par Marine B.D. débute à 19 h et précède une séance de dédicaces.\n\nDate : 10/11/2026 ; horaire : 19 h (fin non annoncée).\nLieu : Librairie L'Écume des Pages, 174 boulevard Saint-Germain, 75006 Paris.\n\nCrédit visuel : Francesca Montovani (crédit de la source), Les Champs Libres / Rennes Métropole — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Source : https://www.leschampslibres.fr/le-mag/f-sureau-academicien-et-ecrivain-dans-un-monde-traverse-de-conflits-il-est-non-seulement-possible-mais-essentiel-dexercer-sa-liberte. Portrait documentaire de François Sureau publié en 2024, distinct de la séance annoncée ; fichier non retouché, non recadré par Dédicalivres.",
+      "end": "2026-11-10",
+      "id": "751881f1-ac07-494a-a944-c24f8c757de6",
+      "point": [
+        48.85419,
+        2.33234
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec François Sureau — L'Heure française",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "753092b0-3df5-4632-8dff-cad0477743fa": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Présentation d'un roman de la rentrée littéraire mettant en scène Fanny. Date : 04/11/2026, début annoncé à 19 h 30. Lieu : Librairie Paroles, 74 avenue du Général-de-Gaulle, 94160 Saint-Mandé. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "753092b0-3df5-4632-8dff-cad0477743fa",
+      "point": [
+        48.84066,
+        2.41746
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Émilie de Turckheim",
+      "town": "Saint-Mandé",
+      "type": "Dédicace"
+    },
+    "75ba3355-7853-434c-b883-b08f6f490371": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2027-06-19",
+      "description": "Gard aux Romances est un rendez-vous littéraire consacré à l’univers de la romance et à ses nombreuses déclinaisons. Organisé à Codognan, ce salon met à l’honneur les histoires d’amour, les émotions et les relations humaines à travers des ouvrages aux styles et aux ambiances variés.\n\nLes visiteurs pourront découvrir différents univers romanesques, échanger autour de leurs lectures et rencontrer les personnes qui donnent vie à ces histoires. La manifestation offre également l’occasion de faire de nouvelles découvertes littéraires et de partager sa passion avec d’autres lecteurs.\n\nEntre romance contemporaine, récits passionnels et histoires empreintes d’émotion, ce rendez-vous s’adresse aux amateurs du genre comme aux curieux souhaitant explorer cet univers littéraire. Un moment de rencontres et de convivialité autour de la lecture et de la création romanesque.",
+      "end": "2027-06-20",
+      "id": "75ba3355-7853-434c-b883-b08f6f490371",
+      "point": [
+        43.814652,
+        4.356289
+      ],
+      "practical": "Adresse exacte à confirmer. Samedi 10 h–18 h, dimanche 10 h–17 h.",
+      "registration": true,
+      "registrationEnd": "2026-12-20",
+      "title": "Salon Gard aux romances",
+      "town": "Nîmes",
+      "type": "Salon"
+    },
+    "75f6c272-be7e-4507-90c2-8373f34176dd": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-21",
+      "description": "Dédicace de L'auteur Guislain Fernandez et son illustratrice Hatchy Bridy.\nPour les enfants et les grands enfants",
+      "end": "2026-11-21",
+      "id": "75f6c272-be7e-4507-90c2-8373f34176dd",
+      "point": [
+        47.8558,
+        -3.5586
+      ],
+      "registration": false,
+      "title": "Dédicace Ghyslain Fernandez  et Hatchy Bridy a l'espace Leclerc",
+      "town": "Quimperlé",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

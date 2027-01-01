@@ -1,0 +1,106 @@
+{
+  "events": {
+    "e8095624-e6cc-457e-9d55-c13db678dadd": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-12-05",
+      "description": "Venez rencontrer des auteurs, dessinateurs et éditeurs de BD à l’Espace Japy, allée de la Filature. Au programme : dédicaces, expositions et ateliers. Les deux jours de 10 h à 18 h, entrée libre.",
+      "end": "2026-12-06",
+      "id": "e8095624-e6cc-457e-9d55-c13db678dadd",
+      "point": [
+        47.477,
+        6.843
+      ],
+      "registration": false,
+      "title": "43e Fête de la BD d'Audincourt",
+      "town": "Audincourt",
+      "type": "Festival"
+    },
+    "e813cfc4-5c7b-4bf9-985a-c40d02bb8308": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2027-04-03",
+      "end": "2027-04-03",
+      "id": "e813cfc4-5c7b-4bf9-985a-c40d02bb8308",
+      "point": [
+        50.5393,
+        2.8103
+      ],
+      "registration": false,
+      "title": "Salon du livre La Bassée",
+      "town": "La Bassée",
+      "type": "Salon"
+    },
+    "e82fb57f-c1e7-4a0d-966d-5c18cafbaa15": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-12-19",
+      "description": "Patricia Mazzeo présente et dédicace ses ouvrages, dont « Le Dernier Bus », à l’Espace culturel E.Leclerc de Pithiviers.",
+      "end": "2026-12-19",
+      "id": "e82fb57f-c1e7-4a0d-966d-5c18cafbaa15",
+      "point": [
+        48.1805,
+        2.2501
+      ],
+      "registration": false,
+      "title": "Dédicace Éditions-Mazzeo",
+      "town": "Pithiviers",
+      "type": "Dédicace"
+    },
+    "e87c2523-3f1e-4d79-ba5e-3788d68a46f9": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-10-10",
+      "description": "Mirilivres à Miribel-les-Échelles est un salon du livre convivial organisé par la bibliothèque municipale, réunissant une trentaine d'auteurs pour des dédicaces et échanges à la salle de la Priola. Il propose romans, jeunesse, contes, polars et bien plus, avec buvette sur place dans une ambiance familiale.",
+      "end": "2026-10-10",
+      "id": "e87c2523-3f1e-4d79-ba5e-3788d68a46f9",
+      "point": [
+        45.4363,
+        5.7076
+      ],
+      "registration": false,
+      "title": "Mirilivres à Miribel-les-Échelles",
+      "town": "Miribel-les-Échelles",
+      "type": "Salon"
+    },
+    "e89ac4d7-c8ec-4a29-ac22-7a85260f392b": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-15",
+      "description": "Rencontre avec Alice Oska autour de son premier roman Et les oiseaux restent à terre, qui interroge le parcours judiciaire et la parole des victimes. De 19h30 à 21h30 ; inscription en ligne via un compte Librest vérifié.\n\nLieu : Librairie Atout Livre, 203 bis avenue Daumesnil, 75012 Paris\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-15",
+      "id": "e89ac4d7-c8ec-4a29-ac22-7a85260f392b",
+      "point": [
+        48.838987,
+        2.397827
+      ],
+      "practical": "Inscription en ligne avec compte vérifié",
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre avec Alice Oska – Et les oiseaux restent à terre",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Atout Livre, 203 bis avenue Daumesnil, 75012 Paris"
+    },
+    "e8f19414-4dd3-440b-954c-b945bb288207": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2027-01-16",
+      "description": "Rencontre-lecture avec Nadine Monfils autour de Pataquès à Cadaqués et Le murmure du corbeau. Animation Hamed Berkane, lectures Philippe Müller et Vincent Vernillat. Gratuit, de 17 h à 18 h 30.\n\nLieu : Bibliothèque Au Bord des Mots, 2 avenue de Montfermeil, 14810 Merville-Franceville-Plage\n\nHoraire annoncé : 17:00",
+      "end": "2027-01-16",
+      "id": "e8f19414-4dd3-440b-954c-b945bb288207",
+      "point": [
+        49.280384,
+        -0.19999
+      ],
+      "practical": "Gratuit",
+      "registration": false,
+      "time": "17:00",
+      "title": "Rencontre-lecture avec Nadine Monfils",
+      "town": "Merville-Franceville-Plage",
+      "type": "Autre",
+      "venue": "Bibliothèque Au Bord des Mots, 2 avenue de Montfermeil, 14810 Merville-Franceville-Plage"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

@@ -1,0 +1,71 @@
+{
+  "events": {
+    "23591e53-2bb4-4ad5-84b9-c54e06ea544d": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-12",
+      "description": "Soirée de lancement de Hommes perdus de Flammarion sous la forme d’une lecture musicale par Arnaud Cathrine et Loane Coste. Billetterie sur le site de la Maison de la poésie.\n\nLieu : Maison de la poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-12",
+      "id": "23591e53-2bb4-4ad5-84b9-c54e06ea544d",
+      "point": [
+        48.86218,
+        2.351844
+      ],
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre avec Arnaud Cathrine – Hommes perdus",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Maison de la poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris"
+    },
+    "2373a077-a04e-48be-ac77-8118454fed3b": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-10",
+      "description": "Rencontre autour de l'ouvrage Armer la non-violence de Nathalie Achard. L'autrice y interroge la place de la non-violence dans les mouvements sociaux et les stratégies de mobilisation.\n\nDate : 10/11/2026 ; horaire : 19 h (fin non annoncée).\nLieu : Librairie Le Delta, 1 rue Cassette, 75006 Paris.\nIllustration : photographie d'ambiance (Elin Melaas, Unsplash), non fournie par l'organisateur.",
+      "end": "2026-11-10",
+      "id": "2373a077-a04e-48be-ac77-8118454fed3b",
+      "point": [
+        48.8509255,
+        2.3308125
+      ],
+      "registration": false,
+      "title": "Rencontre avec Nathalie Achard — Armer la non-violence",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "23d774c3-26b5-4e03-a9b5-9f955f436b1a": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-24",
+      "description": "Rencontre avec Vincent Goossaert et son éditeur Sylvain Piron à propos de Des dieux qui parlent (Vues de l'esprit). Date et heure affichées : 24/11/2026 à 19 h 30. Lieu annoncé : Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris. Horaire de fin et modalités d'inscription non confirmés sauf indication contraire.",
+      "end": "2026-11-24",
+      "id": "23d774c3-26b5-4e03-a9b5-9f955f436b1a",
+      "point": [
+        48.8742788,
+        2.3896709
+      ],
+      "registration": false,
+      "title": "Rencontre avec Vincent Goossaert — Des dieux qui parlent",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "23dde9ec-2c5d-490c-9999-2728ebab588a": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-05-30",
+      "description": "L’album jeunesse « La maison de mes émotions » vous attend le samedi 30/05 à l’Espace Culturel Leclerc de Chambly de 10h à 19h30 pour une journée rencontre et dédicaces.\n\nUn véritable livre-expérience où vos enfants apprennent bien plus qu'à identifier ce qu'ils ressentent ! Ils découvrent aussi comment transformer leurs émotions en précieuses alliées – au lieu de se laisser emporter par elles – main dans la main avec l'adorable Lucas, un petit garçon qui leur ressemble.\n\n*Une métaphore simple, un enseignement profond* :\n\nPage après page, ce livre ludique, didactique et coloré invite les enfants – avec l'aide attentive de Lucas – à imaginer leur corps comme une grande maison où ils habitent.\n\nGrâce à la clarté de cette métaphore et à l'identification au personnage principal (Lucas), les enfants de 5 à 12 ans s’approprient naturellement le message du livre. Ils ne font pas que comprendre des mots et des idées abstraites, ils intègrent petit à petit et profondément ce message en eux et dans leur vie de tous les jours.\n\n*Des outils concrets pour toute la famille* :\n\nL’une des clés principales de La maison de mes émotions – une respiration simple, amusante et efficace – permet aux enfants de ne plus réagir de manière disproportionnée lorsqu’une émotion envahit leur maison sans prévenir. Peu à peu, la colère, la tristesse, etc. deviennent même de fidèles amies qui les aident à vivre et grandir avec plus de confiance et de sérénité au quotidien.\n\n*Bien plus qu’un livre : un véritable accompagnement émotionnel ! – Inclut également* :\n\nDes ressources complémentaires à télécharger ou à écouter en ligne (audio guidé de respiration abdominale, etc.)\n\nUn guide exclusif pour les parents, grands-parents, enseignants et autres professionnels de l’enfance : La grande maison de mes émotions\n\nIdéal pour une utilisation à la maison, en classe ou lors de séances d’accompagnement émotionnel (sophrologie, psychologie, coaching parental, etc.)\n\nLa maison de mes émotions n’est pas un conte ou une histoire que l’on lit une fois et qu'on oublie sur ses étagères. C’est un véritable livre à expérimenter et à savourer au quotidien, qui laisse une empreinte sereine dans le coeur des adultes de demain.",
+      "end": "2026-05-30",
+      "id": "23dde9ec-2c5d-490c-9999-2728ebab588a",
+      "point": [
+        49.170042,
+        2.244676
+      ],
+      "registration": false,
+      "title": "Journée dédicaces « La maison de mes émotions » (Chambly)",
+      "town": "Chambly",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

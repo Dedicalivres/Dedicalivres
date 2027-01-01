@@ -1,0 +1,87 @@
+@import url("/dedi27/identite/lecture-v3.css");
+/* Identité de l'agenda DEDI27 ; limitée aux pages de territoire. */
+body.dedi27-territoire{
+ --t-paper:#fbf8f2;--t-cream:#f1e9f4;--t-white:#fffdf8;--t-ink:#25222a;--t-muted:#595a4e;
+ --t-wine:#4d2c68;--t-line:#aa92b8;--t-date:#eee5f4;--t-count:#d6ecd9;--t-count-ink:#233625;
+ --t-focus:#126373;--t-serif:Georgia,'Times New Roman',serif;
+ margin:0;background:var(--t-paper);color:var(--t-ink);
+ font:1rem/1.5 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+}
+html[data-tone="night"] body.dedi27-territoire{
+ color-scheme:dark;--t-paper:#19151e;--t-cream:#221b29;--t-white:#282131;--t-ink:#f7f1f8;--t-muted:#d5c9da;
+ --t-wine:#e4c3fb;--t-line:#a28caf;--t-date:#3a2a46;--t-count:#aee8c2;--t-count-ink:#132d21;--t-focus:#96e7de;
+}
+html[data-contrast="1"] body.dedi27-territoire{
+ color-scheme:light;--t-paper:#fff;--t-cream:#fff;--t-white:#fff;--t-ink:#14111a;--t-muted:#24202b;
+ --t-wine:#391c56;--t-line:#32273b;--t-date:#e9d8fc;--t-count:#d0f0d7;--t-count-ink:#132d21;--t-focus:#005364;
+}
+html[data-reading="1"] body.dedi27-territoire{letter-spacing:.025em;word-spacing:.065em;line-height:1.75;--t-serif:system-ui,sans-serif}
+html[data-text="large"]:has(body.dedi27-territoire){font-size:112.5%}
+html[data-text="larger"]:has(body.dedi27-territoire){font-size:125%}
+.dedi27-territoire .d27-region-wrap,.dedi27-territoire .seo-content{
+ width:min(1180px,calc(100% - 64px));max-width:none;margin-inline:auto;padding-inline:0;
+}
+.dedi27-territoire .d27-region-notice{text-align:center;background:var(--t-cream);border-bottom:1px solid var(--t-line);color:var(--t-ink);padding:.5rem 1rem;font-size:.81rem}
+.dedi27-territoire .d27-region-mast{background:var(--t-white);border-bottom:1px solid var(--t-line)}
+.dedi27-territoire .d27-region-head{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:74px;padding-block:6px}
+.dedi27-territoire .d27-region-brand{flex:none}
+.dedi27-territoire .d27-region-brand img{display:block;width:75px;height:60px;object-fit:contain}
+.dedi27-territoire .d27-region-head nav{display:flex;gap:.45rem 1.15rem;flex-wrap:wrap;justify-content:flex-end}
+.dedi27-territoire .d27-region-head a:not(.d27-region-brand){font-weight:750;color:var(--t-wine);text-decoration:none;padding:.55rem .15rem}
+.dedi27-territoire .d27-region-head a:hover{text-decoration:underline}
+.dedi27-territoire .d27-region-skip{position:fixed;top:.75rem;left:.75rem;z-index:20;background:var(--t-white);color:var(--t-wine);padding:.8rem;transform:translateY(-200%)}
+.dedi27-territoire .d27-region-skip:focus{transform:none}
+.dedi27-territoire :is(a,button,summary):focus-visible{outline:3px solid var(--t-focus);outline-offset:3px}
+.dedi27-territoire .territory-breadcrumb{color:var(--t-muted);font-size:.875rem}
+.dedi27-territoire .territory-breadcrumb a{color:var(--t-wine)}
+.dedi27-territoire .territory-hero{
+ isolation:isolate;position:relative;overflow:hidden;border:1px solid #6c506e;margin:16px 0 24px;
+ background:#23182a;color:#fbf4ff;border-radius:20px;padding:clamp(22px,4vw,48px);
+}
+.dedi27-territoire .territory-hero::before{
+ content:"";position:absolute;inset:0;z-index:-1;
+ background:linear-gradient(90deg,#23182a 0%,#23182a 43%,#23182ad9 62%,#23182a22 100%),
+ url("aquarelle-bandeau-640.webp") right center/auto 115% no-repeat;
+}
+.dedi27-territoire .territory-hero h1{font:500 clamp(2.15rem,4.7vw,3.8rem)/1.04 var(--t-serif);color:#fbf4ff;max-width:22ch;letter-spacing:-.035em;margin:.35rem 0 .65rem;text-wrap:balance}
+.dedi27-territoire .territory-hero p{color:#f3e8f4;max-width:59ch;line-height:1.5}
+.dedi27-territoire .territory-hero .territory-kicker{color:#ecd3fb;font-size:.78rem}
+.dedi27-territoire .territory-banner{object-fit:contain;width:100%;height:auto;max-height:clamp(86px,16vw,185px);margin:0 auto 18px}
+.dedi27-territoire :is(.territory-navigation,.territory-stats div,.territory-list li,.territory-note,.territory-pulse,.seo-hero,.seo-text-block,.seo-nearby,.site-footer-card){
+ background:var(--t-white);color:var(--t-ink);border:1px solid var(--t-line);border-radius:13px;
+}
+.dedi27-territoire :is(.territory-list li,.territory-stats div){box-shadow:0 2px 8px #2b1d2f0a}
+.dedi27-territoire :is(h2,h3){color:var(--t-ink)}
+.dedi27-territoire main h2{font:500 clamp(1.48rem,3vw,2.25rem)/1.13 var(--t-serif);letter-spacing:-.025em}
+.dedi27-territoire :is(.territory-navigation,.territory-list,.territory-note,.territory-pulse,.seo-hero,.seo-text-block,.seo-nearby,.site-footer-card) a{color:var(--t-wine);text-decoration:underline;text-underline-offset:.16em}
+.dedi27-territoire :is(.territory-list p,.territory-stats dt,.site-footer-small){color:var(--t-muted)}
+.dedi27-territoire .territory-stats dd{
+ width:max-content;max-width:100%;padding:.08em .43em;border-radius:99px;background:var(--t-count);color:var(--t-count-ink);
+ font-size:clamp(1.3rem,3vw,1.8rem);line-height:1.35;
+}
+.dedi27-territoire .territory-list .event-date{display:table;background:var(--t-date);color:var(--t-wine);padding:.18rem .55rem;border-radius:7px;line-height:1.5}
+.dedi27-territoire .territory-jumps a,.dedi27-territoire #territory-refresh{
+ border:1px solid var(--t-line);background:var(--t-cream);color:var(--t-wine);border-radius:8px;
+ display:inline-flex;align-items:center;padding:.5rem .75rem;min-height:44px;font:inherit;font-weight:750;cursor:pointer;
+}
+.dedi27-territoire #territory-refresh[hidden]{display:none}
+.dedi27-territoire footer{color:var(--t-ink)}
+html[data-contrast="1"] .dedi27-territoire .territory-hero::before{background:#23182a}
+@media(max-width:650px){
+ .dedi27-territoire .d27-region-wrap,.dedi27-territoire .seo-content{width:calc(100% - 30px)}
+ .dedi27-territoire .d27-region-brand img{width:58px;height:51px}
+ .dedi27-territoire .d27-region-head nav{gap:0 .55rem;font-size:.875rem}
+ .dedi27-territoire .territory-hero{border-radius:17px}
+ .dedi27-territoire .territory-hero::before{background:linear-gradient(90deg,#23182a,#23182af5 60%,#23182ab8),url("aquarelle-bandeau-640.webp") right center/auto 100% no-repeat}
+ .dedi27-territoire .territory-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.dedi27-territoire #archive-content>h1{
+ max-width:32ch;margin:1.15rem 0 .45rem;font:500 clamp(2rem,4.7vw,3.55rem)/1.07 var(--t-serif);
+ letter-spacing:-.04em;color:var(--t-ink);text-wrap:balance;
+}
+.dedi27-territoire .d27-region-head nav a[aria-current="page"]{text-decoration:underline}
+
+html:not([data-reading="1"]) body.dedi27-territoire{--t-serif:var(--ded-serif);font-family:var(--ded-sans)}
+.dedi27-territoire .territory-list h3{font-size:clamp(1.25rem,2.1vw,1.72rem);line-height:1.08}
+.dedi27-territoire .territory-list .event-date{font-weight:700}
+.dedi27-territoire .d27-region-brand{font-family:var(--t-serif);font-size:clamp(1.35rem,4vw,2rem);font-weight:700}

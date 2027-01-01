@@ -1,0 +1,83 @@
+{
+  "events": {
+    "3e178265-c83c-4964-a8a5-7fc1d046d2ef": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-03-17",
+      "description": "Fête du livre jeunesse portée par le centre social, qui organise ce rendez-vous depuis une trentaine d’années pour faciliter l’accès à la lecture. Programme des séances, accès du public et éventuels tarifs à confirmer.\n\nLieu : Centre social de Montbrison, 13 place Pasteur, 42600 Montbrison",
+      "end": "2027-03-20",
+      "id": "3e178265-c83c-4964-a8a5-7fc1d046d2ef",
+      "point": [
+        45.60821,
+        4.065827
+      ],
+      "registration": false,
+      "title": "Fête du Livre Jeunesse de Montbrison",
+      "town": "Montbrison",
+      "type": "Festival",
+      "venue": "Centre social de Montbrison, 13 place Pasteur, 42600 Montbrison"
+    },
+    "3e39b583-ee42-418a-a6fc-0205968f1170": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2027-05-15",
+      "description": "Rencontres littéraires et dédicaces au bord du bassin ; destination tourisme annonce une trentaine d’auteurs pour les 15 et 16 mai. Horaires et programme 2027 à préciser.\n\nLieu : Front de mer, village de La Plage aux Écrivains, Arcachon",
+      "end": "2027-05-16",
+      "id": "3e39b583-ee42-418a-a6fc-0205968f1170",
+      "registration": false,
+      "title": "La Plage aux Écrivains",
+      "town": "Arcachon",
+      "type": "Festival",
+      "venue": "Front de mer, village de La Plage aux Écrivains, Arcachon"
+    },
+    "3e670382-467c-44ac-b7c6-4de716e5c6b7": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-05-16",
+      "description": "Salon du livre romance et fantasy le 16 et 17 mai 2026 à Vif \nUne soixantaine d’auteurs et créatrices de toute la France, Belgique et Suisse.",
+      "end": "2026-05-17",
+      "id": "3e670382-467c-44ac-b7c6-4de716e5c6b7",
+      "point": [
+        45.04858,
+        5.676725
+      ],
+      "registration": false,
+      "title": "Books&Cie",
+      "town": "Vif",
+      "type": "Salon"
+    },
+    "3e7324cf-8795-4be6-81a9-e9ef21aa9256": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-11-29",
+      "description": "Cinquième édition de « Littéralement Caudry », salon du livre et des auteurs, dimanche 29 novembre 2026 de 10 h à 18 h. Salle des Fêtes du Pôle Culturel, place du Général-de-Gaulle, 59540 Caudry. Rencontres avec les auteurs, dont une cinquantaine annoncée par la presse locale, et dédicaces. Entrée libre. Organisé par l’Office municipal de la culture de Caudry. Sources : affiche transmise le 30 octobre 2026 et site officiel de Caudry. Coordonnées de la place du Général-de-Gaulle.",
+      "end": "2026-11-29",
+      "id": "3e7324cf-8795-4be6-81a9-e9ef21aa9256",
+      "point": [
+        50.12445,
+        3.410166
+      ],
+      "registration": false,
+      "title": "Littéralement Caudry — 5e Salon du livre et des auteurs",
+      "town": "Caudry",
+      "type": "Salon"
+    },
+    "3e7af91b-4c92-477c-b9d9-360239e77bf5": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-04",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-04",
+      "id": "3e7af91b-4c92-477c-b9d9-360239e77bf5",
+      "point": [
+        47.5599,
+        -2.5365
+      ],
+      "registration": false,
+      "title": "Rencontre avec Tangi Colombel - Auteur/acteur",
+      "town": "Ambon",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

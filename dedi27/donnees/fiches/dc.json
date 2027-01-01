@@ -1,0 +1,116 @@
+{
+  "events": {
+    "dc155d97-0c40-412b-87ea-033f51958976": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Première édition du salon généraliste du livre de Plésidy, les 14 et 15 novembre 2026, organisée par les Éditions Alep et L’Atelier du Cerf. Lieu : salle Amzer Zo, rue de Bel Air, 22720 Plésidy. Horaires et conditions d’accès non précisés dans l’annonce de Livre et lecture en Bretagne.",
+      "end": "2026-11-15",
+      "id": "dc155d97-0c40-412b-87ea-033f51958976",
+      "point": [
+        48.4444,
+        -3.1292
+      ],
+      "registration": false,
+      "title": "Généraliste Salon du livre à Plesidy 14 novembre 2026 au 15 novembre 2026 Plésidy (22)",
+      "town": "Plésidy",
+      "type": "Salon"
+    },
+    "dc16e5af-848a-45de-b78d-8312ca7e209a": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-03-06",
+      "description": "Festival de l’imaginaire, thème du Roi Pirate, avec éditeurs et créateurs. Lune Fraise Éditions annonce sa présence. Samedi 10 h–19 h et dimanche 10 h–18 h pour les préventes ; billetterie sur place à partir de 10 h 30. Moins de 8 ans gratuits avec billet préalable et adulte accompagnant, selon disponibilité. Parkings et accès adaptés aux personnes à mobilité réduite.\n\nLieu : Eurexpo Lyon, boulevard de l’Europe, 69680 Chassieu\n\nHoraire annoncé : 10:00",
+      "end": "2027-03-07",
+      "id": "dc16e5af-848a-45de-b78d-8312ca7e209a",
+      "practical": "Moins de 8 ans gratuits sous conditions ; autres tarifs selon billet ; Billetterie en ligne et sur place selon disponibilité ; Parkings et accès PMR",
+      "registration": false,
+      "time": "10:00",
+      "title": "Festival Yggdrasil Indoor – Chapitre VIII",
+      "town": "Chassieu",
+      "type": "Festival",
+      "venue": "Eurexpo Lyon, boulevard de l’Europe, 69680 Chassieu"
+    },
+    "dc47dbec-d0b2-4494-89f4-90b66a4fadee": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-07",
+      "description": "Samedi 7 novembre 2026 de 17 h 30 à 19 h 30, séance de dédicace avec Marine Le Breton autour de « Cartes marines Outre-mer : poésie du littoral de la France d'outre-mer » (Éditions E/P/A), à la librairie Les Nouveautés, 45 bis rue du Faubourg-du-Temple, 75010 Paris. Après « Cartes marines : poésie du littoral français en 130 cartes », l'autrice présente ses nouvelles cartographies dessinées à la main des territoires ultramarins. Modalités de réservation et tarif d'accès à confirmer.",
+      "end": "2026-11-07",
+      "id": "dc47dbec-d0b2-4494-89f4-90b66a4fadee",
+      "point": [
+        48.869458,
+        2.369158
+      ],
+      "registration": false,
+      "title": "Dédicace avec Marine Le Breton — Cartes marines Outre-mer",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "dc57786f-19c9-4feb-856b-5dc9b42d4a4d": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-06",
+      "description": "Cinquième salon du livre féministe « Délivrées ! », du vendredi 6 au dimanche 8 novembre 2026, de 12 h à 19 h, à la Halle des Blancs-Manteaux, 48 rue Vieille-du-Temple, 75004 Paris. Trois journées de rencontres d'autrices et auteurs, réflexions et échanges, projections, expositions et dédicaces autour des droits des femmes et du féminisme. Entrée gratuite.",
+      "end": "2026-11-08",
+      "id": "dc57786f-19c9-4feb-856b-5dc9b42d4a4d",
+      "point": [
+        48.85813,
+        2.3586
+      ],
+      "registration": false,
+      "title": "5e Salon du livre féministe « Délivrées ! »",
+      "town": "Paris",
+      "type": "Salon"
+    },
+    "dcd6b1dd-572a-401f-a71a-8bb6b8e0fe5e": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-06-20",
+      "description": "Salon du livre à l'espace culturel avec des rencontres auteurs",
+      "end": "2026-06-20",
+      "id": "dcd6b1dd-572a-401f-a71a-8bb6b8e0fe5e",
+      "point": [
+        45.735444,
+        0.371541
+      ],
+      "registration": false,
+      "title": "Salon livre",
+      "town": "La Rochefoucauld-en-Angoumois",
+      "type": "Salon"
+    },
+    "dcea97bd-27c5-4d1e-bd04-ba1730423cd1": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2027-01-09",
+      "description": "Rencontre et signature avec Marc Riou autour de la bande dessinée Le feu, la nuit entière. De 15 h à 18 h.\n\nLieu : Librairie Grangier, 14 rue du Château, 21000 Dijon\n\nHoraire annoncé : 15:00",
+      "end": "2027-01-09",
+      "id": "dcea97bd-27c5-4d1e-bd04-ba1730423cd1",
+      "point": [
+        47.323644,
+        5.037462
+      ],
+      "registration": false,
+      "time": "15:00",
+      "title": "Rencontre et dédicace avec Marc Riou",
+      "town": "Dijon",
+      "type": "Dédicace",
+      "venue": "Librairie Grangier, 14 rue du Château, 21000 Dijon"
+    },
+    "dcff7ee2-38be-4686-9a05-cd01b0ec86e5": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-06-19",
+      "description": "Journée littéraire ouverte à tous, avec rencontres, signatures et conférences, de 9 h 30 à 17 h. Programme détaillé à venir.\n\nLieu : Place de la Mairie, Issy-les-Moulineaux\n\nHoraire annoncé : 09:30",
+      "end": "2027-06-19",
+      "id": "dcff7ee2-38be-4686-9a05-cd01b0ec86e5",
+      "registration": false,
+      "time": "09:30",
+      "title": "Festival du livre d’Issy-les-Moulineaux",
+      "town": "Issy-les-Moulineaux",
+      "type": "Festival",
+      "venue": "Place de la Mairie, Issy-les-Moulineaux"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

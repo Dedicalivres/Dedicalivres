@@ -1,0 +1,68 @@
+{
+  "events": {
+    "4f4953eb-6bce-4d36-81ae-14601e62ab93": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-20",
+      "description": "Découvrez les écluses à poissons de l’île de Ré, un patrimoine remarquable à observer, à comprendre et à raconter.",
+      "end": "2026-09-20",
+      "id": "4f4953eb-6bce-4d36-81ae-14601e62ab93",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "Séance dédicace : \"les écluses à poissons de l'île de Ré\"",
+      "town": "Le Gillieux",
+      "type": "Dédicace"
+    },
+    "4f82545a-fa02-4df6-9290-b32ffc93d8f7": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2027-11-19",
+      "description": "Festival de bande dessinée de Blois. L’office de tourisme annonce les 19–21 novembre 2027, des rencontres et animations autour de la BD, et l’entrée gratuite. Le programme et les informations pratiques restent à confirmer par l’organisateur.\n\nLieu : Halle aux Grains, 2 place Jean Jaurès, Blois (autres lieux du festival à préciser)\n\nHoraires annoncés : Vendredi 9 h–19 h ; samedi 10 h–19 h ; dimanche 10 h–18 h (annonce tourisme)\n\nTarif : Gratuit selon Val de Loire Tourisme",
+      "end": "2027-11-21",
+      "id": "4f82545a-fa02-4df6-9290-b32ffc93d8f7",
+      "practical": "Gratuit selon Val de Loire Tourisme",
+      "registration": false,
+      "time": "Vendredi 9 h–19 h ; samedi 10 h–19 h ; dimanche 10 h–18 h (annonce tourisme)",
+      "title": "bd BOUM – Festival BD de Blois",
+      "town": "Blois",
+      "type": "Festival",
+      "venue": "Halle aux Grains, 2 place Jean Jaurès, Blois (autres lieux du festival à préciser)"
+    },
+    "4fb99e29-bbeb-42f9-a4d5-240c0edf4cc8": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2027-01-27",
+      "description": "Dédicace de Philippe Xavier autour de la bande dessinée Le Territoire, de 16 h à 18 h.\n\nLieu : Fnac Bordeaux, 50 rue Sainte-Catherine, 33000 Bordeaux\n\nHoraire annoncé : 16:00",
+      "end": "2027-01-27",
+      "id": "4fb99e29-bbeb-42f9-a4d5-240c0edf4cc8",
+      "point": [
+        44.839877,
+        -0.574114
+      ],
+      "registration": false,
+      "time": "16:00",
+      "title": "Dédicace de Philippe Xavier – Le Territoire",
+      "town": "Bordeaux",
+      "type": "Dédicace",
+      "venue": "Fnac Bordeaux, 50 rue Sainte-Catherine, 33000 Bordeaux"
+    },
+    "4fec3212-6200-4b34-ac13-a42fa60ca471": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2027-01-30",
+      "description": "Salon littéraire généraliste Les Électrons Livres, les 30 et 31 janvier. Rencontres avec des auteurs et maisons d’édition, tous genres. Un auteur participant annonce une ouverture à 10 h ; vérifier les horaires quotidiens auprès de l’organisateur.\n\nLieu : Salle des Aviateurs, Parc du Petit Prince, 63 boulevard Clémenceau, 59700 Marcq-en-Barœul",
+      "end": "2027-01-31",
+      "id": "4fec3212-6200-4b34-ac13-a42fa60ca471",
+      "point": [
+        50.665031,
+        3.082797
+      ],
+      "registration": false,
+      "title": "Salon du livre - les electrons livres",
+      "town": "Marcq-en-Barœul",
+      "type": "Salon",
+      "venue": "Salle des Aviateurs, Parc du Petit Prince, 63 boulevard Clémenceau, 59700 Marcq-en-Barœul"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

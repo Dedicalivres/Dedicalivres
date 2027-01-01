@@ -1,0 +1,148 @@
+{
+  "events": {
+    "6d17bfcd-7d1c-41be-a61e-63115d8afe08": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "6d17bfcd-7d1c-41be-a61e-63115d8afe08",
+      "point": [
+        45.758,
+        4.8351
+      ],
+      "registration": false,
+      "title": "Rencontre avec Dominique de Saint Mars",
+      "town": "Lyon",
+      "type": "Dédicace"
+    },
+    "6d24db69-37ef-426e-b154-a26d9e6b6ce0": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-12-12",
+      "description": "Salon littéraire et pop culture à la salle des fêtes de Saint-Papoul, 7 avenue de l’Évêché. Rencontres, dédicaces, ateliers et animations. Entrée gratuite.",
+      "end": "2026-12-13",
+      "id": "6d24db69-37ef-426e-b154-a26d9e6b6ce0",
+      "point": [
+        43.329901,
+        2.034665
+      ],
+      "registration": false,
+      "title": "5e Salon Saint-Papoul se livre — 2026",
+      "town": "Saint-Papoul",
+      "type": "Salon"
+    },
+    "6d2abc18-5791-4ed8-876b-28b749b2bc6f": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-09",
+      "description": "Anne Lehoërff présente son essai Les Celtes : Histoire d'une civilisation (Tallandier). Discussion et signature annoncées ; entrée libre, livre en vente sur place. Réservation proposée par la librairie : https://www.eventbrite.fr/e/billets-anne-lehoerff-2003654036159.\n\nDate : 09/11/2026, début à 19 h ; heure de fin non communiquée.\nLieu : Librairie Compagnie, 58 rue des Écoles, 75005 Paris.\nIllustration d'ambiance sous licence Unsplash, non officielle et non représentative de l'événement.",
+      "end": "2026-11-09",
+      "id": "6d2abc18-5791-4ed8-876b-28b749b2bc6f",
+      "point": [
+        48.8501,
+        2.34357
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Anne Lehoërff — Les Celtes",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "6d4af94c-3513-4c86-84f9-197e8b1a7579": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-06",
+      "description": "Rencontre avec Sylvain Prudhomme autour de son roman De l'autre côté du lac (éditions de Minuit). Date et heure affichées : 06/11/2026 à 19 h 30. Lieu annoncé : Librairie Atout Livre, 203 bis avenue Daumesnil, 75012 Paris. Horaire de fin et modalités d'inscription non confirmés sauf indication contraire.",
+      "end": "2026-11-06",
+      "id": "6d4af94c-3513-4c86-84f9-197e8b1a7579",
+      "point": [
+        48.838987,
+        2.397827
+      ],
+      "registration": false,
+      "title": "Rencontre avec Sylvain Prudhomme — De l’autre côté du lac",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "6d4e5e12-b6d8-4844-a861-79b6966e8653": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-12",
+      "description": "Rencontre avec Vincent Roux autour de son essai « Fake : guide de survie au temps de la post-vérité ».\n\nDate : 12/11/2026 ; horaire : 19 h à 21 h.\nLieu : Au bonheur des livres, 52 rue des Dames, 75017 Paris.\nVisuel : photographie d'ambiance sous licence Unsplash, NON officielle et sans lien avec l'affiche de l'événement.",
+      "end": "2026-11-12",
+      "id": "6d4e5e12-b6d8-4844-a861-79b6966e8653",
+      "point": [
+        48.883883,
+        2.321506
+      ],
+      "registration": false,
+      "title": "Rencontre avec Vincent Roux — Fake : guide de survie au temps de la post-vérité",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "6d6f8ae2-5e95-47db-acc2-91be11028e3b": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-06-06",
+      "description": "La programmation s’articule autour du thème “Écologie et luttes des classes”, avec la présence de 31 maisons d’édition indépendantes.",
+      "end": "2026-06-07",
+      "id": "6d6f8ae2-5e95-47db-acc2-91be11028e3b",
+      "point": [
+        43.282,
+        5.405
+      ],
+      "registration": false,
+      "title": "Festival du livre indépendant et politique de Marseille",
+      "town": "Marseille",
+      "type": "Festival"
+    },
+    "6da14fd3-2553-4a79-98db-a53a27150a29": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-06-05",
+      "description": "Festival des littératures populaires et de l’imaginaire (fantasy, fantastique, science-fiction, polar et autres genres). Rencontres, signatures et ateliers. Entrée libre. Horaires publics annoncés : samedi 10 h–18 h 30 (le règlement indique 19 h, à confirmer), dimanche 10 h–18 h.\n\nLieu : Cloître Saint-Sauveur, place Saint-Sauveur, 35600 Redon\n\nPré-inscriptions exposants avant le 15 janvier 2027 selon règlement ; candidatures d’auteurs auto-édités non admises.",
+      "end": "2027-06-06",
+      "id": "6da14fd3-2553-4a79-98db-a53a27150a29",
+      "registration": false,
+      "time": "10:00",
+      "title": "Les Mystériales de Redon",
+      "town": "Redon",
+      "type": "Festival",
+      "venue": "Cloître Saint-Sauveur, place Saint-Sauveur, 35600 Redon"
+    },
+    "6dd56f2b-4679-49d9-b42f-1a9f927de16b": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-03-21",
+      "description": "Rencontre avec Maxime Decout autour de Lire les fantômes, en présence de Jean-Luc Joly et Claire Zalc. L’éditeur annonce le dimanche 21 mars à 16 h 15. Modalités de réservation et tarifs propres à la rencontre à vérifier auprès du Mémorial.\n\nLieu : Mémorial de la Shoah de Drancy, 110–112 avenue Jean-Jaurès, 93700 Drancy\n\nHoraire annoncé : 16 h 15",
+      "end": "2027-03-21",
+      "id": "6dd56f2b-4679-49d9-b42f-1a9f927de16b",
+      "point": [
+        48.918814,
+        2.453385
+      ],
+      "practical": "Le lieu annonce des facilités d’accès pour les handicaps moteur, visuel et auditif.",
+      "registration": false,
+      "time": "16 h 15",
+      "title": "Rencontre avec Maxime Decout, Jean-Luc Joly et Claire Zalc",
+      "town": "Drancy",
+      "type": "Autre",
+      "venue": "Mémorial de la Shoah de Drancy, 110–112 avenue Jean-Jaurès, 93700 Drancy"
+    },
+    "6d6135bf-ac8f-475c-8344-8fe979e65c1a": {
+      "id": "6d6135bf-ac8f-475c-8344-8fe979e65c1a",
+      "title": "Rencontre Pascal Rabaté — L’enfance des ruines",
+      "type": "Autre",
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "town": "Amiens",
+      "date": "2027-02-12",
+      "end": "2027-02-12",
+      "description": "Rencontre littéraire annoncée. De 16 h 00 à 19 h 00. Créneau à réserver le jour même dès 10 h.\n\nLieu : Bulle en Stock, 4 rue du Marché Lanselles, 80000 Amiens\n\nHoraire annoncé : 16:00",
+      "registration": false,
+      "venue": "Bulle en Stock, 4 rue du Marché Lanselles, 80000 Amiens",
+      "time": "16:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

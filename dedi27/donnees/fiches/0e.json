@@ -1,0 +1,142 @@
+{
+  "events": {
+    "0e37be3a-ffa4-4964-b8e3-54dc34e4d7b8": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-17",
+      "description": "L’association Le Chien jaune est née à Concarneau à l’automne 1993.\nSon nom – clin d’œil à Georges Simenon, père du célèbre commissaire Maigret dont il situa l’une des premières enquêtes dans la ville bleue – annonce d’emblée son projet : promouvoir les littératures policières auprès de tous les publics. Ainsi, tout au long de l’année, l’équipe de bénévoles du Chien jaune propose de nombreux rendez-vous pour découvrir le polar, genre littéraire populaire par essence. Le partage, la convivialité, la coopération sont les valeurs fondamentales qui animent l’équipe du Chien jaune et la portent à organiser des événements accessibles à tous : soirées polar chez des restaurateurs partenaires, ateliers de création dans le cadre du dispositif de réussite éducative, animation des temps périscolaires, interventions en milieu scolaire et accueils de loisirs, rencontres d’auteurs, projections, bourses aux livres, etc. Point d’orgue de chaque saison, le festival d’été du Chien jaune est la plus ancienne manifestation de Bretagne consacrée au genre policier. Sous son chapiteau installé près de la ville close de Concarneau, une trentaine d’auteurs et illustrateurs de polars venus de toute la France (voire de plus loin !), invités après sélection par le comité de lecture de l’association, rencontrent les visiteurs, jeunes ou moins jeunes, connaisseurs du genre ou non. Dédicaces, conférences, expositions, concert de jazz comptent parmi les temps forts de ces trois jours de fête dont l’entrée est gratuite.\nLe chemin vers le livre est parfois long et sineux, aussi l’association a-t-elle à cœur de diversifier ses actions. Chaque saison est ainsi l’occasion de nouer de nouveaux partenariats et de renforcer les anciens – notamment avec les acteurs institutionnels et associatifs du territoire de Concarneau Cornouaille Agglomération – afin d’inventer ensemble des manières originales d’amener à la lecture et, plus largement, à la culture. Créer des passerelles entre les différentes disciplines culturelles, entre les différents équipements d’un même territoire, créer du lien et des échanges entre les populations pour les inviter à s’approprier un univers qui peut paraître éloigné du quotidien, c’est toute l’ambition du Chien jaune.",
+      "end": "2026-07-19",
+      "id": "0e37be3a-ffa4-4964-b8e3-54dc34e4d7b8",
+      "point": [
+        47.891735,
+        -3.896018
+      ],
+      "registration": false,
+      "title": "Festival du Chien Jaune",
+      "town": "Concarneau",
+      "type": "Festival"
+    },
+    "0e71d97b-b971-4fe0-b309-587ae9cee966": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-06-04",
+      "description": "Le festival invite une dizaine de finalistes de son prix littéraire. Librairie à ciel ouvert, rencontres, séances de signatures, concert autour de textes et projection cinématographique sont annoncés.\n\nLieu : Place du village, 83350 Ramatuelle",
+      "end": "2027-06-05",
+      "id": "0e71d97b-b971-4fe0-b309-587ae9cee966",
+      "registration": false,
+      "title": "Festival et Prix Pampelonne Ramatuelle – 6e édition",
+      "town": "Ramatuelle",
+      "type": "Festival",
+      "venue": "Place du village, 83350 Ramatuelle"
+    },
+    "0e72051f-84e0-4f6b-92b1-0e2b041a7e16": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-09-12",
+      "description": "Salon du livre avec 50 auteurs de le région et de Belgique",
+      "end": "2026-09-12",
+      "id": "0e72051f-84e0-4f6b-92b1-0e2b041a7e16",
+      "point": [
+        50.452176,
+        2.786615
+      ],
+      "registration": false,
+      "title": "Loos se livre ",
+      "town": "Loos-en-Gohelle",
+      "type": "Salon"
+    },
+    "0e83267f-dd1a-46b7-aaee-b328bdfb65f3": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-05",
+      "description": "Présentation du nouveau roman de Marie-Eve Lacasse. Fin annoncée à 22h00.\n\nLieu : Librairie Le Genre urbain, 60 rue de Belleville\n\nHoraire annoncé : 20:00",
+      "end": "2027-01-05",
+      "id": "0e83267f-dd1a-46b7-aaee-b328bdfb65f3",
+      "registration": false,
+      "time": "20:00",
+      "title": "Soirée de lancement avec Marie-Eve Lacasse",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Le Genre urbain, 60 rue de Belleville"
+    },
+    "0e844fc3-2ae7-450a-8502-2bccbfe2cd93": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-02-13",
+      "description": "Sixième édition du festival breton de BD documentaire : rencontres, dédicaces, tables rondes, expositions et ateliers. Entrée 3 € par jour ou 5 € pour les deux jours, gratuite pour les moins de 15 ans. Espaces accessibles PMR ; boucle magnétique, transcription et une table ronde en LSF ; programme FALC. Ateliers de dessin sur inscription à l’accueil.\n\nLieu : Salle Beg-er-Lann, rue de Plouhinec, 56700 Sainte-Hélène\n\nHoraire annoncé : 13:00–18:30 samedi ; 10:00–18:00 dimanche",
+      "end": "2027-02-14",
+      "id": "0e844fc3-2ae7-450a-8502-2bccbfe2cd93",
+      "registration": false,
+      "time": "13:00",
+      "title": "La Vie en Bulles – 6e édition",
+      "town": "Sainte-Hélène",
+      "type": "Festival",
+      "venue": "Salle Beg-er-Lann, rue de Plouhinec, 56700 Sainte-Hélène"
+    },
+    "0e8ef4fc-0c8f-46e0-b0c2-510d03f31c89": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-12",
+      "description": "Club de lecture du Colectivo Argentina en Lucha Paris autour du roman « Las aventuras de la China Iron » de Gabriela Cabezón Cámara. Échanges en espagnol, ouverts au public.\n\nDate : 12/11/2026 ; horaire : 19 h à 21 h.\nLieu : SMD Books, 1 rue Nicolas-Roret, 75013 Paris.\nVisuel : photographie d'ambiance sous licence Unsplash, NON officielle et sans lien avec l'affiche de l'événement.",
+      "end": "2026-11-12",
+      "id": "0e8ef4fc-0c8f-46e0-b0c2-510d03f31c89",
+      "point": [
+        48.83617,
+        2.353453
+      ],
+      "registration": false,
+      "title": "Club de lecture en espagnol — Las aventuras de la China Iron",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "0eb8448d-f967-45ad-96a8-263e903e1218": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-10-10",
+      "description": "Au programme\nUne soixantaine d'auteur·es, autrices et maisons d'édition indépendantes de Nantes et de la région.\nUne grande diversité de genres littéraires : romans, bandes dessinées, poésie, livres d'art et livres-objets.\nDes animations, des rencontres et des dédicaces tout au long du week-end.",
+      "end": "2026-10-11",
+      "id": "0eb8448d-f967-45ad-96a8-263e903e1218",
+      "point": [
+        47.1943161,
+        -1.5823485
+      ],
+      "registration": false,
+      "title": "Salon du livre de Trentemoult",
+      "town": "Rezé",
+      "type": "Salon"
+    },
+    "0eeb3dcf-b335-456f-b568-3a1ebf0cc917": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-09-29",
+      "description": "Un roman d’une beauté déchirante sur les lieux qui nous habitent et les souvenirs qui nous font. Alors que sa grand-mère vient de mourir, le narrateur retrouve toute sa famille dans la maiso ...",
+      "end": "2026-09-29",
+      "id": "0eeb3dcf-b335-456f-b568-3a1ebf0cc917",
+      "point": [
+        48.8589,
+        2.347
+      ],
+      "registration": false,
+      "title": "Pierre Adrian présente son roman « Le Pays des étés »",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "0ef729e4-215f-4feb-a4b6-1fa1ebee707b": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Rencontre croisée littéraire et philosophique, thème détaillé à confirmer. Date : 04/11/2026, début annoncé à 20 h 00. Lieu : Librairie Jonas, 14 rue de la Maison-Blanche, 75013 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "0ef729e4-215f-4feb-a4b6-1fa1ebee707b",
+      "point": [
+        48.826012,
+        2.358739
+      ],
+      "registration": false,
+      "title": "Rencontre croisée avec Sandra Laugier et Gatsu Sensei",
+      "town": "Paris",
+      "type": "Rencontre"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

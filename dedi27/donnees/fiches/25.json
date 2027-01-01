@@ -1,0 +1,151 @@
+{
+  "events": {
+    "25217a99-74d9-411d-acdb-0086912f7e84": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2027-01-16",
+      "description": "Treizième édition du Salon du livre en hiver, organisée par l’association Plumes à Connaître (APAC), en partenariat avec la Ville de Metz. Rencontres et dédicaces, de 10 h à 18 h. Entrée gratuite annoncée.\n\nLieu : Salons de l’Hôtel de Ville, 1 place d’Armes Jacques-François-Blondel, 57000 Metz\n\nHoraire annoncé : 10:00",
+      "end": "2027-01-16",
+      "id": "25217a99-74d9-411d-acdb-0086912f7e84",
+      "point": [
+        49.119718,
+        6.176262
+      ],
+      "practical": "Gratuit",
+      "registration": false,
+      "time": "10:00",
+      "title": "Salon du Livre en Hiver – 13e édition",
+      "town": "Metz",
+      "type": "Salon",
+      "venue": "Salons de l’Hôtel de Ville, 1 place d’Armes Jacques-François-Blondel, 57000 Metz"
+    },
+    "253ef1c6-4f5a-4881-acb6-f3d967bde97b": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-19",
+      "description": "Table ronde avec Alizée Delpierre, Nicolas Duvoux et Patrick Savidan dans le cycle L’Actu en dialogue. Entrée gratuite, réservation conseillée, adultes, accès PMR. Début 19 h ; fin annoncée à 21 h par la Ville de Paris et à 21 h 30 par la billetterie.\n\nLieu : Bibliothèque Robert Sabatier, 29 rue Hermel, 75018 Paris\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-19",
+      "id": "253ef1c6-4f5a-4881-acb6-f3d967bde97b",
+      "point": [
+        48.891536,
+        2.344436
+      ],
+      "practical": "Gratuit · Réservation conseillée",
+      "registration": false,
+      "time": "19:00",
+      "title": "Justice sociale : rencontre avec Alizée Delpierre, Nicolas Duvoux et Patrick Savidan",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Bibliothèque Robert Sabatier, 29 rue Hermel, 75018 Paris"
+    },
+    "255d8fe4-e125-4213-a156-ba3ab710640f": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-03-03",
+      "description": "Troisième édition du festival autour des premières lectures pour les 0–3 ans, du 3 au 27 mars 2027, avec des animations dans plusieurs communes des Bouches-du-Rhône. Pilotage BD13 dans le dispositif Premières Pages ; programmation dédiée aux tout-petits. Les lieux et créneaux seront précisés par les structures participantes.\n\nLieu : Plusieurs communes des Bouches-du-Rhône : bibliothèques, PMI et relais petite enfance ; programme à venir",
+      "end": "2027-03-27",
+      "id": "255d8fe4-e125-4213-a156-ba3ab710640f",
+      "registration": false,
+      "title": "Festival Des pitchouns et des mots",
+      "town": "Marseille",
+      "type": "Festival",
+      "venue": "Plusieurs communes des Bouches-du-Rhône : bibliothèques, PMI et relais petite enfance ; programme à venir"
+    },
+    "25698a69-8078-403a-a6ef-582d8afe1b31": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-18",
+      "description": "Venez rencontrer Pascal Le Breton, auteur natif de Josselin !\n\nLaissez-vous entraîner dans les aventures de Patrick Britonny, ancien agent de la DGSI devenu professeur à Josselin.\n\nEntre meurtres rituels et conspirations, il sera contraint de reprendre du service pour mener l'enquête.\n\nDe Josselin au Mont-Saint-Michel et de Rennes jusqu'à Alzey, vous voyagerez à travers souvenirs, secrets et révélations à la recherche d'un mystérieux ennemi.",
+      "end": "2026-07-18",
+      "id": "25698a69-8078-403a-a6ef-582d8afe1b31",
+      "point": [
+        47.9548,
+        -2.5517
+      ],
+      "registration": false,
+      "title": "Rencontre-Dédicaces Pascal Le Breton",
+      "town": "Josselin",
+      "type": "Dédicace"
+    },
+    "259c9d0e-28a0-4123-a6d3-fab62064fa70": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-05-30",
+      "description": "ℰ́𝓋ℯ́𝓃ℯ𝓂ℯ𝓃𝓉 𝒹ℯ́𝒹𝒾𝒸𝒶𝒸ℯ 𝒶̀ 𝓁𝒶 𝓁𝒾𝒷𝓇𝒶𝒾𝓇𝒾ℯ/𝓈𝒶𝓁ℴ𝓃 𝒹ℯ 𝓉𝒽ℯ́ « ℒℯ 𝒱ℴ𝓁 𝒟𝓮𝓈 ℳℴ𝓉𝓈 » !\n\n🤎 La librairie/salon de thé Le Vol des Mots a le plaisir d’accueillir Sandy Larange, auteure publiée chez Alter Real, à l’occasion de la sortie de son roman Aloha.\n\n📚 Avec Aloha, Sandy Larange nous transporte dans un univers vibrant, estival et plein de charme, où romance, aventure et douceur se mêlent sous une plume légère et addictive. Une belle invitation au voyage et à l’évasion !\n\n🖋️ Passionnée, accessible et toujours ravie d’échanger avec ses lecteurs, Sandy Larange sera présente tout l’après-midi pour discuter de son processus créatif, partager les secrets de son univers et dédicacer ses romans (notamment Aloha, mais aussi sa duologie Chasseuse de Primes).\n\n🫖 Thés parfumés, douceurs maison, ambiance cosy et chaleureuse : tout est réuni pour un samedi littéraire placé sous le signe de la romance, de la fantasy et des belles rencontres.\n\n📍 Rendez-vous le samedi 30 mai, de 14h00 à 18h00\n54 rue Paul Machy, 59240 Dunkerque\n\nENTRÉE LIBRE\n\n#dedicace #hautsdefrance #romantasy #romancebooks #dunkerque",
+      "end": "2026-05-30",
+      "id": "259c9d0e-28a0-4123-a6d3-fab62064fa70",
+      "point": [
+        51.028256,
+        2.346525
+      ],
+      "registration": false,
+      "title": "Dédicace Sandy Larange",
+      "town": "Dunkerque",
+      "type": "Dédicace"
+    },
+    "259e8ffb-ef07-45a1-9246-42524ea47be8": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-05",
+      "description": "📖 𝗥𝗘𝗡𝗖𝗢𝗡𝗧𝗥𝗘 𝗘𝗧 𝗗𝗘𝗗𝗜𝗖𝗔𝗖𝗘 | Votre Espace Culturel de Scaër a le plaisir d’accueillir le Guiscrivite Bryan Christien, créateur du compte @bhistoirefr sur les réseaux sociaux, pour une séance de dédicaces de son tout premier livre : « La folle histoire de France », publié aux éditions Larousse.\n\n📅 Samedi 5 décembre\n🕙 10h00 – 12h00 / 14h00 – 17h00\n\nÀ travers ce livre, plongez dans une Histoire de France méconnue, insolite et décalée, remplie d’anecdotes surprenantes : un roi mort après avoir bu trop froid, ou encore une guerre ayant éclaté entre la France et le Mexique à cause de pâtisseries.",
+      "end": "2026-12-05",
+      "id": "259e8ffb-ef07-45a1-9246-42524ea47be8",
+      "point": [
+        48.022928,
+        -3.71839
+      ],
+      "registration": false,
+      "title": "Dédicace Bryan Christien",
+      "town": "Scaër",
+      "type": "Dédicace"
+    },
+    "25a60fcf-2965-46af-b47a-467abd7e3886": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2027-04-15",
+      "description": "Lectures et échange avec les poètes et journalistes Hend Jouda et Nour Elassy, sur l’expérience palestinienne, l’exil et la poésie. Traduction : Henri-Jules Julien et Mireille Mikhaïl.\n\nTarif : Entrée libre\n\nAccessibilité : Accès PMR au 2 rue de la Biscuiterie (lieu)\n\nLieu : Le Lieu Unique, quai Ferdinand-Favre, Nantes (accès PMR : 2 rue de la Biscuiterie)\n\nHoraire annoncé : 19:30",
+      "end": "2027-04-15",
+      "id": "25a60fcf-2965-46af-b47a-467abd7e3886",
+      "point": [
+        47.2153,
+        -1.544966
+      ],
+      "practical": "Entrée libre · Accès PMR au 2 rue de la Biscuiterie (lieu)",
+      "registration": false,
+      "time": "19:30",
+      "title": "Deux poètes palestiniennes – Hend Jouda et Nour Elassy",
+      "town": "Nantes",
+      "type": "Autre",
+      "venue": "Le Lieu Unique, quai Ferdinand-Favre, Nantes (accès PMR : 2 rue de la Biscuiterie)"
+    },
+    "25f23204-d971-4a34-b483-7fc78792c77b": {
+      "id": "25f23204-d971-4a34-b483-7fc78792c77b",
+      "title": "Rencontre Tanguy Viel — Sabotage",
+      "type": "Autre",
+      "area": "Normandie",
+      "country": "FR",
+      "town": "Le Havre",
+      "date": "2027-03-11",
+      "end": "2027-03-11",
+      "description": "Rencontre littéraire annoncée. De 18 h 00 à 19 h 00. Présentation du roman, entrée gratuite selon le programme.\n\nLieu : La Galerne, 148 rue Victor Hugo, 76600 Le Havre\n\nHoraire annoncé : 18:00",
+      "registration": false,
+      "venue": "La Galerne, 148 rue Victor Hugo, 76600 Le Havre",
+      "time": "18:00"
+    },
+    "25c8c705-ac36-40ec-92ee-cb3b9a03a874": {
+      "id": "25c8c705-ac36-40ec-92ee-cb3b9a03a874",
+      "title": "Dédicace Cyril Pedrosa — Nanbanjin",
+      "type": "Dédicace",
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "town": "Lyon",
+      "date": "2027-01-08",
+      "end": "2027-01-08",
+      "description": "Séance de dédicace annoncée. De 16 h 00 à 19 h 00. Réservation téléphonique obligatoire, trois créneaux d’une heure.\n\nLieu : Librairie Expérience, 5 place Antonin Poncet, 69002 Lyon\n\nHoraire annoncé : 16:00",
+      "registration": false,
+      "venue": "Librairie Expérience, 5 place Antonin Poncet, 69002 Lyon",
+      "time": "16:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

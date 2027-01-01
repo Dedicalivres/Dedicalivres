@@ -1,0 +1,12 @@
+.flash-actu[hidden]{display:none}
+.flash-actu{margin:1rem 0 1.15rem;padding:.9rem 1rem;border:1px solid #e1ad62;border-inline-start:5px solid #e1ad62;border-radius:12px;background:#321b35;color:#fff4e6}
+.flash-actu h2{color:inherit;margin:0 0 .45rem;font:700 1.55rem/1.1 var(--serif,Georgia,serif)}
+.flash-actu ul{list-style:none;padding:0;margin:0}
+.flash-actu li{display:flex;align-items:baseline;gap:.45rem .65rem;flex-wrap:wrap;padding:.45rem 0}
+.flash-actu li+li{border-top:1px solid #987a8a}
+.flash-actu__tag{background:#ffde9a;color:#26152a;border-radius:4px;padding:.13rem .38rem;font-size:.82rem;font-weight:800}
+.flash-actu__tag[data-statut=annule]{background:#ffd4d5}
+.flash-actu a{color:inherit;text-decoration:underline;text-underline-offset:.18em;font-weight:650;overflow-wrap:anywhere}
+.flash-actu a:focus-visible{outline:2px solid #ffde9a;outline-offset:3px}
+.flash-actu__date{color:#f1d8dd;font-size:.9rem}
+@media(max-width:540px){.flash-actu__date{flex-basis:100%}}

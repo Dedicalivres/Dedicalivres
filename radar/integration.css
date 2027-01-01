@@ -1,0 +1,21 @@
+/* Radar integration — accessible, scoped, no modal. */
+.radar-cta{box-sizing:border-box;display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:16px 0;padding:16px 18px;border:1px solid #d5c6e8;border-radius:14px;background:#f7f2fc;color:#321b5e;line-height:1.35;max-width:100%}
+.radar-cta .radar-target{flex:none;color:inherit;width:24px;height:24px}
+.radar-cta>.radar-brand{width:42px;height:42px;object-fit:contain;flex:none;border-radius:8px}
+.radar-cta-copy{flex:1 1 220px;min-width:0}
+.radar-cta .radar-kicker{display:block;color:#64428e;font-size:.73rem;font-weight:700;line-height:1.35;letter-spacing:.075em;margin:0 0 4px}
+.radar-cta .radar-title{font-size:clamp(1rem,2vw,1.3rem);line-height:1.28;font-weight:750;margin:0 0 5px;color:inherit;overflow-wrap:anywhere}
+.radar-cta .radar-text{font-size:.92rem;margin:0;color:inherit}
+.radar-cta-link{box-sizing:border-box;display:inline-flex!important;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:10px 15px;border-radius:10px;background:#4d277f;color:#fff!important;font-weight:700;text-decoration:none!important;line-height:1.25;white-space:normal;text-align:center;max-width:100%}
+.radar-cta-link:hover{background:#391864}
+.radar-cta-link:focus-visible,.radar-nav:focus-visible{outline:3px solid #af5b0d;outline-offset:3px}
+.radar-cta--compact{padding:14px 16px}.radar-cta--compact>.radar-brand{width:34px;height:34px}
+.radar-cta--compact .radar-title{font-size:1.08rem}
+.radar-nav{gap:5px}.radar-nav .radar-target{width:18px;height:18px;flex:none}
+.radar-context{flex-basis:100%;margin:0;font-size:.85rem}.radar-context button{margin-top:5px}
+html[data-tone="night"] .radar-cta,html.a11y-soir .radar-cta{background:#2b1945;color:#f5eafa;border-color:#967db6}
+html[data-tone="night"] .radar-kicker,html.a11y-soir .radar-kicker{color:#e4c8ff}
+html[data-tone="night"] .radar-cta-link,html.a11y-soir .radar-cta-link{background:#dcc7f4;color:#291145!important}
+html[data-tone="night"] .radar-cta-link:hover,html.a11y-soir .radar-cta-link:hover{background:#f0e2ff}
+@media(max-width:650px){.radar-cta{padding:14px;gap:10px}.radar-cta>.radar-brand{width:32px;height:32px}.radar-cta-copy{flex-basis:calc(100% - 44px)}.radar-cta-link{flex-basis:100%}.radar-nav .radar-target{width:16px;height:16px}}
+@media(forced-colors:active){.radar-cta,.radar-cta-link{border:1px solid ButtonText}}

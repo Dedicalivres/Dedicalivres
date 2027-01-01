@@ -1,0 +1,121 @@
+{
+  "events": {
+    "3a358ba1-f438-4393-9abd-42aa0f1a9a40": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-03-11",
+      "description": "Matinée de réflexion sur l’évolution du domicile des personnes âgées, à l’occasion de la parution d’Aidés ou envahis ?, en présence des auteurs. De 10 h à 12 h 30. Accès gratuit sur inscription indispensable auprès de l’association OLD’UP (colloque@oldup.fr).\n\nLieu : Cinéma Le Balzac, 1 rue Balzac, 75008 Paris\n\nHoraire annoncé : 10:00",
+      "end": "2027-03-11",
+      "id": "3a358ba1-f438-4393-9abd-42aa0f1a9a40",
+      "point": [
+        48.87274,
+        2.299723
+      ],
+      "practical": "Entrée libre ; Inscription indispensable par mail auprès de OLD’UP",
+      "registration": false,
+      "time": "10:00",
+      "title": "Rencontre autour du livre Aidés ou envahis ?",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Cinéma Le Balzac, 1 rue Balzac, 75008 Paris"
+    },
+    "3a5a096e-eb4a-430e-a721-8e0f2db6a15d": {
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "date": "2027-01-13",
+      "description": "Rencontre croisée de Michelle Fourez et Ariane Van Compernolle autour de Nous n’irons plus au bois et Parmi les fougères, animée par Éric Brucher, suivie d’un échange avec le public et d’une séance de dédicaces. RSVP sur le site officiel.\n\nLieu : Studio Edern, avenue Winston Churchill 28, 1180 Uccle\n\nHoraire annoncé : 18:30–20:30",
+      "end": "2027-01-13",
+      "id": "3a5a096e-eb4a-430e-a721-8e0f2db6a15d",
+      "registration": false,
+      "time": "18:30",
+      "title": "Rencontre et dédicaces – Michelle Fourez et Ariane Van Compernolle",
+      "town": "Uccle",
+      "type": "Dédicace",
+      "venue": "Studio Edern, avenue Winston Churchill 28, 1180 Uccle"
+    },
+    "3a6170e5-996d-4b27-91c9-941ead4ea616": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-12",
+      "description": "Créé en 2015, le Festival de Sainte-Livrade-sur-Lot propose chaque septembre une vingtaine d'auteurs en dédicace, des expositions et des animations gratuites. Cette édition met à l'honneur Aimée de Jongh avec une exposition, une projection-discussion autour de Sa majesté des mouches et deux concerts dessinés, ainsi qu'un atelier de sérigraphie.",
+      "end": "2026-09-13",
+      "id": "3a6170e5-996d-4b27-91c9-941ead4ea616",
+      "point": [
+        44.4064,
+        0.6005
+      ],
+      "registration": false,
+      "title": "12ème Festival BD de Sainte-Livrade-sur-Lot 2026",
+      "town": "Sainte-Livrade-sur-Lot",
+      "type": "Festival"
+    },
+    "3a6d6844-54a5-4b2a-ac64-f88caf5646f0": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-14",
+      "description": "Rencontre autour du nouveau livre, suivie de dédicaces.\n\nLieu : Librairie Albin Michel, 137 boulevard Raspail\n\nHoraire annoncé : 18:30",
+      "end": "2027-01-14",
+      "id": "3a6d6844-54a5-4b2a-ac64-f88caf5646f0",
+      "point": [
+        48.84339,
+        2.329398
+      ],
+      "registration": false,
+      "time": "18:30",
+      "title": "Rencontre et dédicace avec Alexandre Lacroix – Une bonne raison de se lever le matin",
+      "town": "Paris",
+      "type": "Dédicace",
+      "venue": "Librairie Albin Michel, 137 boulevard Raspail, 75006 Paris"
+    },
+    "3abc2b17-4df0-472e-ad95-935af0a418c3": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-07-24",
+      "description": "Vito met son talent au service d'un avenir durable. Avec humilité et humour, ce dessinateur engagé donne vie à des œuvres qui font sourire autant qu'elles font réfléchir.",
+      "end": "2026-07-24",
+      "id": "3abc2b17-4df0-472e-ad95-935af0a418c3",
+      "point": [
+        50.5445,
+        3.2699
+      ],
+      "registration": false,
+      "title": "Séance de dédicace",
+      "town": "Bachy",
+      "type": "Dédicace"
+    },
+    "3af81bc5-7214-4177-88be-177a7f7b4a75": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2027-04-03",
+      "description": "Salon consacré aux littératures LGBTI+ et féministes, avec lectures, débats, ateliers et échanges avec auteurs, éditeurs et illustrateurs. Samedi 10–18 h, dimanche 10–16 h. Candidatures de stands et concours d’affiche clos le 27 décembre 2026 ; programme détaillé à venir.\n\nInscription : Préinscriptions exposants clôturées le 27/12/2026\n\nLieu : Hôtel de Guînes, 2 rue des Jongleurs, Arras\n\nHoraire annoncé : 10:00",
+      "end": "2027-04-04",
+      "id": "3af81bc5-7214-4177-88be-177a7f7b4a75",
+      "point": [
+        50.291102,
+        2.773904
+      ],
+      "practical": "Préinscriptions exposants clôturées le 27/12/2026",
+      "registration": false,
+      "time": "10:00",
+      "title": "Salon régional du livre LGBTI+ – 3e édition",
+      "town": "Arras",
+      "type": "Salon",
+      "venue": "Hôtel de Guînes, 2 rue des Jongleurs, Arras"
+    },
+    "3ab9c4fc-c97a-4918-b0b3-21d9671779e6": {
+      "id": "3ab9c4fc-c97a-4918-b0b3-21d9671779e6",
+      "title": "Rencontre-dédicace Vinciane Despret",
+      "type": "Dédicace",
+      "area": "Provence-Alpes-Côte d'Azur",
+      "country": "FR",
+      "town": "Marseille",
+      "date": "2027-01-21",
+      "end": "2027-01-21",
+      "description": "Rencontre à 18 h autour du dernier ouvrage de l’auteure, suivie d’une dédicace, fin annoncée 21 h 30. Tarif et modalités non précisés.\n\nLieu : Bibliothèque de l’Alcazar, 58 cours Belsunce, 13001 Marseille\n\nHoraire annoncé : 18:00",
+      "registration": false,
+      "venue": "Bibliothèque de l’Alcazar, 58 cours Belsunce, 13001 Marseille",
+      "time": "18:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

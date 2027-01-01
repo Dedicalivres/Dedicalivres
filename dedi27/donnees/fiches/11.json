@@ -1,0 +1,102 @@
+{
+  "events": {
+    "1100e962-70f2-487b-bae7-dc04f41d09c2": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-10-25",
+      "description": "Rencontre Littéraire : de Méditerranée en Méditerranée</p><p>Née en Tunisie de parents grecs, Marianne Catzaras tisse depuis plus de trente ans une œuvre singulière où l&#39;écriture poétique et la photographie dialoguent sans cesse. Figure méditerranéenne majeure, saluée par le Prix Senghor et publiée aux Éditions Bruno Doucey (J&#39;ai fermé mes maisons, Sauver son rêve), elle a vu ses créations visuelles exposées de l&#39;UNESCO à Paris aux grandes biennales internationales.</p><p>Photographe de l&#39;indicible et des traversées, Marianne capte autant par l&#39;image que par le verbe une humanité nue, poignante et profondément libre. Ses séries visuelles et ses poèmes résonnent d&#39;un chant universel qui abolit les frontières Sur réservation par SMS ou téléphone",
+      "end": "2026-10-25",
+      "id": "1100e962-70f2-487b-bae7-dc04f41d09c2",
+      "point": [
+        44.8577,
+        1.8261
+      ],
+      "registration": false,
+      "title": "Rencontre du Manoir de Laroque Delprat avec Marianne Catzaras",
+      "town": "Autoire",
+      "type": "Dédicace"
+    },
+    "11249517-2627-4892-9149-661b82596e4f": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-09-19",
+      "description": "Festival Romantikasy dédié aux écrits fantastique et romance ainsi qu’à tous leurs sous genres",
+      "end": "2026-09-20",
+      "id": "11249517-2627-4892-9149-661b82596e4f",
+      "point": [
+        42.972303,
+        2.999666
+      ],
+      "registration": false,
+      "title": "Romantikasy",
+      "town": "La Palme",
+      "type": "Festival"
+    },
+    "113d94ce-c389-433d-9365-b59a566f7c3b": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-05-26",
+      "description": "Festival mêlant littérature, musique et arts visuels : rencontres, lectures musicales, concerts dessinés et dédicaces dans le hall après les échanges. Programme détaillé au printemps 2027.\n\nLieu : Théâtre national La Criée, 30 quai de Rive-Neuve, 13007 Marseille",
+      "end": "2027-05-30",
+      "id": "113d94ce-c389-433d-9365-b59a566f7c3b",
+      "point": [
+        43.29263,
+        5.36813
+      ],
+      "registration": false,
+      "title": "Oh les beaux jours ! à La Criée – Frictions littéraires",
+      "town": "Marseille",
+      "type": "Festival",
+      "venue": "Théâtre national La Criée, 30 quai de Rive-Neuve, 13007 Marseille"
+    },
+    "113f497b-2a48-4e87-9ba4-cd356a0f19a1": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-11-28",
+      "description": "Serena Giuliano en dédicace de son roman « Volare » le samedi 28 novembre 2026 de 16 h à 18 h à la librairie Entre les Lignes, 42 place Duroc, 54700 Pont-à-Mousson.\n\nCrédit visuel : Zdrii — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Source : https://commons.wikimedia.org/wiki/File:Serena_Giuliano.jpg. Serena Giuliano en dédicace en 2020 ; photographie d'archive, différente de la séance de 2026. Aucun recadrage ni modification du fichier source.",
+      "end": "2026-11-28",
+      "id": "113f497b-2a48-4e87-9ba4-cd356a0f19a1",
+      "point": [
+        48.902167,
+        6.055228
+      ],
+      "registration": false,
+      "title": "Dédicace de Serena Giuliano – Entre les Lignes",
+      "town": "Pont-à-Mousson",
+      "type": "Dédicace"
+    },
+    "1166aecf-7945-49de-9cc0-d320be7097af": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-06",
+      "description": "La librairie Caf&Book réunit à Morlaix des autrices et auteurs de romance, des artisans et des producteurs locaux pour son marché de Noël. Des ateliers créatifs sont aussi proposés.",
+      "end": "2026-12-06",
+      "id": "1166aecf-7945-49de-9cc0-d320be7097af",
+      "point": [
+        48.5971,
+        -3.8215
+      ],
+      "registration": false,
+      "title": "Marché de Noël Romance",
+      "town": "Morlaix",
+      "type": "Dédicace"
+    },
+    "11faefef-a886-4c8f-98c4-8c421ae2d061": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-10-09",
+      "description": "La Librairie du Château à Excideuil reçoit les deux auteurs de l'Atlas de la Seconde Guerre mondiale en Dordogne, Patrick Ranoux et Bernard Reviriego pour une rencontre et dédicace, avec le soutien de Patrick Grandchamp et de l'ANACR.",
+      "end": "2026-10-09",
+      "id": "11faefef-a886-4c8f-98c4-8c421ae2d061",
+      "point": [
+        45.3296,
+        1.0602
+      ],
+      "registration": false,
+      "title": "Rencontre, dédicace - Patrick Ranoux et Bernard Reviriego",
+      "town": "Excideuil",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

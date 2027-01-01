@@ -1,0 +1,65 @@
+{
+  "events": {
+    "1201e1d5-9d12-48fa-90fb-3dcbcec67048": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-11-28",
+      "description": "Salon « Les Coulisses du livre », samedi 28 novembre 2026 de 10 h à 18 h, au Palais de Fervaques, rue Victor Basch, 02100 Saint-Quentin. Rencontres avec professionnels du livre, auteurs, illustrateurs et éditeurs, ateliers, lectures, dictées, podcasts et dédicaces. Création en direct d'une histoire participative. Accès gratuit. Source : affiche transmise le 30 octobre 2026, Médiathèque de Saint-Quentin et annonce événementielle.",
+      "end": "2026-11-28",
+      "id": "1201e1d5-9d12-48fa-90fb-3dcbcec67048",
+      "point": [
+        49.848045,
+        3.284724
+      ],
+      "registration": false,
+      "title": "Les Coulisses du livre – Salon du livre de Saint-Quentin",
+      "town": "Saint-Quentin",
+      "type": "Salon"
+    },
+    "12b032ae-2d82-4796-9030-c4fe225e83f3": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-01-07",
+      "description": "Rencontre autour du roman.\n\nLieu : Librairie Le Forum Arts & Livres, 1075 chemin des Gourettes, 06370 Mouans-Sartoux\n\nHoraire annoncé : 17:30",
+      "end": "2027-01-07",
+      "id": "12b032ae-2d82-4796-9030-c4fe225e83f3",
+      "registration": false,
+      "time": "17:30",
+      "title": "Rencontre avec Véronique Ovaldé – Vivre sans bonheur et n’en point dépérir",
+      "town": "Mouans-Sartoux",
+      "type": "Autre",
+      "venue": "Librairie Le Forum Arts & Livres, 1075 chemin des Gourettes, 06370 Mouans-Sartoux"
+    },
+    "12b0bf7b-bbb1-4946-b210-c16f948437bd": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-10-01",
+      "description": "Lors de cette rencontre, il présentera ses deux romans policiers Beyrouth Forever et Beyrouth Paradise (parus en 2025 et 2026, chez Liana Levi).\nLa rencontre sera suivie d’une vente-dédicace avec la Librairie des Colettes.\nRendez-vous à 18h à la Médiathèque de Tarnos.\n\nEntrée libre. Réservation conseillée au 05 59 64 34 43.",
+      "end": "2026-10-01",
+      "id": "12b0bf7b-bbb1-4946-b210-c16f948437bd",
+      "point": [
+        43.5338,
+        -1.4717
+      ],
+      "registration": false,
+      "title": "Rencontre d’auteur polar avec David Hury",
+      "town": "Tarnos",
+      "type": "Dédicace"
+    },
+    "12c54ac4-db0b-4eb6-b8dc-3f3a54b76767": {
+      "id": "12c54ac4-db0b-4eb6-b8dc-3f3a54b76767",
+      "title": "Dédicace Thomas Marty — Les aventures de Bikoubi",
+      "type": "Dédicace",
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "town": "Bordeaux",
+      "date": "2027-01-23",
+      "end": "2027-01-23",
+      "description": "Séance de dédicace annoncée. De 15 h 00 à 18 h 00.\n\nLieu : Librairie Mollat, 15 rue Vital-Carles, Bordeaux\n\nHoraire annoncé : 15:00",
+      "registration": false,
+      "venue": "Librairie Mollat, 15 rue Vital-Carles, Bordeaux",
+      "time": "15:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

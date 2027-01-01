@@ -1,0 +1,83 @@
+{
+  "events": {
+    "c249d7d0-0290-4f11-a933-449c38b20518": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-05-24",
+      "description": "Fête du livre jeunesse du 24 au 29 mai à Manosque et Forcalquier, avec Aurore Petit comme invitée d’honneur. Autres artistes annoncés : Amélie Fontaine, Elisa Géhin, Magali Le Huche, Clotilde Perrin, Matthias Picard, Fabien Vehlmann et Julia Wauters.\n\nLieu : Plusieurs lieux à Manosque et Forcalquier, programme public à venir",
+      "end": "2027-05-29",
+      "id": "c249d7d0-0290-4f11-a933-449c38b20518",
+      "registration": false,
+      "title": "Fête du livre jeunesse à Manosque et Forcalquier – 27e édition",
+      "town": "Manosque",
+      "type": "Festival",
+      "venue": "Plusieurs lieux à Manosque et Forcalquier, programme public à venir"
+    },
+    "c257c086-e80e-4b53-9ec6-7be8a1c96147": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "c257c086-e80e-4b53-9ec6-7be8a1c96147",
+      "point": [
+        49.0016,
+        2.0992
+      ],
+      "registration": false,
+      "title": "Un auteur, un roman... une rencontre",
+      "town": "Conflans-Sainte-Honorine",
+      "type": "Dédicace"
+    },
+    "c2c5934b-a63a-40f9-b861-742ea8510369": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-06-13",
+      "description": "Le samedi 13 juin de 10h à 18h au Cultura Brive Centre, Sébastien Theveny dédicacera ses romans à suspense. Près de 300000 lecteurs ont plébiscité ses oeuvres autopubliées.",
+      "end": "2026-06-13",
+      "id": "c2c5934b-a63a-40f9-b861-742ea8510369",
+      "point": [
+        45.148038,
+        1.517353
+      ],
+      "registration": false,
+      "title": "Dédicace Sébastien Theveny au Cultura Brive Centre",
+      "town": "Brive-la-Gaillarde",
+      "type": "Dédicace"
+    },
+    "c2cfface-aef0-4d6e-b388-b0c234e87cea": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-23",
+      "description": "Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris. Soirée autour des éditions de théâtre Espaces 34 en compagnie de Gwendoline Soublin, Lancelot Hamelin et Stanislas Nordey. Le 23/11/2026 à 19 h 30. Informations d'inscription, de gratuité et horaires de fin non renseignées.",
+      "end": "2026-11-23",
+      "id": "c2cfface-aef0-4d6e-b388-b0c234e87cea",
+      "point": [
+        48.8742788,
+        2.3896709
+      ],
+      "registration": false,
+      "title": "Soirée éditions Espaces 34 — Gwendoline Soublin, Lancelot Hamelin et Stanislas Nordey",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "c2dad1ef-ab62-4cf1-a4dc-7d9af7fef0dd": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2027-01-09",
+      "description": "Dédicace avec Asako Yamasaki autour de la bande dessinée Akujo. Horaire à confirmer auprès de la librairie.\n\nLieu : Ça va buller, 46 rue du Fossé des Tanneurs, 67000 Strasbourg",
+      "end": "2027-01-09",
+      "id": "c2dad1ef-ab62-4cf1-a4dc-7d9af7fef0dd",
+      "point": [
+        48.581758,
+        7.742678
+      ],
+      "registration": false,
+      "title": "Dédicace de Asako Yamasaki",
+      "town": "Strasbourg",
+      "type": "Dédicace",
+      "venue": "Ça va buller, 46 rue du Fossé des Tanneurs, 67000 Strasbourg"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

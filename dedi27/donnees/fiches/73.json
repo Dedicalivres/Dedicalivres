@@ -1,0 +1,100 @@
+{
+  "events": {
+    "7314b922-4204-4995-b81a-f9d7719df047": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-10-10",
+      "description": "Salon du livre régional organisé autour de rencontres avec des auteurs et de dédicaces. Le programme de la prochaine édition est attendu.\n\nLieu : Espace Salvert, 313 chemin des Baudières, 01340 Attignat",
+      "end": "2027-10-10",
+      "id": "7314b922-4204-4995-b81a-f9d7719df047",
+      "point": [
+        46.293242,
+        5.162421
+      ],
+      "registration": false,
+      "title": "Attignat en Livres",
+      "town": "Attignat",
+      "type": "Salon",
+      "venue": "Espace Salvert, 313 chemin des Baudières, 01340 Attignat"
+    },
+    "73362870-c65b-4b01-b500-1d037dddae7c": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-10-15",
+      "description": "L'historienne Antoinette Ferrand présente son essai sur la « classe moyenne » dans l'Égypte de Nasser, une construction politique des années 1950 et 1960. Discussion et signature.",
+      "end": "2026-10-15",
+      "id": "73362870-c65b-4b01-b500-1d037dddae7c",
+      "point": [
+        48.8589,
+        2.347
+      ],
+      "registration": false,
+      "title": "L'historienne Antoinette Ferrand présente son essai « L'Égypte de Nasser : Classes moyennes et idéal socialiste »",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "7371cca9-ed15-4cb7-83de-f8b420059623": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-03",
+      "description": "Rencontre autour de la bande dessinée avec Gaëlle Geniller. Date : 03/11/2026, début annoncé à 19 h 00. Lieu : Librairie Le Divan, 203 rue de la Convention, 75015 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-03",
+      "id": "7371cca9-ed15-4cb7-83de-f8b420059623",
+      "point": [
+        48.836589,
+        2.298742
+      ],
+      "registration": false,
+      "title": "Rencontre BD avec Gaëlle Geniller",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "73e52226-d36a-42ee-b5a8-42bf286d755e": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-20",
+      "description": "Rencontre avec Marie Goupy qui coordonne le recueil politique de Jacques Derrida Force de loi, Voyous, Fichus (Seuil). Date et heure affichées : 20/11/2026 à 19 h 30. Lieu annoncé : Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris. Horaire de fin et modalités d'inscription non confirmés sauf indication contraire.",
+      "end": "2026-11-20",
+      "id": "73e52226-d36a-42ee-b5a8-42bf286d755e",
+      "point": [
+        48.8742788,
+        2.3896709
+      ],
+      "registration": false,
+      "title": "Rencontre avec Marie Goupy — Derrida : Force de loi, Voyous, Fichus",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "732e2fab-6ce9-4a4c-b6c1-dc90b46de822": {
+      "id": "732e2fab-6ce9-4a4c-b6c1-dc90b46de822",
+      "title": "Dédicace M. A. Graff",
+      "type": "Dédicace",
+      "area": "Île-de-France",
+      "country": "FR",
+      "town": "Villennes-sur-Seine",
+      "date": "2027-01-23",
+      "end": "2027-01-24",
+      "description": "Dédicaces et échanges avec l’auteur les 23 et 24 janvier, créneau annoncé 10 h à 19 h. Modalités d’accès non précisées.\n\nLieu : Cultura Villennes-sur-Seine / Orgeval, centre commercial White Parc, 3 chemin aux Bœufs, 78670 Villennes-sur-Seine\n\nHoraire annoncé : 10:00",
+      "registration": false,
+      "venue": "Cultura Villennes-sur-Seine / Orgeval, centre commercial White Parc, 3 chemin aux Bœufs, 78670 Villennes-sur-Seine",
+      "time": "10:00"
+    },
+    "73c27ef8-765a-4400-a3cb-db7099b792dd": {
+      "id": "73c27ef8-765a-4400-a3cb-db7099b792dd",
+      "title": "Séance de dédicaces",
+      "type": "Dédicace",
+      "area": "Île-de-France",
+      "country": "FR",
+      "town": "Meaux",
+      "date": "2027-02-13",
+      "end": "2027-02-13",
+      "description": "Café culturel à Meaux, au pied de la cathédrale. \nJe ferais une séance de dédicaces de 15h à 19h . J'offrirais à chaque personne une sculpture sur ballons  (sans obligation d'achat).",
+      "registration": false,
+      "point": [
+        48.9573,
+        2.9035
+      ]
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

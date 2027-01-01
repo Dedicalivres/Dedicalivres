@@ -1,0 +1,124 @@
+{
+  "events": {
+    "9b1e465c-327a-4292-b1e9-34b754be8bae": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-04-03",
+      "description": "Salon Livres et Patrimoines, les 3 et 4 avril 2027. Des maisons d’édition spécialisées et locales présentent ouvrages d’histoire, de patrimoine, de photographie, de jeunesse et BD, avec dédicaces. Entrée gratuite. Le Palais Lumière propose notamment des aménagements pour fauteuils roulants et ressources en français facile.\n\nLieu : Palais Lumière, quai Charles-Albert Besson, 74500 Évian-les-Bains\n\nHoraire annoncé : 10 h–18 h les deux jours",
+      "end": "2027-04-04",
+      "id": "9b1e465c-327a-4292-b1e9-34b754be8bae",
+      "practical": "Gratuit · Accessibilité de l’équipement documentée par mairie et tourisme ; conditions propres au salon à confirmer",
+      "registration": false,
+      "time": "10 h–18 h les deux jours",
+      "title": "Salon Livres et Patrimoines",
+      "town": "Évian-les-Bains",
+      "type": "Salon",
+      "venue": "Palais Lumière, quai Charles-Albert Besson, 74500 Évian-les-Bains"
+    },
+    "9b3a0adb-af05-428a-9a9a-fb30675a67a7": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2027-01-09",
+      "description": "Rencontre et signature avec l’autrice Rolande Moreau. Entrée libre. Horaire non annoncé.\n\nLieu : magasin E.Leclerc, avenue Jean Mermoz (RN 25), Dainville",
+      "end": "2027-01-09",
+      "id": "9b3a0adb-af05-428a-9a9a-fb30675a67a7",
+      "registration": false,
+      "title": "Dédicace de Rolande Moreau",
+      "town": "Dainville",
+      "type": "Dédicace",
+      "venue": "magasin E.Leclerc, avenue Jean Mermoz (RN 25), Dainville"
+    },
+    "9b7614b0-1b49-415e-91b9-25c7cd693ef8": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-09-19",
+      "description": "Nous sommes ravis d'accueillir Laëtitia Sivi à la librairie pour ses ouvrages de la saga Les Mystères de Byton Cove (3 tomes déjà parus). \n\nLaissez-vous emporter dans cette cosy mystery aux allures de Scooby doo ! Le premier tome dans sa version relié (sorti le 11/09) sera idéal pour démarrer vos lectures d'automne ou un beaux cadeaux pour les fêtes de fin d'année  ! De plus, cette saga est un énorme coup de cœur  de votre libraire Alexia.",
+      "end": "2026-09-19",
+      "id": "9b7614b0-1b49-415e-91b9-25c7cd693ef8",
+      "point": [
+        49.3718,
+        6.1443
+      ],
+      "registration": false,
+      "title": "Dédicace Laëtitia Sivi",
+      "town": "Thionville",
+      "type": "Dédicace"
+    },
+    "9bae1668-9f37-4184-b596-af6db19b1826": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "9bae1668-9f37-4184-b596-af6db19b1826",
+      "point": [
+        47.7425,
+        6.8198
+      ],
+      "registration": false,
+      "title": "Médiathèques en folie ! Rencontres et dédicaces avec 10 auteurs et illustrateurs locaux",
+      "town": "Giromagny",
+      "type": "Dédicace"
+    },
+    "9bb4e99a-0e3f-437d-afd6-8c7c3cb4fe9b": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-01-23",
+      "description": "Dédicace de Norbert André pour Les Trois Marie (Librinova), de 15 h à 17 h. Rencontre gratuite, tout public.\n\nLieu : Librairie Dialogues, parvis Marie-Paul Kermarec, rue de Siam, 29200 Brest\n\nHoraire annoncé : 15:00",
+      "end": "2027-01-23",
+      "id": "9bb4e99a-0e3f-437d-afd6-8c7c3cb4fe9b",
+      "practical": "Gratuit",
+      "registration": false,
+      "time": "15:00",
+      "title": "Dédicace de Norbert André – Les Trois Marie – éd. Librinova",
+      "town": "Brest",
+      "type": "Dédicace",
+      "venue": "Librairie Dialogues, parvis Marie-Paul Kermarec, rue de Siam, 29200 Brest"
+    },
+    "9bb747cf-866a-49b5-be74-16d8f7d05e10": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-02-03",
+      "description": "Hervé Hamon rencontre ses lecteurs à la librairie Gwalarn autour de Trajectoire de l’électron libre, paru chez Métailié.\n\nLieu : Librairie Gwalarn, 15 rue des Chapeliers, 22300 Lannion\n\nHoraire annoncé : 18:30",
+      "end": "2027-02-03",
+      "id": "9bb747cf-866a-49b5-be74-16d8f7d05e10",
+      "point": [
+        48.732476,
+        -3.457653
+      ],
+      "registration": false,
+      "time": "18:30",
+      "title": "Rencontre avec Hervé Hamon – Trajectoire de l’électron libre",
+      "town": "Lannion",
+      "type": "Autre",
+      "venue": "Librairie Gwalarn, 15 rue des Chapeliers, 22300 Lannion"
+    },
+    "9bcdbe6e-2f62-4b55-a255-4535503efdd4": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2027-04-03",
+      "description": "Huitième édition du salon Voyage en Livres, organisé par Le Petit Rameur. Le programme et les horaires 2027 seront annoncés ultérieurement. Candidatures auteurs et éditeurs à déposer avant le 31 décembre selon les modalités du site officiel.\n\nLieu habituel indiqué par l’organisateur : Salle des fêtes de La Clayette, 80 rue Lamartine, 71800 La Clayette",
+      "end": "2027-04-04",
+      "id": "9bcdbe6e-2f62-4b55-a255-4535503efdd4",
+      "registration": false,
+      "title": "Voyage en Livres",
+      "town": "La Clayette",
+      "type": "Salon"
+    },
+    "9bfe52f5-f5ca-4db0-9bcf-b0c18d78ec95": {
+      "id": "9bfe52f5-f5ca-4db0-9bcf-b0c18d78ec95",
+      "title": "Dédicace Mahuna Vigam — Comète",
+      "type": "Dédicace",
+      "area": "Île-de-France",
+      "country": "FR",
+      "town": "Paris",
+      "date": "2027-01-16",
+      "end": "2027-01-16",
+      "description": "Rencontre et dédicace à 19 h 30. Inscription par e-mail auprès de la librairie ; tarif et fin non annoncés.\n\nLieu : Librairie Majo, 27 rue des Boulangers, 75005 Paris\n\nHoraire annoncé : 19:30",
+      "registration": false,
+      "venue": "Librairie Majo, 27 rue des Boulangers, 75005 Paris",
+      "time": "19:30"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

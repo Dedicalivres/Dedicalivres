@@ -1,0 +1,100 @@
+{
+  "events": {
+    "685b9d84-227f-4d44-a740-58af81cacaf4": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-18",
+      "description": "Rencontre avec Zoé Besmond de Senneville annoncée par la librairie. Ouvrage et conditions d’accès à confirmer.\n\nLieu : Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris\n\nHoraire annoncé : 19:30",
+      "end": "2027-02-18",
+      "id": "685b9d84-227f-4d44-a740-58af81cacaf4",
+      "point": [
+        48.855284,
+        2.39962
+      ],
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre avec Zoé Besmond de Senneville",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris"
+    },
+    "6897f1bc-6445-47aa-bf3a-a24f954ff7dd": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-02",
+      "description": "Lundi 2 novembre 2026 de 19 h à 21 h 10, rencontre « Littératures de l'imaginaire en Corée » à la librairie Les Nouveautés, 45 bis rue du Faubourg-du-Temple, 75010 Paris. Avec Dolki Min (« Prendre forme »), Kim Bo-young (« De l'origine des espèces ») et Park Seolyeon (« Magical Girl »), en partenariat avec LTI Korea et les maisons L'Atalante, Rivages et Aux forges de Vulcain. Rencontre de 19 h à 20 h 40, puis dédicaces de 20 h 40 à 21 h 10. Animation Pierre Bisiou. Entrée libre.",
+      "end": "2026-11-02",
+      "id": "6897f1bc-6445-47aa-bf3a-a24f954ff7dd",
+      "point": [
+        48.869458,
+        2.369158
+      ],
+      "registration": false,
+      "title": "Littératures de l'imaginaire en Corée — rencontre avec trois écrivains",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "68b1321d-a7ad-4080-a694-da4aadea353d": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-05-15",
+      "description": "Convention de l’imaginaire et des cultures asiatiques, auteurs, artistes, dédicaces, conférences et activités. Billet commun Salon Fantastique et Japan Party incluant accès au parc. Horaires à venir.\n\nTarif : Billetterie payante, tarifs à vérifier\n\nInscription : Billetterie et inscriptions exposants sur le site officiel\n\nLieu : Parc Floral de Paris, Hall de la Pinède, accès route de la Pyramide, Paris 12e",
+      "end": "2027-05-17",
+      "id": "68b1321d-a7ad-4080-a694-da4aadea353d",
+      "practical": "Billetterie payante, tarifs à vérifier · Billetterie et inscriptions exposants sur le site officiel",
+      "registration": false,
+      "title": "Salon Fantastique et Japan Party – 14e édition",
+      "town": "Paris",
+      "type": "Festival",
+      "venue": "Parc Floral de Paris, Hall de la Pinède, accès route de la Pyramide, Paris 12e"
+    },
+    "68d05f70-51ab-40b4-920c-9687a1c8d1ab": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-11",
+      "end": "2026-10-11",
+      "id": "68d05f70-51ab-40b4-920c-9687a1c8d1ab",
+      "point": [
+        48.1235,
+        -1.5935
+      ],
+      "registration": false,
+      "title": "Généraliste Festival des livres à l'Ouest Cesson 11 octobre 2026 Cesson-Sévigné (35)",
+      "town": "Cesson-Sévigné",
+      "type": "Festival"
+    },
+    "68d1cb04-c487-4505-a153-d15116e3923c": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-05-30",
+      "description": "▶️ Salon \"Poésia y romancia\" le samedi 30 mai de 10h à 19h à Fougères 🌺 \nRetrouvez-nous autour d’un verre ou d’un café au bar L'Arcadia à Fougères pour parler de littérature en tous genres, et d’écriture aussi puisqu’un concours sera organisé avec des récompenses et de nombreuses surprises.",
+      "end": "2026-05-30",
+      "id": "68d1cb04-c487-4505-a153-d15116e3923c",
+      "point": [
+        48.35611,
+        -1.194247
+      ],
+      "registration": false,
+      "title": "Salon Poésia y Romancia",
+      "town": "Fougères",
+      "type": "Salon"
+    },
+    "68de6a5a-0947-4818-870e-db12b395e7b3": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-03",
+      "description": "Rencontre littéraire avec Félicie Faizand de Maupeou, titre de livre à préciser. Date : 03/11/2026, début annoncé à 19 h 30. Lieu : Librairie Libralire, 116 rue Saint-Maur, 75011 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-03",
+      "id": "68de6a5a-0947-4818-870e-db12b395e7b3",
+      "point": [
+        48.867062,
+        2.37623
+      ],
+      "registration": false,
+      "title": "Rencontre avec Félicie Faizand de Maupeou",
+      "town": "Paris",
+      "type": "Rencontre"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

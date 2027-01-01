@@ -1,0 +1,111 @@
+{
+  "events": {
+    "ac27c87a-90b3-49e7-add9-a6f83014cd4a": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Lecture et rencontre avec l'illustratrice Lucille Michieli autour de l'album Jours de fête, écrit avec Pauline Delabroy-Allard. Séance destinée aux enfants dès 3 ans et à leurs parents. Inscription demandée par la librairie.\n\nDate : 14/11/2026 ; horaire : 10 h 30 à 11 h.\nLieu : Librairie La Ruche, 47 avenue du Général-de-Gaulle, 94700 Maisons-Alfort.\nIllustration : photographie d'ambiance (Caleb Woods, Unsplash), non fournie par l'organisateur.",
+      "end": "2026-11-14",
+      "id": "ac27c87a-90b3-49e7-add9-a6f83014cd4a",
+      "point": [
+        48.803488,
+        2.428715
+      ],
+      "registration": false,
+      "title": "Lecture et dédicace avec Lucille Michieli — Jours de fête",
+      "town": "Maisons-Alfort",
+      "type": "Dédicace"
+    },
+    "ac496577-fe25-469d-b599-3e0e74ce1f29": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-09-20",
+      "description": "{'@fr': 'Rendez-vous culturel à Saint-Arnoult !\\n\\nCe nom ne vous est peut-être pas inconnu : celui d’un historien qui, depuis 25 ans, retrace l’histoire des collectivités, de leurs origines jusqu’à aujourd’hui.\\n\\nLe dimanche 20 juin à partir de 11h00, à la salle de la mairie, Monsieur Pierre MOLKHOU, historien et éditeur des collectivités territoriales, présentera son ouvrage consacré à l’histoire de Saint-Arnoult .\\n\\nCette rencontre sera l’occasion de découvrir son travail autour du patrimoi",
+      "end": "2026-09-20",
+      "id": "ac496577-fe25-469d-b599-3e0e74ce1f29",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "rencontres, dédicaces et salons",
+      "town": "Saint-Arnoult",
+      "type": "Dédicace"
+    },
+    "ac979b42-1b9f-4871-8ed3-bd46ea1f9d60": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-09-12",
+      "description": "Dédicace espace culturel e Leclerc hennebont de 10h à 18h ",
+      "end": "2026-09-12",
+      "id": "ac979b42-1b9f-4871-8ed3-bd46ea1f9d60",
+      "point": [
+        47.8053,
+        -3.2694
+      ],
+      "registration": false,
+      "title": "Dédicace katell poquet ",
+      "town": "Hennebont",
+      "type": "Dédicace"
+    },
+    "ac98f682-e21d-4638-9c41-02f5ac5c8d7e": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-05-29",
+      "description": "Salon jeunesse avec signatures, ateliers et échanges avec auteurs et illustrateurs. En amont, exposition consacrée à Jo Witek et Juliette Mas du 7 avril au 19 mai dans les médiathèques ; programme du salon attendu en avril.\n\nLieu : Halles de Questembert",
+      "end": "2027-05-30",
+      "id": "ac98f682-e21d-4638-9c41-02f5ac5c8d7e",
+      "registration": false,
+      "title": "25e Salon du livre jeunesse de Questembert",
+      "town": "Questembert",
+      "type": "Salon",
+      "venue": "Halles de Questembert"
+    },
+    "aca4163b-e44c-43da-b52e-3559ae0e7ae9": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-23",
+      "description": "Laureline Amanieux échange avec Amélie Nothomb autour de La Femme innombrable (Albin Michel), roman inspiré du parcours de Jeanne Sandelion. Lecture et signatures également annoncées par l'éditeur. 19 h ; 10 €, adhérents 5 € ; réservation sur le site du lieu.\n\nLieu : Maison de la Poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris\n\nHoraire annoncé : 19:00",
+      "end": "2027-02-23",
+      "id": "aca4163b-e44c-43da-b52e-3559ae0e7ae9",
+      "point": [
+        48.86218,
+        2.351844
+      ],
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre avec Laureline Amanieux et Amélie Nothomb – La femme innombrable",
+      "town": "Paris",
+      "type": "Dédicace",
+      "venue": "Maison de la Poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris"
+    },
+    "accbd34e-9a02-46ec-8f28-206cb3cee3cb": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-10-10",
+      "description": "Culturons demain est une association qui vise à promouvoir la culture en Roannais.\nOrganiseur du salon du livre du roannais. Trente auteurs durant le weekend.",
+      "end": "2026-10-11",
+      "id": "accbd34e-9a02-46ec-8f28-206cb3cee3cb",
+      "point": [
+        46.043581,
+        4.000799
+      ],
+      "registration": false,
+      "title": "Salon du livre du Roannais",
+      "town": "Saint-Léger-sur-Roanne",
+      "type": "Salon"
+    },
+    "ace590fa-7d13-4def-90bf-ef912ee2b253": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-27",
+      "description": "Conférence avec Véronique Corgibet autour de L’Encyclopédie du caca !. Début 10:30.\n\nLieu : Médiathèque Boris Vian · 25 avenue du Président Franklin Roosevelt\n\nHoraire annoncé : 10:30",
+      "end": "2027-02-27",
+      "id": "ace590fa-7d13-4def-90bf-ef912ee2b253",
+      "registration": false,
+      "time": "10:30",
+      "title": "Conférence avec Véronique Corgibet – L’Encyclopédie du caca !",
+      "town": "Chevilly-Larue",
+      "type": "Autre",
+      "venue": "Médiathèque Boris Vian · 25 avenue du Président Franklin Roosevelt"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

@@ -1,0 +1,55 @@
+{
+  "events": {
+    "654df9dc-8fc4-4c55-9a68-15439cd49759": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-08-16",
+      "description": "une quarantaine d'auteurs scénaristes et dessinateurs\nmarché artisanal (producteurs et artistes)\nconférence de PUYRAUD EDMOND  (dans l\"esprit de la permaculture)\nlecture a 17h30\n AUTEURS\nBattave-Matton Muriel - Bruine Lou -Brogniart Colette - Chéreau Patrick - Delamare Philippe - Bruno Delmas -Dominguez Didier -Dolegeal Bertrand - GILBERT DANIELE - Jeany Richard -Kubler Jean -L'Hermine Jeanne -Le Mestre Jean François - Larraillet Giselle - Maurice Maide - Morens Lou - Nespolous Olivier - Pascarel Magda - Puyraud Edmond - Ranou Claude - Schneider Pierre - Tressens Genevieve - Vaissiere Jean François - Vidal Schneider Patricia\nAUTEURS BD\nAlbi Amédéé - Bernard Lucy - Clapat Patrick - Kriss Arnal - Lambel Jean Pierre - Lovato Yann - Laffitte Philippe - Nivart Adelle  - Pencrec'h François - \nCARICATURISTE \nHurr Stanley\nCALLIGRAPHE \nRichart Thierry",
+      "end": "2026-08-16",
+      "id": "654df9dc-8fc4-4c55-9a68-15439cd49759",
+      "point": [
+        44.3616,
+        1.8702
+      ],
+      "registration": false,
+      "title": "Salon du livre et de la BD de Laramière",
+      "town": "Laramière",
+      "type": "Salon"
+    },
+    "6592002f-964f-4be6-95da-00cbd45e7906": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2027-01-16",
+      "description": "Apéritif littéraire avec Gisèle Bienne, animé par Marie-Christine Sammut, de 10 h 30 à 12 h 30. Réservation indiquée au 03 81 99 24 24.\n\nLieu : Médiathèque de Montbéliard, 8 avenue des Alliés, 25200 Montbéliard\n\nHoraire annoncé : 10:30",
+      "end": "2027-01-16",
+      "id": "6592002f-964f-4be6-95da-00cbd45e7906",
+      "point": [
+        47.512005,
+        6.799852
+      ],
+      "registration": false,
+      "time": "10:30",
+      "title": "Apéritif littéraire avec Gisèle Bienne",
+      "town": "Montbéliard",
+      "type": "Autre",
+      "venue": "Médiathèque de Montbéliard, 8 avenue des Alliés, 25200 Montbéliard"
+    },
+    "65eebfea-b7ef-4dea-8107-02bfbbd1afb7": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-07-16",
+      "description": "Lieu : Librairie Les vaguesh\nAdresse : 36 rue du Général Leclerc.\n Auteurs annoncés : Daniel Fraboulet. \nLes auteurs Houlgatais, fins connaisseurs du patrimoine de la Perle de la Côte Fleurie, vous attendent pour une séance de présentation et de dédicace de leur nouveau livre sur l'histoire de la ville, \"Houlgate, des seigneurs aux baigneurs\", aux éditions Cahiers du Temps.\n\nDès 18 ans.",
+      "end": "2026-07-16",
+      "id": "65eebfea-b7ef-4dea-8107-02bfbbd1afb7",
+      "point": [
+        49.297,
+        -0.0674
+      ],
+      "registration": false,
+      "title": "Dédicace avec Daniel Fraboulet et Michel Lerossignol",
+      "town": "Houlgate",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

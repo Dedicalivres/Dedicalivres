@@ -1,0 +1,93 @@
+{
+  "events": {
+    "50038dea-14a6-4ec1-b150-467be6cc58e8": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-03-20",
+      "description": "Rencontre autour de La haine du féminin avec Monique Lauret, directrice de l’ouvrage, et les co-autrices Eliane Allouch, Brigitte Dollé-Monglond, Patricia Rossi et Sylvie Sesé-Léger. Échange autour des manifestations de la haine du féminin et des éclairages psychanalytiques.\n\nLieu : Librairie Maupetit, 142 La Canebière, 13001 Marseille\n\nHoraire annoncé : 14 h 30",
+      "end": "2027-03-20",
+      "id": "50038dea-14a6-4ec1-b150-467be6cc58e8",
+      "point": [
+        43.298456,
+        5.383976
+      ],
+      "registration": false,
+      "time": "14 h 30",
+      "title": "Rencontre avec Monique Lauret et les co-autrices – La haine du féminin",
+      "town": "Marseille",
+      "type": "Autre",
+      "venue": "Librairie Maupetit, 142 La Canebière, 13001 Marseille"
+    },
+    "504553d2-2d00-476a-971f-b798166dc4c7": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-07-17",
+      "description": "Découvrez Les Nuitées Littéraires Aixoises : dates, programme, auteurs invités, dédicaces, animations et toutes les informations pratiques pour votre visite.",
+      "end": "2026-07-17",
+      "id": "504553d2-2d00-476a-971f-b798166dc4c7",
+      "point": [
+        43.536,
+        5.3879
+      ],
+      "registration": false,
+      "title": "Les nuitées littéraires Aixoises",
+      "town": "Aix en Provence",
+      "type": "Dédicace"
+    },
+    "50931a4c-24ed-47cc-acb4-47fb161d99c6": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-03-05",
+      "description": "Deuxième festival Littérature et Spiritualité en Bretagne, thème Terre de rencontres. Salon du livre gratuit sans inscription vendredi 16 h–18 h et samedi 14 h–17 h 30. Conférences, tables rondes et ateliers payants : 45 € le week-end, 15 € vendredi ou dimanche, 35 € samedi ; moins de 30 ans, pass week-end 10 €. Programme détaillé et réservations sur le site de l’abbaye.\n\nLieu : Abbaye de Saint-Jacut-de-la-Mer, 3 rue de l’Abbaye, 22750 Saint-Jacut-de-la-Mer\n\nHoraire annoncé : 16:00",
+      "end": "2027-03-07",
+      "id": "50931a4c-24ed-47cc-acb4-47fb161d99c6",
+      "point": [
+        48.602521,
+        -2.190793
+      ],
+      "practical": "Salon gratuit ; autres activités selon pass 10–45 € ; Salon sans inscription ; réservations proposées pour les autres activités",
+      "registration": false,
+      "time": "16:00",
+      "title": "L’Appel du large",
+      "town": "Saint-Jacut-de-la-Mer",
+      "type": "Festival",
+      "venue": "Abbaye de Saint-Jacut-de-la-Mer, 3 rue de l’Abbaye, 22750 Saint-Jacut-de-la-Mer"
+    },
+    "5096ec99-67a5-4dc4-9776-090fac811793": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-28",
+      "description": "Rencontre Lire, écrire : héritages d’Hélène Cixous, avec Maxime Decout, Raphaël Sigal et Léa Veinstein, animée par Mikaël Gómez Guthart. Discussion sur les liens entre lectures, écriture et l’œuvre de Cixous, à 14 h. Tarif plein 5 €, réductions et gratuités sous conditions ; 100 places annoncées, billetterie du Mémorial.\n\nLieu : Mémorial de la Shoah, auditorium Edmond J. Safra, 17 rue Geoffroy-l’Asnier, 75004 Paris\n\nHoraire annoncé : 14:00",
+      "end": "2027-02-28",
+      "id": "5096ec99-67a5-4dc4-9776-090fac811793",
+      "point": [
+        48.854851,
+        2.356314
+      ],
+      "practical": "5 € plein tarif ; réductions et gratuités sous conditions ; Billetterie, capacité 100",
+      "registration": false,
+      "time": "14:00",
+      "title": "Rencontre croisée avec Maxime Decout, Raphaël Sigal et Léa Veinstein",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Mémorial de la Shoah, auditorium Edmond J. Safra, 17 rue Geoffroy-l’Asnier, 75004 Paris"
+    },
+    "50e1c06c-0fb5-4561-b83e-31290d1ecd51": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-03-13",
+      "description": "Séance de dédicace à la librairie Gwalarn de 10h30 à 12h30.",
+      "end": "2027-03-13",
+      "id": "50e1c06c-0fb5-4561-b83e-31290d1ecd51",
+      "point": [
+        48.7454,
+        -3.4697
+      ],
+      "registration": false,
+      "title": "Dédicace",
+      "town": "Lannion",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

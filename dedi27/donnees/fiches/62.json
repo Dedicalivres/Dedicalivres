@@ -1,0 +1,157 @@
+{
+  "events": {
+    "624b8ab2-ee6c-4f11-8abe-9d228468ee83": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-07-25",
+      "description": "Le Festival des Livres & BD de La Fouillade est annoncé pour le samedi 25 juillet 2026 à la Salle Omnisport, 12 route de Laudinie, 12270 La Fouillade. C’est présenté comme l’un des plus importants rendez-vous du livre en Aveyron, avec environ 70 auteurs, des animations gratuites pour les enfants et une entrée gratuite.",
+      "end": "2026-07-25",
+      "id": "624b8ab2-ee6c-4f11-8abe-9d228468ee83",
+      "point": [
+        44.2346,
+        2.0517
+      ],
+      "registration": false,
+      "title": "Festival des Livres &BD à La Fouillade",
+      "town": "La Fouillade",
+      "type": "Festival"
+    },
+    "624e094e-f255-459c-97bd-6d36f2f6629b": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-03",
+      "description": "Éric Coudert en dédicace au rayon librairie de l’hypermarché Auchan.\n\nLieu : Auchan, centre commercial Maison Neuve, RD 19, 91220 Brétigny-sur-Orge\n\nHoraire annoncé : 10:00–18:00",
+      "end": "2027-02-03",
+      "id": "624e094e-f255-459c-97bd-6d36f2f6629b",
+      "registration": false,
+      "time": "10:00",
+      "title": "Dédicace d’Éric Coudert",
+      "town": "Brétigny-sur-Orge",
+      "type": "Dédicace",
+      "venue": "Auchan, centre commercial Maison Neuve, RD 19, 91220 Brétigny-sur-Orge"
+    },
+    "6264160a-5cb3-445f-8bcc-3b1a786aa4b9": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2027-03-07",
+      "description": "Troisième édition consacrée à l’histoire et au patrimoine de Bourgogne. Écrivains, éditeurs, sociétés d’histoire et libraires sont rejoints par des illustrateurs et artistes du papier. De 10 h à 18 h, accès gratuit. Candidatures exposants jusqu’au 28 février auprès de la Société des 33.\n\nLieu : Maison Alix de Vergy, 27 rue Notre-Dame, 21240 Talant\n\nHoraire annoncé : 10:00",
+      "end": "2027-03-07",
+      "id": "6264160a-5cb3-445f-8bcc-3b1a786aa4b9",
+      "point": [
+        47.336005,
+        5.003801
+      ],
+      "practical": "Entrée libre ; Exposants : dossier sur demande jusqu’au 28 février",
+      "registration": false,
+      "time": "10:00",
+      "title": "Salon du Livre d’Histoire et du Patrimoine – 3e édition",
+      "town": "Talant",
+      "type": "Salon",
+      "venue": "Maison Alix de Vergy, 27 rue Notre-Dame, 21240 Talant"
+    },
+    "62b980c4-a0f3-4a79-a3b1-c452ba1db409": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-12",
+      "description": "Dédicace de Bernard Vrancken – 27 cercueils : séance de 16:00 à 19:00.\n\nLieu : Sanzot 14, 87 rue Daguerre, 75014 Paris\n\nHoraire annoncé : 16:00",
+      "end": "2027-02-12",
+      "id": "62b980c4-a0f3-4a79-a3b1-c452ba1db409",
+      "point": [
+        48.835833,
+        2.324344
+      ],
+      "registration": false,
+      "time": "16:00",
+      "title": "Dédicace de Bernard Vrancken – 27 cercueils",
+      "town": "Paris",
+      "type": "Dédicace",
+      "venue": "Sanzot 14, 87 rue Daguerre, 75014 Paris"
+    },
+    "62c1410a-a6be-4e93-aaba-399b175c22dd": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-09-12",
+      "description": "Lieu : Loiret Crimes • 5ᵉ édition. Adresse : Route des Trays",
+      "end": "2026-09-13",
+      "id": "62c1410a-a6be-4e93-aaba-399b175c22dd",
+      "point": [
+        47.7122,
+        1.9129
+      ],
+      "registration": false,
+      "title": "Loiret Crimes • 5ᵉ édition",
+      "town": "LA FERTE-SAINT-AUBIN",
+      "type": "Festival"
+    },
+    "62c4db85-c256-4a5f-8f01-815efe748910": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-25",
+      "description": "Justine Augier présente Avec Timoclée (Actes Sud) lors d’un entretien mené par Elisabeth Philippe, à 19 h. Tarif 10 €, adhérents 5 €. Réservation proposée sur la billetterie officielle.\n\nLieu : Maison de la Poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-25",
+      "id": "62c4db85-c256-4a5f-8f01-815efe748910",
+      "point": [
+        48.86218,
+        2.351844
+      ],
+      "practical": "10 € / 5 € adhérents · Billetterie proposée sur la page officielle",
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre avec Justine Augier – Avec Timoclée",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Maison de la Poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris"
+    },
+    "62c606c8-0015-427d-974c-9c9ec39597b2": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-31",
+      "description": "Séance de dédicaces de Marion Brunet le samedi 31 octobre 2026, de 10 h à 12 h, au magasin Cultura Langueux, centre commercial Carrefour, 1 rue Jules Verne, 22360 Langueux. Livre présenté sur l'affiche : « Ne cherche pas le chaos », publié chez Albin Michel. Source de la date et de l'horaire : affiche fournie à Dédicalivres le 30 octobre 2026. Adresse vérifiée sur le site officiel Cultura. Tarif et conditions d'accès non précisés sur l'affiche.",
+      "end": "2026-10-31",
+      "id": "62c606c8-0015-427d-974c-9c9ec39597b2",
+      "point": [
+        48.49637,
+        -2.727463
+      ],
+      "registration": false,
+      "title": "Dédicace de Marion Brunet – Cultura Langueux",
+      "town": "Langueux",
+      "type": "Dédicace"
+    },
+    "62de7698-e0f3-4c3d-8f1a-f3ff90cb40e9": {
+      "area": "Genève",
+      "country": "CH",
+      "date": "2027-03-03",
+      "description": "Soirée organisée par la Société Genevoise des Écrivaines et des Écrivains pour les quarante ans des Éditions des Sables, en présence de Huguette Junod. Ouverture à 18 h 30.\n\nLieu : Maison Dufour, 9A rue des Contamines, 1206 Genève, Suisse\n\nHoraire annoncé : 18:30",
+      "end": "2027-03-03",
+      "id": "62de7698-e0f3-4c3d-8f1a-f3ff90cb40e9",
+      "point": [
+        46.1962966918945,
+        6.15765810012817
+      ],
+      "registration": false,
+      "time": "18:30",
+      "title": "Soirée littéraire – 40 ans des Éditions des Sables",
+      "town": "Genève",
+      "type": "Autre",
+      "venue": "Maison Dufour, 9A rue des Contamines, 1206 Genève, Suisse"
+    },
+    "62fc7c96-aa02-4187-aa88-a5a39185d3d9": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-21",
+      "description": "Découvrez Histoire de Lire à Versailles : dates, programme, auteurs invités, dédicaces, conférences, débats et toutes les informations pratiques pour votre visite.",
+      "end": "2026-11-22",
+      "id": "62fc7c96-aa02-4187-aa88-a5a39185d3d9",
+      "point": [
+        48.8039,
+        2.1191
+      ],
+      "registration": false,
+      "title": "Histoire de Lire à Versailles",
+      "town": "Versailles",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

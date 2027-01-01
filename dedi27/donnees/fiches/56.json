@@ -1,0 +1,128 @@
+{
+  "events": {
+    "561ec617-6da5-4776-acf6-2dc80c4e35d6": {
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "date": "2027-01-12",
+      "description": "Échange autour du livre Hyperpolitique.\n\nLieu : Librairie Filigranes",
+      "end": "2027-01-12",
+      "id": "561ec617-6da5-4776-acf6-2dc80c4e35d6",
+      "registration": false,
+      "title": "Rencontre avec Anton Jäger – Hyperpolitique",
+      "town": "Bruxelles",
+      "type": "Autre",
+      "venue": "Librairie Filigranes"
+    },
+    "561f4984-a154-4e4f-bcb4-57526c935fce": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-05",
+      "description": "Je serai en dédicace à l'Espace Culturel de Plougastel-Daoulas, le samedi 5 décembre pour vous présenter mon nouveau roman : Jusqu'à la rupture. \n\nCe thriller psychologique vous plongera dans le côté sombre des jeux vidéo éducatifs...\n\nRendez-vous entre 10h et 18h.",
+      "end": "2026-12-05",
+      "id": "561f4984-a154-4e4f-bcb4-57526c935fce",
+      "point": [
+        48.3628,
+        -4.3912
+      ],
+      "registration": false,
+      "title": "Dédicace de Fleur Meuron",
+      "town": "Plougastel-Daoulas",
+      "type": "Dédicace"
+    },
+    "56382fb9-e3b1-4ade-a453-e26900d47caa": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-06-05",
+      "description": "Salon consacré aux romans policiers et noirs. Marc Voltenauer annonce sa participation avec Nicolas Feuz. Opale indique samedi 13 h 30–18 h et dimanche 10 h–17 h, à reconfirmer auprès de l’organisateur qui affiche encore 2026.\n\nLieu : Salle polyvalente, route de Trieux, Saint-Chef",
+      "end": "2027-06-06",
+      "id": "56382fb9-e3b1-4ade-a453-e26900d47caa",
+      "registration": false,
+      "title": "Sang pour Sang Polar – 13e édition",
+      "town": "Saint-Chef",
+      "type": "Salon",
+      "venue": "Salle polyvalente, route de Trieux, Saint-Chef"
+    },
+    "564f4eec-6fcd-4a59-b4f1-daf1c6b0929b": {
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "date": "2027-02-27",
+      "description": "Aïda Kazarian présente son livre d’artiste Feuillaison, une chronique peinte sur trois décennies, en conversation avec l’historien de l’art Alexandre Vantaugaerden. Publication de La Lettre Volée en 300 exemplaires. Participation : 5 €.\n\nLieu : Maison CFC, 14 place des Martyrs, 1000 Bruxelles\n\nHoraire annoncé : 12:00",
+      "end": "2027-02-27",
+      "id": "564f4eec-6fcd-4a59-b4f1-daf1c6b0929b",
+      "point": [
+        50.8514679170815,
+        4.35662341144954
+      ],
+      "practical": "5 €",
+      "registration": false,
+      "time": "12:00",
+      "title": "Rencontre avec Aïda Kazarian – Feuillaison 1993–2022",
+      "town": "Bruxelles",
+      "type": "Autre",
+      "venue": "Maison CFC, 14 place des Martyrs, 1000 Bruxelles"
+    },
+    "565227fd-3b94-4c43-8d54-e31fbf61743f": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-29",
+      "description": "Rencontre avec l’illustratrice les 29 et 30 décembre à partir de 14h. Accès gratuit.\n\nLieu : Office de tourisme de Brocéliande, 1 place du Roi Saint-Judicaël\n\nHoraire annoncé : 14:00",
+      "end": "2026-12-30",
+      "id": "565227fd-3b94-4c43-8d54-e31fbf61743f",
+      "registration": false,
+      "time": "14:00",
+      "title": "Rencontre et dédicace avec Katell Noël – Les Veilleurs de l’hiver",
+      "town": "Paimpont",
+      "type": "Dédicace",
+      "venue": "Office de tourisme de Brocéliande, 1 place du Roi Saint-Judicaël"
+    },
+    "56c1e117-99d8-4525-a5cd-65ccacfd7d0d": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-01-19",
+      "description": "Rencontre et dédicaces organisées par la librairie Le Failler. Sur inscription selon les modalités indiquées par la librairie. Fin annoncée à 20h30.\n\nLieu : Librairie Le Failler, 8-14 rue Saint-Georges\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-19",
+      "id": "56c1e117-99d8-4525-a5cd-65ccacfd7d0d",
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre et dédicace avec Benjamin Keltz – Le dernier bastion",
+      "town": "Rennes",
+      "type": "Dédicace",
+      "venue": "Librairie Le Failler, 8-14 rue Saint-Georges"
+    },
+    "56e2b62d-f85a-4ff6-b4a9-aecd0a40e19a": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2027-04-03",
+      "description": "Rencontre-lecture avec Évelyne Bloch-Dano autour de son livre Le parfum des années (Stock), animée par Hamed Berkane, avec lectures de Philippe Müller et Vincent Vernillat. Entrée gratuite.\n\nLieu : Bibliothèque Au Bord des Mots, 2 avenue de Montfermeil, 14810 Merville-Franceville-Plage\n\nHoraire annoncé : 17 h–18 h 30",
+      "end": "2027-04-03",
+      "id": "56e2b62d-f85a-4ff6-b4a9-aecd0a40e19a",
+      "point": [
+        49.280384,
+        -0.19999
+      ],
+      "practical": "Gratuit",
+      "registration": false,
+      "time": "17 h–18 h 30",
+      "title": "Rencontre-lecture avec Évelyne Bloch-Dano – Le parfum des années",
+      "town": "Merville-Franceville-Plage",
+      "type": "Autre",
+      "venue": "Bibliothèque Au Bord des Mots, 2 avenue de Montfermeil, 14810 Merville-Franceville-Plage"
+    },
+    "56eacf53-5192-4741-a267-8b695cb92098": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-09-27",
+      "end": "2026-09-27",
+      "id": "56eacf53-5192-4741-a267-8b695cb92098",
+      "point": [
+        49.0506,
+        2.6566
+      ],
+      "registration": false,
+      "title": "Salon du livre de Longperrier (77), le dimanche 27 septembre 2026 | Jean-Michel SECK, auteur et photographe",
+      "town": "Longperrier",
+      "type": "Salon"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

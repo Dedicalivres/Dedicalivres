@@ -1,0 +1,67 @@
+{
+  "events": {
+    "3c5fcce3-f681-4445-b6f0-b30856d57e30": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-06-13",
+      "description": "Dans la toute nouvelle maison des auteurs à Cholet, 17, avenue de l’ancien hôpital, nous proposons des échanges de livres, des lectures, des dédicaces, des Conseil, d’écriture… Le 13 juin, nous accueillons, Sophie Chauviré, qui présente son roman addictifs de l’été si j’avais su, un roman d’aventures, policier, sur fond de Narcotrafic",
+      "end": "2026-06-13",
+      "id": "3c5fcce3-f681-4445-b6f0-b30856d57e30",
+      "point": [
+        47.0358,
+        -0.875
+      ],
+      "registration": false,
+      "title": "Rencontres, échanges, dédicaces",
+      "town": "Cholet",
+      "type": "Autre"
+    },
+    "3c895f47-b7fd-414d-8be7-699fc2f0f67f": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-05-16",
+      "description": "Venez rencontrer l'auteur Hervé Cozic autour de son roman Le Pacte ! L'occasion parfaite pour échanger avec lui et repartir avec votre exemplaire dédicacé.\n\n📍 Où ? Espace Culturel E.Leclerc, Hennebont\n📅 Quand ? Samedi 16 mai\n⏰ Heure ? De 10h à 18h",
+      "end": "2026-05-16",
+      "id": "3c895f47-b7fd-414d-8be7-699fc2f0f67f",
+      "point": [
+        47.807325,
+        -3.27075
+      ],
+      "registration": false,
+      "title": "Hervé Cozic",
+      "town": "Hennebont",
+      "type": "Dédicace"
+    },
+    "3c974791-8d41-4108-9b81-226b48b01ade": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-07-23",
+      "description": "Conférence dédicace  l'auteure Murielle Lucie Clément viendra vous parler des tueurs en série, frissons garantis. Mais pas que, Elle dédicacera pour l'occasion son livre \"Crime à Saint Gaultier\".   L'histoire se passe lors du salon du livre, fiction ou réalité.....",
+      "end": "2026-07-23",
+      "id": "3c974791-8d41-4108-9b81-226b48b01ade",
+      "point": [
+        46.649,
+        1.4304
+      ],
+      "registration": false,
+      "title": "Conférence par Murielle Lucie Clément",
+      "town": "Saint-Gaultier",
+      "type": "Dédicace"
+    },
+    "3cb7ac61-5d80-43ae-95cb-b6496d262a86": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2027-02-13",
+      "description": "Festival de bande dessinée, rencontres, dédicaces et animations. Ouverture à 10 h, fermeture à 18 h.\n\nLieu : Espace Pierre Lanson, 165 rue du Bourgneuf\n\nHoraire annoncé : 10:00",
+      "end": "2027-02-14",
+      "id": "3cb7ac61-5d80-43ae-95cb-b6496d262a86",
+      "registration": false,
+      "time": "10:00",
+      "title": "Bulles en Val – 25e édition",
+      "town": "Saint-Denis-en-Val",
+      "type": "Festival",
+      "venue": "Espace Pierre Lanson, 165 rue du Bourgneuf"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

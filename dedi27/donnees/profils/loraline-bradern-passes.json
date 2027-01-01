@@ -1,0 +1,23 @@
+{
+  "events": [
+    {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Salon Romance",
+      "end": "2026-09-27",
+      "id": "d69a1d3d-dc87-4ace-9e41-4d561b270a94",
+      "point": [
+        43.0843,
+        5.8079
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Romance les Plages",
+      "town": "Six-Fours-les-Plages",
+      "type": "Salon"
+    }
+  ],
+  "period": "passes",
+  "schema": "dedi27.profil/1"
+}

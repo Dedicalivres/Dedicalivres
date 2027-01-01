@@ -1,0 +1,118 @@
+{
+  "events": {
+    "6326e84b-9cb8-4253-b6c3-80dd33a365c6": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-08-21",
+      "description": "Séance de dédicaces de Benoit Ers, dessinateur Belge de la série en 10 tomes de la bande dessinés “les enfants de la Résistance” \n\nDescription : \nLe Débarquement de Normandie tant attendu crée un immense espoir au sein de la population qui prépare déjà en cachette les festivités de la libération. Fidèle à son sens de l'engagement, le Lynx participe activement à l'insurrection nationale visant partout en France à enrayer la machine de guerre nazie. Hélas, l'avancée des Alliés est lente et la répression s’intensifie, Mme Marnier en faisant les frais. François, Lisa et Eusèbe adaptent leur lutte en permanence tant le climat est instable. Les dernières semaines seront sans doute les plus dangereuses. Et même si cette fois la fin de Pétain approche, la guerre n'est pas finie. \n\nLa séance de déd",
+      "end": "2026-08-22",
+      "id": "6326e84b-9cb8-4253-b6c3-80dd33a365c6",
+      "point": [
+        48.494,
+        7.2026
+      ],
+      "registration": false,
+      "title": "Séance de dédicaces - Benoit Ers",
+      "town": "Schirmeck",
+      "type": "Dédicace"
+    },
+    "6372b0d8-d417-4f5c-ac6b-ab29ac9ada36": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-30",
+      "description": "Salon du livre d’artistes et exposition-vente réunissant quinze artistes de la collection de la médiathèque. Samedi 30 janvier 10 h–13 h et 14 h–17 h 30, dimanche 31 janvier 14 h–17 h 30. Salon en entrée libre et gratuite, ateliers distincts sur inscription. Tout public. Accessible PMR et aux personnes déficientes visuelles selon la ville.\n\nLieu : Médiathèque Marguerite Duras, 115 rue de Bagnolet, 75020 Paris\n\nHoraire annoncé : 10:00",
+      "end": "2027-01-31",
+      "id": "6372b0d8-d417-4f5c-ac6b-ab29ac9ada36",
+      "point": [
+        48.859839,
+        2.403227
+      ],
+      "practical": "Gratuit ; Salon libre, ateliers distincts sur inscription ; PMR et déficience visuelle accessibles selon annonce",
+      "registration": false,
+      "time": "10:00",
+      "title": "Salon du livre d’artistes",
+      "town": "Paris",
+      "type": "Salon",
+      "venue": "Médiathèque Marguerite Duras, 115 rue de Bagnolet, 75020 Paris"
+    },
+    "6379b564-ac45-403b-91bb-8568601df7e0": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-12-12",
+      "description": "Le jeune auteur écrivain et essayiste de l'Yonne, Cédric Leroux, sera en séance de dédicace ce samedi 12 décembre à l'Hyper U de Cosne Cours sur Loire (58).\n\nIl vous y présentera son roman saga de science-fiction-fantasy : Les Portes Cristallines au-delà des Monts. Trois tomes sont publiés sur cinq, donc le dernier tome 3 en février 2026. Il présentera également un essai qui développe plusieurs sciences autour des mécaniques de notre vie et de nos sentiments en tant qu'essayiste.\n\nIl sera ravi de vous rencontrer et de partager avec vous lors de cette séance.\n\nVous pouvez découvrir des extraits sur : \nSaga → https://portescristallines.fr/extraits-scenes/\nEssai → https://portescristallines.fr/partage-extrait-de-onie-96.../\n\nBien à vous !",
+      "end": "2026-12-12",
+      "id": "6379b564-ac45-403b-91bb-8568601df7e0",
+      "point": [
+        47.414,
+        2.9419
+      ],
+      "registration": false,
+      "title": "Séance de dédicace - Hyper U Cosne Cours sur Loire (58)",
+      "town": "Cosne-Cours-sur-Loire",
+      "type": "Dédicace"
+    },
+    "6399dca3-ec37-4939-83e2-e685b0edd3e1": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Mercredi 4 novembre 2026, anniversaire des dix ans du Loup en slip à la librairie Les Merveilles, 35 rue de Ménilmontant, 75020 Paris, avec une séance de dédicace de Mayana Itoïz, illustratrice de la série. Les horaires annoncés ne concordent pas : l’éditeur Dargaud indique de 15 h à 18 h ; une annonce de Paris Librairies mentionnait de 16 h à 19 h. Il est recommandé de confirmer les horaires directement auprès de la librairie avant le déplacement.",
+      "end": "2026-11-04",
+      "id": "6399dca3-ec37-4939-83e2-e685b0edd3e1",
+      "point": [
+        48.8677227,
+        2.385519
+      ],
+      "registration": false,
+      "title": "Le grand anniversaire du Loup en slip — dédicace avec Maïana Itoïz",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "63b5a8c3-9957-450b-bdc2-bdb0bcfcdc99": {
+      "area": "Provence-Alpes-Côte d'Azur",
+      "country": "FR",
+      "date": "2026-11-06",
+      "description": "Vendredi 6 novembre 2026 à 19 h, rencontre publique avec Pierre Rosanvallon autour de « La Tyrannie du présent » (Seuil), organisée par l’association Coudes à Coudes à La Cômerie, 174 rue Breteuil, 13006 Marseille. Le programme est annoncé par l’Institut régional du travail de Marseille sur son compte institutionnel. Modalités de réservation et gratuité non précisées.",
+      "end": "2026-11-06",
+      "id": "63b5a8c3-9957-450b-bdc2-bdb0bcfcdc99",
+      "point": [
+        43.286407,
+        5.377326
+      ],
+      "registration": false,
+      "title": "Rencontre avec Pierre Rosanvallon — La Tyrannie du présent",
+      "town": "Marseille",
+      "type": "Rencontre"
+    },
+    "63d5d079-df49-4e6a-aa49-b4dca2446ff3": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-10-01",
+      "description": "Événement gratuit sur inscription via notre site internet, billetterie ci-dessus Militante, autrice et fondatrice du collectif Gras Politique, Daria Marx publie son premier roman Tuer le vieux  ...",
+      "end": "2026-10-01",
+      "id": "63d5d079-df49-4e6a-aa49-b4dca2446ff3",
+      "point": [
+        48.5691,
+        7.7621
+      ],
+      "registration": false,
+      "title": "Rencontre avec Daria Marx",
+      "town": "Strasbourg",
+      "type": "Dédicace"
+    },
+    "63e89ecf-4f7c-4257-ac83-52a51216a4d4": {
+      "id": "63e89ecf-4f7c-4257-ac83-52a51216a4d4",
+      "title": "Dédicace Azra Reed — Ghost",
+      "type": "Dédicace",
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "town": "Lyon",
+      "date": "2027-01-22",
+      "end": "2027-01-22",
+      "description": "Dédicace annoncée de 16 h 00 à 18 h 30. Réserver et respecter le créneau. Deux livres maximum dont Ghost ; accompagnement limité aux besoins particuliers (personne mineure ou à mobilité réduite, accompagnant majeur). Tarif non précisé.\n\nLieu : Aux Grimoires Romantiques, 5 rue du Plat, 69002 Lyon\n\nHoraire annoncé : 16:00",
+      "registration": false,
+      "venue": "Aux Grimoires Romantiques, 5 rue du Plat, 69002 Lyon",
+      "time": "16:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

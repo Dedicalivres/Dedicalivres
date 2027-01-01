@@ -1,0 +1,112 @@
+{
+  "events": {
+    "6e169ad4-8c13-4133-8a5e-c49d7d550393": {
+      "area": "Vaud",
+      "country": "CH",
+      "date": "2027-04-22",
+      "description": "Compétition internationale de poésie organisée autour de cinq disciplines mêlant parole, exposition, musique, performance et cinéma. L’épreuve d’exposition est annoncée le 23 avril au Musée cantonal des beaux-arts. Programme et accès à consulter par épreuve.\n\nInscription : Appel à projets Exposer clos le 15/07/2026\n\nLieu : Plusieurs sites à Lausanne : Plateforme 10, Musée Olympique, HEMU notamment",
+      "end": "2027-04-25",
+      "id": "6e169ad4-8c13-4133-8a5e-c49d7d550393",
+      "practical": "Appel à projets Exposer clos le 15/07/2026",
+      "registration": false,
+      "title": "Pentathlon international de la poésie",
+      "town": "Lausanne",
+      "type": "Festival",
+      "venue": "Plusieurs sites à Lausanne : Plateforme 10, Musée Olympique, HEMU notamment"
+    },
+    "6e312e1f-5b90-4fa0-b909-5b6c0ac119d1": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-09-19",
+      "description": "Les Editions Echo de Plumes sont ravies de vous annoncer l'ouverture des inscriptions pour leur 3ieme édition du The NeverAisne Story !\n\nSalon du livre généraliste, nous serons heureux de vous accueillir les 19 et 20 septembre 2026 sur la place de Viels-Maisons (02) ou dans la salle des fêtes en cas d'intempéries.\nDe nombreux animations sont prévues pour les grands et les petits. Programme à venir !",
+      "end": "2026-09-20",
+      "id": "6e312e1f-5b90-4fa0-b909-5b6c0ac119d1",
+      "point": [
+        48.9035,
+        3.397
+      ],
+      "registration": false,
+      "title": "Salon du livre The NeverAisne Story",
+      "town": "Viels-Maisons",
+      "type": "Salon"
+    },
+    "6e3c46ba-d474-4191-8855-7e026599a862": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2027-03-13",
+      "description": "Salon municipal du livre avec auteurs et dédicaces. Entrée annoncée gratuite par OpaleBD. Les agendas divergent sur la fin du salon (17 h ou 18 h) ; horaires définitifs à reconfirmer auprès de la municipalité.\n\nLieu : Salle Aimable Cuvelier, rue Raymond Spas, 62218 Loison-sous-Lens\n\nHoraire annoncé : Ouverture à 10 h ; fermeture à confirmer",
+      "end": "2027-03-13",
+      "id": "6e3c46ba-d474-4191-8855-7e026599a862",
+      "practical": "Gratuit annoncé",
+      "registration": false,
+      "time": "Ouverture à 10 h ; fermeture à confirmer",
+      "title": "Salon du livre de Loison-sous-Lens – 5e édition",
+      "town": "Loison-sous-Lens",
+      "type": "Salon",
+      "venue": "Salle Aimable Cuvelier, rue Raymond Spas, 62218 Loison-sous-Lens"
+    },
+    "6e41356c-92f4-4522-af84-3b92176f0789": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-09-23",
+      "description": "Événement gratuit sur inscription via notre site internet, billetterie ci-dessus  Gabriel Tallent est de passage à Strasbourg dans le cadre d’une tournée exceptionnelle autour de son dernie ...",
+      "end": "2026-09-23",
+      "id": "6e41356c-92f4-4522-af84-3b92176f0789",
+      "point": [
+        48.5691,
+        7.7621
+      ],
+      "registration": false,
+      "title": "Rencontre avec Gabriel Tallent",
+      "town": "Strasbourg",
+      "type": "Dédicace"
+    },
+    "6e70bef2-5660-49e2-b5f4-ad1865ff75be": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-09-12",
+      "description": "Le premier Salon du Livre Queer de Vendée ouvre les portes de sa 1er édition le 12 & 13 septembre au Parc Expo les Oudairies à la Roche sur Yon. ",
+      "end": "2026-09-13",
+      "id": "6e70bef2-5660-49e2-b5f4-ad1865ff75be",
+      "point": [
+        46.6659,
+        -1.4162
+      ],
+      "registration": false,
+      "title": "Salon du livre queer Vendée ",
+      "town": "La Roche-sur-Yon",
+      "type": "Salon"
+    },
+    "6ef46e3b-6bd8-46f0-ac77-52234a92810e": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-11-18",
+      "description": "Venez rencontrer Romain Huet à l’occasion d’un moment privilégié autour de son travail et de ses ouvrages.",
+      "end": "2026-11-18",
+      "id": "6ef46e3b-6bd8-46f0-ac77-52234a92810e",
+      "point": [
+        46.9852,
+        3.1598
+      ],
+      "registration": false,
+      "title": "Rencontre - dédicace avec Romain Huet",
+      "town": "Nevers",
+      "type": "Dédicace"
+    },
+    "6e74e65f-af86-4481-aae2-eb5243d86312": {
+      "id": "6e74e65f-af86-4481-aae2-eb5243d86312",
+      "title": "Dédicace Diglee — Demeure",
+      "type": "Dédicace",
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "town": "Lille",
+      "date": "2027-01-07",
+      "end": "2027-01-07",
+      "description": "Dédicace à 17 h 30 puis rencontre de 19 h à 20 h 30. Rencontre annoncée complète sur la billetterie ; disponibilité de la séance de signature à vérifier.\n\nLieu : L’Affranchie, 6 place Sébastopol, 59000 Lille\n\nHoraire annoncé : 17:30",
+      "registration": false,
+      "venue": "L’Affranchie, 6 place Sébastopol, 59000 Lille",
+      "time": "17:30"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

@@ -1,0 +1,162 @@
+{
+  "events": {
+    "540a49b0-0504-44c7-a8da-6549ab3897c6": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-01-11",
+      "description": "Rencontre avec Jean-Baptiste Andréa autour du Grand Impérial (L’Iconoclaste). Entrée gratuite sur inscription. La lecture collective de 18 h à 19 h est un autre rendez-vous, avec inscription séparée.\n\nLieu : Café de la librairie Dialogues, parvis Marie-Paul Kermarec, rue de Siam, 29200 Brest\n\nHoraire annoncé : 19:15",
+      "end": "2027-01-11",
+      "id": "540a49b0-0504-44c7-a8da-6549ab3897c6",
+      "registration": false,
+      "time": "19:15",
+      "title": "Rencontre avec Jean-Baptiste Andréa – Le Grand Impérial, éd.l’Iconoclaste",
+      "town": "Brest",
+      "type": "Autre",
+      "venue": "Café de la librairie Dialogues, parvis Marie-Paul Kermarec, rue de Siam, 29200 Brest"
+    },
+    "54368463-4cae-4412-82b5-f10fe97c7f93": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-06",
+      "description": "Rencontre avec Jean Mattern, ouvrage non détaillé dans le PDF. Date : 06/11/2026, début annoncé à 19 h 00. Lieu : Librairie Compagnie, 58 rue des Écoles, 75005 Paris. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-06",
+      "id": "54368463-4cae-4412-82b5-f10fe97c7f93",
+      "point": [
+        48.8501,
+        2.34357
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Jean Mattern",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "5472e9da-e3ba-4202-b35a-465fe6a88292": {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-03",
+      "description": "Rencontre avec Agathe Portail, animée par Julie Sigougneau (Le Pavé dans la Marge), suivie d’une vente-dédicace. Bibliothèque du Haillan, 30 rue de Los Héros, de 18 h 30 à 20 h 30. Entrée libre, public adulte ; accessibilité moteur et visuel annoncée. Renseignements : 05 57 93 11 31. Photographie : @Amelie_Carles.",
+      "end": "2026-12-03",
+      "id": "5472e9da-e3ba-4202-b35a-465fe6a88292",
+      "point": [
+        44.873901,
+        -0.675935
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Agathe Portail",
+      "town": "Le Haillan",
+      "type": "Dédicace"
+    },
+    "547df883-2fd4-4dde-be58-5f24e8bbf204": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-12",
+      "description": "L'écrivaine Guillemette de la Borie viendra vous parler de son ouvrage littéraire \"Adjugé/vendu\". Venez la rencontrer et échanger avec elle lors de cette soirée.",
+      "end": "2026-08-12",
+      "id": "547df883-2fd4-4dde-be58-5f24e8bbf204",
+      "point": [
+        44.816,
+        0.6709
+      ],
+      "registration": false,
+      "title": "Rencontre littéraire | Guillemette de la Borie",
+      "town": "Lanquais",
+      "type": "Dédicace"
+    },
+    "5486d205-39c5-449f-ac94-e7b1f8346f06": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-08-15",
+      "description": "Venez rencontrer l'auteur Bernard Cabanier en dédicace à la Maison de la Presse, La Monaco du nord. Il vous présentera sa trilogie Passeur de l'être (1), Labyrinthe de l'être (2) et Des lettres vers l'être (3). \n\nDe 10h30 à 13h00 et de 14h30 à 18h00.",
+      "end": "2026-08-16",
+      "id": "5486d205-39c5-449f-ac94-e7b1f8346f06",
+      "point": [
+        48.8724,
+        -1.7657
+      ],
+      "registration": false,
+      "title": "Dédicace de Bernard Cabanier",
+      "town": "Granville",
+      "type": "Dédicace"
+    },
+    "5495037a-ff80-43ff-8ec7-70ae133060b8": {
+      "area": "Genève",
+      "country": "CH",
+      "date": "2027-05-12",
+      "description": "Rencontre avec les auteurs de la BD Collision (Futuropolis) sur le futur collisionneur du CERN et les enjeux environnementaux.\n\nTarif : 20 CHF non-membres ; gratuit membres, étudiants et moins de 18 ans\n\nInscription : Réservation via billetterie officielle\n\nLieu : Palais de l’Athénée, salle des Abeilles, rue de l’Athénée 2, 1205 Genève\n\nHoraire annoncé : 18:45",
+      "end": "2027-05-12",
+      "id": "5495037a-ff80-43ff-8ec7-70ae133060b8",
+      "point": [
+        46.198657989502,
+        6.14792108535767
+      ],
+      "practical": "20 CHF non-membres ; gratuit membres, étudiants et moins de 18 ans · Réservation via billetterie officielle",
+      "registration": false,
+      "time": "18:45",
+      "title": "Rencontre avec Cléo Jansen et Tom Tirabosco – Collision",
+      "town": "Genève",
+      "type": "Autre",
+      "venue": "Palais de l’Athénée, salle des Abeilles, rue de l’Athénée 2, 1205 Genève"
+    },
+    "54f026f6-8ffa-4100-9243-5ec30b4b7c93": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Mercredi 4 novembre 2026 à 19 h, rencontre et dédicace avec l’écrivain Colin Niel autour de son roman « Le Septième Siffleur » (Seuil) à la librairie Le Failler, 8–14 rue Saint-Georges, 35000 Rennes. La date et l’horaire sont repris dans l’agenda culturel rennais Oazis, en complément de la capture d’agenda de l’éditeur. Accès, gratuité et inscription à confirmer auprès de la librairie.",
+      "end": "2026-11-04",
+      "id": "54f026f6-8ffa-4100-9243-5ec30b4b7c93",
+      "point": [
+        48.11173,
+        -1.67685
+      ],
+      "registration": false,
+      "title": "Rencontre avec Colin Niel — Le Septième Siffleur",
+      "town": "Rennes",
+      "type": "Rencontre"
+    },
+    "54f89147-8cd4-4abc-b883-cca26c5e31a2": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-05-16",
+      "description": "Venez découvrir ou redécouvrir Katell Poquet et sa saga Il fut un temps, l’Atlantide.\nPrésente de 14h à 18h !\nTome 1 et 2 disponibles !",
+      "end": "2026-05-16",
+      "id": "54f89147-8cd4-4abc-b883-cca26c5e31a2",
+      "point": [
+        47.998695,
+        -4.093228
+      ],
+      "registration": false,
+      "title": "Katell POQUET",
+      "town": "Quimper",
+      "type": "Dédicace"
+    },
+    "54fd7b60-2475-4971-955a-cd1b9e1653d5": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2027-03-21",
+      "description": "Salon du livre et remise des prix du concours de poésie municipal « Au hasard des rencontres ». Le règlement de la commune confirme le 21 mars 2027. Le concours était ouvert jusqu’au 12 décembre 2026. Horaires, accès et programme détaillé du salon à confirmer.\n\nLieu : Salle de la Préverie, Campbon (lieu annoncé par agendas spécialisés, confirmation municipale du lieu 2027 à venir)",
+      "end": "2027-03-21",
+      "id": "54fd7b60-2475-4971-955a-cd1b9e1653d5",
+      "practical": "Concours poésie clos le 12/12/2026",
+      "registration": false,
+      "title": "Salon du livre de Campbon",
+      "town": "Campbon",
+      "type": "Salon",
+      "venue": "Salle de la Préverie, Campbon (lieu annoncé par agendas spécialisés, confirmation municipale du lieu 2027 à venir)"
+    },
+    "543cf648-f52c-4640-8459-4bd85ef7a9c2": {
+      "id": "543cf648-f52c-4640-8459-4bd85ef7a9c2",
+      "title": "Rencontre et dédicace Agnès Martin-Lugand — Retour à Folegandros",
+      "type": "Dédicace",
+      "area": "Normandie",
+      "country": "FR",
+      "town": "Le Havre",
+      "date": "2027-01-13",
+      "end": "2027-01-13",
+      "description": "Séance de dédicace annoncée. De 18 h 00 à 19 h 00. Places assises complètes ; possibilité d’assister debout annoncée par l’organisateur.\n\nLieu : La Galerne, 148 rue Victor Hugo, 76600 Le Havre\n\nHoraire annoncé : 18:00",
+      "registration": false,
+      "venue": "La Galerne, 148 rue Victor Hugo, 76600 Le Havre",
+      "time": "18:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

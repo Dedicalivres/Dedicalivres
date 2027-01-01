@@ -1,0 +1,82 @@
+{
+  "events": {
+    "fd258d12-7d92-41ca-86e3-7a0273eaeef7": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-10-10",
+      "description": "Événement gratuit sur inscription via notre site internet, billetterie ci-dessus Fièvre en pleine nuit, toux impressionnante, éruptions cutanées, chute, vomissements, pleurs inconsolables… ...",
+      "end": "2026-10-10",
+      "id": "fd258d12-7d92-41ca-86e3-7a0273eaeef7",
+      "point": [
+        48.5691,
+        7.7621
+      ],
+      "registration": false,
+      "title": "Rencontre avec Arnault Pfersdorff",
+      "town": "Strasbourg",
+      "type": "Dédicace"
+    },
+    "fd8b2d42-c93d-4902-b97b-330840b19885": {
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "date": "2027-01-07",
+      "description": "Conversation littéraire autour du récit Les cissettes. Participation de 5 €.\n\nLieu : Maison CFC, 14 place des Martyrs\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-07",
+      "id": "fd8b2d42-c93d-4902-b97b-330840b19885",
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre avec Karoline Buchner et Philippe Marczewski – Les cissettes",
+      "town": "Bruxelles",
+      "type": "Autre",
+      "venue": "Maison CFC, 14 place des Martyrs"
+    },
+    "fda0d000-8078-4d5f-a505-e9c468cfcd0f": {
+      "area": "Wallonie",
+      "country": "BE",
+      "date": "2027-01-23",
+      "description": "Atelier créatif de cartes à gratter autour d’Une seconde dans la nuit avec Eva Niollet et Gaspard Ryelandt. De 10 h 30 à 12 h, pour les enfants de 4 à 7 ans accompagnés d’un adulte. Réservation auprès de la librairie ; 16 € par duo, à régler sur place.\n\nLieu : Librairie Papyrus, 16 rue Bas de la Place, Namur\n\nHoraire annoncé : 10:30",
+      "end": "2027-01-23",
+      "id": "fda0d000-8078-4d5f-a505-e9c468cfcd0f",
+      "practical": "16 € par duo (8 € par participant) · Réservation auprès de la librairie, par téléphone ou courriel",
+      "registration": false,
+      "time": "10:30",
+      "title": "Atelier littéraire avec Eva Niollet et Gaspard Ryelandt – Une seconde dans la nuit",
+      "town": "Namur",
+      "type": "Autre",
+      "venue": "Librairie Papyrus, 16 rue Bas de la Place, Namur"
+    },
+    "fda7569f-ed6a-4d5c-a14f-f82706efdb07": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Présentation du premier roman Habeas Corpus du neurologue Lionel Naccache. Date : 05/11/2026, début annoncé à 19 h 00. Lieu : Librairie Les Caractères, 72 avenue des Gobelins, 75013 Paris. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "fda7569f-ed6a-4d5c-a14f-f82706efdb07",
+      "point": [
+        48.8324463,
+        2.3545452
+      ],
+      "registration": false,
+      "title": "Rencontre avec Lionel Naccache — Habeas Corpus",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "fdf730d1-92d6-4760-b158-ae4652e88788": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-09-11",
+      "description": "Pour sa 48e édition, le célèbre festival littéraire régional prend une dimension internationale inédite. L'événement propose une double présidence d'honneur partagée entre l’historien et ancien ambassadeur d’Israël Élie Barnavi, auteur du Dictionnaire amoureux d'Israël, et le diplomate palestinien Elias Sanbar, venu présenter son Nouveau dictionnaire amoureux de la Palestine. En associant ces deux figures majeures de la scène géopolitique, le festival fait le pari du dialogue et de l'ouverture. Ce coup de projecteur médiatique renforce la notoriété de la manifestation, un atout clé pour capter de nouveaux flux de visiteurs et stimuler l'économie de services locale, notamment l'hôtellerie et la restauration.\n\nAu-delà de ce message pacifique, le salon structure son offre commerciale autour de trois prix littéraires dotés d'une forte visibilité pour les éditeurs. Les jurys seront pilotés par des personnalités à forte influence culturelle : la journaliste franco-iranienne Abnousse Shalmani pour le prix Livre et Droits Humains, le lauréat du prix Femina Philippe Jaenada pour le prix Stanislas, et l'artiste Oxmo Puccino pour le prix Ginkgo du livre audio. Cette segmentation permet de cibler des publics diversifiés, du premier roman aux nouveaux formats numériques. Pour les professionnels de la chaîne du livre, la présence de ces têtes d'affiche garantit des retombées directes sur les ventes en librairie durant la rentrée littéraire.\n\nCette alliance entre diplomatie de haut niveau et diversification des prix littéraires confirme le rôle du festival comme un moteur essentiel du dynamisme et de l'attractivité économique régionale.",
+      "end": "2026-09-13",
+      "id": "fdf730d1-92d6-4760-b158-ae4652e88788",
+      "point": [
+        48.6881,
+        6.1734
+      ],
+      "registration": false,
+      "title": "48e Livre sur la Place",
+      "town": "Nancy",
+      "type": "Festival"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

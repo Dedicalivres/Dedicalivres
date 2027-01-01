@@ -1,0 +1,37 @@
+{
+  "events": {
+    "2c2fbdec-f8df-41c9-a7b1-4e6d81685641": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-10-25",
+      "description": "1er salon du livre/expo artistique organisé par Vitalité Rurale et la commune de Château-Renard. Il se tiendra de 10 h à 17 heures, 19 rue de la Porte aux Moines. L'entrèe est libre. une quinzaine d'auteurs sont déjà attendus. si vous souhaitez nous rejoindre pour présenter vos oeuvres, il reste quelques places..",
+      "end": "2026-10-25",
+      "id": "2c2fbdec-f8df-41c9-a7b1-4e6d81685641",
+      "point": [
+        47.926396,
+        2.923771
+      ],
+      "registration": true,
+      "title": "Salon du Livre / Expo",
+      "town": "Château-Renard",
+      "type": "Salon"
+    },
+    "2c9767fd-6994-43c5-8ae1-6e26adf1e265": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-11-15",
+      "description": "90 auteur(e)s présents à la Salle Polyvalente , rue des laveuses, 63800 Cournon d'Auvergne le Dimanche 15 Novembre 2026, de 10h à 13h et de 14h à 17h, entrée libre",
+      "end": "2026-11-15",
+      "id": "2c9767fd-6994-43c5-8ae1-6e26adf1e265",
+      "point": [
+        45.739285,
+        3.18543
+      ],
+      "registration": false,
+      "title": "Salon du Livre de Cournon d'Auvergne (63800)",
+      "town": "Cournon-d'Auvergne",
+      "type": "Salon"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

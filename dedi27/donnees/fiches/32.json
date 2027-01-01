@@ -1,0 +1,85 @@
+{
+  "events": {
+    "32565cd8-f848-498d-a675-634f2fad9b68": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-06-12",
+      "description": "ÉVÉNEMENT EXCEPTIONNEL À GAILLAC 🚨\nAprès une série d’événements incroyables… Aubonlivre frappe encore plus fort.\n📚 Le 12 JUIN, nous aurons l’immense honneur de recevoir SÉBASTIEN THEVENY, considéré comme l’auteur indépendant le plus lu de France !\n🔥 À chaque sortie, ses romans explosent les ventes et captivent des milliers de lecteurs partout en France. Thriller, émotion, suspense… un véritable phénomène littéraire sera à Gaillac pour une rencontre UNIQUE.\n✍️ Dédicaces\n📸 Photos\n💬 Rencontres et échanges avec l’auteur\n📖 Découvrez l’univers d’un écrivain devenu incontournable\nLe 12 juin, Aubonlivre devient le rendez-vous des passionnés de romans et de sensations fortes.\n⚡ Préparez-vous à un mois de juin HISTORIQUE chez Aubonlivre…\nGaillac va vibrer au rythme des plus grands auteurs !!!!! 🔥🔥🔥",
+      "end": "2026-06-12",
+      "id": "32565cd8-f848-498d-a675-634f2fad9b68",
+      "point": [
+        43.910024,
+        1.890514
+      ],
+      "registration": false,
+      "title": "Soirée de dédicaces librairie Aubonlivre",
+      "town": "Gaillac",
+      "type": "Dédicace"
+    },
+    "32620818-d027-454b-8a9d-303c47d0f887": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-17",
+      "description": "13e édition du festival littéraire et ludique de l’imaginaire. Rencontres avec les auteurs et illustrateurs, dédicaces et animations. Salle des Ursulines, 5 place des Patriotes. De 10 h à 18 h. Entrée gratuite en journée, nuit ludique payante.",
+      "end": "2026-10-18",
+      "id": "32620818-d027-454b-8a9d-303c47d0f887",
+      "point": [
+        48.73097,
+        -3.45512
+      ],
+      "registration": false,
+      "title": "Festival SCORFEL 2026",
+      "town": "Lannion",
+      "type": "Festival"
+    },
+    "3293c945-12e1-4c7e-b2ee-62847dc3fcb1": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Présentation de la maison Super Loto : Les Aventures fictives de Léa MKL et Parchís : Rojo de Lucas Gicquel, avec l'éditeur Camille Escoubet. Inscription gratuite et obligatoire. Date : 05/11/2026, début annoncé à 18 h 00. Lieu : Librairie Millepages Jeunesse BD, 174 rue de Fontenay, 94300 Vincennes. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "3293c945-12e1-4c7e-b2ee-62847dc3fcb1",
+      "point": [
+        48.848586,
+        2.434251
+      ],
+      "registration": false,
+      "title": "Rencontre éditions Super Loto — Léa MKL, Lucas Gicquel et Camille Escoubet",
+      "town": "Vincennes",
+      "type": "Rencontre"
+    },
+    "32b6a372-7a9c-4450-8233-f280800bc5d2": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-08-22",
+      "description": "Au programme :\nDédicaces des auteurs de 10h à 12h et de 15h à 18h, le samedi et le dimanche.\nLe 1er étage (dédicaces + achat de BD neuves) sera accessible dès 14h30.\nRencontres avec les auteurs : Erik Arnoux, Serge Carrère, Crisse, Dan, Claude Guth, Frédéric Pillot, Adi Granov, Hugues Labiano, Jean-Louis Mourier, Alexis Sentenac et Olivier Vatine.\nUn coin lecture sera proposé aux enfants.\nDurant le salon, il sera possible d’acheter des BD neuves et d'occasion.\nUne buvette et restauration avec tartes flambées pour les gourmands.",
+      "end": "2026-08-23",
+      "id": "32b6a372-7a9c-4450-8233-f280800bc5d2",
+      "point": [
+        48.5456,
+        7.4988
+      ],
+      "registration": false,
+      "title": "Salon de la Bande Dessinée et de l’illustration",
+      "town": "Molsheim",
+      "type": "Salon"
+    },
+    "32d2a0b3-a9df-49e1-90f0-e20d0e0d2ea1": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-12",
+      "description": "Marie-Claude Guéguen présente et dédicace « Avance, n’aie pas peur… » à la librairie Livres in Room, 29 rue du Général-Leclerc. De 10 h 30 à 12 h 30.",
+      "end": "2026-12-12",
+      "id": "32d2a0b3-a9df-49e1-90f0-e20d0e0d2ea1",
+      "point": [
+        48.6743,
+        -3.989
+      ],
+      "registration": false,
+      "title": "Dédicace de Marie-Claude Guéguen – Avance, n'aie pas peur…",
+      "town": "Saint-Pol-de-Léon",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

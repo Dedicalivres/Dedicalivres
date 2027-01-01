@@ -1,0 +1,152 @@
+{
+  "events": {
+    "f12c95d9-6cab-4210-b25b-10aa3549dcff": {
+      "area": "Wallonie",
+      "country": "BE",
+      "date": "2027-03-26",
+      "description": "Festival des univers fantastiques et de l’imaginaire à Mons. La littérature y côtoie les jeux, la musique et les arts.",
+      "end": "2027-03-28",
+      "id": "f12c95d9-6cab-4210-b25b-10aa3549dcff",
+      "point": [
+        50.4549568,
+        3.951958
+      ],
+      "registration": false,
+      "title": "Trolls & Légendes 2027",
+      "town": "Mons",
+      "type": "Festival"
+    },
+    "f13c5192-4eee-448c-ac2b-31857a91d0c1": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-10-10",
+      "description": "Samedi 10 et dimanche 11 octobre",
+      "end": "2026-10-11",
+      "id": "f13c5192-4eee-448c-ac2b-31857a91d0c1",
+      "point": [
+        46.9503,
+        5.9054
+      ],
+      "registration": false,
+      "title": "Le Livre en Fête",
+      "town": "SALINS-LES-BAINS",
+      "type": "Festival"
+    },
+    "f13c925e-cea1-45ec-af41-20bdb40ad362": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-09-22",
+      "description": "Le Salon du Polar de Templemars, également connu sous le nom de Salon du Polar de la Métropole Lilloise, est un rendez-vous incontournable pour les amateurs de romans policiers, de thrillers et de suspense.\n\nOrganisé à Templemars, au sud de Lille, l’événement réunit chaque année de nombreux auteurs autour de dédicaces, rencontres, cafés littéraires, conférences et animations thématiques.\n\nInstallé principalement à la salle Henri-Desbonnet, le salon propose une immersion dans l'univers du polar tout en favorisant les échanges entre écrivains et lecteurs dans une ambiance conviviale.",
+      "end": "2026-09-26",
+      "id": "f13c925e-cea1-45ec-af41-20bdb40ad362",
+      "point": [
+        50.573164,
+        3.058341
+      ],
+      "registration": false,
+      "title": "Salon du Polar de Templemars",
+      "town": "Templemars",
+      "type": "Salon"
+    },
+    "f144674f-b6d5-46b7-a95b-b54267ee0520": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-08-30",
+      "description": "Découvrez le Festival Psy'Polar de Rouffach : dates, programme, auteurs invités, dédicaces, conférences et informations pratiques.",
+      "end": "2026-08-30",
+      "id": "f144674f-b6d5-46b7-a95b-b54267ee0520",
+      "point": [
+        47.9688,
+        7.2773
+      ],
+      "registration": false,
+      "title": "Festival Psy'Polar de Rouffach : dates, programme et auteurs",
+      "town": "Rouffach",
+      "type": "Festival"
+    },
+    "f14a66a4-c171-4b46-adc9-9963658fe08b": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-03",
+      "description": "Rencontre littéraire annoncée avec Noémie Merleau-Ponty. Date : 03/11/2026, début annoncé à 19 h 00. Lieu : Librairie Le Delta, 1 rue Cassette, 75006 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-03",
+      "id": "f14a66a4-c171-4b46-adc9-9963658fe08b",
+      "point": [
+        48.8509255,
+        2.3308125
+      ],
+      "registration": false,
+      "title": "Rencontre avec Noémie Merleau-Ponty",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "f16ae8be-c52c-4929-8792-8fc93fe9efb8": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-02",
+      "description": "Rencontre avec Ruben Barrouk pour La vraie nature des hommes (Albin Michel), entretien animé par Camille Thomine. Entrée 10 €, adhérents 5 € ; réservation proposée.\n\nLieu : Maison de la Poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris\n\nHoraire annoncé : 19:00",
+      "end": "2027-02-02",
+      "id": "f16ae8be-c52c-4929-8792-8fc93fe9efb8",
+      "point": [
+        48.86218,
+        2.351844
+      ],
+      "practical": "10 € ; adhérents 5 € · Billetterie proposée",
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre avec Ruben Barrouk – La vraie nature des hommes",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Maison de la Poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris"
+    },
+    "f1844015-0fea-42a7-83c8-092a4dc2993f": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-06-07",
+      "description": "Salon du livre et de l'illustration.\n\nEditeurs, écrivains, créateurs, libraires.",
+      "end": "2026-06-07",
+      "id": "f1844015-0fea-42a7-83c8-092a4dc2993f",
+      "point": [
+        45.751578,
+        4.869577
+      ],
+      "registration": false,
+      "title": "Salon du livre Montchat-lit",
+      "town": "Lyon",
+      "type": "Salon"
+    },
+    "f1bf3a20-0d55-4f9a-8eb5-45f2d2233b14": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-05",
+      "description": "Rendez-vous le samedi 5 septembre pour le prochain salon du livre de Saint-Louis-de-Montferrand dans le cadre du Festy' St Louis !",
+      "end": "2026-09-05",
+      "id": "f1bf3a20-0d55-4f9a-8eb5-45f2d2233b14",
+      "point": [
+        44.957,
+        -0.5335
+      ],
+      "registration": false,
+      "title": "Salon du livre de Saint-Louis-de-Montferrand",
+      "town": "Saint-Louis-de-Montferrand",
+      "type": "Salon"
+    },
+    "f1e90683-27c6-4637-8f42-7b6717b9e19c": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-12",
+      "description": "📚 Katell Poquet en dédicace à la Fnac de Pontivy\n\nCe samedi 12 décembre, de 10 h à 18 h 30, venez rencontrer Katell Poquet à la Fnac de Pontivy. Elle vous fera découvrir ses romans et vous parlera des légendes qui nourrissent son imaginaire. L’occasion de repartir avec un livre dédicacé, pour vous ou à glisser sous le sapin. 🎄",
+      "end": "2026-12-12",
+      "id": "f1e90683-27c6-4637-8f42-7b6717b9e19c",
+      "point": [
+        48.0663,
+        -2.9697
+      ],
+      "registration": false,
+      "title": "Dédicaces FNAC Pontivy",
+      "town": "Pontivy",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

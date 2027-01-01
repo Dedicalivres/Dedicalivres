@@ -1,0 +1,84 @@
+{
+  "events": {
+    "441f7f90-bc71-48c7-aa93-9a4f602d6edf": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-01-20",
+      "description": "Rencontre et dédicaces organisées par la librairie Le Failler. Sur inscription selon les modalités indiquées par la librairie. Fin annoncée à 20h30.\n\nLieu : Librairie Le Failler, 8-14 rue Saint-Georges\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-20",
+      "id": "441f7f90-bc71-48c7-aa93-9a4f602d6edf",
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre et dédicace avec Louise Katz – Œdipe remix",
+      "town": "Rennes",
+      "type": "Dédicace",
+      "venue": "Librairie Le Failler, 8-14 rue Saint-Georges"
+    },
+    "444c7102-4946-4860-b831-a4af3e4ed219": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2027-03-06",
+      "description": "Deux journées de rencontres avec auteurs et illustrateurs, d’animations et d’ateliers autour de la lecture, de l’écriture et du dessin. Ouvert les deux jours de 10 h à 18 h, entrée libre et gratuite. Accessible aux personnes ayant un handicap moteur selon l’annonce métropolitaine ; programme détaillé à venir.\n\nLieu : Espace Bolieu, 48 rue Ferdinand Buisson, 33130 Bègles\n\nHoraire annoncé : 10:00",
+      "end": "2027-03-07",
+      "id": "444c7102-4946-4860-b831-a4af3e4ed219",
+      "point": [
+        44.802361,
+        -0.557982
+      ],
+      "practical": "Entrée libre et gratuite ; Handicap moteur (annonce Métropole)",
+      "registration": false,
+      "time": "10:00",
+      "title": "Salon Le Livre Que J’aime",
+      "town": "Bègles",
+      "type": "Salon",
+      "venue": "Espace Bolieu, 48 rue Ferdinand Buisson, 33130 Bègles"
+    },
+    "447d1df6-fe1e-4854-8de0-492316584c2b": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-08-23",
+      "description": "Salon du livre au Moulin d'Angibault...",
+      "end": "2026-08-23",
+      "id": "447d1df6-fe1e-4854-8de0-492316584c2b",
+      "point": [
+        46.6578,
+        1.9093
+      ],
+      "registration": false,
+      "title": "Salon du livre",
+      "town": "MONTIPOURET",
+      "type": "Salon"
+    },
+    "44b12355-2810-406c-9e71-42d8605dc891": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Découvrez le Salon du Livre du Mans – Faites Lire ! : dates, programme, auteurs invités, dédicaces, conférences, animations et toutes les informations pratiques pour votre visite.",
+      "end": "2026-09-27",
+      "id": "44b12355-2810-406c-9e71-42d8605dc891",
+      "point": [
+        47.9819,
+        0.1957
+      ],
+      "registration": false,
+      "title": "Lire Autre’ Mans",
+      "town": "Le Mans",
+      "type": "Salon"
+    },
+    "44ff72ef-c195-4642-a866-3beac8fcfdab": {
+      "id": "44ff72ef-c195-4642-a866-3beac8fcfdab",
+      "title": "Dédicace Pascal Chabaud — L’Ombre de Jean Moulin",
+      "type": "Dédicace",
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "town": "Clermont-Ferrand",
+      "date": "2027-01-30",
+      "end": "2027-01-30",
+      "description": "Séance de signature à partir de 10 h autour de ses livres, dont L’Ombre de Jean Moulin. Fin, tarif et réservation non précisés.\n\nLieu : Espace Culturel La Pardieu, 175 boulevard Gustave Flaubert, 63000 Clermont-Ferrand\n\nHoraire annoncé : 10:00",
+      "registration": false,
+      "venue": "Espace Culturel La Pardieu, 175 boulevard Gustave Flaubert, 63000 Clermont-Ferrand",
+      "time": "10:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

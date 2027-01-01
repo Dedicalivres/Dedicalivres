@@ -1,0 +1,163 @@
+{
+  "events": {
+    "f63e918d-68ab-49e3-9724-dabec1d84195": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-01-14",
+      "description": "Présentation du roman.\n\nLieu : Librairie Quartier Latin, 4 rue Georges Teissier, 42000 Saint-Étienne\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-14",
+      "id": "f63e918d-68ab-49e3-9724-dabec1d84195",
+      "point": [
+        45.43766,
+        4.387029
+      ],
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre avec Santiago H. Amigorena – Des arbres fous",
+      "town": "Saint-Étienne",
+      "type": "Autre",
+      "venue": "Librairie Quartier Latin, 4 rue Georges Teissier, 42000 Saint-Étienne"
+    },
+    "f646f365-dc45-4ca5-ba69-00a22e7e3c7b": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-06-14",
+      "description": "📚✨ Le Salon du Livre de Kervignac revient ! ✨📚\nL’association 56 Boulevard du Livre a le plaisir de vous inviter au Salon du Livre de Kervignac, le dimanche 14 juin.\nAu programme :\n✍️ 35 auteurs présents (c'est complet) pour échanger, dédicacer et partager leur passion des livres\n🎨 Une exposition des créations des élèves de Kervignac autour du thème de la biodiversité\n🌿 Un moment culturel et convivial à partager en famille ou entre amis\nNous vous attendons nombreux pour célébrer la lecture, la créativité et la nature !",
+      "end": "2026-06-14",
+      "id": "f646f365-dc45-4ca5-ba69-00a22e7e3c7b",
+      "point": [
+        47.774982,
+        -3.25472
+      ],
+      "registration": false,
+      "title": "Salon du livre de Kervignac",
+      "town": "Kervignac",
+      "type": "Salon"
+    },
+    "f66f6a44-28a7-4021-a081-a65d0e51bf0a": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-10-10",
+      "description": "Journée portes ouvertes et salon \"Polar Académie\"",
+      "end": "2026-10-10",
+      "id": "f66f6a44-28a7-4021-a081-a65d0e51bf0a",
+      "point": [
+        50.6887,
+        3.1843
+      ],
+      "registration": false,
+      "title": "Polar académie - Journée portes ouvertes école nationale de police de Roubaix - Hem",
+      "town": "Roubaix",
+      "type": "Salon"
+    },
+    "f68fc767-49b0-48e1-8b21-f4176ac101c5": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-05-23",
+      "description": "ℰ́𝓋ℯ́𝓃ℯ𝓂ℯ𝓃𝓉 𝒹ℯ́𝒹𝒾𝒸𝒶𝒸ℯ 𝒶̀ 𝓁𝒶 𝓁𝒾𝒷𝓇𝒶𝒾𝓇𝒾ℯ/𝓈𝒶𝓁ℴ𝓃 𝒹ℯ 𝓉𝒽ℯ́ « ℒℯ 𝒱ℴ𝓁 𝒟𝓮𝓈 ℳℴ𝓉𝓈 » !\n\n🤎 La librairie/salon de thé Le Vol des Mots a le plaisir d’accueillir EJ Jann, auteure publiée chez Elixyria Éditions, à l’occasion de la sortie de son nouvel ouvrage « De Cape et de Sang ».\n\n📚 Avec De Cape et de Sang, EJ Jann nous plonge dans un univers sombre et captivant, mêlant romance, aventure et mystère. Portée par une plume immersive et addictive, cette nouvelle sortie promet de séduire les amateurs de romantasy et de dark romance.\n\n🖋️ Passionnée, accessible et toujours ravie d’échanger avec ses lecteurs, EJ Jann sera présente toute la journée pour discuter de son processus créatif, partager les secrets de son univers et dédicacer ses romans.\nEn plus de « De Cape et de Sang », ses titres en auto-édition seront également disponibles sur place !\n\n🫖 Thés parfumés, douceurs maison, ambiance cosy et chaleureuse : tout est réuni pour un samedi littéraire placé sous le signe de la Dark romantasy, de la créativité et des belles rencontres.\n\n📍 Rendez-vous le samedi 23 mai, de 10h00 à 18h00\n54 rue Paul Machy, 59240 Dunkerque\n\nENTRÉE LIBRE\n\n#dedicace #hautsdefrance #romantasy #darkromance #dunkerque",
+      "end": "2026-05-23",
+      "id": "f68fc767-49b0-48e1-8b21-f4176ac101c5",
+      "point": [
+        51.028256,
+        2.346525
+      ],
+      "registration": false,
+      "title": "Dédicace EJ Jann",
+      "town": "Dunkerque",
+      "type": "Dédicace"
+    },
+    "f6a4f8fd-e32f-41df-b65a-92bd80270b59": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-01-26",
+      "description": "Rencontre consacrée aux métiers du funéraire et à la manière d’aborder la mort sans tabou, avec Mickaël Boilon et Steven Deloeuvre. De 18 h à 19 h. Billetterie proposée par Dialogues sur Eventbrite.\n\nLieu : Librairie Dialogues, parvis Marie-Paul Kermarec, rue de Siam, 29200 Brest ; billetterie : square Monseigneur Roull\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-26",
+      "id": "f6a4f8fd-e32f-41df-b65a-92bd80270b59",
+      "registration": false,
+      "time": "18:00",
+      "title": "Rencontre avec Mickaël Boilon – On y passera tous ! N’ayez plus peur de la mort – éd. Robert Laffont",
+      "town": "Brest",
+      "type": "Autre",
+      "venue": "Librairie Dialogues, parvis Marie-Paul Kermarec, rue de Siam, 29200 Brest ; billetterie : square Monseigneur Roull"
+    },
+    "f6ad326b-3d2b-4826-bc33-66d2fc8bee32": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-09-18",
+      "description": "Une fiction trépidante sur des sujets brûlants d’actualité ! 1845. Henry David Thoreau vit à contre-courant : il choisit d’aller loin de la société industrielle, esclavagiste et matéri ...",
+      "end": "2026-09-18",
+      "id": "f6ad326b-3d2b-4826-bc33-66d2fc8bee32",
+      "point": [
+        48.8589,
+        2.347
+      ],
+      "registration": false,
+      "title": "Bande dessinée : Catherine Meurisse présente « Le Clan de Walden »",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "f6e0a2a3-6dfa-4ec9-a4b8-e7a026bf278b": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-11-19",
+      "description": "Débats passionnants et passionnés, moments privilégiés avec des auteurs venus de toute l’Europe, rencontres pour tous les âges, esprit convivial et chaleureux, voilà qui résume bien Littératures Européennes Cognac Festival. Cognac, une capitale de l’Europe littéraire. Créée en 1988, LEC Festival a fêté ses 30 ans. L’association, Littératures Européennes Cognac s’est toujours donnée comme mission...",
+      "end": "2026-11-22",
+      "id": "f6e0a2a3-6dfa-4ec9-a4b8-e7a026bf278b",
+      "point": [
+        45.696,
+        -0.3376
+      ],
+      "registration": false,
+      "title": "LEC Festival",
+      "town": "Cognac",
+      "type": "Festival"
+    },
+    "f6e7f0e6-1073-4f4e-b603-20e3c9d393b4": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-09-19",
+      "description": "Participez à la 6ème édition du Salon du livre de Pusignan et partez à la découverte de nouveaux écrivains talentueux. Que vous soyez fan de romans, de poésie, de bandes dessinées ou d’essais, vous trouverez votre bonheur.\n\nLe Salon du livre de Pusignan est avant tout un lieu de rencontre, de partage où se réunissent les passionnés de littérature. Alors, réservez vos dates dès maintenant ! C’est GRATUIT.\n\nLes inscription aux animations se feront sur place.",
+      "end": "2026-09-20",
+      "id": "f6e7f0e6-1073-4f4e-b603-20e3c9d393b4",
+      "point": [
+        45.754488,
+        5.067288
+      ],
+      "registration": false,
+      "title": "Salon du livre de Pusignan",
+      "town": "Pusignan",
+      "type": "Salon"
+    },
+    "f6f79144-fd35-469a-99a5-5cc42351cba6": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Eté 1937. Emma, ouvrière parisienne et mère célibataire, part pour la première fois en vacances. Elle a posé quinze jours et a loué un petit cabanon à Biarritz. En compagnie de son fils Julien et de son ami Luis, elle tente de se reposer. Dès le lendemain de leur arrivée, une femme débarque sur la plage, persuadée d'en être la propriétaire. Julien, adhérent au Parti communiste, défend sa mère...",
+      "end": "2026-09-26",
+      "id": "f6f79144-fd35-469a-99a5-5cc42351cba6",
+      "point": [
+        48.4481,
+        1.5046
+      ],
+      "registration": false,
+      "title": "Rencontre : Tiffany Tavernier",
+      "town": "Chartres",
+      "type": "Dédicace"
+    },
+    "f6722e23-dbc5-48b6-9e23-4f9107cde205": {
+      "id": "f6722e23-dbc5-48b6-9e23-4f9107cde205",
+      "title": "Dédicace Georges Arpin — De l’Oyonnaxienne à la Maison du Peuple",
+      "type": "Dédicace",
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "town": "Nantua",
+      "date": "2027-01-22",
+      "end": "2027-01-22",
+      "description": "Rencontre à 20 h autour de l’histoire d’Oyonnax, suivie d’une dédicace. Gratuit sur réservation auprès de la médiathèque ; fin non annoncée.\n\nLieu : Médiathèque DuBouillon, 32 rue du Docteur Grézel, 01130 Nantua\n\nHoraire annoncé : 20:00",
+      "registration": false,
+      "venue": "Médiathèque DuBouillon, 32 rue du Docteur Grézel, 01130 Nantua",
+      "time": "20:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

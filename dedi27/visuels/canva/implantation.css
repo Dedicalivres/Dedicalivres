@@ -1,0 +1,25 @@
+.canva-decor{display:block;max-width:100%;height:auto}
+.hero.dedi-banner:has(.canva-accueil){grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:center}
+.canva-accueil{width:calc(100% - 24px);margin:12px 12px 12px 0;border-radius:12px}
+.card.card-avec-canva{grid-template-columns:64px 60px minmax(0,1fr) auto}
+.canva-vignette{width:60px;aspect-ratio:3/4;object-fit:contain;border-radius:5px}
+.partner-rencontres:has(.canva-table){display:grid}
+.canva-table{width:min(100%,240px);justify-self:end}
+.canva-bretagne{width:min(100%,760px);margin:.85rem 0 1.15rem;border-radius:12px}
+.canva-partenaires{width:min(100%,420px);border-radius:12px}
+@media(max-width:650px){
+ .hero.dedi-banner:has(.canva-accueil){grid-template-columns:minmax(0,1fr)}
+ .canva-accueil{width:calc(100% - 30px);margin:0 15px 15px}
+ .card.card-avec-canva{grid-template-columns:45px 34px minmax(0,1fr) 32px}
+ .canva-vignette{width:34px}
+ .partner-rencontres:has(.canva-table){grid-template-columns:1fr}
+ .canva-table{width:min(100%,157px);justify-self:start}
+}
+html[data-contrast="1"] .canva-decor{display:none!important}
+html[data-contrast="1"] .hero.dedi-banner:has(.canva-accueil),html[data-contrast="1"] .partner-rencontres:has(.canva-table){grid-template-columns:minmax(0,1fr)}
+html[data-contrast="1"] .card.card-avec-canva{grid-template-columns:64px minmax(0,1fr) auto}
+@media(max-width:650px){html[data-contrast="1"] .card.card-avec-canva{grid-template-columns:45px minmax(0,1fr) 32px}}
+.canva-accueil{position:relative;overflow:hidden}
+.canva-accueil-fond{display:block;width:100%;height:auto}
+.canva-accueil::after{content:"";position:absolute;pointer-events:none;left:64%;top:2%;width:28%;height:39%;background:radial-gradient(ellipse at 50% 46%,rgba(204,166,224,.13) 0%,rgba(204,166,224,.065) 37%,transparent 72%)}
+.canva-accueil-logo{position:absolute;z-index:1;left:70.25%;top:8%;width:15.667%;height:auto;max-width:none;object-fit:contain}

@@ -1,0 +1,136 @@
+{
+  "events": {
+    "f21b46a2-dd3c-45e4-9197-707f83b1c2e0": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-07-24",
+      "description": "En résidence du 21 au 24 juillet sur le territoire, Wei Middag auteur illustrateur jeunesse  sera présent à la médiathèque de Bar-le-Duc pour un moment convivial d’échanges avec le public, suivi d’une séance de dédicaces.\n\nGratuit.",
+      "end": "2026-07-24",
+      "id": "f21b46a2-dd3c-45e4-9197-707f83b1c2e0",
+      "point": [
+        48.7628,
+        5.1732
+      ],
+      "registration": false,
+      "title": "Rencontre dédicaces",
+      "town": "Bar-le-Duc",
+      "type": "Dédicace"
+    },
+    "f230e923-8047-40f7-a3a3-e1e3bdf3e145": {
+      "area": "Wallonie",
+      "country": "BE",
+      "date": "2027-01-19",
+      "description": "Rencontre avec Michelle Fourez autour de Nous n’irons plus au bois (Asmodée Edern). Réponse de participation proposée sur la page officielle.\n\nLieu : Le Tisserin, rue des Hauts-Degrés 7, 7800 Ath\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-19",
+      "id": "f230e923-8047-40f7-a3a3-e1e3bdf3e145",
+      "practical": "RSVP proposé",
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre avec Michelle Fourez – Le Tisserin",
+      "town": "Ath",
+      "type": "Autre",
+      "venue": "Le Tisserin, rue des Hauts-Degrés 7, 7800 Ath"
+    },
+    "f263c6f2-5ccf-47c4-9cc5-e510b7b879af": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-07-28",
+      "description": "Lieu : Médiathèque\n25, rue de la libération. \nRencontre l'auteur Fabien Combes à l'occasion de la dédicace de son roman \" Les aventures mécaniques du croque soleil\", un récit d'aventure inspiré par le monde maritime et la mécanique. Dédicace de 10h à 12h Rencontre & échange de 12h à 13h",
+      "end": "2026-07-28",
+      "id": "f263c6f2-5ccf-47c4-9cc5-e510b7b879af",
+      "point": [
+        46.0225,
+        -1.3833
+      ],
+      "registration": false,
+      "title": "Dédicace & Rencontre avec Fabien Combes",
+      "town": "Saint-Denis-d'Oléron",
+      "type": "Dédicace"
+    },
+    "f295b41b-707c-4b33-84f0-e2401b44d503": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-27",
+      "description": "Quatrième édition du salon organisé par la MJC Simone Signoret, avec 80 auteurs indépendants annoncés, dans des genres variés (roman, polar, fantasy, poésie, BD, jeunesse). Rencontres et dédicaces de 10 h à 18 h, entrée libre.\n\nLieu : Ferme du Bois Briard, salle Decauville, 1 boulevard Schuman, Évry-Courcouronnes\n\nHoraire annoncé : 10:00",
+      "end": "2027-02-27",
+      "id": "f295b41b-707c-4b33-84f0-e2401b44d503",
+      "point": [
+        48.6206638918934,
+        2.41755601028407
+      ],
+      "practical": "Gratuit",
+      "registration": false,
+      "time": "10:00",
+      "title": "Salon du livre indépendant – 4e édition",
+      "town": "Évry-Courcouronnes",
+      "type": "Salon",
+      "venue": "Ferme du Bois Briard, salle Decauville, 1 boulevard Schuman, Évry-Courcouronnes"
+    },
+    "f2c5267c-19d7-496a-b3a5-c0b3b858d38f": {
+      "area": "Monaco",
+      "country": "MC",
+      "date": "2027-03-13",
+      "description": "Spectacle familial mêlant lecture des aventures d’Ariol, dessin et guitare avec Emmanuel Guibert, Marc Boutavant et Bastien Lallemant. Début 16 h, durée estimée 1 h 30, puis séance de dédicaces. Conseillé dès 4 ans, accès libre selon les places disponibles.\n\nLieu : Médiathèque Caroline, 5 promenade Honoré II, 98000 Monaco\n\nHoraire annoncé : 16:00",
+      "end": "2027-03-13",
+      "id": "f2c5267c-19d7-496a-b3a5-c0b3b858d38f",
+      "practical": "Accès libre dans la limite des places disponibles",
+      "registration": false,
+      "time": "16:00",
+      "title": "Ariol’s Show – rencontre et dédicace avec Emmanuel Guibert et Marc Boutavant",
+      "town": "Monaco",
+      "type": "Dédicace",
+      "venue": "Médiathèque Caroline, 5 promenade Honoré II, 98000 Monaco"
+    },
+    "f2c6f1e6-7c0d-4fdb-814a-16f516557ca6": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-11",
+      "description": "Rencontre avec Olivier Marboeuf à la librairie Nouvel Équipage, à 20 h. Ouvrage et détails de la rencontre à confirmer.\n\nLieu : Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris\n\nHoraire annoncé : 20:00",
+      "end": "2027-02-11",
+      "id": "f2c6f1e6-7c0d-4fdb-814a-16f516557ca6",
+      "point": [
+        48.855284,
+        2.39962
+      ],
+      "registration": false,
+      "time": "20:00",
+      "title": "Rencontre avec Olivier Marboeuf",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris"
+    },
+    "f2d2368a-d1cb-4ce9-a914-c122a98d20e3": {
+      "area": "Provence-Alpes-Côte d'Azur",
+      "country": "FR",
+      "date": "2026-11-12",
+      "description": "Rencontre et signature avec Sylvain Bordesoules autour de sa BD « Nycthémère » (Gallimard BD), jeudi 12 novembre 2026 à partir de 19 h. Librairie Histoire de l'œil, 25 rue Fontange, 13006 Marseille. Horaire de fin non annoncé.\n\nCrédit photographique : Gérald Garitan — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), source originale : https://commons.wikimedia.org/wiki/File:Sylvain_bordesoules_LSlaP_1508268.jpg. Photographie d'auteur d'archive, ne représente pas la dédicace annoncée. Fichier non recadré ni modifié.",
+      "end": "2026-11-12",
+      "id": "f2d2368a-d1cb-4ce9-a914-c122a98d20e3",
+      "point": [
+        43.28758,
+        5.38087
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace de Sylvain Bordesoules – Histoire de l'œil",
+      "town": "Marseille",
+      "type": "Dédicace"
+    },
+    "f2df9ae0-6164-440e-8b67-1adafff70182": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-17",
+      "description": "Je serai en dédicace à l'Espace Culturel E.Leclerc de Quéven, le samedi 17 octobre, de 14h à 18h.\n\nJe présenterai mes deux livres :\n• Performants, un roman d'anticipation sur les conséquences du dépassement de soi.\n• La Nuit des Taille-Crayons, un recueil de douze nouvelles sur les dérives de la modernité.\n\nMots clés : science-fiction, dystopie, hiérarchie sociale, dépassement de soi, burnout, dérives idéologiques.",
+      "end": "2026-10-17",
+      "id": "f2df9ae0-6164-440e-8b67-1adafff70182",
+      "point": [
+        47.7871,
+        -3.4172
+      ],
+      "registration": false,
+      "title": "Dédicace Dylan Heskin - Espace Culturel E. Leclerc Quéven",
+      "town": "Quéven",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

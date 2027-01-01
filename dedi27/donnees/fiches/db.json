@@ -1,0 +1,115 @@
+{
+  "events": {
+    "db0c5746-cdb2-4753-9fb1-405f7fda2677": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2027-01-28",
+      "description": "Rencontre et dédicace avec Marion Fritsch autour de L’École de la vie. Horaire à confirmer : l’éditeur affiche 18 h dans le champ technique mais précise que l’horaire reste à définir.\n\nLieu : Librairie La Compagnie des livres, 76 rue d’Albuféra, 27200 Vernon",
+      "end": "2027-01-28",
+      "id": "db0c5746-cdb2-4753-9fb1-405f7fda2677",
+      "point": [
+        49.092397,
+        1.482708
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Marion Fritsch – L’École de la vie",
+      "town": "Vernon",
+      "type": "Dédicace",
+      "venue": "Librairie La Compagnie des livres, 76 rue d’Albuféra, 27200 Vernon"
+    },
+    "db1297e0-99e5-46fb-8ed9-daedcf582296": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-29",
+      "description": "Échange avec l’auteur d’Odyssée funambule. Horaire : 19h00–20h00.\n\nLieu : Librairie Livres in Room, 29 rue du Général Leclerc\n\nHoraire annoncé : 19:00",
+      "end": "2026-12-29",
+      "id": "db1297e0-99e5-46fb-8ed9-daedcf582296",
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre avec Nicolas Deleau – Odyssée funambule",
+      "town": "Saint-Pol-de-Léon",
+      "type": "Autre",
+      "venue": "Librairie Livres in Room, 29 rue du Général Leclerc"
+    },
+    "db203193-a37c-4c94-8038-2c3e5c68cb7e": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-04-03",
+      "description": "Salon jeunesse du 3 avril 2027, de la maternelle au collège. Thème annoncé : « Et si j’étais un super héros / une super héroïne ? ». Rencontres d’auteurs et animations lecture ; horaires, programme et tarif à confirmer.\n\nLieu : Salle René Lavergne, 252 rue de Béjoud, 01210 Ornex",
+      "end": "2027-04-03",
+      "id": "db203193-a37c-4c94-8038-2c3e5c68cb7e",
+      "point": [
+        46.276283,
+        6.096452
+      ],
+      "registration": false,
+      "title": "Salon du livre As-tu lu ?",
+      "town": "Ornex",
+      "type": "Salon",
+      "venue": "Salle René Lavergne, 252 rue de Béjoud, 01210 Ornex"
+    },
+    "db5f089a-ac62-4ada-978b-94c21fa6b7f3": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Lancement de la traduction du Grand commentaire au traité De l'âme d'Aristote (Verdier), échange animé par Thomas Ogier. Date : 04/11/2026, début annoncé à 19 h 00. Lieu : Librairie L'Écume des Pages, 174 boulevard Saint-Germain, 75006 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "db5f089a-ac62-4ada-978b-94c21fa6b7f3",
+      "point": [
+        48.85419,
+        2.33234
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Jean-Baptiste Brenet — Averroès",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "db6b3e23-5413-4f4b-85f1-cab0eb5681b5": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-31",
+      "description": "📖 𝗥𝗘𝗡𝗖𝗢𝗡𝗧𝗥𝗘 𝗘𝗧 𝗗𝗘𝗗𝗜𝗖𝗔𝗖𝗘 | Votre Espace Culturel de Scaër a le plaisir d’accueillir Françoise Le Mer pour une journée de rencontre et de dédicace.\n\n📅 Samedi 31 octobre\n🕙 10h00 – 17h00\n\nAutrice de plusieurs ouvrages publiés aux Éditions du Palémon, Françoise Le Mer vous invite à découvrir son univers et à échanger autour de ses livres.\n\n📚 Retrouvez ses ouvrages dès à présent à l’Espace Culturel E.Leclerc de Scaër et venez rencontrer l’autrice le samedi 31 octobre pour échanger avec elle et faire dédicacer votre exemplaire.",
+      "end": "2026-10-31",
+      "id": "db6b3e23-5413-4f4b-85f1-cab0eb5681b5",
+      "point": [
+        48.0268097,
+        -3.7020023
+      ],
+      "registration": false,
+      "title": "Dédicace de Françoise Le Mer à l'Espace Culturel de Scaër",
+      "town": "Scaër",
+      "type": "Dédicace"
+    },
+    "dbb80f01-76b1-4d43-bbd8-8ea928990ed5": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-08-01",
+      "description": "Présentation sur Ticket. \nSe renseigner auprès de la librairie Autour de la romance à Entraigues sur la Sorgue (84) \n\nTicket automatique en cas de commande du livre \"A nobody in Neverland\" \n\n",
+      "end": "2026-08-01",
+      "id": "dbb80f01-76b1-4d43-bbd8-8ea928990ed5",
+      "point": [
+        43.9959,
+        4.9347
+      ],
+      "registration": false,
+      "title": "Dédicace Mathieu Guibé",
+      "town": "Entraigues-sur-la-Sorgue",
+      "type": "Dédicace"
+    },
+    "dbf79533-210e-4d2d-8d6b-d05a11ffecb1": {
+      "id": "dbf79533-210e-4d2d-8d6b-d05a11ffecb1",
+      "title": "Dédicace Pascal Broulis — Dialogues",
+      "type": "Dédicace",
+      "area": "Vaud",
+      "country": "CH",
+      "town": "Aigle",
+      "date": "2027-01-15",
+      "end": "2027-01-15",
+      "description": "Rencontre et dédicace de 16 h 15 à 18 h 15. Entrée gratuite ; réservation non précisée.\n\nLieu : Librairie Le Chrono’page, rue Farel 9, 1860 Aigle\n\nHoraire annoncé : 16:15",
+      "registration": false,
+      "venue": "Librairie Le Chrono’page, rue Farel 9, 1860 Aigle",
+      "time": "16:15"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

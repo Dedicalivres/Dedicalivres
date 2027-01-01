@@ -1,0 +1,117 @@
+{
+  "events": {
+    "9236187a-c92e-4406-ae90-9eda15e5f3d5": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-10",
+      "description": "La Librairie de l’Institut accueille Laurent Petitgirard, Pascal Ory et Bertrand Dermoncourt pour une rencontre autour des écrits de Vladimir Jankélévitch consacrés à la musique, réunis dans « La musique ou le mystère de l’instant » (collection Bouquins). Discussion annoncée avec les trois intervenants.\\n\\nMardi 10 novembre 2026, de 18 h à 19 h 30. Librairie de l’Institut, 23 quai de Conti, 75006 Paris. Inscription proposée par la librairie : https://www.eventbrite.fr/e/billets-la-musique-ou-le-mystere-de-linstant-de-vladimir-jankelevitch-2004059100718\\n\\nVisuel : portrait documentaire de Pascal Ory pris en 2014, l’un des trois intervenants, et non photographie de cette rencontre. © Julien Morvan, licence Creative Commons CC BY-SA 4.0 : https://creativecommons.org/licenses/by-sa/4.0/ ; source : https://commons.wikimedia.org/wiki/File:Pascal_Ory_2014.jpg. Photographie non modifiée.",
+      "end": "2026-11-10",
+      "id": "9236187a-c92e-4406-ae90-9eda15e5f3d5",
+      "point": [
+        48.85729,
+        2.337355
+      ],
+      "registration": false,
+      "title": "Rencontre autour de Vladimir Jankélévitch — Pascal Ory, Laurent Petitgirard et Bertrand Dermoncourt",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "925a0c68-4899-4644-88b7-20938e02c223": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2027-11-13",
+      "description": "Première édition d’un salon du livre dédié au polar, au thriller et au fantastique. Le projet associatif prévoit des rencontres entre auteurs et lecteurs ; le programme, les horaires et le prix d’entrée restent à confirmer.\n\nLieu : Salle Ellipse, 6 impasse du Lavoir, secteur de Chéméré, 44680 Chaumes-en-Retz",
+      "end": "2027-11-14",
+      "id": "925a0c68-4899-4644-88b7-20938e02c223",
+      "point": [
+        47.125572,
+        -1.91234
+      ],
+      "registration": false,
+      "title": "Les Chaumes Noirs – première édition",
+      "town": "Chaumes-en-Retz",
+      "type": "Salon",
+      "venue": "Salle Ellipse, 6 impasse du Lavoir, secteur de Chéméré, 44680 Chaumes-en-Retz"
+    },
+    "927cf62a-3eb6-413f-b8b8-97a3599ce96b": {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-06",
+      "description": "Rencontres autour du haïku et des arts japonais, avec une dédicace de Frédéric Soreau pour « Jardins extraordinaires du Japon ». Espace Andrée Chedid, 60 rue du Général Leclerc, de 10 h à 18 h. Gratuit, sans inscription.\n\nSource : Espace Andrée Chedid (Licence Ouverte 2.0). Visuel : Kaoru Tsuzawa.",
+      "end": "2026-12-06",
+      "id": "927cf62a-3eb6-413f-b8b8-97a3599ce96b",
+      "point": [
+        48.824524,
+        2.274148
+      ],
+      "registration": false,
+      "title": "Salon du haïku — éditeurs, auteurs et dédicaces",
+      "town": "Issy-les-Moulineaux",
+      "type": "Salon"
+    },
+    "92857849-e19a-4147-9437-05d40f89b0a6": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2027-03-13",
+      "description": "Salon du livre avec la participation annoncée d’Éric Coudert. Entrée gratuite. L'auteur indique une présence de 10 h à 18 h ; les horaires détaillés du salon restent à confirmer par l’organisateur.\n\nLieu : Salle des Events, avenue du Golf, 80480 Salouël\n\nHoraire annoncé : 10 h–18 h annoncés par Éric Coudert",
+      "end": "2027-03-13",
+      "id": "92857849-e19a-4147-9437-05d40f89b0a6",
+      "practical": "Gratuit",
+      "registration": false,
+      "time": "10 h–18 h annoncés par Éric Coudert",
+      "title": "Salon du livre de Salouël",
+      "town": "Salouël",
+      "type": "Salon",
+      "venue": "Salle des Events, avenue du Golf, 80480 Salouël"
+    },
+    "928d3540-366b-4a8c-bcca-709ed8511df7": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-02-18",
+      "description": "Rencontre autour du livre Les Fins dernières.\n\nLieu : Médiathèque d’Arles, Espace Van Gogh, place Félix Rey, 13200 Arles",
+      "end": "2027-02-18",
+      "id": "928d3540-366b-4a8c-bcca-709ed8511df7",
+      "registration": false,
+      "title": "Rencontre avec Bruno Remaury – Les Fins dernières",
+      "town": "Arles",
+      "type": "Autre",
+      "venue": "Médiathèque d’Arles, Espace Van Gogh, place Félix Rey, 13200 Arles"
+    },
+    "92adbfc5-0857-4453-b933-2fdae94d0b5f": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2027-01-27",
+      "description": "Rencontre et dédicace avec Gilles Kepel autour de Pèlerinage français, à 18 h 30.\n\nLieu : Librairie de la Place aux Herbes, 7 place aux Herbes, 30700 Uzès\n\nHoraire annoncé : 18:30",
+      "end": "2027-01-27",
+      "id": "92adbfc5-0857-4453-b933-2fdae94d0b5f",
+      "point": [
+        44.011999,
+        4.418712
+      ],
+      "registration": false,
+      "time": "18:30",
+      "title": "Rencontre et dédicace avec Gilles Kepel – Pèlerinage français",
+      "town": "Uzès",
+      "type": "Dédicace",
+      "venue": "Librairie de la Place aux Herbes, 7 place aux Herbes, 30700 Uzès"
+    },
+    "92b85e7b-06c0-4cc4-9b8e-76a260173ff7": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-03-19",
+      "description": "Festival de films et de récits de voyage. Le prix littéraire 2027 sera remis pendant le festival du 19 au 21 mars ; des rencontres avec les auteurs sont programmées au premier trimestre. Le centre des congrès est le site principal, les horaires précis des animations littéraires restent à consulter.\n\nLieu : Espace Fauriel, Centre des Congrès, 23 rue Pierre et Dominique Ponchardier, 42100 Saint-Étienne (site principal ; autres espaces selon programme)",
+      "end": "2027-03-21",
+      "id": "92b85e7b-06c0-4cc4-9b8e-76a260173ff7",
+      "point": [
+        45.428,
+        4.403101
+      ],
+      "registration": false,
+      "title": "Festival Curieux Voyageurs",
+      "town": "Saint-Étienne",
+      "type": "Festival",
+      "venue": "Espace Fauriel, Centre des Congrès, 23 rue Pierre et Dominique Ponchardier, 42100 Saint-Étienne (site principal ; autres espaces selon programme)"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

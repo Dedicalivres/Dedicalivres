@@ -1,0 +1,19 @@
+{
+  "events": {
+    "e9e94f7a-1045-49e5-baca-591ee3dedcb4": {
+      "area": "Luxembourg",
+      "country": "LU",
+      "date": "2027-03-20",
+      "description": "Salon du Livre et des Cultures associé à la 44e édition du Festival des Migrations, des Cultures et de la Citoyenneté. Rencontres avec des auteurs et associations, livres en plusieurs langues et échanges culturels. Inscriptions exposants annoncées jusqu’au 15 novembre 2026 ; horaires et tarifs 2027 à confirmer.\n\nLieu : Luxexpo The Box, 10 circuit de la Foire internationale, L-1347 Luxembourg-Kirchberg",
+      "end": "2027-03-21",
+      "id": "e9e94f7a-1045-49e5-baca-591ee3dedcb4",
+      "practical": "Date limite exposants annoncée au 15/11/2026 ; Accès PMR du site annoncé par Luxexpo ; conditions spécifiques au festival à vérifier.",
+      "registration": false,
+      "title": "Salon du Livre et des Cultures – Festival des migrations",
+      "town": "Luxembourg",
+      "type": "Salon",
+      "venue": "Luxexpo The Box, 10 circuit de la Foire internationale, L-1347 Luxembourg-Kirchberg"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

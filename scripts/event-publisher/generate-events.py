@@ -452,6 +452,22 @@ CSS = f'\n:root{{--brand:{COULEUR};--ink:#1c1430;--muted:#5b5470;--line:#e7e1f0;
 
 A11Y_SHOWCASE_HTML = Path(__file__).with_name('a11y-showcase.html').read_text(encoding='utf-8')
 
+RADAR_CTA = '<aside class="radar-cta radar-cta--compact" data-radar-cta aria-label="Mon Radar gratuit"><img class="radar-brand" src="/radar/icone-192.png" alt="" width="42" height="42" loading="lazy" decoding="async"><div class="radar-cta-copy"><p class="radar-kicker">MON RADAR · GRATUIT</p><p class="radar-title">D’autres rencontres près de vous ?</p><p class="radar-text">Retrouvez les prochains événements littéraires autour de votre commune.</p></div><a class="radar-cta-link" href="/radar/?installer=1">Installer Mon Radar<svg class="radar-target" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 12L19.1 4.9A10 10 0 0 1 22 12Z" fill="currentColor" fill-opacity=".12" stroke="none"/><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6.4"/><circle cx="12" cy="12" r="2.6"/><path d="M12 12L19.1 4.9"/><circle cx="16.9" cy="14.9" r="1.3" fill="currentColor" stroke="none"/></svg></a></aside>'
+def radar_cta_event(ev):
+    # The current public Radar projection supplies only known communal IDs. No GPS in URLs.
+    from urllib.parse import urlencode
+    try:
+        payload = json.loads((Path(__file__).resolve().parents[2] / 'radar/catalogue-recette.json').read_text(encoding='utf-8'))
+        matches = [t for t in payload['towns'] if t['country'] == PAYS_ISO.get(ev['pays'], ev['pays']) and t['town'] == ev['ville']]
+        exact = [t for t in matches if t['area'] == ev['departement']]
+        t = exact[0] if len(exact) == 1 else matches[0] if len(matches) == 1 else None
+        if t:
+            query = urlencode({'installer':'1','radar':'1','rmode':'city','rtown':t['id'],'rradius':'80','rtypes':'Dédicace,Salon,Festival,Rencontre,Autre'})
+            return RADAR_CTA.replace('/radar/?installer=1','/radar/?'+esc(query))
+    except (OSError,ValueError,TypeError,KeyError):
+        pass
+    return RADAR_CTA
+
 def page_event(ev, base_url, *, progressive=False):
     url = f"{base_url}/evenement/{ev['_slug']}.html"
     typ = ev.get('type') or deduire_type(ev['titre'])
@@ -477,6 +493,7 @@ def page_event(ev, base_url, *, progressive=False):
     parts.append('<link rel="stylesheet" href="/style.css?v=event-share-cta-1">')
     parts.append('<link rel="stylesheet" href="/accessibilite.css?v=a11y-8">')
     parts.append('<link rel="stylesheet" href="/local-preferences.css?v=2">')
+    parts.append('<link rel="stylesheet" href="/radar/integration.css?v=1">')
     parts.append('<meta property="og:type" content="event">')
     parts.append(f'''<meta property="og:title" content="{esc(ev['titre'])}">''')
     parts.append(f'<meta property="og:description" content="{esc(descr)}">')
@@ -512,6 +529,7 @@ def page_event(ev, base_url, *, progressive=False):
         if ev['auteurs']:
             parts.append(f'<p data-static-detail="authors"><strong>Autrices et auteurs :</strong> {esc(ev["auteurs"])}</p>')
         parts.append('</div>')
+        parts.append(radar_cta_event(ev))
         if ev['description']:
             parts.append(f'<div class="detail-description">{esc(ev["description"])}</div>')
         parts.append('<div class="detail-primary-actions" aria-label="Actions principales">')
@@ -541,6 +559,7 @@ def page_event(ev, base_url, *, progressive=False):
         if ev['auteurs']:
             parts.append(f"<div><b>Autrices et auteurs</b> {esc(ev['auteurs'])}</div>")
         parts.append('</div>')
+        parts.append(radar_cta_event(ev))
         if ev['affiche']:
             parts.append(f'''<img class="affiche" src="{esc(ev['affiche'])}" alt="Affiche : {esc(ev['titre'])}" loading="lazy">''')
         if ev['description']:

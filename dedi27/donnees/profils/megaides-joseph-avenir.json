@@ -1,0 +1,23 @@
+{
+  "events": [
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-13",
+      "description": "Café culturel à Meaux, au pied de la cathédrale. \nJe ferais une séance de dédicaces de 15h à 19h . J'offrirais à chaque personne une sculpture sur ballons  (sans obligation d'achat).",
+      "end": "2027-02-13",
+      "id": "73c27ef8-765a-4400-a3cb-db7099b792dd",
+      "point": [
+        48.9573,
+        2.9035
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Séance de dédicaces",
+      "town": "Meaux",
+      "type": "Dédicace"
+    }
+  ],
+  "period": "avenir",
+  "schema": "dedi27.profil/1"
+}

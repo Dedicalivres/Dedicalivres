@@ -1,0 +1,88 @@
+{
+  "events": {
+    "59054f7b-fd31-4951-bc5b-cedc3f354aad": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2027-02-06",
+      "description": "Rencontre avec Caroline Hinault autour de Ce qui se joue (Le Rouergue), roman sur les effets d’une perte progressive du langage. De 15 h à 16 h 30, entrée libre et gratuite.\n\nLieu : Médiathèque, 32 avenue Carnot, 53200 Château-Gontier-sur-Mayenne\n\nHoraire annoncé : 15:00",
+      "end": "2027-02-06",
+      "id": "59054f7b-fd31-4951-bc5b-cedc3f354aad",
+      "point": [
+        47.828116,
+        -0.708325
+      ],
+      "practical": "Gratuit ; Entrée libre",
+      "registration": false,
+      "time": "15:00",
+      "title": "Rencontre avec l’écrivaine Caroline Hinault",
+      "town": "Château-Gontier",
+      "type": "Autre",
+      "venue": "Médiathèque, 32 avenue Carnot, 53200 Château-Gontier-sur-Mayenne"
+    },
+    "591776cc-c943-4baa-b043-1c3363d56c4b": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-14",
+      "description": "Le festival du livre rassemble bouquinistes, auteurs, artisans du livre, animations variées autour du livre et la lecture pour tout public. Animations musicales dans les rues, contes en déambulation, lecture dans les jardins, conférences, dictée. Cette année une lecture est présentée en hommage au 150ème anniversaire de la mort de George Sand. Restauration et buvette sur place. Parking gratuit.",
+      "end": "2026-08-16",
+      "id": "591776cc-c943-4baa-b043-1c3363d56c4b",
+      "point": [
+        46.7028,
+        0.8961
+      ],
+      "registration": false,
+      "title": "FESTIVAL DU LIVRE",
+      "town": "Angles-sur-l'Anglin",
+      "type": "Festival"
+    },
+    "5939951f-4fb9-4eae-81a4-3e375fc1ad1c": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-21",
+      "description": "Rencontre-dédicace avec Nora Edis le samedi 21 novembre 2026 de 15h à 17h à la librairie Nilmë, 47 boulevard de la Liberté, 35000 Rennes. Présentation de son roman « Le Séminaire de Noël » (MVO Éditions) et de son jeu de cartes autour des tropes annoncé par la librairie.",
+      "end": "2026-11-21",
+      "id": "5939951f-4fb9-4eae-81a4-3e375fc1ad1c",
+      "point": [
+        48.1159,
+        -1.6884
+      ],
+      "registration": false,
+      "title": "Dédicace de Nora Edis à la librairie Nilmë",
+      "town": "Rennes",
+      "type": "Dédicace"
+    },
+    "594a910d-d93e-4631-a9c3-c0ac4f9e425b": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-09-19",
+      "description": "Séance de dédicaces en librairie, chez Rayon de Soleil, le samedi 19 septembre de 10h à 12h30",
+      "end": "2026-09-19",
+      "id": "594a910d-d93e-4631-a9c3-c0ac4f9e425b",
+      "point": [
+        47.7938,
+        -3.4906
+      ],
+      "registration": false,
+      "title": "Dédicace",
+      "town": "Guidel",
+      "type": "Dédicace"
+    },
+    "59882c11-4bf4-4656-99af-b345b37ac4a1": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-08-08",
+      "description": "Lieu : Le Falgoux. Présence d'auteurs annoncée.",
+      "end": "2026-08-08",
+      "id": "59882c11-4bf4-4656-99af-b345b37ac4a1",
+      "point": [
+        45.142,
+        2.6299
+      ],
+      "registration": false,
+      "title": "Mini salon du livre du Haut-Cantal",
+      "town": "Le Falgoux",
+      "type": "Salon"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

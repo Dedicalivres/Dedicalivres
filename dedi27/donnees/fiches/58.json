@@ -1,0 +1,102 @@
+{
+  "events": {
+    "5817248f-f1e3-45c1-87c7-d5d2649d6893": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-10-09",
+      "description": "Pour la 18ème édition du festival international des littératures noires et policières Toulouse Polars du Sud, la Média-Ludothèque de Lavernose-Lacasse vous propose une rencontre avec le romancier Nicolas Druart.\nInscription obligatoire/places limitées/Animation gratuite\nTél. : 05.61.56.59.39 ou mediatheque@lavernose-lacasse.fr",
+      "end": "2026-10-09",
+      "id": "5817248f-f1e3-45c1-87c7-d5d2649d6893",
+      "point": [
+        43.391,
+        1.2411
+      ],
+      "registration": false,
+      "title": "RENCONTRE DÉDICACE AVEC L'AUTEUR NICOLAS DRUART",
+      "town": "Lavernose-Lacasse",
+      "type": "Dédicace"
+    },
+    "5831cf4b-a993-472c-b9f4-71a7950ada95": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-01-26",
+      "description": "Rencontre et dédicaces organisées par la librairie Le Failler. Sur inscription selon les modalités indiquées par la librairie. Fin annoncée à 20h30.\n\nLieu : Librairie Le Failler, 8-14 rue Saint-Georges\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-26",
+      "id": "5831cf4b-a993-472c-b9f4-71a7950ada95",
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre et dédicace avec Tanguy Viel – Sabotage",
+      "town": "Rennes",
+      "type": "Dédicace",
+      "venue": "Librairie Le Failler, 8-14 rue Saint-Georges"
+    },
+    "5858722f-65cb-46d0-a805-2135cb2fe227": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-05-15",
+      "description": "39e Printemps du livre de Cassis : rencontres avec une vingtaine d'auteurs, débats et signatures, projections et concerts annoncés. Horaires à préciser.\n\nLieu : Promenade Aristide Briand, face à la mer et à L’Oustau Calendal, 13260 Cassis",
+      "end": "2027-05-17",
+      "id": "5858722f-65cb-46d0-a805-2135cb2fe227",
+      "registration": false,
+      "title": "Printemps du livre de Cassis – 39e édition",
+      "town": "Cassis",
+      "type": "Festival",
+      "venue": "Promenade Aristide Briand, face à la mer et à L’Oustau Calendal, 13260 Cassis"
+    },
+    "587f64fa-cd1b-4de8-9f1a-f9f485b42462": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Rencontre autour de son engagement et de ses découvertes dans la recherche biomédicale. Date : 04/11/2026, début annoncé à 18 h 30. Lieu : Librairie Albin Michel, 137 boulevard Raspail, 75006 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "587f64fa-cd1b-4de8-9f1a-f9f485b42462",
+      "point": [
+        48.8433835,
+        2.3293856
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Thierry Lhermitte",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "58b4a32f-b800-43e8-be7a-6edf691549ad": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2027-01-16",
+      "description": "Lecture musicale gratuite avec Patricia Houéfa Grange et Julie Cayeux, accompagnées au violon et au piano par Teona Kharadze et Antoine de Grolée. Durée annoncée : 45 min ; réservation proposée.\n\nLieu : Théâtre des Arts, salle Saint-Saëns, 7 rue du Docteur Rambert, 76000 Rouen\n\nHoraire annoncé : 20:00",
+      "end": "2027-01-16",
+      "id": "58b4a32f-b800-43e8-be7a-6edf691549ad",
+      "point": [
+        49.439799,
+        1.089923
+      ],
+      "practical": "Gratuit · Réservation proposée via billetterie",
+      "registration": false,
+      "time": "20:00",
+      "title": "Nuit de la poésie – Les poètes n’hibernent pas",
+      "town": "Rouen",
+      "type": "Autre",
+      "venue": "Théâtre des Arts, salle Saint-Saëns, 7 rue du Docteur Rambert, 76000 Rouen"
+    },
+    "58c97af0-a636-415b-af2c-bea9866276a0": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2027-09-11",
+      "description": "Salon de BD et de littérature jeunesse avec auteurs, exposants, librairie et ouvrages de collection.\n\nLieu : Salle polyvalente, 78 rue du Faubourg de Neaufles, 27140 Gisors\n\nHoraire annoncé : 10:00–12:00 et 14:00–18:00\n\nEntrée gratuite. Pour les dédicaces de 14 h à 18 h, l’office annonce l’achat d’un album par personne et par jour.",
+      "end": "2027-09-12",
+      "id": "58c97af0-a636-415b-af2c-bea9866276a0",
+      "point": [
+        49.278029,
+        1.766678
+      ],
+      "practical": "Entrée gratuite. Pour les dédicaces de 14 h à 18 h, l’office annonce l’achat d’un album par personne et par jour.",
+      "registration": false,
+      "time": "10:00–12:00 et 14:00–18:00",
+      "title": "Festival BD Gisors – 30e édition",
+      "town": "Gisors",
+      "type": "Festival",
+      "venue": "Salle polyvalente, 78 rue du Faubourg de Neaufles, 27140 Gisors"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

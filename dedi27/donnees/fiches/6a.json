@@ -1,0 +1,147 @@
+{
+  "events": {
+    "6a1c4d98-4511-4592-8fff-1736d846ca56": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-03",
+      "description": "Rencontre avec Camille Zabka autour de son roman mettant en scène la Haute-Île. Date : 03/11/2026, début annoncé à 19 h 00. Lieu : Librairie L'Embellie, 32 rue de la Croix-Nivert, 75015 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-03",
+      "id": "6a1c4d98-4511-4592-8fff-1736d846ca56",
+      "point": [
+        48.846376,
+        2.299166
+      ],
+      "registration": false,
+      "title": "Rencontre avec Camille Zabka",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "6a5f32ec-1d8c-471c-b05b-be72629247ac": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-03",
+      "description": "Présentation du polar historique Les Monstres de Rome (Le Masque Poche). Date : 03/11/2026, début annoncé à 19 h 00. Lieu : La Libreria, 89 rue du Faubourg-Poissonnière, 75009 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-03",
+      "id": "6a5f32ec-1d8c-471c-b05b-be72629247ac",
+      "point": [
+        48.876784,
+        2.348575
+      ],
+      "registration": false,
+      "title": "Rencontre avec Maxime Lepelletier — Les Monstres de Rome",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "6a757f62-148d-4287-9257-16bfc1eb2bb4": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-08-02",
+      "description": "Les Estivales des mots et des arts\nLe salon a lieu à la salle des fêtes.\nSoixante auteurs présents.\nRemise du VIIIe prix littéraire du Galet Presse-Livres de la Baie de Somme.",
+      "end": "2026-08-02",
+      "id": "6a757f62-148d-4287-9257-16bfc1eb2bb4",
+      "point": [
+        50.1772,
+        1.5201
+      ],
+      "registration": false,
+      "title": "XX ème Salon du Livre et des arts",
+      "town": "Cayeux-sur-Mer",
+      "type": "Salon"
+    },
+    "6a85513c-fba7-4a9b-8d9a-902838de72d7": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-04-03",
+      "description": "Deux jours de débats, lectures, rencontres et séances de signatures avec dix auteurs annoncés. Les horaires, les invités nommément identifiés et les conditions d’entrée seront à confirmer auprès de l’organisation.\n\nLieu : Espace culturel, 612 avenue de Provence, 83980 Le Lavandou",
+      "end": "2027-04-04",
+      "id": "6a85513c-fba7-4a9b-8d9a-902838de72d7",
+      "point": [
+        43.138117,
+        6.366195
+      ],
+      "registration": false,
+      "title": "Rivages littéraires",
+      "town": "Le Lavandou",
+      "type": "Salon",
+      "venue": "Espace culturel, 612 avenue de Provence, 83980 Le Lavandou"
+    },
+    "6a8fe0e9-60c9-429b-a7cd-f875b9733cb8": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-10-04",
+      "description": "Fondé en 2010 par Stéphane LÉVÊQUE et Sylvio BRIANTI, le Salon du Livre Pyrénéen est devenu un événement littéraire incontournable dans les Pyrénées :  Et arrive la 17e édition!",
+      "end": "2026-10-04",
+      "id": "6a8fe0e9-60c9-429b-a7cd-f875b9733cb8",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "Salon du Livre Pyrénéen (Bagnères-de-Bigorre)",
+      "town": "Bagnères-de-Bigorre",
+      "type": "Salon"
+    },
+    "6add8f19-e220-4826-92e4-b22bf91b2169": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-04",
+      "description": "Chaque premier dimanche d'octobre, le Salon du livre de Malestroit réunit une cinquantaine d'auteurs, éditeurs, illustrateurs, pour des rencontres, dédicaces, conférences, animations...",
+      "end": "2026-10-04",
+      "id": "6add8f19-e220-4826-92e4-b22bf91b2169",
+      "point": [
+        47.8076,
+        -2.3867
+      ],
+      "registration": false,
+      "title": "Salon du Livre de Malestroit (Morbihan - Bretagne)",
+      "town": "Malestroit",
+      "type": "Salon"
+    },
+    "6ae7cbd4-8e20-402d-9474-783c6d28cdfb": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-09-25",
+      "description": "À l’occasion de leurs 10 ans, les éditions Rouquemoute lancent un nouveau festival dédié au livre et à l’édition indépendante, au cœur du quartier Prairie-au-Duc sur l’île de Nantes",
+      "end": "2026-09-27",
+      "id": "6ae7cbd4-8e20-402d-9474-783c6d28cdfb",
+      "point": [
+        47.2382,
+        -1.5603
+      ],
+      "registration": false,
+      "title": "Festival La Prairie aux livres",
+      "town": "Nantes",
+      "type": "Festival"
+    },
+    "6af8025c-ade5-413a-bd47-6b48f6dfb286": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2027-05-30",
+      "description": "Dix auteurs proposent un parcours de lectures de textes inspirés par les collections ou expositions du musée, à l’occasion des dix ans du programme Poète à l’œuvre et de la réouverture du musée. Les lectures se déroulent au fil de la journée.\n\nInscription : Réservation et renseignements en ligne auprès des organisateurs\n\nAccessibilité : Musée accessible aux PMR ; ascenseur extérieur sur le parvis rue Georges-Clemenceau\n\nLieu : Musée d’arts, 10 rue Georges-Clemenceau, Nantes",
+      "end": "2027-05-30",
+      "id": "6af8025c-ade5-413a-bd47-6b48f6dfb286",
+      "point": [
+        47.219277,
+        -1.547096
+      ],
+      "practical": "Réservation et renseignements en ligne auprès des organisateurs · Musée accessible aux PMR ; ascenseur extérieur sur le parvis rue Georges-Clemenceau",
+      "registration": false,
+      "title": "Grand événement Poètes à l’œuvre",
+      "town": "Nantes",
+      "type": "Autre",
+      "venue": "Musée d’arts, 10 rue Georges-Clemenceau, Nantes"
+    },
+    "6a477eb7-6536-4412-a831-7308b6f3abda": {
+      "id": "6a477eb7-6536-4412-a831-7308b6f3abda",
+      "title": "Rencontre-dédicace Azra Reed — Ghost, Acte 1 : Genesis",
+      "type": "Dédicace",
+      "area": "Île-de-France",
+      "country": "FR",
+      "town": "Paris",
+      "date": "2027-01-20",
+      "end": "2027-01-20",
+      "description": "Rencontre suivie d’une dédicace de 16 h à 18 h 30. Inscription obligatoire via l’annonce officielle, accès gratuit selon places disponibles.\n\nLieu : Fnac Montparnasse, 1er étage, 136 rue de Rennes, 75006 Paris\n\nHoraire annoncé : 16:00",
+      "registration": false,
+      "venue": "Fnac Montparnasse, 1er étage, 136 rue de Rennes, 75006 Paris",
+      "time": "16:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

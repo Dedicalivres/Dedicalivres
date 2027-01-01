@@ -1,0 +1,73 @@
+{
+  "events": {
+    "0982ef50-733c-4319-8e5a-d7dcb9fb2230": {
+      "area": "Vaud",
+      "country": "CH",
+      "date": "2027-02-06",
+      "description": "Rencontre avec Félix Boggio Éwanjé-Épée autour de Communisme magique (La Fabrique), essai sur les liens entre conscience et émancipation.\n\nLieu : Librairie Lafontaine, rue du Lac 47, 1800 Vevey, Suisse\n\nHoraire annoncé : 16:30",
+      "end": "2027-02-06",
+      "id": "0982ef50-733c-4319-8e5a-d7dcb9fb2230",
+      "point": [
+        46.45885086,
+        6.84321213
+      ],
+      "registration": false,
+      "time": "16:30",
+      "title": "Rencontre avec Félix Boggio Éwanjé-Épée – Communisme magique",
+      "town": "Vevey",
+      "type": "Autre",
+      "venue": "Librairie Lafontaine, rue du Lac 47, 1800 Vevey, Suisse"
+    },
+    "098ecbb1-36d7-43be-b7fc-f98280ba8c1b": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-10-02",
+      "description": "Venez rencontrer l'autrice pour échanger autour de ce roman touchant, où souvenirs familiaux et mythe de Lady Di se croisent.",
+      "end": "2026-10-02",
+      "id": "098ecbb1-36d7-43be-b7fc-f98280ba8c1b",
+      "point": [
+        50.6541,
+        3.0699
+      ],
+      "registration": false,
+      "title": "Rencontre avec Laura Tinard dans le cadre du Festival des livres d'en haut",
+      "town": "La Madeleine",
+      "type": "Festival"
+    },
+    "098f9adb-d25f-4222-8e96-4a321ca6369a": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Le festival Les Aventuriales s'impose désormais comme un rendez-vous incontournable pour les amateurs de culture geek et de mondes fantastiques en Auvergne. Organisée chaque année à Ménétrol, cette manifestation célèbre les littératures de l’imaginaire à travers une programmation riche et diversifiée. L'événement rassemble une centaine d'auteurs, des illustrateurs, ainsi que de nombreuses maisons d'édition indépendantes, offrant un espace d'échange privilégié entre les créateurs et le public.",
+      "end": "2026-09-27",
+      "id": "098f9adb-d25f-4222-8e96-4a321ca6369a",
+      "point": [
+        45.8633,
+        3.1336
+      ],
+      "registration": false,
+      "title": "Les Aventuriales 2026",
+      "town": "Ménétrol",
+      "type": "Festival"
+    },
+    "09bb249d-9e74-447f-b26b-8700c538a3ec": {
+      "area": "Wallonie",
+      "country": "BE",
+      "date": "2027-02-20",
+      "description": "Cinquième édition du salon de romance, avec plus de 300 auteurs et autrices, 20 maisons d'édition et 15 invités d'honneur annoncés. Dédicaces, conférences et ateliers. 10 h–17 h chaque jour. Entrée gratuite sur réservation ; dédicaces des invités d'honneur sur réservation distincte. Un livre personnel autorisé par visiteur et invité d'honneur.\n\nLieu : Palais des Congrès de Mons, avenue Mélina Mercouri 9, 7000 Mons\n\nHoraire annoncé : 10:00",
+      "end": "2027-02-21",
+      "id": "09bb249d-9e74-447f-b26b-8700c538a3ec",
+      "point": [
+        50.45699,
+        3.94145
+      ],
+      "registration": false,
+      "time": "10:00",
+      "title": "Love Story 2027 – Salon de la Romance",
+      "town": "Mons",
+      "type": "Salon",
+      "venue": "Palais des Congrès de Mons, avenue Mélina Mercouri 9, 7000 Mons"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

@@ -1,0 +1,112 @@
+{
+  "events": {
+    "7e2cc867-197e-4e8c-8100-c64c0e69efe4": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2027-04-17",
+      "description": "Fête de la littérature jeunesse : rencontres avec des auteurs et illustrateurs, contes, ateliers et animations. Le salon annonce des animations gratuites. Programme et horaires précis de 2027 à vérifier.\n\nTarif : Animations gratuites ; modalités des autres activités à confirmer\n\nLieu : Parc du Cours, Épinal",
+      "end": "2027-04-18",
+      "id": "7e2cc867-197e-4e8c-8100-c64c0e69efe4",
+      "practical": "Animations gratuites ; modalités des autres activités à confirmer",
+      "registration": false,
+      "title": "Zinc Grenadine – Salon du livre jeunesse",
+      "town": "Épinal",
+      "type": "Salon",
+      "venue": "Parc du Cours, Épinal"
+    },
+    "7e399ace-e53c-4495-b048-e05c036325e5": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2027-02-05",
+      "description": "Rencontre avec Caroline Hinault autour de Ce qui se joue (Le Rouergue, 2026), roman sur le langage et ses liens avec la vie collective. De 18 h 30 à 20 h, entrée libre et gratuite.\n\nLieu : Médiathèque d’Évron, place Pierre Mendès-France, 53600 Évron\n\nHoraire annoncé : 18:30",
+      "end": "2027-02-05",
+      "id": "7e399ace-e53c-4495-b048-e05c036325e5",
+      "practical": "Gratuit ; Entrée libre",
+      "registration": false,
+      "time": "18:30",
+      "title": "Rencontre avec l’écrivaine Caroline Hinault",
+      "town": "Évron",
+      "type": "Autre",
+      "venue": "Médiathèque d’Évron, place Pierre Mendès-France, 53600 Évron"
+    },
+    "7e4643ee-f117-4917-8a2d-23ffe740748b": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Samedi 14 novembre 2026 à 17 h, séance de dédicaces avec Miranda Richmond Mouillot et Dave Hackett autour de leur bande dessinée « Gramsci, une vie politique » (Seuil) à la librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris. La date et l’heure initialement importées (13 novembre, 19 h 30) étaient erronées ; le programme de la librairie annonce samedi 14 novembre à 17 h. Fin et modalités d’accès non renseignées.",
+      "end": "2026-11-14",
+      "id": "7e4643ee-f117-4917-8a2d-23ffe740748b",
+      "point": [
+        48.8742788,
+        2.3896709
+      ],
+      "registration": false,
+      "title": "Dédicace avec Miranda Richmond Mouillot et Dave Hackett — Gramsci, une vie politique",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "7e6a26ef-ab20-4bb9-bf83-b9e057cab516": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-07-04",
+      "description": "Salon de la Romance en Loire Atlantique\nLe 4 et 5 juillet 2026 à Besné 44160\nEntrée gratuite",
+      "end": "2026-07-05",
+      "id": "7e6a26ef-ab20-4bb9-bf83-b9e057cab516",
+      "point": [
+        47.383305,
+        -2.07048
+      ],
+      "registration": false,
+      "title": "Salon sea book and love",
+      "town": "Besné",
+      "type": "Salon"
+    },
+    "7e88914e-1d68-4def-ac24-f73ce01b224c": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-06-20",
+      "description": "Un week-end dédié aux livres, aux rencontres et à la passion de la lecture. Venez découvrir des auteurs aux univers variés, échanger et repartir avec de belles découvertes littéraires.",
+      "end": "2026-06-21",
+      "id": "7e88914e-1d68-4def-ac24-f73ce01b224c",
+      "point": [
+        45.671004,
+        6.396774
+      ],
+      "registration": false,
+      "title": "Crazy Books",
+      "town": "Albertville",
+      "type": "Salon"
+    },
+    "7e97b2f9-b573-4bca-ab22-4cc2d07bc242": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-08-07",
+      "description": "Dédicace Marjorie Levasseur pour son roman Et laisser l'eau couler sous les ponts",
+      "end": "2026-08-07",
+      "id": "7e97b2f9-b573-4bca-ab22-4cc2d07bc242",
+      "point": [
+        47.066,
+        3.9261
+      ],
+      "registration": false,
+      "title": "Dédicace Marjorie Levasseur",
+      "town": "Château-Chinon (Ville)",
+      "type": "Dédicace"
+    },
+    "7ee66910-5cb7-4fa6-a33f-681761b67e4b": {
+      "id": "7ee66910-5cb7-4fa6-a33f-681761b67e4b",
+      "title": "Rencontre Françoise Vergès — L’économie de la mort",
+      "type": "Autre",
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "town": "Bordeaux",
+      "date": "2027-01-26",
+      "end": "2027-01-26",
+      "description": "Rencontre autour de l’ouvrage L’économie de la mort (La Fabrique). Début 19h00. Fin, conditions d’accès et séance de signature non précisées.\n\nLieu : Librairie Les 400 coups, 36 rue du Maréchal Joffre, 33000 Bordeaux\n\nHoraire annoncé : 19:00",
+      "registration": false,
+      "venue": "Librairie Les 400 coups, 36 rue du Maréchal Joffre, 33000 Bordeaux",
+      "time": "19:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

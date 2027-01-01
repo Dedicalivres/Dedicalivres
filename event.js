@@ -38,6 +38,7 @@
   const staticEventId = container.dataset.eventId || "";
   const eventId = queryEventId || staticEventId;
   const isStaticEventPage = Boolean(!queryEventId && staticEventId);
+  const staticRadar = isStaticEventPage ? container.querySelector('[data-radar-cta]')?.outerHTML || '' : '';
   const isProgressiveStaticPage = isStaticEventPage && container.dataset.detailVersion === "progressive-1" && Boolean(
     container.querySelector(":scope > .detail-body > .detail-title") &&
     container.querySelector(":scope > .detail-body > .detail-primary-actions") &&
@@ -99,6 +100,7 @@
           <p>📍 <strong>Lieu :</strong> ${escapeHtml(formatEventPlace(data)) || "Non précisé"}</p>
         </div>
 
+        ${staticRadar}
         ${data.description ? `<div class="detail-description">${escapeHtml(data.description).replace(/\n/g, "<br>")}</div>` : ""}
 
         ${registrationModule}
@@ -623,7 +625,8 @@
 
   function formatDate(value) {
     if (!value) return "";
-    return new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "long", year: "numeric" }).format(new Date(value));
+    const civilDate = /^\d{4}-\d{2}-\d{2}$/.test(String(value));
+    return new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "long", year: "numeric", ...(civilDate ? { timeZone: "UTC" } : {}) }).format(new Date(value));
   }
 
   function formatEventPlace(event) {

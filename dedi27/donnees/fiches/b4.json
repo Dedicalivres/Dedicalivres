@@ -1,0 +1,115 @@
+{
+  "events": {
+    "b42163bc-bcaa-4d4d-9370-b7f72fdc3fef": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-11-14",
+      "end": "2026-11-15",
+      "id": "b42163bc-bcaa-4d4d-9370-b7f72fdc3fef",
+      "point": [
+        44.248051,
+        0.308719
+      ],
+      "registration": false,
+      "title": "Salon du livre de Buzet-sur-Baïse",
+      "town": "Buzet-sur-Baïse",
+      "type": "Salon"
+    },
+    "b42c1fb1-5219-414b-b863-36dbb639eef3": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-07-25",
+      "description": "Lieu : Boutiques et Galerie Mengotti\nCentre du village. Présence d'auteurs annoncée. Source : https://www.jds.fr/foires-et-salons/foires/salon-de-la-bd-9eme-edition-1534501_A",
+      "end": "2026-07-26",
+      "id": "b42c1fb1-5219-414b-b863-36dbb639eef3",
+      "point": [
+        48.449,
+        6.657
+      ],
+      "registration": false,
+      "title": "Salon de la BD - 9ème édition",
+      "town": "Fontenoy-la-Joûte",
+      "type": "Salon"
+    },
+    "b4886ed0-d2f7-4260-bfcf-cace8435d2c0": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-12-28",
+      "description": "Rencontre et dédicace avec Julien Medard à la librairie Évadez-vous.\n\nLieu : Librairie Évadez-vous, 1 rue du 14 Juillet",
+      "end": "2026-12-28",
+      "id": "b4886ed0-d2f7-4260-bfcf-cace8435d2c0",
+      "registration": false,
+      "title": "Dédicaces de Julien Medard à Cosne sur Loire",
+      "town": "Cosne-Cours-sur-Loire",
+      "type": "Dédicace",
+      "venue": "Librairie Évadez-vous, 1 rue du 14 Juillet"
+    },
+    "b4bdf156-559e-472b-ba40-1f9eb7e4f785": {
+      "area": "Neuchâtel",
+      "country": "CH",
+      "date": "2027-12-18",
+      "description": "Rencontre des maisons d’édition du canton et de leurs auteurs, avec dédicaces et échanges. Le programme annoncé comporte deux conférences : François Berger le samedi à 16 h et Thierry Amstutz le dimanche à 13 h 45.\n\nLieu : Péristyle de l’Hôtel de Ville, rue de l’Hôtel-de-Ville 1, 2000 Neuchâtel\n\nHoraires annoncés : Samedi 10 h–18 h ; dimanche 10 h–17 h",
+      "end": "2027-12-19",
+      "id": "b4bdf156-559e-472b-ba40-1f9eb7e4f785",
+      "point": [
+        46.9916725158691,
+        6.93153047561646
+      ],
+      "registration": false,
+      "time": "Samedi 10 h–18 h ; dimanche 10 h–17 h",
+      "title": "Salon des éditeurs et éditrices neuchâtelois",
+      "town": "Neuchâtel",
+      "type": "Salon",
+      "venue": "Péristyle de l’Hôtel de Ville, rue de l’Hôtel-de-Ville 1, 2000 Neuchâtel"
+    },
+    "b4ca9600-a755-45f7-96b0-0c4f2be2eea0": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Rencontre avec l'autrice Tiffany Tavernier. Date : 04/11/2026, début annoncé à 19 h 00. Lieu : Librairie Les Traversées, 2 rue Édouard-Quénu, 75005 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "b4ca9600-a755-45f7-96b0-0c4f2be2eea0",
+      "point": [
+        48.8393586,
+        2.3496781
+      ],
+      "registration": false,
+      "title": "Rencontre avec Tiffany Tavernier",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "b4e677ae-3e86-474e-b8c1-69973d80445a": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-07-12",
+      "description": "Lieu : Mairie. Adresse : 21 rue des Cévennes. Présence d'auteurs annoncée. Source : https://www.ardechegrandair.com/agenda/7383230_fete-du-livre/",
+      "end": "2026-07-12",
+      "id": "b4e677ae-3e86-474e-b8c1-69973d80445a",
+      "point": [
+        45.1169,
+        4.5216
+      ],
+      "registration": false,
+      "title": "Fête du livre",
+      "town": "Lalouvesc",
+      "type": "Salon"
+    },
+    "b4eed17c-e4eb-49db-b67f-d2d6f62ca0e8": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-05-16",
+      "description": "Et si certaines histoires ne se lisaient pas… mais se ressentaient ?\n\nÀ l’occasion d’une rencontre exceptionnelle, Lily W. B. vous donne rendez-vous chez Decitre Écully pour échanger autour de son roman Les Ombres ne guérissent pas, un récit intense et introspectif où les frontières entre réalité, dépendance et reconstruction deviennent floues.\n\nÀ travers une écriture immersive et profondément incarnée, l’autrice explore les mécanismes de l’attachement, les failles invisibles et les combats silencieux que l’on mène contre soi-même.\n\nCette rencontre sera l’occasion de discuter des coulisses de l’écriture, du parcours en auto-édition ainsi que des thématiques fortes du roman : guérison, emprise, quête de soi.\nMais aussi de profiter d'un temps de dédicace.\n\nUne invitation à plonger dans une histoire qui dérange, qui questionne… et qui ne laisse pas indemne.",
+      "end": "2026-05-16",
+      "id": "b4eed17c-e4eb-49db-b67f-d2d6f62ca0e8",
+      "point": [
+        45.782507,
+        4.776493
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace Lily W. B.",
+      "town": "Écully",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

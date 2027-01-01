@@ -1,0 +1,193 @@
+{
+  "events": [
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-13",
+      "description": "Première édition des Plumes du Ponant à La PAM, 56 rue d’Aiguillon à Brest. Rencontres et dédicaces avec des autrices et auteurs du territoire, lectures et ateliers. De 11 h à 18 h.",
+      "end": "2026-12-13",
+      "id": "4c291070-eb2e-418d-8ed0-24b9f3bfb11b",
+      "point": [
+        48.4085,
+        -4.4996
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Salon \"Le Plumes du Ponant\"",
+      "town": "Brest",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Le Finistellaire #5, festival des littératures de l’imaginaire à Quimper (Finistère, Bretagne), se tient les samedi 14 et dimanche 15 novembre 2026 à l’Espace Dan Ar Braz. Organisée par l’association La 29e Dimension, cette 5e édition a pour thème « Merveilleux » et met à l’honneur la science-fiction, la fantasy et le fantastique. Au programme : rencontres et séances de dédicaces avec les auteurs et autrices, conférences, tables rondes, ateliers d’écriture, arts visuels, jeux et animations autour des mondes imaginaires.\n\nAuteurs, autrices et participants annoncés par l’organisateur : Nicolas Asdaris, Henri Bleunven, Myriam Caillonneau, Julie Courtel Miossec, André David, Jeanne-A Debats, Richard Deckard, Esmée Dubois, Paul Feinte, Grégory Foucher, JC Gapdy, Paul A. Garance, Kévin Guivarch, Delfyne Gwenn, Dylan Heskin, Yann Jacob, Violaine Janeau, Christophe Lambert, Julien Laoche, Olivier Le Gal, Sophie Lefloch, Jean-Marc Ligny, Gilles Milliner, Frédéric Nerveur, Georgie Ozvan, Nicolas Skinner, Katell Poquet, Didier Reboussin, E.D. Rochard, Samuel Sadaune, Ludovic Salmon et Frank Scaldeyr.\n\nPlusieurs temps forts sont annoncés, notamment des rencontres sur le merveilleux scientifique et la création d’univers, ainsi que des interventions de Jeanne-A Debats, Jean-Marc Ligny, Dylan Heskin, Esmée Dubois, Didier Reboussin et Nicolas Skinner. La liste des participants provient de la publication Instagram de l’organisateur @finistellaire5 du 8 novembre 2026 ; elle n’indique pas le jour ni le créneau individuel de chaque personne. Pour les horaires, les conditions d’accès et le programme actualisé, consultez le site officiel de La 29e Dimension.",
+      "end": "2026-11-15",
+      "id": "316861b7-0dd1-4ea7-b458-9fd8da849881",
+      "point": [
+        47.9982,
+        -4.0972
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Festival Finistellaire 2026",
+      "town": "Quimper",
+      "type": "Festival"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-01",
+      "description": "1er salon du livre de Roscanvel (29)\n\n10h - 17h30\nSalle polyvalente\nEntrée Gratuite\n\n20 auteur(e)s présent(e)s\n\nPolars - Romans historiques - Science-fiction - Fantasy - Littérature contemporaine - Jeunesse - Poésie...",
+      "end": "2026-11-01",
+      "id": "60d70d51-1a2d-434b-872a-cfdc70cc72be",
+      "point": [
+        48.317,
+        -4.5577
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Salon du livre de Roscanvel",
+      "town": "Roscanvel",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-24",
+      "description": "Je serai en dédicace au Cultura de Brest, le samedi 28 octobre, de 10h à 18h.\n\nJe présenterai mes deux livres :\n• Performants, un roman d'anticipation sur les conséquences du dépassement de soi.\n• La Nuit des Taille-Crayons, un recueil de douze nouvelles sur les dérives de la modernité.\n\nMots clés : science-fiction, dystopie, hiérarchie sociale, dépassement de soi, burnout, dérives idéologiques.",
+      "end": "2026-10-24",
+      "id": "3d509e99-5e2d-478d-9300-f86ba6c478f6",
+      "point": [
+        48.4085,
+        -4.4996
+      ],
+      "presenceVerified": true,
+      "registration": false,
+      "title": "Dédicace Dylan Heskin - Cultura Brest",
+      "town": "Brest",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-17",
+      "description": "Je serai en dédicace à l'Espace Culturel E.Leclerc de Quéven, le samedi 17 octobre, de 14h à 18h.\n\nJe présenterai mes deux livres :\n• Performants, un roman d'anticipation sur les conséquences du dépassement de soi.\n• La Nuit des Taille-Crayons, un recueil de douze nouvelles sur les dérives de la modernité.\n\nMots clés : science-fiction, dystopie, hiérarchie sociale, dépassement de soi, burnout, dérives idéologiques.",
+      "end": "2026-10-17",
+      "id": "f2df9ae0-6164-440e-8b67-1adafff70182",
+      "point": [
+        47.7871,
+        -3.4172
+      ],
+      "presenceVerified": true,
+      "registration": false,
+      "title": "Dédicace Dylan Heskin - Espace Culturel E. Leclerc Quéven",
+      "town": "Quéven",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-21",
+      "description": "Je serai en dédicace à l'Espace Culturel E.Leclerc de Concarneau, le mardi 21 juillet, de 10h à 18h.\n\nJe présenterai mes deux livres :\n• Performants, un roman d'anticipation sur les conséquences du dépassement de soi.\n• La Nuit des Taille-Crayons, un recueil de douze nouvelles sur les dérives de la modernité.\n\nMots clés : science-fiction, dystopie, hiérarchie sociale, dépassement de soi, burnout, dérives idéologiques.",
+      "end": "2026-07-21",
+      "id": "39982164-8270-4431-b19f-5741b2e6ce8d",
+      "point": [
+        47.8977,
+        -3.8993
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Dylan Heskin en dédicace à l'Espace Culturel de Concarneau",
+      "town": "Concarneau",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-17",
+      "description": "Les auteurs Dylan Heskin et Mathieu Le Berre dédicaceront leurs ouvrages :\n\n- Le vendredi 17 juillet\n- Au bar Le Rocher (Port-Manech, 29920 Névez)\n- De 8h à 13h\n\nDylan Heskin : SF - anticipation\nMathieu Le Berre : jeunesse",
+      "end": "2026-07-17",
+      "id": "46f35b0e-0d87-463d-8d05-a8951d990918",
+      "point": [
+        47.8091,
+        -3.7745
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Dylan Heskin et Mathieu Le Berre en dédicace au bar Le Rocher (Névez)",
+      "town": "Névez",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-03",
+      "description": "Je serai en dédicace à la librairie Le Livre et la Plume (Concarneau), le vendredi 3 juillet, de 10h à 13h.\n\nJe présenterai mes deux livres :\n• Performants, un roman d'anticipation sur les conséquences du dépassement de soi.\n• La Nuit des Taille-Crayons, un recueil de douze nouvelles sur les dérives de la modernité.\n\nMots clés : science-fiction, dystopie, hiérarchie sociale, dépassement de soi, burnout, dérives idéologiques.",
+      "end": "2026-07-03",
+      "id": "1dbf5d5a-c699-4102-8720-b918db1afc51",
+      "point": [
+        47.8977,
+        -3.8993
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Dylan Heskin en dédicace au Livre et la Plume (Concarneau)",
+      "town": "Concarneau",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-06-20",
+      "description": "Pour sa troisième édition le salon du noir et de l'imaginaire de Quimperlé confirme sa place parmi les rendez vous incontournables de la littératures de  genre en Bretagne . \nOrganisé a l'espace culturel de Quimperlé, cet évènement réunit chaque année  lecteurs passionnés et auteurs talentueux autour des genres qui font battre les cœurs plus vite ; SF, Policier, Fantasy…\nLe samedi 20 juin 14 auteurs seront présents pour dédicacer et échanger avec leur public .\nUne journée gratuite , ouverte a tous et toutes !\nAuteur présent : \n* Pierre Martin — Policier historique\n* Dylan Heskin — Dystopie\n* Ghislain Fernandez — Imaginaire pour petit et grand\n* Charlotte Bruno — Cosy crime\n* Laurent Reynart — Polar\n* Louise Roullier — Fantasy\n* Benjamin Lupu — Dark fantasy\n* Alexandre Desoutter — Saga viking\n* André David — Science-fiction\n* Eva Martin — Fantasy\n* Richard Canal — Science-fiction\n* Sébastien Vidal — Policier — Prix Landerneau 2024\n* Gwénael Bulteau — Policier — Prix Landerneau 2021\n* Jérémie Claes — Thriller",
+      "end": "2026-06-20",
+      "id": "1f0589c6-b1d5-44f5-b0b7-4f80e2684731",
+      "point": [
+        47.861737,
+        -3.559902
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "3 eme édition du Salon du noir et de l'imaginaire Quimperlé",
+      "town": "Quimperlé",
+      "type": "Festival"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-06-14",
+      "description": "📚✨ Le Salon du Livre de Kervignac revient ! ✨📚\nL’association 56 Boulevard du Livre a le plaisir de vous inviter au Salon du Livre de Kervignac, le dimanche 14 juin.\nAu programme :\n✍️ 35 auteurs présents (c'est complet) pour échanger, dédicacer et partager leur passion des livres\n🎨 Une exposition des créations des élèves de Kervignac autour du thème de la biodiversité\n🌿 Un moment culturel et convivial à partager en famille ou entre amis\nNous vous attendons nombreux pour célébrer la lecture, la créativité et la nature !",
+      "end": "2026-06-14",
+      "id": "f646f365-dc45-4ca5-ba69-00a22e7e3c7b",
+      "point": [
+        47.774982,
+        -3.25472
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Salon du livre de Kervignac",
+      "town": "Kervignac",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-06-06",
+      "description": "Ce salon se déroulera sur deux jours au Palais des Congrès de Pontivy 56. Une cinquantaine d'auteur(e)s y seront présents ainsi qu'une demi douzaine d'éditeurs, d'associations littéraires. Il y aura plusieurs expositions d'arts avec un invité d'honneur Jean-Marc Vernus. L'association SAMSAD y proposera une grande exposition sur l'histoire du livre.",
+      "end": "2026-06-07",
+      "id": "79c64c5b-18b1-48ad-8552-a2e0893ad4fc",
+      "point": [
+        48.065625,
+        -2.975174
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Salon Livre et Art",
+      "town": "Pontivy",
+      "type": "Salon"
+    }
+  ],
+  "period": "passes",
+  "schema": "dedi27.profil/1"
+}

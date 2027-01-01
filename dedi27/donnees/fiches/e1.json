@@ -1,0 +1,88 @@
+{
+  "events": {
+    "e1119abf-f5f9-479a-b129-af803ae6092e": {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-16",
+      "description": "Lecture-goûter en famille avec Valentine Redoules autour de « Grignote la grenouille », dès 4 ans. À La Poissonne Rit Nantaise, 23 rue Voltaire, de 15 h à 16 h 30. Tarif : 10 € pour un duo parent-enfant, 5 € par personne supplémentaire. Inscription : lesmarinsdelapoissonne@gmail.com.\n\nSource : Nantes Centre-ville (Licence Ouverte 2.0). Visuel : La Poissonne Rit.",
+      "end": "2026-12-16",
+      "id": "e1119abf-f5f9-479a-b129-af803ae6092e",
+      "point": [
+        47.211557,
+        -1.566793
+      ],
+      "registration": false,
+      "title": "Lecture-goûter avec Valentine Redoules — Grignote la grenouille",
+      "town": "Nantes",
+      "type": "Autre"
+    },
+    "e16f09e8-cb60-40c1-aa9b-4201bd26c042": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-06-26",
+      "end": "2026-06-28",
+      "id": "e16f09e8-cb60-40c1-aa9b-4201bd26c042",
+      "point": [
+        44.580732,
+        -0.19107
+      ],
+      "registration": false,
+      "title": "Festival Les Fifres de Garonne",
+      "town": "Saint-Pierre-d'Aurillac",
+      "type": "Festival"
+    },
+    "e1d70680-a770-4374-a54f-410128bc238c": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-07",
+      "description": "Soirée de lancement du roman Les Ombres de Lidingö avec Johana Gustawsson.\n\nLieu : Librairie Les Traversées, 2 rue Édouard Quénu, 75005 Paris\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-07",
+      "id": "e1d70680-a770-4374-a54f-410128bc238c",
+      "point": [
+        48.839359,
+        2.349679
+      ],
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre de lancement avec Johana Gustawsson",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Les Traversées, 2 rue Édouard Quénu, 75005 Paris"
+    },
+    "e1de6187-a314-4760-8be4-ac1185e15530": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-10-13",
+      "description": "Un livre pour comprendre comment faire couple, faire famille, faire équipe, faire société. Discussion, signature et verre amical avec Marie Robert.",
+      "end": "2026-10-13",
+      "id": "e1de6187-a314-4760-8be4-ac1185e15530",
+      "point": [
+        48.8589,
+        2.347
+      ],
+      "registration": false,
+      "title": "La philosophe Marie Robert présente son essai « La Puissance du lien »",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "e1f860ef-4564-41c3-975c-09b00af9b81c": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-13",
+      "description": "Soirée de lancement de Love Safari, le troisième roman de Florence Besson (Flammarion).\n\nLieu : Librairie Les Cahiers de Colette, 23–25 rue Rambuteau, 75004 Paris\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-13",
+      "id": "e1f860ef-4564-41c3-975c-09b00af9b81c",
+      "point": [
+        48.86078,
+        2.354549
+      ],
+      "registration": false,
+      "time": "18:00",
+      "title": "Rencontre avec Florence Besson – Love Safari",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Les Cahiers de Colette, 23–25 rue Rambuteau, 75004 Paris"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

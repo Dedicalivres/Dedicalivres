@@ -1,0 +1,120 @@
+{
+  "events": {
+    "f3155527-1613-4de9-9a30-b055f63e1e80": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-01",
+      "description": "Rencontre et lecture avec Claire Castillon autour de son roman La nuit d’une femme (Rivages), entretien animé par Marie-Madeleine Rigopoulos. Entrée 10 €, adhérents 5 € ; réservation proposée.\n\nLieu : Maison de la Poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris\n\nHoraire annoncé : 19:00",
+      "end": "2027-02-01",
+      "id": "f3155527-1613-4de9-9a30-b055f63e1e80",
+      "point": [
+        48.86218,
+        2.351844
+      ],
+      "practical": "10 € ; adhérents 5 € · Billetterie proposée",
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre avec Claire Castillon – La nuit d’une femme",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Maison de la Poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris"
+    },
+    "f328fce4-e275-412a-9e9e-a3a0f77ef345": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-01-23",
+      "description": "Rencontre et dédicace annoncée par l’éditeur : Emma Férey et Francesca Marinelli – Stefan le varan. Horaire à confirmer.\n\nLieu : Librairie Les Volcans, 80 boulevard François Mitterrand, 63000 Clermont-Ferrand",
+      "end": "2027-01-23",
+      "id": "f328fce4-e275-412a-9e9e-a3a0f77ef345",
+      "point": [
+        45.771263,
+        3.084361
+      ],
+      "registration": false,
+      "title": "Dédicace de Emma Férey et Francesca Marinelli – Stefan le varan",
+      "town": "Clermont-Ferrand",
+      "type": "Dédicace",
+      "venue": "Librairie Les Volcans, 80 boulevard François Mitterrand, 63000 Clermont-Ferrand"
+    },
+    "f3412280-b2d6-44a1-9398-a633c2a57b3f": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-07-19",
+      "description": "<p>La 34ème édition du Festival de BD de Martel c&#39;est 25 auteurs présents au festival. Rencontres d&#39;auteurs, dédicaces, expos, vente d&#39;albums, ateliers dessin et coloriage de la fresque 4réalisée par Mopi . Tout public.</p>",
+      "end": "2026-07-19",
+      "id": "f3412280-b2d6-44a1-9398-a633c2a57b3f",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "39e Festival du livre jeunesse et de bande dessinée de Cherbourg-en-Cotentin | Centre national de la littérature de jeunesse",
+      "town": "Martel",
+      "type": "Festival"
+    },
+    "f358ce49-1a74-45a7-be99-dadbc49d4f95": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "19e édition du Festival du livre jeunesse Marmouzien, samedi 14 novembre 2026 de 14h à 18h et dimanche 15 novembre de 10h à 17h, salle du Sillon, 22610 Pleubian. Thème « À l'abordage » ; rencontres et dédicaces d'auteurs, ateliers, animations et spectacles. Aurélie Moulin annoncée par Gulf Stream éditeur ; participation de Renaud Marhic signalée par les Éditions P'tit Louis. Entrée gratuite. Sources : agenda de la Presqu'île de Lézardrieux, Éditions P'tit Louis et affiche éditeur transmise le 30/10/2026. Point carte approximatif (commune).",
+      "end": "2026-11-15",
+      "id": "f358ce49-1a74-45a7-be99-dadbc49d4f95",
+      "point": [
+        48.843,
+        -3.14
+      ],
+      "registration": false,
+      "title": "19e Festival du livre jeunesse Marmouzien — Pleubian",
+      "town": "Pleubian",
+      "type": "Festival"
+    },
+    "f39a345b-7840-4e32-b0b0-e14c3f638fd5": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-06",
+      "description": "Rencontre tout public avec l’autrice-illustratrice Rosalinde Bonnet à la médiathèque de Liffré, de 18 h 30 à 19 h 30, suivie d’une vente-dédicace de 19 h 30 à 20 h 30. Organisé dans le cadre des Rencontres Auteurs et Illustrateurs du réseau des médiathèques de Liffré-Cormier Communauté.",
+      "end": "2026-11-06",
+      "id": "f39a345b-7840-4e32-b0b0-e14c3f638fd5",
+      "point": [
+        48.212197,
+        -1.506491
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Rosalinde Bonnet — Liffré",
+      "town": "Liffré",
+      "type": "Rencontre"
+    },
+    "f39f18f5-3147-4172-a932-729a738a4d20": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-13",
+      "description": "Rencontre avec Marouane Essadek autour de son premier roman « Mon corps donné pour vous », inspiré de l'histoire de Carrie Buck et des politiques eugénistes américaines.\n\nDate : 13/11/2026 ; horaire : 19 h à 21 h.\nLieu : L'Embellie, 32 rue de la Croix-Nivert, 75015 Paris.\nVisuel : photographie d'ambiance sous licence Unsplash, NON officielle et sans lien avec l'affiche de l'événement.",
+      "end": "2026-11-13",
+      "id": "f39f18f5-3147-4172-a932-729a738a4d20",
+      "point": [
+        48.846404,
+        2.299207
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Marouane Essadek — Mon corps donné pour vous",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "f3c0d95f-83b9-4c58-b3e1-e941b375c766": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-05-29",
+      "description": "Festival de bande dessinée porté par l’association BD en Limagne avec la commune. L’organisateur a actualisé son annonce le 23 décembre 2026 ; les invités et le programme sont encore attendus. Horaires : Samedi 10 h–18 h ; dimanche 10 h–17 h.\n\nTarif : Entrée gratuite\n\nLieu : Salle des fêtes, salle polyvalente de la mairie, Saint-Beauzire (Puy-de-Dôme)",
+      "end": "2027-05-30",
+      "id": "f3c0d95f-83b9-4c58-b3e1-e941b375c766",
+      "point": [
+        45.851546,
+        3.18124
+      ],
+      "practical": "Entrée gratuite",
+      "registration": false,
+      "title": "Festival Tous en BD",
+      "town": "Saint-Beauzire",
+      "type": "Festival",
+      "venue": "Salle des fêtes, salle polyvalente de la mairie, Saint-Beauzire (Puy-de-Dôme)"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

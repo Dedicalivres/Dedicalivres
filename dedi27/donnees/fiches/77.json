@@ -1,0 +1,99 @@
+{
+  "events": {
+    "776b2744-b2f1-4deb-9d13-a90d06124013": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-11-08",
+      "description": "L’association Arts, Culture et Loisirs (AACL) organise la 26e Foire aux livres, disques musicaux et jeux de société le dimanche 8 novembre 2026, de 9 h 30 à 17 h, à l’espace Joseph-Pessard, 1 square de l’Europe, 49250 La Ménitré. Entrée libre. Environ trente exposants particuliers proposeront livres neufs ou d’occasion, disques et jeux de société. Huit auteurs et autrices sont annoncés, avec rencontres, ventes de livres et dédicaces. Parmi les noms cités dans un article de presse locale : Margot Bezy, Marie Ardhuin, Frédérique Maître, René Perrisseau, Isabelle Piquelin, Jean-François Carrés et Jean-Luc Néau. Cette liste est partielle et reste susceptible d’être complétée par l’organisateur.",
+      "end": "2026-11-08",
+      "id": "776b2744-b2f1-4deb-9d13-a90d06124013",
+      "point": [
+        47.402276,
+        -0.271243
+      ],
+      "registration": false,
+      "title": "26e Foire aux livres, disques musicaux et jeux de société — La Ménitré",
+      "town": "La Ménitré",
+      "type": "Salon"
+    },
+    "779e80f2-5d8b-461c-bea1-4a7f31458b8c": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-10-10",
+      "description": "Dans le cadre du ZZ TOUR, la médiathèque \"Cotentine\" de Digulleville,  a le plaisir de  proposer différentes actions culturelles\nautour des oeuvres d'Antoinette Pham et François David.\n \"D'ENCRE ET DE VENT\"  c'est une exposition d'Antoinette Pham , créée avec la complicité poétique de François David qui aura lieu du 3 au  24 octobre, dans le même temps,\nil y  aura également le spectacle du même nom, un atelier d'art graphique et une rencontre.\n\nAntoinette Pham – artiste et illustratrice du recueil « D’encre et de vent » et François David, auteur du recueil de poésie, écrivain et éditeur, vous accueilleront pour vous faire découvrir leur dernier ouvrage  \"Et les branches caressent les nuages\". \nVous pourrez vous procurer l'ouvrage, le faire dédicacer et échanger avec les artistes. Un moment",
+      "end": "2026-10-10",
+      "id": "779e80f2-5d8b-461c-bea1-4a7f31458b8c",
+      "point": [
+        49.6546,
+        -1.8214
+      ],
+      "registration": false,
+      "title": "Rentontre avec Antoinette Pham et François David",
+      "town": "La Hague",
+      "type": "Dédicace"
+    },
+    "77ccedcc-655f-424b-a8fe-829115b93ed6": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-27",
+      "description": "J'aimerais  vous signaler l'organisation le vendredi 27 novembre 2026 de 17 h à 21 h du salon du Livre \"Corneille\" en lien avec le lancement de l'année européenne des Normands 2027. \nCe salon, organisé par l'Association des Anciens Elèves du Lycée Pierre Corneille (AAELCR), se tiendra dans la salle polyvalente du Lycée Pierre Corneille de Rouen (76 000), place Juliette Billard en haut de la rue du Maulévrier.\nL'entrée est totalement gratuite pour le public comme pour nos 32 auteurs présents.\n",
+      "end": "2026-11-27",
+      "id": "77ccedcc-655f-424b-a8fe-829115b93ed6",
+      "point": [
+        49.4412,
+        1.0912
+      ],
+      "registration": false,
+      "title": "Salon du Livre « Corneille »",
+      "town": "Rouen",
+      "type": "Salon"
+    },
+    "77dea611-860a-420e-ae96-597f1564bb80": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-09-28",
+      "description": "Faites lire ! s’inscrit dans une riche tradition de promotion de la lecture au Mans, avec l’un des plus anciens salons du livre de France.\n\nLe festival vise à moderniser l’approche de la lecture, à l’ouvrir à un public plus large et à la rendre accessible, tout en offrant aux passionnés un rendez-vous incontournable.\n\nPendant une semaine entière, la ville s’anime avec une variété d’événements. Lectures publiques, spectacles, déambulations théâtrales, chasses au trésor et grandes dictées composent une programmation originale, éclectique et ludique qui rend la lecture accessible à tous, partout.\n\nLa force de Faites lire ! réside dans la collaboration de nombreux partenaires, publics et privés, co-programmateurs du festival. Le réseau des médiathèques, les libraires généralistes et spécialisés, les acteurs culturels et l’association fondatrice du salon s’unissent pour promouvoir la lecture.",
+      "end": "2026-10-04",
+      "id": "77dea611-860a-420e-ae96-597f1564bb80",
+      "point": [
+        47.993378,
+        0.191169
+      ],
+      "registration": false,
+      "title": "Faites lire! La fête de la lecture",
+      "town": "Le Mans",
+      "type": "Festival"
+    },
+    "77ea4e76-61bb-433f-a8de-de90a1ef3c87": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-29",
+      "description": "Dimanche 29 novembre 2026 de 12 h à 19 h, 37e Journée de la culture et du livre juifs organisée à JEM Beaugrenelle, 11 rue Gaston-de-Caillavet, 75015 Paris. Près de 40 auteurs et autrices réunis pour des rencontres, dédicaces de romans, essais, mémoires et biographies. Remise du prix JEM du premier roman 2026, conférence sur Bob Dylan et espace jeunesse parrainé par Anne Goscinny. Billetterie disponible sur Weezevent, prix à consulter ; l'URL porte encore « 36e » mais le contenu 2026 indique bien la 37e édition.",
+      "end": "2026-11-29",
+      "id": "77ea4e76-61bb-433f-a8de-de90a1ef3c87",
+      "point": [
+        48.8493516,
+        2.28408164
+      ],
+      "registration": false,
+      "title": "37e Journée de la culture et du livre juifs — Paris",
+      "town": "Paris",
+      "type": "Salon"
+    },
+    "779fb037-1f3c-4c04-b2a2-35e813a08012": {
+      "id": "779fb037-1f3c-4c04-b2a2-35e813a08012",
+      "title": "Dédicace Solveig Foucher — Pourquoi votre ado vous déteste (parfois) ?",
+      "type": "Dédicace",
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "town": "Limoges",
+      "date": "2027-01-09",
+      "end": "2027-01-09",
+      "description": "Dédicace de 14 h à 17 h, entrée libre et gratuite.\n\nLieu : Librairie Page et Plume, 4 place de la Motte, 87000 Limoges\n\nHoraire annoncé : 14:00",
+      "registration": false,
+      "venue": "Librairie Page et Plume, 4 place de la Motte, 87000 Limoges",
+      "time": "14:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

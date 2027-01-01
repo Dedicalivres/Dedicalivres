@@ -1,0 +1,948 @@
+{
+  "events": [
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-09-30",
+      "description": "Fort du succès de ses premières éditions, le Salon du livre de Senlis revient du 30 septembre au 4 octobre. Pensé comme un moment privilégié de rencontre entre auteurs et lecteurs, cet événement fait du livre une véritable fête et s'impose désormais comme un rendez-vous culturel incontournable de l'automne. Le Salon se déploie en deux temps. Du 30 septembre au 2 octobre, des ateliers seront proposés dans les établissements scolaires, de la maternelle au lycée, ainsi qu'une programmation en soiré",
+      "end": "2026-09-30",
+      "id": "ec8ec360-b0c4-41ca-b400-87dd1ffde104",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "Salon du Livre de Senlis 2026 - Chantilly Senlis Tourisme",
+      "town": "Senlis",
+      "type": "Salon"
+    },
+    {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-09-30",
+      "description": "Événement gratuit sur inscription via notre site internet, billetterie ci-dessus  Franck Courtès sera présent à la librairie Kléber pour nous présenter son nouveau roman, Le petit cosmonau ...",
+      "end": "2026-09-30",
+      "id": "ba6eb4e9-ff96-484c-9967-661eab203b6b",
+      "point": [
+        48.5691,
+        7.7621
+      ],
+      "registration": false,
+      "title": "Rencontre avec Franck Courtès",
+      "town": "Strasbourg",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-09-30",
+      "description": "Ce que Weber, Keynes, Marx et Simmel avaient théorisé, eux l’ont pratiqué. Alain Minc et Guillaume Erner ont cherché à comprendre comment les Arnault, Pinault, Niel et quelques autres éta ...",
+      "end": "2026-09-30",
+      "id": "95cfe6d1-6010-484e-9637-4462605f14d2",
+      "point": [
+        48.8589,
+        2.347
+      ],
+      "registration": false,
+      "title": "Rencontre croisée : Alain Minc et Guillaume Erner présentent « Un capitalisme devenu fou »",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-09-30",
+      "description": "Iris Brey sera chez Durance à l'occasion de la sortie de son nouveau livre, « Une réponse ».",
+      "end": "2026-09-30",
+      "id": "3b83c375-b920-47b1-a957-7d9755806e28",
+      "point": [
+        47.2382,
+        -1.5603
+      ],
+      "registration": false,
+      "title": "Rencontre et signature à la librairie Durance – Iris Brey",
+      "town": "Nantes",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-09-29",
+      "description": "En partenariat avec le Salon du polar de Templemars, venez échanger avec Eric Dupuis, ancien flic devenu auteur de romans policiers.",
+      "end": "2026-09-29",
+      "id": "cbce0e40-d743-44b2-9e5a-0858bdf9dc3a",
+      "point": [
+        50.6101,
+        3.1174
+      ],
+      "registration": false,
+      "title": "Dans les coulisses du polar",
+      "town": "Lezennes",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-09-29",
+      "description": "Rencontre Francois Henri Désérable & Lilia Hassaine",
+      "end": "2026-09-29",
+      "id": "225a2ba1-1b13-421a-9221-4cf923c6fa1e",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "Ouverture du Salon du livre",
+      "town": "Senlis",
+      "type": "Salon"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-09-29",
+      "description": "Un roman d’une beauté déchirante sur les lieux qui nous habitent et les souvenirs qui nous font. Alors que sa grand-mère vient de mourir, le narrateur retrouve toute sa famille dans la maiso ...",
+      "end": "2026-09-29",
+      "id": "0eeb3dcf-b335-456f-b568-3a1ebf0cc917",
+      "point": [
+        48.8589,
+        2.347
+      ],
+      "registration": false,
+      "title": "Pierre Adrian présente son roman « Le Pays des étés »",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-09-28",
+      "description": "Faites lire ! s’inscrit dans une riche tradition de promotion de la lecture au Mans, avec l’un des plus anciens salons du livre de France.\n\nLe festival vise à moderniser l’approche de la lecture, à l’ouvrir à un public plus large et à la rendre accessible, tout en offrant aux passionnés un rendez-vous incontournable.\n\nPendant une semaine entière, la ville s’anime avec une variété d’événements. Lectures publiques, spectacles, déambulations théâtrales, chasses au trésor et grandes dictées composent une programmation originale, éclectique et ludique qui rend la lecture accessible à tous, partout.\n\nLa force de Faites lire ! réside dans la collaboration de nombreux partenaires, publics et privés, co-programmateurs du festival. Le réseau des médiathèques, les libraires généralistes et spécialisés, les acteurs culturels et l’association fondatrice du salon s’unissent pour promouvoir la lecture.",
+      "end": "2026-10-04",
+      "id": "77dea611-860a-420e-ae96-597f1564bb80",
+      "point": [
+        47.993378,
+        0.191169
+      ],
+      "registration": false,
+      "title": "Faites lire! La fête de la lecture",
+      "town": "Le Mans",
+      "type": "Festival"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-09-27",
+      "description": "L’association 56 Boulevard du Livre est heureuse de vous annoncer la 3ème édition du Salon du Livre de Quéven 📖\n🗓 Dimanche 27 septembre\n📍 Aux Arcs de Quéven\nAu programme :\n✍️ 40 auteurs présents  pour échanger, dédicacer et partager leur passion des livres\n🎨 Une exposition des créations des élèves de Quéven autour du thème de la biodiversité\n🌿 Un moment culturel et convivial à partager en famille ou entre amis\nNous vous attendons nombreux pour célébrer la lecture, la créativité et la nature !\nNous avons hâte de vous retrouver pour cette belle journée littéraire ! 😊",
+      "end": "2026-09-27",
+      "id": "d3c157d5-c08c-4466-86ef-2dfe90bce31a",
+      "point": [
+        47.788456,
+        -3.41623
+      ],
+      "registration": false,
+      "title": "Salon du livre de Quéven",
+      "town": "Quéven",
+      "type": "Salon"
+    },
+    {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-09-27",
+      "description": "La 9e édition du Salon et Foire aux Livres de Fameck invite les amoureux de la lecture à partir sur les traces de Jean de La Fontaine. Plus de 50 auteurs représentant différents genres littéraires seront présents pour rencontrer le public et partager de beaux moments d’échange et de découverte.\n\nUne foire aux livres viendra compléter ce rendez-vous consacré à la littérature. Cette nouvelle édition se déroulera en présence de Sylvain Kastendeuch, invité d’honneur, et de Céline Claire, marraine de l’événement.",
+      "end": "2026-09-27",
+      "id": "b63e177c-5d2f-47a0-8d0d-3ab95cf70314",
+      "point": [
+        49.2978,
+        6.1059
+      ],
+      "registration": false,
+      "title": "Salon et Foire aux Livres",
+      "town": "Fameck",
+      "type": "Salon"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-09-27",
+      "description": "Pour la 3e édition, La médiathèque de Cérences vous donne rendez-vous pour une belle journée placée sous le signe de la lecture et de la rencontre !\n\nVenez rencontrer des auteurs locaux, découvrir leurs ouvrages et échanger autour de la littérature.\n\nNous vous attendons nombreux le dimanche 27 septembre à la Maison des Services Publics.",
+      "end": "2026-09-27",
+      "id": "7c01936f-42f9-450c-a2b7-dfd678dfccbf",
+      "point": [
+        48.9075,
+        -1.4389
+      ],
+      "registration": false,
+      "title": "Salon du livre de Cérences",
+      "town": "Cérences",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-09-27",
+      "end": "2026-09-27",
+      "id": "766d62dd-a8e6-4b3c-84a4-00dc1062c83f",
+      "point": [
+        48.185,
+        -1.9534
+      ],
+      "registration": false,
+      "title": "Bande dessinée Pré en Bulles Bédée 27 septembre 2026 Bédée (35)",
+      "town": "Bédée",
+      "type": "Festival"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-09-27",
+      "end": "2026-09-27",
+      "id": "56eacf53-5192-4741-a267-8b695cb92098",
+      "point": [
+        49.0506,
+        2.6566
+      ],
+      "registration": false,
+      "title": "Salon du livre de Longperrier (77), le dimanche 27 septembre 2026 | Jean-Michel SECK, auteur et photographe",
+      "town": "Longperrier",
+      "type": "Salon"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-27",
+      "description": "Premier salon du livre de l'association Page à l'Avance.\nUne vingtaine d'auteurs seront présents pour dédicacer leur ouvrage. \nLecture à voix haute, table ronde et de nombreuses animations.\nEntrée et parking gratuits.",
+      "end": "2026-09-27",
+      "id": "4c30de8f-0119-4e25-a38b-6a8fc57e4730",
+      "point": [
+        44.3103,
+        0.0894
+      ],
+      "registration": false,
+      "title": "Salon du livre",
+      "town": "Casteljaloux",
+      "type": "Salon"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-09-27",
+      "description": "Festival du Livre - Rencontres, dédicaces, ateliers et animations",
+      "end": "2026-09-27",
+      "id": "0fe7bebf-6034-4a00-8d7c-ac5a6449e1cd",
+      "point": [
+        50.7559,
+        3.1614
+      ],
+      "registration": false,
+      "title": "Festival du Livre",
+      "town": "Neuville-en-Ferrain",
+      "type": "Festival"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-09-27",
+      "end": "2026-09-27",
+      "id": "07de1b69-452a-440d-827f-2d24919f37ea",
+      "point": [
+        47.9188,
+        -2.4861
+      ],
+      "registration": false,
+      "title": "Généraliste Salon du livre de Josselin 27 septembre 2026 Guillac (56)",
+      "town": "Guillac",
+      "type": "Salon"
+    },
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Fans des Légendaires, ne manquez pas ce rendez-vous exceptionnel ! \n\nPatrick Sobral, auteur de la célèbre série de bandes dessinées Les Légendaires, vous donne rendez-vous à la Maison de la Presse d’Aubigny-sur-Nère pour une séance de dédicaces le samedi 26 septembre. Venez partager un moment privilégié avec l’auteur et faire dédicacer vos albums préférés !\n\nLes dédicaces se dérouleront de 10h à 12h, puis de 14h à 16h45. L’entrée est libre, mais les tickets pour les dédicaces sont en nombre limité. Ils seront distribués sur place à partir de 9h45. Une belle occasion de rencontrer l’auteur d’un univers incontournable de la bande dessinée jeunesse !",
+      "end": "2026-09-26",
+      "id": "fb3c5a14-6e1d-46f0-b9b8-9beb1ae983f9",
+      "point": [
+        47.4857,
+        2.4209
+      ],
+      "registration": false,
+      "title": "Dédicace de Patrick Sobral - Les Légendaires",
+      "town": "Aubigny-sur-Nère",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Résumé : Estelle et Joline ont vécu une enfance merveilleuse dans la ville du Bugue, au cœur du Périgord noir. Après un drame épouvantable, Jo-line a disparu, le lendemain de ses 18 ans.\nEnseignante passionnée dans un collège de Bergerac, Estelle re-cherche inlassablement la trace de sa sœur. Vingt-deux années plus tard, est-elle morte, esclave, amnésique ?\nLe quotidien d’Estelle est très perturbé dans son paisible village de Sigoulès. Elle est harcelée par un individu qui dépose devant sa porte, la nuit, des cadavres d’animaux sauvages, avec une étrange mise en scène.\nAccompagné de son chat gourmand et philosophe, fervent lecteur de romans policiers, son ami Félicien tient une boutique de thés à Ey-met. Il se sent une âme de détective et va mener l’enquête avec style et distinction.",
+      "end": "2026-09-26",
+      "id": "f951e64d-b685-4508-95d9-4332dd011231",
+      "point": [
+        44.7544,
+        0.4133
+      ],
+      "registration": false,
+      "title": "Rencontre dédicace",
+      "town": "Sigoulès-et-Flaugeac",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Sorti en janvier 2026 aux éditions de la Grande Vague, l'ouvrage \"Des ailes de cire\" d'Amandine Blaise est le fruit de plusieurs années d’écriture, interrompues par son installation girondine. Férue de romans policiers, elle a décidé il y a quelques années de passer “de l’autre côté du miroir”, afin d’être désormais celle qui tisse l’intrigue, retors à souhait, puisque c’est dans le genre thriller qu’elle trouve ses marques. Commence alors un véritable parcours du combattant pour parvenir à faire publier son roman. C’est finalement la jeune maison d’édition La Grande Vague, créée au Boucau en 2022, qui choisit de l’accompagner dans cette aventure et de publier \"Des ailes de cire\". L’autrice viendra à la rencontre du public pour présenter son roman, partager son expérience d’écriture et éch",
+      "end": "2026-09-26",
+      "id": "f7d433e7-a5bd-496b-81aa-73116e2f21c3",
+      "point": [
+        44.701,
+        -0.0727
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Amandine Blaise : \"Des ailes de cire\"",
+      "town": "Sauveterre-de-Guyenne",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Eté 1937. Emma, ouvrière parisienne et mère célibataire, part pour la première fois en vacances. Elle a posé quinze jours et a loué un petit cabanon à Biarritz. En compagnie de son fils Julien et de son ami Luis, elle tente de se reposer. Dès le lendemain de leur arrivée, une femme débarque sur la plage, persuadée d'en être la propriétaire. Julien, adhérent au Parti communiste, défend sa mère...",
+      "end": "2026-09-26",
+      "id": "f6f79144-fd35-469a-99a5-5cc42351cba6",
+      "point": [
+        48.4481,
+        1.5046
+      ],
+      "registration": false,
+      "title": "Rencontre : Tiffany Tavernier",
+      "town": "Chartres",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Salon Romance",
+      "end": "2026-09-27",
+      "id": "d69a1d3d-dc87-4ace-9e41-4d561b270a94",
+      "point": [
+        43.0843,
+        5.8079
+      ],
+      "registration": false,
+      "title": "Romance les Plages",
+      "town": "Six-Fours-les-Plages",
+      "type": "Salon"
+    },
+    {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Le Salon de l'Auto-Édition de Toulon est un événement consacré aux auteurs et aux éditeurs indépendants. Il met en lumière les écrivains qui ont choisi de publier leurs ouvrages en toute autonomie ou par l'intermédiaire de maisons d'édition indépendantes, offrant ainsi au public l'occasion de découvrir des œuvres originales et des parcours éditoriaux variés.\n\nTout au long de la journée, les visiteurs peuvent rencontrer les auteurs, assister à des séances de dédicaces et échanger sur les différentes étapes de la création et de la publication d'un livre. Romans, polars, science-fiction, fantasy, littérature jeunesse, témoignages, essais ou biographies : de nombreux genres littéraires sont représentés afin de satisfaire tous les lecteurs.\n\nAccessible gratuitement, le Salon de l'Auto-Édition de Toulon favorise les échanges directs entre auteurs et lecteurs dans une ambiance conviviale. C'est également une belle opportunité de découvrir de nouvelles plumes et de soutenir l'édition indépendante.\n\nSur cette page, retrouvez les dates de la prochaine édition, le lieu, les horaires, la liste des auteurs participants lorsqu'elle est disponible, ainsi que toutes les informations pratiques pour organiser votre visite. Les informations sont régulièrement mises à jour afin de vous tenir informé des dernières annonces concernant cet événement littéraire.",
+      "end": "2026-09-26",
+      "id": "d6203a77-16fc-4ccb-8b84-851034c79963",
+      "point": [
+        43.1364,
+        5.9334
+      ],
+      "registration": false,
+      "title": "Salon de l'Auto-Édition de Toulon",
+      "town": "Toulon",
+      "type": "Salon"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Le Festival Littéraire Lire en Bastides revient pour sa 10ème édition, un événement incontournable pour les passionnés de littérature. Les visiteurs auront l'opportunité de rencontrer des auteurs renommés et de participer à des ateliers, des conférences et des séances de dédicaces.\n\nNe manquez pas cette occasion unique de plonger dans l'univers des livres et de partager des moments conviviaux autour de la littérature.\n\nAu programme : ateliers, tables rondes, conférences et cette année, le festival fait son salon !",
+      "end": "2026-09-26",
+      "id": "d48325f9-cce8-4837-b069-b8907298714d",
+      "point": [
+        44.858,
+        0.7442
+      ],
+      "registration": false,
+      "title": "Festival littéraire | Lire en Bastides 2026 -  Lalinde : dates, programmation, billetterie",
+      "town": "Lalinde",
+      "type": "Festival"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Le Salon du Livre « Autour du Livre » de Vic-en-Bigorre est un rendez-vous littéraire annuel organisé chaque année fin septembre par l'association Au Tour du Livre. Accueilli à l'Espace Claude Miqueu, ce salon gratuit rassemble une cinquantaine d'auteurs et éditeurs autour de rencontres, dédicaces et échanges couvrant tous les genres littéraires : roman, littérature jeunesse, histoire, bande dessinée et polar. Chaque édition invite un parrain ou une marraine de renom pour enrichir ce moment privilégié de partage autour de la lecture et de la transmission culturelle. ",
+      "end": "2026-09-26",
+      "id": "d1262155-dfb6-43df-87fa-c5b45146941d",
+      "point": [
+        43.3926,
+        0.0481
+      ],
+      "registration": false,
+      "title": "Salon du livre de Vic en Bigorre ",
+      "town": "Vic-en-Bigorre",
+      "type": "Salon"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Pour cette 3ème édition cinq écrivains :  Thierry Roux, Hélène Montbrecq, Delphine Berbinau, Chantal Pamies et Denis Demouge jalonneront les temps forts du parcours de visite de la Maison Chrestia en proposant une séance de dédicace et d'échanges avec les visiteurs.",
+      "end": "2026-09-26",
+      "id": "9c07eae3-d8f8-4ce6-a267-119ecb0a7a24",
+      "point": [
+        43.4945,
+        -0.7777
+      ],
+      "registration": false,
+      "title": "Les rencontres de Francis Jammes",
+      "town": "Orthez",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Je serai présente pour la 2ème édition du salon de l'auto-édition le samedi 26 septembre 2026, de 10h à 19h, à la brasserie l'Orangerie, Place de la Liberté, Toulon (83). \nRetrouvez un panel d'auteurices prêts à vous faire découvrir leur univers dans un moment de partage, d'échange, de convivialité,en toute simplicité. ",
+      "end": "2026-09-26",
+      "id": "976b73ea-52f0-4f92-a147-407c3aefaa23",
+      "point": [
+        43.1364,
+        5.9334
+      ],
+      "registration": false,
+      "title": "Salon de l'auto-édition ",
+      "town": "Toulon",
+      "type": "Salon"
+    },
+    {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Découvrez le Salon National du Livre ancien et des métiers d'art du Livre de Paray-le-Monial : livres anciens, bibliophilie, artisans, programme et informations pratiques.",
+      "end": "2026-09-27",
+      "id": "8bec5490-4366-45d2-8a34-42f0c421b911",
+      "point": [
+        46.4429,
+        4.1115
+      ],
+      "registration": false,
+      "title": "Salon National du Livre ancien et des métiers d’art du Livre de Paray-le-Monial",
+      "town": "Paray-le-Monial",
+      "type": "Salon"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Céline Denjean, marraine de la 12ème édition\n\nSAMEDI : 10H00-19H00 & DIMANCHE : 10H00-18H00\n25 auteurs présents dont Roger Jon Ellory pour des rencontres et des séances de dédicaces. L’événement sera marqué par la remise du prix des lecteurs. Stands des librairies présentes sur le site : Librairie Générale, Librairie Dans le Sillage de Sindbad et Cultura.",
+      "end": "2026-09-27",
+      "id": "86a5ba78-7976-4d90-865b-f299334e8434",
+      "point": [
+        44.5758,
+        -1.0813
+      ],
+      "registration": false,
+      "title": "Gujan Thrillers Festival",
+      "town": "Gujan-Mestras",
+      "type": "Festival"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Le Polar se met au vert à la maison des clubs. Festival des littératures policières, Au-delà des frontières \nExposition interactive \"Etincelles-Enquête à Libertyland(es), espace lecture, exposition photos, dédicaces d'auteurs sur le stand des librairies Caractères, L'esperluette et le Vent Délires.",
+      "end": "2026-09-26",
+      "id": "802f1bb1-4ce2-470e-ac0b-f305ca69dce9",
+      "point": [
+        43.7885,
+        -1.3946
+      ],
+      "registration": false,
+      "title": "Le salon du Polar / Le polar se met au vert",
+      "town": "Vieux-Boucau-les-Bains",
+      "type": "Salon"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "La dédicace de notre auteur Pierre Jovanovic, qui se tiendra :\nSamedi 26 septembre 2026, de 14 h à 18 h\nEspace culturel E.Leclerc\n544, avenue André Ampère\nDammarie-les-Lys\nÀ cette occasion, Pierre Jovanovic présentera notamment son dernier ouvrage, « 2008 », paru en avril 2025.\nÉcrivain et journaliste, Pierre Jovanovic est l’auteur de quatorze ouvrages. Son premier livre, « Enquête sur l’existence des anges gardiens », est devenu un best-seller, traduit en sept langues et vendu à plus de 850 000 exemplaires.\nIl est également l’auteur de « Blythe Masters », traduit en Chine, consacré à la banquière de JPMorgan à l’origine du développement des Credit Default Swaps (CDS), dont le rôle dans la crise financière de 2008 a suscité de nombreux débats.\nPierre Jovanovic a également contribué au livre « Scandale De Litra », paru en février 2019, en y rédigeant un dossier consacré aux questions économiques.\nDepuis 2008, il anime par ailleurs un blog consacré à l’analyse de la situation financière internationale, qui rassemble plusieurs millions de visiteurs chaque année.\n",
+      "end": "2026-09-26",
+      "id": "7c14ea88-9b22-4cbc-9da1-f56e12f90425",
+      "point": [
+        48.5147,
+        2.6199
+      ],
+      "registration": false,
+      "title": "Dédicace de Pierre Jovanovic samedi 26 Septembre 2026 à l'Espace culturel Leclerc de Dammarie-Les-Lys",
+      "town": "Dammarie-les-Lys",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Noir en Perche revient cette année avec une nouvelle sélection !  Pour celles et ceux qui ne connaissent pas, il s'agit d'un festival dédié au roman policier et au thriller, organisé pour la troisième édition, par l'équipe du Moulin Blanchard à Perche en Nocé.  Empruntez dans les  médiathèques de Nocé ou Préaux-du-Perche, lisez cet été et votez pour votre favori avant le 20 septembre.  Les 26 et 27 septembre vous pourrez rencontrer les auteurs et assister à la remise de prix au Moulin Blanchard.",
+      "end": "2026-09-27",
+      "id": "7abcd185-e5c0-4170-bda7-01189e145202",
+      "point": [
+        48.3585,
+        0.6958
+      ],
+      "registration": false,
+      "title": "Festival polar \"Noir en Perche\" 03",
+      "town": "PERCHE EN NOCE",
+      "type": "Festival"
+    },
+    {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Il réunira :\n📚 des auteurs de romance et tous ses sous-genres, d’imaginaire, de littérature contemporaine et de jeunesse\n🏷️ des maisons d’édition\n📖 une librairie partenaire\n🎨 des créateurs autour du livre\n🍰 une buvette & des food trucks",
+      "end": "2026-09-27",
+      "id": "6cf4584c-43d4-4228-847a-e12dc38aef21",
+      "point": [
+        43.244074,
+        6.144363
+      ],
+      "registration": false,
+      "title": "Salon Entre Plumes et Pages",
+      "town": "Pierrefeu-du-Var",
+      "type": "Salon"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Découvrez le Festival Thuit Romance : présentation, auteurs de romance, dédicaces, animations, programme et informations pratiques pour préparer votre visite.",
+      "end": "2026-09-27",
+      "id": "53730f2d-a560-456d-b01d-2bcb578d5daa",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "Festival Thuit Romance",
+      "town": "Le Thuit-Signol",
+      "type": "Festival"
+    },
+    {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Découvrez le Salon du Livre du Mans – Faites Lire ! : dates, programme, auteurs invités, dédicaces, conférences, animations et toutes les informations pratiques pour votre visite.",
+      "end": "2026-09-27",
+      "id": "44b12355-2810-406c-9e71-42d8605dc891",
+      "point": [
+        47.9819,
+        0.1957
+      ],
+      "registration": false,
+      "title": "Lire Autre’ Mans",
+      "town": "Le Mans",
+      "type": "Salon"
+    },
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "“J'ai appris à lire à 50 ans\" : un témoignage fort sur le parcours de vie d'illettrée d'Aline Le Guluche et sur la façon dont elle s'en est sortie. Rencontre littéraire animée par la bibliothèque départementale d’Indre-et-Loire.",
+      "end": "2026-09-26",
+      "id": "163b7715-c4f9-46f3-803c-06e6277a21bb",
+      "point": [
+        47.1223,
+        0.9745
+      ],
+      "registration": false,
+      "title": "Rencontre littéraire avec Aline Le Guluche",
+      "town": "Loches",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Le festival Les Aventuriales s'impose désormais comme un rendez-vous incontournable pour les amateurs de culture geek et de mondes fantastiques en Auvergne. Organisée chaque année à Ménétrol, cette manifestation célèbre les littératures de l’imaginaire à travers une programmation riche et diversifiée. L'événement rassemble une centaine d'auteurs, des illustrateurs, ainsi que de nombreuses maisons d'édition indépendantes, offrant un espace d'échange privilégié entre les créateurs et le public.",
+      "end": "2026-09-27",
+      "id": "098f9adb-d25f-4222-8e96-4a321ca6369a",
+      "point": [
+        45.8633,
+        3.1336
+      ],
+      "registration": false,
+      "title": "Les Aventuriales 2026",
+      "town": "Ménétrol",
+      "type": "Festival"
+    },
+    {
+      "area": "Wallonie",
+      "country": "BE",
+      "date": "2026-09-26",
+      "description": "Le plus grand rendez-vous littéraire de Wallonie. Un week-end exceptionnel avec 100 maisons d'édition, près de 1 000 auteurs en dédicace et de nombreux invités d'honneur.",
+      "end": "2026-09-27",
+      "id": "0627ab62-44b8-4e12-baa7-c29b158ed664",
+      "point": [
+        50.4549568,
+        3.951958
+      ],
+      "registration": false,
+      "title": "Salon littéraire à Mons | Salon du Livre de Wallonie",
+      "town": "Mons",
+      "type": "Salon"
+    },
+    {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "✨ Pratiques de bien-être & Thérapeutes : Naturopathie, Réflexologie, Sophrologie, Hypnose, Massages bien-être, Constellations familiales \n\n🧘‍♂️ Corps, Mouvement & Esprit :\nYoga (tous styles), Taï-chi / Qi Gong, Do-In, Feldenkrais, Pilates doux, Danses...\n\n🌱 Nutrition, Artisanat & Produits Naturels : \nNutrition & Alimentation saine, Cosmétiques naturels, Savons artisanaux, Bougies végétales et artisanales\n\n🔮 Objets Ésotériques & Décoration Énergétique :\nAttrapes-rêves & attrapes-soleil (suncatchers), Spell jars, Amulettes et objets d'intention\n\n📚 Pôle Livres & Littérature :\nÉcrivains et auteurs indépendants, Maisons d'édition (développement personnel, bien-être, spiritualité, santé naturelle)\n\nNumérologie, Soins énergétiques, Magnétisme, Herboristerie, Médiumnité et Cartomancie ",
+      "end": "2026-09-27",
+      "id": "01a3b26f-4b7a-4c30-b9f9-aeda4f680710",
+      "point": [
+        46.6423,
+        -0.7402
+      ],
+      "registration": false,
+      "title": "Salon Rencontre & Vous",
+      "town": "La Châtaigneraie",
+      "type": "Salon"
+    },
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-09-25",
+      "description": "Cette revue annuelle de littérature et de réflexion initiée par Hubert Haddad s’affirme comme un espace pluriel où se croisent voix, langues et horizons — et surtout, où s’explore cette notion clé : la liberté. Suivi d’une vente-dédicace par la librairie l’Esperluète.",
+      "end": "2026-09-25",
+      "id": "f07e5854-5554-4d11-ac23-d9d7c484bf9c",
+      "point": [
+        48.4481,
+        1.5046
+      ],
+      "registration": false,
+      "title": "Rencontre : Emmanuelle Favier et Yahia Belaskri",
+      "town": "Chartres",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-09-25",
+      "end": "2026-09-26",
+      "id": "c56d87ef-0182-4739-a2f0-53ffbd23c8b3",
+      "point": [
+        45.1842,
+        5.7155
+      ],
+      "registration": false,
+      "title": "Festi Kitoko BD Grenoble",
+      "town": "Grenoble",
+      "type": "Festival"
+    },
+    {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-09-25",
+      "description": "Événement gratuit sur inscription via notre site internet, billetterie ci-dessus  Tous les Alsaciens ont un peu d'Henri Loux chez eux. Longtemps présentes sur les tables des Winstubs et dans l ...",
+      "end": "2026-09-25",
+      "id": "c47f82c4-9ff7-4bb6-9992-6b0682641eaf",
+      "point": [
+        48.5691,
+        7.7621
+      ],
+      "registration": false,
+      "title": "Rencontre avec Paul-André Béfort",
+      "town": "Strasbourg",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-09-25",
+      "description": "Découvrez le Salon du Livre des Gourmets de Lettres de Toulouse : dates, programme, auteurs invités, dédicaces, conférences et toutes les informations pratiques pour votre visite.",
+      "end": "2026-09-27",
+      "id": "a0b6ac70-15bd-457a-8498-2333727f33a0",
+      "point": [
+        43.6007,
+        1.4328
+      ],
+      "registration": false,
+      "title": "Salon du Livre des Gourmets de Lettres de Toulouse",
+      "town": "Toulouse",
+      "type": "Salon"
+    },
+    {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-09-25",
+      "description": "À l’occasion de leurs 10 ans, les éditions Rouquemoute lancent un nouveau festival dédié au livre et à l’édition indépendante, au cœur du quartier Prairie-au-Duc sur l’île de Nantes",
+      "end": "2026-09-27",
+      "id": "6ae7cbd4-8e20-402d-9474-783c6d28cdfb",
+      "point": [
+        47.2382,
+        -1.5603
+      ],
+      "registration": false,
+      "title": "Festival La Prairie aux livres",
+      "town": "Nantes",
+      "type": "Festival"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-25",
+      "description": "La bibliothèque Simone de Beauvoir reçoit Alain Londeix et Bernard Cruveiller\nLe journaliste et écrivain Alain Londeix aussi bénévole à la bibliothèque, signe son cinquième ouvrage, Le Pont des âmes, une enquête immersive publiée aux éditions Lire Couraut.\n\nConnu pour son regard affûté et son sens du récit, l'auteur s’intéresse à un sujet aussi fascinant que mystérieux : le monde de la voyance, des médiums, et du magnétisme. À travers le portrait saisissant de Bernard Cruveiller, ancien boucher du Limousin, doté de facultés extraordinaires, Alain Londeix jette un pont entre la rationalité et l’inexplicable. \nA la salle des fêtes de St Germain les Belles",
+      "end": "2026-09-25",
+      "id": "05ee9010-eea5-4b25-aef5-e626ad341050",
+      "point": [
+        45.6027,
+        1.4874
+      ],
+      "registration": false,
+      "title": "Rencontre littéraire",
+      "town": "Saint-Germain-les-Belles",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-24",
+      "description": "La librairie Le Matoulu et le cinéma Le Méliès vous proposer jeudi 24 septembre à 19h une rencontre avec Catherine Meurisse pour son nouveau livre \"Le Clan de Walden\", puis à 21h la projection du film \"Fini de rire  ! l'humour politique au garde-à-vous ?\" documentaire de M.Larroque, C. Menais et M. Branco.\n\nCatherine Meurisse nous fait voyager dans le Massachussets pour suivre le destin de Henry David Thoreau, philosophe et poète américain. Cette oeuvre mêlée d'humour et de gravité vous emportera vers le vivant. La rencontre avec l'autrice sera suivie d'une dédicace. Gratuit.\n\n Il y a des films qui posent des questions. Avec \"Fini de rire  ! l'humour politique au garde-à-vous ?\", vous découvrirez pourquoi il n'est plus bon de tout dire... ou plutôt de tout rire, en politique. Faut-il censu",
+      "end": "2026-09-24",
+      "id": "ba7e9239-d4af-4f9b-9afb-c1dd3835768a",
+      "point": [
+        46.2082,
+        -0.144
+      ],
+      "registration": false,
+      "title": "La librairie Le Matoulu et le cinéma Le Méliès s'associent pour un évènement",
+      "town": "Melle",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-09-24",
+      "description": "Rencontre croisée autour des Éditions Calype avec La Renaissance et le peintre Tintoret. Au cours de cette période d'accélération de l’histoire, les Européens modifient leur rapport au sa ...",
+      "end": "2026-09-24",
+      "id": "83e61244-12ff-4135-9b54-0e4bbe02d610",
+      "point": [
+        48.8589,
+        2.347
+      ],
+      "registration": false,
+      "title": "Rencontre croisée : Cedric Michon et Neville Rowley",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-23",
+      "description": "pour son nouveau roman Un Empire de sable",
+      "end": "2026-09-23",
+      "id": "7b196948-1a8d-45d4-9553-8d50e1689404",
+      "point": [
+        44.8624,
+        -0.5848
+      ],
+      "registration": false,
+      "title": "Rencontre / Dédicace avec Ruta Sepetys",
+      "town": "Bordeaux",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-09-23",
+      "description": "Événement gratuit sur inscription via notre site internet, billetterie ci-dessus  Gabriel Tallent est de passage à Strasbourg dans le cadre d’une tournée exceptionnelle autour de son dernie ...",
+      "end": "2026-09-23",
+      "id": "6e41356c-92f4-4522-af84-3b92176f0789",
+      "point": [
+        48.5691,
+        7.7621
+      ],
+      "registration": false,
+      "title": "Rencontre avec Gabriel Tallent",
+      "town": "Strasbourg",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-09-23",
+      "description": "Bonjour,\nJuste ce petit commentaire pour vous informer que je serai en dédicace demain matin, jour de marché, devant la librairie/tabac/presse de Samoëns.\nJe me ferai un plaisir de partager  mon dernier roman, La conjecture des hirondelles, avec les lecteurs.\nJe vous laisse ce lien vers mon dossier de presse : http://cdh.soratu.fr/dossierdepresse.html\nainsi qu'un aperçu en audio-livre illustré : https://www.youtube.com/watch?v=rc73gTijvsE\n\nBien à vous\nThierry Lefebvre\n\n",
+      "end": "2026-09-23",
+      "id": "22086f2d-1274-49ee-86e1-da3b01f2fc19",
+      "point": [
+        46.0762,
+        6.7553
+      ],
+      "registration": false,
+      "title": "Thierry Lefebvre en dédicace à Samoëns",
+      "town": "Samoëns",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-09-23",
+      "description": "Cet événement culturel rassemble plus de 30 auteurs, des auteurs et des éditeurs régionaux et propose 15 rencontres et des dédicaces pour tous les publics autour du thème : « La mer en partage ».\n\nElles s’ouvriront officiellement le mercredi 23 septembre au musée Paul-Valéry avec un hommage à George Sand pour les 150 ans de sa disparition. La Compagnie du moment (Toulouse) avec la comédienne Nathalie Barolle offrira une lecture théâtralisée de Moi George Sand – L’amoureuse affranchie (Hello Éditions – 2026) de Vanessa Roma.\nVendredi 25/09 Lecture musicale de Léonor de Récondo ; Conversation croisée, Jean Lebrun historien, Antoine Compagnon de l’Académie française 1966, année mirifique (Gallimard) et Alain Ferry 26, rue Desaix (Bleu autour). Samedi 26 : Philippe Bordas Les Parrhésiens (Gallimard) ; Philippe Fusaro Solo tu (Sabine Weispeiser) ; Aude Walker Plage noire (Stock) et Plage arrière Mildred Simantov (Les Nouveaux Éditeurs) ; Amaury da Cunha Touche fantôme (L’Iconoclaste)  ; Lecture musicale La mer et son double (Éditions du Sous-sol) Julia Lepère accompagnée par le musicien Mathias Bourre ; dimanche 27/09 : Christian Chavassieux, illustrateur Cédric Fernandez Cortés T. 1 et 2 (Glénat) ; Mye Belette (Le Tripode)  ; Michèle Pedinielli Un seul œil (L’Aube) et Les Flots rances de l’Arno (Moby Dick) ; Anouchka Vasak Le lieu du bleu (Anamosa) ; Olympia Alberti Promenade des Anglais (Gallimard) \n",
+      "end": "2026-09-27",
+      "id": "210b51c1-ed4a-4401-98fe-62735d60b40e",
+      "point": [
+        43.3844,
+        3.6441
+      ],
+      "registration": false,
+      "title": "Festival du livre de Sète \"Les Automn'Halles\"",
+      "town": "Sète",
+      "type": "Festival"
+    },
+    {
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "date": "2026-09-22",
+      "description": "Martine Delvaux est une femme de lettres québécoise, romancière et essayiste. Professeure de littérature à Montréal, elle a notamment publié Thelma, Louise et moi (éds. Héliotrope), Le monde est à toi (éds. Les Avrils), Pompières et Pyromanes (éds. Les Avrils), Le Boys club (éds. Payot). En 2024, Ca aurait pu être un film(éds. Héliotrope) a été sélectionné pour le prix Médicis essai.",
+      "end": "2026-09-22",
+      "id": "f55bec3f-3ae5-4488-83a4-cfe50e3448a5",
+      "point": [
+        50.8551025,
+        4.3510915
+      ],
+      "registration": false,
+      "title": "Meet the author : Martine Delvaux",
+      "town": "Bruxelles",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-09-22",
+      "description": "Le Salon du Polar de Templemars, également connu sous le nom de Salon du Polar de la Métropole Lilloise, est un rendez-vous incontournable pour les amateurs de romans policiers, de thrillers et de suspense.\n\nOrganisé à Templemars, au sud de Lille, l’événement réunit chaque année de nombreux auteurs autour de dédicaces, rencontres, cafés littéraires, conférences et animations thématiques.\n\nInstallé principalement à la salle Henri-Desbonnet, le salon propose une immersion dans l'univers du polar tout en favorisant les échanges entre écrivains et lecteurs dans une ambiance conviviale.",
+      "end": "2026-09-26",
+      "id": "f13c925e-cea1-45ec-af41-20bdb40ad362",
+      "point": [
+        50.573164,
+        3.058341
+      ],
+      "registration": false,
+      "title": "Salon du Polar de Templemars",
+      "town": "Templemars",
+      "type": "Salon"
+    },
+    {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-09-20",
+      "description": "Le Château de Preisch ouvrira ses portes pour une édition 2026 des Journées Européennes du Patrimoine placée sous le signe des livres. Avec le salon « Des auteurs au Château », littérature et patrimoine se donnent rendez-vous dans un même lieu de mémoire. Dimanche 20 septembre : de 10h à 18h, la demeure accueillera, dans sa salle de réception, un salon du livre exceptionnel : « Des auteurs au Château ».\nL’idée est simple et séduisante : faire dialoguer les visiteurs avec celles et ceux qui écrivent, racontent et transmettent le patrimoine lorrain. Dans l’atmosphère si particulière de ce  château du 17ème siècle, les visiteurs pourront découvrir des livres, échanger directement avec leurs auteurs et passer de la littérature à l’histoire, du récit à la mémoire .\nDes plumes locales aux auteurs reconnus\nLe salon réunira une belle diversité d’écrivains. Certains sont publiés à compte d’auteurs parfois issus de villages voisins. D’autres bénéficient déjà d’une solide reconnaissance littéraire.\nParmi les invités figureront notamment Anne Villemin-Sicherman, récompensée du prix Historia du roman policier historique ou Franck Gérard, dont le premier roman est en lice pour le Prix Hors Concours, décerné par les maisons d’édition indépendantes et qui proposera au salon son deuxième ouvrage en avant-première, sa sortie étant prévue le 1er octobre. Monique Bernard, lauréate du prix de littérature de l’Académie nationale de Metz, viendra à la rencontre des lecteurs. Quant à Michel Louyot, récipiendaire du prix Erckmann-Chatrian il y a quelques années, il profitera de cette journée pour présenter son nouvel ouvrage.\nÀ 16 h, une table ronde sera animée par Évelyne Zannier, responsable de La Petite Librairie d’Ars-sur-Moselle. Elle échangera avec plusieurs écrivains invités autour de l’inspiration, du processus d’écriture et de la naissance d’un livre. Un moment privilégié pour entrer dans les coulisses de la création littéraire et partager, entre passionnés, réflexions, expériences et curiosités.\nRoman historique, polar, thriller, bande dessinée, dystopie, jeunesse… La programmation promet de faire voyager les lecteurs dans des univers très différents. Une diversité qui illustre aussi la richesse de la création littéraire de notre territoire.",
+      "end": "2026-09-20",
+      "id": "e2345a07-4374-425c-b243-63d3ab9ec57d",
+      "point": [
+        49.4913,
+        6.2007
+      ],
+      "registration": false,
+      "title": "salon \"des auteurs au Château\"",
+      "town": "Basse-Rentgen",
+      "type": "Salon"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-09-20",
+      "description": "Atelier \"Le métier d'auteur-Illustrateur\"",
+      "end": "2026-09-20",
+      "id": "df93981b-5d16-4527-a3bd-35c88403fcdb",
+      "point": [
+        48.931,
+        2.1052
+      ],
+      "registration": false,
+      "title": "Présentation du travail de l’auteur-illustrateur d’albums jeunesse Pierre Cornuel à son atelier",
+      "town": "Saint-Germain-en-Laye",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-09-20",
+      "description": "{'@fr': 'Rendez-vous culturel à Saint-Arnoult !\\n\\nCe nom ne vous est peut-être pas inconnu : celui d’un historien qui, depuis 25 ans, retrace l’histoire des collectivités, de leurs origines jusqu’à aujourd’hui.\\n\\nLe dimanche 20 juin à partir de 11h00, à la salle de la mairie, Monsieur Pierre MOLKHOU, historien et éditeur des collectivités territoriales, présentera son ouvrage consacré à l’histoire de Saint-Arnoult .\\n\\nCette rencontre sera l’occasion de découvrir son travail autour du patrimoi",
+      "end": "2026-09-20",
+      "id": "ac496577-fe25-469d-b599-3e0e74ce1f29",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "rencontres, dédicaces et salons",
+      "town": "Saint-Arnoult",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-20",
+      "description": "Salon littéraire avec conférences, tables rondes d'auteurs, concert, spectacle, visite théâtralisée, exposition. Pour la découverte des auteurs locaux et nationaux en relation avec le thème du Voyage et les oeuvres de Marcelle Tinayre. Sur 3 jours, le Festival Femmes en Livres se propose de rendre hommage à Marcelle Tinayre, une autrice de la Belle Epoque, de renommée internationale et qui est rattachée à Saint-Trojan et à Oléron. Autrice à succès, elle fût à l'origine du Prix Femina. Certains de ses romans parlent d'Oléron en détail.",
+      "end": "2026-09-20",
+      "id": "aadd7245-d51c-42a1-b266-4c2806f43380",
+      "point": [
+        45.832,
+        -1.2226
+      ],
+      "registration": false,
+      "title": "Festival du Livre \"Femmes en Livres\"",
+      "town": "Saint-Trojan-les-Bains",
+      "type": "Festival"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-09-20",
+      "description": "À l’occasion des Journées du Patrimoine, Camille Lemaire vous donne rendez-vous au Temple de Saint-André-lez-Lille pour une rencontre et séance de dédicaces autour de son nouveau roman, Montségur, le testament secret. Un moment convivial pour échanger avec l’auteur, découvrir les coulisses du roman et faire dédicacer votre exemplaire. Rendez-vous le dimanche 20 septembre 2026, de 10 h à 12 h et de 14 h à 17 h, au 62 bis rue de Lambersart à Saint-André-lez-Lille. Entrée gratuite.",
+      "end": "2026-09-20",
+      "id": "8a11c2ba-9f86-48bd-92e0-136cc4d59403",
+      "point": [
+        50.6599,
+        3.0415
+      ],
+      "registration": false,
+      "title": "Journées Européennes du Patrimoine, dédicaces de l'auteur Camille Lemaire",
+      "town": "Saint-André-lez-Lille",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-09-20",
+      "description": "Dédicace de Benoit Falaize, auteur de l'ouvrage \"Libérer Orléans 1944-1945 d'Orléans à Berchtesgaden\" paru chez Corsaire Éditions.",
+      "end": "2026-09-20",
+      "id": "606f4098-de70-4581-968b-65a3e0a4e0bc",
+      "point": [
+        47.863,
+        2.502
+      ],
+      "registration": false,
+      "title": "Dédicace de Benoit Falaize",
+      "town": "Lorris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-20",
+      "description": "Découvrez les écluses à poissons de l’île de Ré, un patrimoine remarquable à observer, à comprendre et à raconter.",
+      "end": "2026-09-20",
+      "id": "4f4953eb-6bce-4d36-81ae-14601e62ab93",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "Séance dédicace : \"les écluses à poissons de l'île de Ré\"",
+      "town": "Le Gillieux",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-20",
+      "description": "La Fête du livre réunira des auteurs et des maisons d'édition le 20 septembre 2026.\n-  de 15 h à 17h \"jeux de mots\" à la médiathèque\n-  de 17h30 à 20h concours d’éloquence sur le thème « La mémoire qui flanche »",
+      "end": "2026-09-20",
+      "id": "370ceb38-61a4-49c6-8a4d-93a75bf96fa3",
+      "point": [
+        44.6811,
+        0.8938
+      ],
+      "registration": false,
+      "title": "Fête du livre",
+      "town": "Monpazier",
+      "type": "Salon"
+    }
+  ],
+  "next": 60,
+  "period": "2026-09",
+  "schema": "dedi27.archives/1"
+}

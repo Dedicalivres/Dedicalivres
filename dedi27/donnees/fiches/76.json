@@ -1,0 +1,98 @@
+{
+  "events": {
+    "762141f9-1d3c-48cb-ac58-fca07a1c2f1d": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-21",
+      "description": "Venez rencontrer l'auteur et son roman qui pour moi est un coup de coeur. Idéal pour les jeunes à partir de 10 ans et jusqu'à 101 ans.",
+      "end": "2026-11-21",
+      "id": "762141f9-1d3c-48cb-ac58-fca07a1c2f1d",
+      "point": [
+        49.3833,
+        1.0909
+      ],
+      "registration": false,
+      "title": "Dédicace de Nathan Gibert littérature jeunesse",
+      "town": "Saint-Étienne-du-Rouvray",
+      "type": "Dédicace"
+    },
+    "766d62dd-a8e6-4b3c-84a4-00dc1062c83f": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-09-27",
+      "end": "2026-09-27",
+      "id": "766d62dd-a8e6-4b3c-84a4-00dc1062c83f",
+      "point": [
+        48.185,
+        -1.9534
+      ],
+      "registration": false,
+      "title": "Bande dessinée Pré en Bulles Bédée 27 septembre 2026 Bédée (35)",
+      "town": "Bédée",
+      "type": "Festival"
+    },
+    "76a6ad4f-16f4-4cea-a9ce-5a72fafab53b": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-12-12",
+      "description": "Julien Bouchez présente et dédicace « Crimes en famille » à la P’tite Boutique. Une enquête historique fondée sur des archives familiales.",
+      "end": "2026-12-12",
+      "id": "76a6ad4f-16f4-4cea-a9ce-5a72fafab53b",
+      "point": [
+        50.3785,
+        3.1004
+      ],
+      "registration": false,
+      "title": "Rencontre/dédicace Julien Bouchez",
+      "town": "Douai",
+      "type": "Dédicace"
+    },
+    "76c8c0d9-6d6e-4c48-989e-3860caf9c4dd": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Autour de son premier roman « Baya, à l'aube »",
+      "end": "2026-10-03",
+      "id": "76c8c0d9-6d6e-4c48-989e-3860caf9c4dd",
+      "point": [
+        50.6311,
+        3.0468
+      ],
+      "registration": false,
+      "title": "Rencontre avec l'autrice Malika Aït Gherbi",
+      "town": "Lille",
+      "type": "Dédicace"
+    },
+    "76e746b1-f5b1-4439-a662-f63bdc0210c6": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-05-31",
+      "description": "Bonjour à toutes et à tous, 👋\n📚L'association Arizona Events a le plaisir d’organiser son tout premier salon littéraire, le 31 mai 2026, dans la commune de Saint-Remy-en-Bouzemont-Saint-Genest-et-Isson. Un rendez-vous placé sous le signe de la découverte, du partage et de la passion des livres. \n😃 Nous aurons l'immense honneur de recevoir @Thierry de Carbonnieres, célèbre acteur dans la série \"Plus Belle la Vie\" ainsi qu'Éric Guerre qui viendra présenter son dernier roman, Les paradis perdus. Ce récit sensible et poétique entraîne les lecteurs dans un voyage intérieur entre souvenirs, quête d’inspiration et rencontres humaines marquantes. \n🌸 Quelques stands de créateurs ainsi que des produits dédiés au bien-être de la femme viendront également compléter cette belle journée, pour vous offrir un moment de découverte, de douceur et de détente. \n✨Un événement culturel inédit à ne pas manquer pour tous les habitants de la région et les passionnés de lecture.\n👉Une petite restauration sera proposée sur place. \n💜Nous vous rappelons que l'association Arizona Events s’engage dans une démarche d'information et de sensibilisation pour lutter contre les violences conjugales avec l'aide des services de la gendarmerie et d'associations locales, et par le biais d'événements organisés, nous levons des fonds pour soutenir les victimes.",
+      "end": "2026-05-31",
+      "id": "76e746b1-f5b1-4439-a662-f63bdc0210c6",
+      "point": [
+        48.625502,
+        4.648274
+      ],
+      "registration": false,
+      "title": "1er Salon du livre",
+      "town": "Saint-Remy-en-Bouzemont-Saint-Genest-et-Isson",
+      "type": "Salon"
+    },
+    "7641a0e5-a1d7-4cc2-a4ed-fc3e109e7419": {
+      "id": "7641a0e5-a1d7-4cc2-a4ed-fc3e109e7419",
+      "title": "Rencontre Andreï Kourkov — Le Chant souterrain des oiseaux",
+      "type": "Autre",
+      "area": "Normandie",
+      "country": "FR",
+      "town": "Le Havre",
+      "date": "2027-02-09",
+      "end": "2027-02-09",
+      "description": "Rencontre littéraire annoncée. De 18 h 00 à 19 h 00. Présentation du roman, entrée gratuite selon le programme.\n\nLieu : La Galerne, 148 rue Victor Hugo, 76600 Le Havre\n\nHoraire annoncé : 18:00",
+      "registration": false,
+      "venue": "La Galerne, 148 rue Victor Hugo, 76600 Le Havre",
+      "time": "18:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

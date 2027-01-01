@@ -1,0 +1,63 @@
+{
+  "events": [
+    {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-04-24",
+      "description": "Festival autour des différentes formes de romance, du 24 au 25 avril. La billetterie annonce l’ouverture samedi à 10 h et la clôture dimanche à 17 h ; horaires intermédiaires à confirmer.\n\nTarif : Entrée gratuite\n\nInscription : Certaines rencontres avec auteurs et certains ateliers nécessitent une réservation\n\nLieu : Espace Charles Trenet, 17 boulevard Aristide Briand, Salon-de-Provence\n\nHoraire annoncé : 10:00",
+      "end": "2027-04-25",
+      "id": "febfd30c-9ee9-4cf6-a4a8-9e0c9698f46d",
+      "point": [
+        43.638224,
+        5.092618
+      ],
+      "practical": "Entrée gratuite · Certaines rencontres avec auteurs et certains ateliers nécessitent une réservation",
+      "presenceVerified": false,
+      "registration": false,
+      "time": "10:00",
+      "title": "Festival Plumes de romance",
+      "town": "Salon-de-Provence",
+      "type": "Festival",
+      "venue": "Espace Charles Trenet, 17 boulevard Aristide Briand, Salon-de-Provence"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2027-07-02",
+      "description": "Festival itinérant dédié à la romance et aux rencontres entre auteurs et lecteurs. Erika Boyer annonce être l’une des marraines de la première édition, prévue du 2 au 4 juillet à Castelnau-d’Estrétefonds. Horaires, lieu détaillé et programme à confirmer.\n\nLieu : Castelnau-d’Estrétefonds, lieu exact à confirmer",
+      "end": "2027-07-04",
+      "id": "fad94a15-1230-4984-b57f-963b7955b9ea",
+      "point": [
+        43.7956,
+        1.3516
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "ROAD ROMANCE FESTIVAL",
+      "town": "Castelnau-d'Estrétefonds",
+      "type": "Festival",
+      "venue": "Castelnau-d’Estrétefonds, lieu exact à confirmer"
+    },
+    {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-09-18",
+      "description": "Un rendez-vous consacré à la romance, avec rencontres et dédicaces. La programmation détaillée reste à confirmer.\n\nLieu : Campus Sud des Métiers, 13 avenue Simone Veil, 06200 Nice\n\nEntrée payante annoncée ; prix exacts à confirmer sur la billetterie officielle.\n\nCandidatures auteurs annoncées jusqu’au 31 décembre 2026 par Dealbooks ; formulaire non accessible au contrôle.",
+      "end": "2027-09-19",
+      "id": "9855d2c1-74ea-4d13-832e-e0a6aa2810e2",
+      "point": [
+        43.679056,
+        7.20437
+      ],
+      "practical": "Entrée payante annoncée ; prix exacts à confirmer sur la billetterie officielle. · Candidatures auteurs annoncées jusqu’au 31 décembre 2026 par Dealbooks ; formulaire non accessible au contrôle.",
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Salon Azur Romance",
+      "town": "Nice",
+      "type": "Salon",
+      "venue": "Campus Sud des Métiers, 13 avenue Simone Veil, 06200 Nice"
+    }
+  ],
+  "period": "avenir",
+  "schema": "dedi27.profil/1"
+}

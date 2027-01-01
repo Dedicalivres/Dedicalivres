@@ -1,0 +1,174 @@
+{
+  "events": {
+    "2d233575-f7dd-4170-bacf-b3682b9baf53": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-03-07",
+      "description": "Le 19e salon réunit des écrivains d’Auvergne et d’autres régions. L’annonce prévoit 35 à 40 auteurs ; liste nominative et horaires à paraître.\n\nLieu : Espace Jean-Dubessay, rue de la Croix des Barres, 03700 Bellerive-sur-Allier",
+      "end": "2027-03-07",
+      "id": "2d233575-f7dd-4170-bacf-b3682b9baf53",
+      "registration": false,
+      "title": "Les Plumes d’Auvergne – 19e salon du livre",
+      "town": "Bellerive-sur-Allier",
+      "type": "Salon",
+      "venue": "Espace Jean-Dubessay, rue de la Croix des Barres, 03700 Bellerive-sur-Allier"
+    },
+    "2d2a924b-06bb-4bd7-9146-b5f80c3b7bf8": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2027-10-10",
+      "description": "Rencontre littéraire réunissant plus de quarante écrivains, illustrateurs et éditeurs selon l’annonce de Normandie Livre & Lecture. Les horaires sont à confirmer : deux annonces du même jour divergent.\n\nLieu : Salle polyvalente, 2 Bois Héron, Quibou\n\nEntrée gratuite annoncée par l’agenda régional.",
+      "end": "2027-10-10",
+      "id": "2d2a924b-06bb-4bd7-9146-b5f80c3b7bf8",
+      "practical": "Entrée gratuite annoncée par l’agenda régional.",
+      "registration": false,
+      "title": "Salon Livres en vadrouille",
+      "town": "Quibou",
+      "type": "Salon",
+      "venue": "Salle polyvalente, 2 Bois Héron, Quibou"
+    },
+    "2d30dca3-fde8-4d93-80d3-cf4a17070b26": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-10-16",
+      "description": "Au croisement des études littéraires et de la pensée politique, cette enquête conduit de Maurice Barrès à Rousseau et de Stendhal à Philippe Sollers. Discussion et signature.",
+      "end": "2026-10-16",
+      "id": "2d30dca3-fde8-4d93-80d3-cf4a17070b26",
+      "point": [
+        48.8589,
+        2.347
+      ],
+      "registration": false,
+      "title": "L'auteur Alexandre de Vitry présente son essai « Seul contre tous : Histoire de l'individualisme littéraire »",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "2d3bbcba-e3dd-4922-bcb9-53b30eff8192": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2027-02-12",
+      "description": "Bertrand Legendre présente son premier roman noir, Havre d’enfer, lors d’une rencontre à La Galerne.\n\nLieu : Librairie La Galerne, 148 rue Victor Hugo, 76600 Le Havre\n\nHoraire annoncé : 18:00",
+      "end": "2027-02-12",
+      "id": "2d3bbcba-e3dd-4922-bcb9-53b30eff8192",
+      "point": [
+        49.491629,
+        0.108795
+      ],
+      "registration": false,
+      "time": "18:00",
+      "title": "Rencontre avec Bertrand Legendre – Havre d’enfer",
+      "town": "Le Havre",
+      "type": "Autre",
+      "venue": "Librairie La Galerne, 148 rue Victor Hugo, 76600 Le Havre"
+    },
+    "2d51bab7-a80d-4ef7-97fd-a35fc767d5a0": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-05-22",
+      "description": "Fête du livre organisée par la bibliothèque de Breil-sur-Roya. Rencontres avec des auteurs, libraires et éditeurs, ateliers, conférences et spectacle diffusé sur Radio Fréquence Méditerranée.\n\nLieu : Espace de loisirs du tour du lac, place Biancheri, 06540 Breil-sur-Roya",
+      "end": "2027-05-22",
+      "id": "2d51bab7-a80d-4ef7-97fd-a35fc767d5a0",
+      "registration": false,
+      "title": "Les Mots au fil de l’eau – Fête du livre",
+      "town": "Breil-sur-Roya",
+      "type": "Salon",
+      "venue": "Espace de loisirs du tour du lac, place Biancheri, 06540 Breil-sur-Roya"
+    },
+    "2d6a656f-c1eb-44f4-b95e-4d0394d81c54": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-09-03",
+      "description": "Un événement littéraire incontournable de la région ! Avec des auteurs régionaux, nationaux et internationaux.\nDes expositions et un café littéraire ponctueront deux journées de dédicaces sous les platanes…\n\nCette année l'Arménie est l'inspiratrice et le fil rouge de la programmation 2026.\nLa littérature arménienne naît officiellement au début du Ve siècle avec l’invention de l’alphabet arménien, qui permet la traduction de la Bible et marque le début d’une riche production religieuse et histori",
+      "end": "2026-09-06",
+      "id": "2d6a656f-c1eb-44f4-b95e-4d0394d81c54",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "Salon Littéraire du Pays d'Aix 37ème édition à  Fuveau  - Salon",
+      "town": "Fuveau",
+      "type": "Salon"
+    },
+    "2d8f1a1f-6a67-4418-ad5e-fba954780d78": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-20",
+      "description": "Rencontre/dédicace avec Johana Gustawsson - autrice de polars reconnue sur la scène internationale, dans le cadre du festival « Les Boréales ».\nRendez-vous à 18h à la librairie L’OCEP à Coutances.",
+      "end": "2026-11-20",
+      "id": "2d8f1a1f-6a67-4418-ad5e-fba954780d78",
+      "point": [
+        49.0552,
+        -1.4451
+      ],
+      "registration": false,
+      "title": "Rencontre / dédicace avec Johana Gustawsson",
+      "town": "Coutances",
+      "type": "Dédicace"
+    },
+    "2dbc246a-223a-4d6a-a1b1-dde4fe5e6d87": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-12",
+      "description": "Christelle Bakima Poundza présente son essai Aya pour l'exemple : Portrait d'une France aux rêves illimités, paru aux éditions du Seuil. Rencontre suivie d'une dédicace.\n\nLe 12/11/2026 de 19 h à 21 h.\nLieu : Librairie Calypso, 32 rue Gassendi, 75014 Paris.\nVisuel : photographie d'ambiance sous licence Unsplash, non fournie par l'organisateur.",
+      "end": "2026-11-12",
+      "id": "2dbc246a-223a-4d6a-a1b1-dde4fe5e6d87",
+      "point": [
+        48.8343202466303,
+        2.32626631074056
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Christelle Bakima Poundza — Aya pour l'exemple",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "2dbd5867-aa26-46f1-a924-71380194bbd2": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-02-18",
+      "description": "Rencontre avec Marie Darrieussecq autour de son nouveau roman Cracher dans l’océan, annoncée par P.O.L.\n\nLieu : Librairie Passages, 11 rue de Brest, 69002 Lyon\n\nHoraire annoncé : 19:00",
+      "end": "2027-02-18",
+      "id": "2dbd5867-aa26-46f1-a924-71380194bbd2",
+      "point": [
+        45.763939,
+        4.833323
+      ],
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre avec Marie Darrieussecq – Cracher dans l’océan",
+      "town": "Lyon",
+      "type": "Autre",
+      "venue": "Librairie Passages, 11 rue de Brest, 69002 Lyon"
+    },
+    "2dd11384-cfe8-4659-bcf5-4346f069a0ce": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-09-12",
+      "end": "2026-09-13",
+      "id": "2dd11384-cfe8-4659-bcf5-4346f069a0ce",
+      "point": [
+        47.5802,
+        -2.9592
+      ],
+      "registration": false,
+      "title": "Bande dessinée Festival Loc'k en bulles 12 septembre 2026 au 13 septembre 2026 Locmariaquer (56)",
+      "town": "Locmariaquer",
+      "type": "Festival"
+    },
+    "2dd5f2dd-0c40-4df9-9c16-c215e7bca9f9": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-07",
+      "description": "Rencontre avec Boualem Sansal autour de son ouvrage La possibilité d’un miracle.\n\nLieu : Librairie Au Bonheur des Livres, 52 rue des Dames",
+      "end": "2027-01-07",
+      "id": "2dd5f2dd-0c40-4df9-9c16-c215e7bca9f9",
+      "point": [
+        48.883883,
+        2.321506
+      ],
+      "registration": false,
+      "title": "Rencontre avec Boualem Sansal – La possibilité d’un miracle",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Au Bonheur des Livres, 52 rue des Dames"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

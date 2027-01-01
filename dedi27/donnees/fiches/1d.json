@@ -1,0 +1,71 @@
+{
+  "events": {
+    "1d58c5f5-fa88-47c1-be23-04a84d2ee6d6": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-07-30",
+      "description": "Rencontre avec Florence Delaunay, autrice du livre \"Le secret de l'île\".",
+      "end": "2026-07-30",
+      "id": "1d58c5f5-fa88-47c1-be23-04a84d2ee6d6",
+      "point": [
+        43.9287,
+        -1.2195
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicaces avec Florence Delaunay",
+      "town": "Linxe",
+      "type": "Dédicace"
+    },
+    "1da2e8c9-ff12-49f2-82e7-fc3143fe4a66": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-07-19",
+      "description": "Créatrice des célèbres Triplés depuis 1983, Nicole Lambert fait rire et rêver les enfants depuis plus de quarante ans à travers ses albums et ses dessins animés, désormais diffusés sur France 5. Elle sera présente à l'Office de Tourisme et d'Attractivité de Trouville-sur-Mer le dimanche 19 juillet pour une séance dédicace en famille.\n\nL'occasion de rencontrer l'autrice, de lui faire dédicacer ses ouvrages et de partager un moment autour de personnages qui ont accompagné des générations de jeunes lecteurs. Les livres sont en vente sur place à l'Office de Tourisme.\n\nInfos pratiques\n– Date : dimanche 19 juillet 2026\n– Horaires : 11 h – 13 h\n– Lieu : Office de Tourisme et d'Attractivité de Trouville-sur-Mer\n– Entrée libre\n– Livres en vente sur place",
+      "end": "2026-07-19",
+      "id": "1da2e8c9-ff12-49f2-82e7-fc3143fe4a66",
+      "point": [
+        49.3726,
+        0.1034
+      ],
+      "registration": false,
+      "title": "Séance dédicace avec Nicole Lambert",
+      "town": "Trouville-sur-Mer",
+      "type": "Dédicace"
+    },
+    "1dbf5d5a-c699-4102-8720-b918db1afc51": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-03",
+      "description": "Je serai en dédicace à la librairie Le Livre et la Plume (Concarneau), le vendredi 3 juillet, de 10h à 13h.\n\nJe présenterai mes deux livres :\n• Performants, un roman d'anticipation sur les conséquences du dépassement de soi.\n• La Nuit des Taille-Crayons, un recueil de douze nouvelles sur les dérives de la modernité.\n\nMots clés : science-fiction, dystopie, hiérarchie sociale, dépassement de soi, burnout, dérives idéologiques.",
+      "end": "2026-07-03",
+      "id": "1dbf5d5a-c699-4102-8720-b918db1afc51",
+      "point": [
+        47.8977,
+        -3.8993
+      ],
+      "registration": false,
+      "title": "Dylan Heskin en dédicace au Livre et la Plume (Concarneau)",
+      "town": "Concarneau",
+      "type": "Dédicace"
+    },
+    "1dd126f7-0158-47e5-98ce-c18e5a7e48bc": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-15",
+      "description": "Rencontre littéraire en librairie. Fin annoncée à 22h00.\n\nLieu : Librairie L’Atelier, 2 bis rue du Jourdain\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-15",
+      "id": "1dd126f7-0158-47e5-98ce-c18e5a7e48bc",
+      "point": [
+        48.874199,
+        2.389644
+      ],
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre autour du n°35 de la revue Nioques – Hommage à Jean-Marie Gleize",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

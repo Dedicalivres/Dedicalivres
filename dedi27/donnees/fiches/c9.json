@@ -1,0 +1,152 @@
+{
+  "events": {
+    "c91ca7c7-50a6-49e1-8de4-3eca192e1acb": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-09-19",
+      "description": "L’association Les sacres qui pétillent organise dans les salles annexes du temple un salon du livre régional avec 25 auteurs.",
+      "end": "2026-09-20",
+      "id": "c91ca7c7-50a6-49e1-8de4-3eca192e1acb",
+      "point": [
+        49.2535,
+        4.0551
+      ],
+      "registration": false,
+      "title": "Salon du livre régional",
+      "town": "Reims",
+      "type": "Salon"
+    },
+    "c940fddc-2605-4591-9839-39efa9599918": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-07",
+      "description": "12e édition de la Y/CON, convention des homo-fictions, les samedi 7 et dimanche 8 novembre 2026, de 9 h 30 à 18 h, Paris Montreuil Expo, 128 rue de Paris, 93100 Montreuil. Romans, BD, mangas et œuvres de fiction queer, rencontres d'auteurs, interviews, dédicaces, tables rondes et stands d'édition. Payant : billets nominatifs et contrôle d'identité, interdit aux moins de 14 ans (conditions d'accès spécifiques pour les mineurs de 14 à 17 ans). En vente sur place sous réserve de disponibilité : samedi 20 €, dimanche 18 €. Source : y-con-france.com (horaires et billetterie). Point carte du même centre d'exposition que le SLPJ.\n\nDédicaces sur le stand Spark Publishing : retrouvez Thomas Andrew et Sebastian Bernadotte, coauteurs du roman « Le mystère du mangeur d’âmes » (Les Mystères fantastiques de Paris), au stand n° 10, allée du Panjecteur. Leur présence est annoncée les 7 et 8 novembre 2026. Les visuels communiqués mentionnent des créneaux de 11 h à 12 h et de 14 h à 15 h pour l’un des auteurs ; les jours et l’attribution précise de ces créneaux restent à confirmer.",
+      "end": "2026-11-08",
+      "id": "c940fddc-2605-4591-9839-39efa9599918",
+      "point": [
+        48.856422,
+        2.425843
+      ],
+      "registration": false,
+      "title": "Y/CON 12 — Salon des homo-fictions",
+      "town": "Montreuil",
+      "type": "Salon"
+    },
+    "c9433940-01ce-4057-bde3-babc9b762874": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Troisième Salon du livre d’automne organisé par l’ASCL, samedi 14 novembre 2026 de 10 h à 18 h à la Salle des Granges, Saint-Jean-de-Védas (34430). Rencontres avec écrivains régionaux, littérature jeunesse, BD, fantasy, thrillers et romans ; conférences, débats, animations musicales et petite restauration. Entrée libre. Sources : affiche du 30 octobre 2026 et agenda officiel de la mairie. Coordonnées de la commune.",
+      "end": "2026-11-14",
+      "id": "c9433940-01ce-4057-bde3-babc9b762874",
+      "point": [
+        43.5756988525,
+        3.82667994499
+      ],
+      "registration": false,
+      "title": "3e Salon du livre de Saint-Jean-de-Védas",
+      "town": "Saint-Jean-de-Védas",
+      "type": "Salon"
+    },
+    "c9434ee5-e6f0-448f-89c0-21b723f9c537": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "L'illustratrice Floriane Abello dédicace à Millepages Jeunesse BD à l'occasion de la parution de son imagier Neige.\n\nDate : 14/11/2026 ; horaire annoncé : 10 h 30 à 12 h 30.\nLieu : Millepages Jeunesse BD, 174 rue de Fontenay, 94300 Vincennes.\nIllustration d'ambiance générique (pas une affiche officielle), photographie Elin Melaas, licence Unsplash.",
+      "end": "2026-11-14",
+      "id": "c9434ee5-e6f0-448f-89c0-21b723f9c537",
+      "point": [
+        48.848586,
+        2.434251
+      ],
+      "registration": false,
+      "title": "Dédicace jeunesse avec Floriane Abello — Neige",
+      "town": "Vincennes",
+      "type": "Dédicace"
+    },
+    "c97d08c2-5cd5-4fa2-886f-417d2484462e": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-18",
+      "description": "Linda Percheron participera au 6e Salon du livre de Berric le dimanche 18 octobre 2026, de 10 h à 18 h, à la salle Le Verger.\n\nElle y rencontrera les lecteurs autour de son premier roman jeunesse, Le Colosse de l’Île-aux-Moines – Lande de Légende, destiné aux lecteurs à partir de 10 ans.\n\nCe premier tome mêle aventure, mystère, amitié et légendes bretonnes, à partir de lieux réels, de leur histoire et de leur patrimoine.\n\nAutrice et fondatrice de la maison d’édition indépendante Take a Breizh, Linda Percheron sera présente pour échanger avec les visiteurs et dédicacer son roman.\n\nEntrée libre.",
+      "end": "2026-10-18",
+      "id": "c97d08c2-5cd5-4fa2-886f-417d2484462e",
+      "point": [
+        47.6392,
+        -2.5324
+      ],
+      "registration": false,
+      "title": "Salon du livre de Berric – Linda Percheron",
+      "town": "Berric",
+      "type": "Salon"
+    },
+    "c995ea23-528f-4c13-a795-d30f029dea27": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-11-19",
+      "description": "Jeudi 19 novembre 2026 de 18 h 45 à 19 h 45, rencontre avec l'écrivain colombien Juan Gabriel Vásquez autour de « Les noms de Feliza », dans le cadre du festival Lettres du monde. Médiathèque La Source, place Gambetta, 33110 Le Bouscat. Entrée libre, organisé par la médiathèque en partenariat avec Lettres du monde.",
+      "end": "2026-11-19",
+      "id": "c995ea23-528f-4c13-a795-d30f029dea27",
+      "point": [
+        44.86582,
+        -0.6007
+      ],
+      "registration": false,
+      "title": "Rencontre avec Juan Gabriel Vásquez — Les noms de Feliza",
+      "town": "Le Bouscat",
+      "type": "Rencontre"
+    },
+    "c99935e2-7f92-4a89-a772-bd217336143d": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-27",
+      "description": "Dans le cadre de La Voix des Indés, Joël Cornuault et Julien Starck échangent sur les manières de parcourir et d’imaginer l’espace. Rencontre de 16 h 30 à 17 h 45 en accès libre. Le programme municipal indique un lieu accessible aux personnes à mobilité réduite.\n\nLieu : Médiathèque Hélène Berr, 70 rue de Picpus, 75012 Paris\n\nHoraire annoncé : 16:30",
+      "end": "2027-02-27",
+      "id": "c99935e2-7f92-4a89-a772-bd217336143d",
+      "point": [
+        48.842541,
+        2.397477
+      ],
+      "practical": "Tarif annoncé : Gratuit. Entrée libre Lieu PMR et accessible aux personnes déficientes mentales ; pas de LSF ni accessibilité auditive/visuelle annoncée",
+      "registration": false,
+      "time": "16:30",
+      "title": "Allant vers – Qu’est-ce que s’orienter dans l’enthousiasme ?",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Médiathèque Hélène Berr, 70 rue de Picpus, 75012 Paris"
+    },
+    "c9f4ff43-f22b-4d70-a5e0-303c55952f26": {
+      "area": "Genève",
+      "country": "CH",
+      "date": "2027-02-10",
+      "description": "Soirée littéraire de la Société Genevoise des Écrivaines et des Écrivains avec Francisco Arenas Farauste et Harry Koumrouyan. À la Maison Dufour, à partir de 18 h 30.\n\nLieu : Maison Dufour, 9A rue des Contamines, 1206 Genève, Suisse\n\nHoraire annoncé : 18:30",
+      "end": "2027-02-10",
+      "id": "c9f4ff43-f22b-4d70-a5e0-303c55952f26",
+      "point": [
+        46.1962966919,
+        6.1576581001
+      ],
+      "registration": false,
+      "time": "18:30",
+      "title": "Soirée littéraire avec Francisco Arenas Farauste et Harry Koumrouyan",
+      "town": "Genève",
+      "type": "Autre",
+      "venue": "Maison Dufour, 9A rue des Contamines, 1206 Genève, Suisse"
+    },
+    "c98072e6-dcf4-433e-8ad1-b51b5073f5af": {
+      "id": "c98072e6-dcf4-433e-8ad1-b51b5073f5af",
+      "title": "Café littéraire avec Floriane Joseph",
+      "type": "Autre",
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "town": "Lille",
+      "date": "2027-01-19",
+      "end": "2027-01-19",
+      "description": "Rencontre tout public avec la poétesse et romancière Floriane Joseph, dans le cycle Escales des lettres. Réservation auprès de l’organisateur. Fin, tarif et dédicace non annoncés.\n\nLieu : La Chouette Librairie, 72 rue de l’Hôpital Militaire, 59800 Lille\n\nHoraire annoncé : 19:00",
+      "registration": false,
+      "venue": "La Chouette Librairie, 72 rue de l’Hôpital Militaire, 59800 Lille",
+      "time": "19:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

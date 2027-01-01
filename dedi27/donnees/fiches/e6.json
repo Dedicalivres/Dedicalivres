@@ -1,0 +1,73 @@
+{
+  "events": {
+    "e68f6c87-d55c-4bfe-b6e0-46d8415dd5a3": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2027-02-13",
+      "description": "Festival de bande dessinée avec rencontres, dédicaces et concours de dessin amateur. Entrée gratuite ; pause des auteurs le dimanche de 12 h 30 à 13 h 30, remise des prix à 17 h 30. Salle accessible aux personnes à mobilité réduite.\n\nLieu : Salle Calonna, avenue Laffon de Ladebat, 49290 Chalonnes-sur-Loire\n\nHoraire annoncé : 14:00–19:00 samedi ; 10:00–18:00 dimanche",
+      "end": "2027-02-14",
+      "id": "e68f6c87-d55c-4bfe-b6e0-46d8415dd5a3",
+      "registration": false,
+      "time": "14:00",
+      "title": "Bulles en Loire – festival de bande dessinée",
+      "town": "Chalonnes-sur-Loire",
+      "type": "Festival",
+      "venue": "Salle Calonna, avenue Laffon de Ladebat, 49290 Chalonnes-sur-Loire"
+    },
+    "e6d0c257-3840-4182-a4b3-d39a9f6c6794": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-22",
+      "description": "Rencontre avec Sébastien Baudoin autour de Julien Gracq, Le rivage du style, de 19 h 30 à 21 h. Inscription proposée sur l’annonce Librest (compte requis).\n\nLieu : Librairie Atout Livre, 203 bis avenue Daumesnil, 75012 Paris\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-22",
+      "id": "e6d0c257-3840-4182-a4b3-d39a9f6c6794",
+      "point": [
+        48.838987,
+        2.397827
+      ],
+      "practical": "Inscription proposée via Librest (compte requis)",
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre avec Sébastien Baudoin autour de Julien Gracq – Le rivage du style",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Atout Livre, 203 bis avenue Daumesnil, 75012 Paris"
+    },
+    "e6f70814-10cf-4d9e-8e97-65835c148249": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2027-02-27",
+      "description": "Cinquième édition de Médiévalivres, salon biennal proposé par Agneaux Médiévales. Une trentaine d’auteurs, illustrateurs et éditeurs sont attendus, avec un accent sur les Vikings et les Normands, des dédicaces de BD et des artisans. Entrée gratuite. Ouverture samedi à 14 h ; fin dimanche à 18 h. Horaires intermédiaires à confirmer.\n\nLieu : Salle des fêtes, 7 rue de la Petite Falaise, 50180 Agneaux\n\nHoraire annoncé : 14:00",
+      "end": "2027-02-28",
+      "id": "e6f70814-10cf-4d9e-8e97-65835c148249",
+      "point": [
+        49.114261,
+        -1.115299
+      ],
+      "practical": "Gratuit",
+      "registration": true,
+      "registrationEnd": "2027-02-28",
+      "registrationOpen": "2027-02-27",
+      "time": "14:00",
+      "title": "Médiévalivres, salon du livre médiéval et fantastique",
+      "town": "Agneaux",
+      "type": "Salon",
+      "venue": "Salle des fêtes, 7 rue de la Petite Falaise, 50180 Agneaux"
+    },
+    "e625a91b-a74f-467f-976a-e49f03b6160d": {
+      "id": "e625a91b-a74f-467f-976a-e49f03b6160d",
+      "title": "Dédicace Marcus Malte — Le garçon",
+      "type": "Dédicace",
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "town": "Eybens",
+      "date": "2027-01-22",
+      "end": "2027-01-22",
+      "description": "Dédicace dès 18 h, rencontre de 18 h 30 à 19 h 30 ; à partir de 14 ans, entrée libre dans la limite des places disponibles. Lecture musicale distincte à 20 h à l’Odyssée.\n\nLieu : Médiathèque, Espace culturel Odyssée, 89 avenue Jean Jaurès, 38320 Eybens\n\nHoraire annoncé : 18:00",
+      "registration": false,
+      "venue": "Médiathèque, Espace culturel Odyssée, 89 avenue Jean Jaurès, 38320 Eybens",
+      "time": "18:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

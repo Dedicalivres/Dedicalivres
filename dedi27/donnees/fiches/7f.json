@@ -1,0 +1,97 @@
+{
+  "events": {
+    "7f6d4b92-ee7c-46aa-b4dd-e576cab3dfbd": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-03-07",
+      "description": "Première édition du festival consacré à l’auto-édition, au Pôle culturel du Roudour, de 10 h à 18 h. Rencontres avec les auteurs indépendants, dédicaces, ateliers et échanges avec les professionnels du livre.",
+      "end": "2026-03-07",
+      "id": "7f6d4b92-ee7c-46aa-b4dd-e576cab3dfbd",
+      "point": [
+        48.574,
+        -3.844
+      ],
+      "registration": false,
+      "title": "Festival À la page ! – Rendez-vous des artisans de l’auto-édition",
+      "town": "Saint-Martin-des-Champs",
+      "type": "Festival"
+    },
+    "7f8038aa-8595-45ed-ac01-527f9fc2127d": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-07-31",
+      "description": "Amène ton livre est un événement dédié aux amateurs de dark romance, de romantasy, de fantasy et de science-fiction.\n\nLes visiteurs peuvent rencontrer des auteurs, faire dédicacer leurs ouvrages et participer à de nombreuses animations, parmi lesquelles des ateliers, de la peinture sur figurines ou encore une initiation aux jeux de rôle.\n\nPensé comme un moment de partage entre passionnés, ce rendez-vous invite chacun à échanger autour de ses lectures favorites et à découvrir de nouveaux univers littéraires.",
+      "end": "2026-07-31",
+      "id": "7f8038aa-8595-45ed-ac01-527f9fc2127d",
+      "point": [
+        42.9686,
+        0.1298
+      ],
+      "registration": false,
+      "title": "Amène ton livre à Bagnères-de-Bigorre",
+      "town": "Bagnères-de-Bigorre",
+      "type": "Festival"
+    },
+    "7f8e4955-136c-489a-b001-67ace003d759": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-12-06",
+      "description": "Camille Chardonnier sera présente au marché de Noël de Jarny, place Génot. Le marché se tient de 10 h à 18 h.",
+      "end": "2026-12-06",
+      "id": "7f8e4955-136c-489a-b001-67ace003d759",
+      "point": [
+        49.1491,
+        5.8739
+      ],
+      "registration": false,
+      "title": "Marché de Noël",
+      "town": "Jarny",
+      "type": "Dédicace"
+    },
+    "7fde851c-90e1-4326-b332-9b0f88c5df06": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Le Webtoon, format BD venu de Corée, cartonne chez les ados. Découvrez Colossale (Diane Truc & Rutile), best-seller passé au papier chez Jungle. Rencontre, vente et dédicaces avec l'autrice.",
+      "end": "2026-11-14",
+      "id": "7fde851c-90e1-4326-b332-9b0f88c5df06",
+      "point": [
+        47.2382,
+        -1.5603
+      ],
+      "registration": false,
+      "title": "Rencontre avec Diane Truc",
+      "town": "Nantes",
+      "type": "Dédicace"
+    },
+    "7fe81c77-5de5-44b9-9cb8-ca57ac9f9734": {
+      "id": "7fe81c77-5de5-44b9-9cb8-ca57ac9f9734",
+      "title": "Dédicace Nina Cataldo (Nina Story) — Fabio",
+      "type": "Dédicace",
+      "area": "Genève",
+      "country": "CH",
+      "town": "Vernier",
+      "date": "2027-05-08",
+      "end": "2027-05-08",
+      "description": "Séance de signature de 14 h à 17 h autour de Fabio, sur inscription et dans la limite des places disponibles. Lien d’inscription annoncé à venir ; tarif non précisé.\n\nLieu : Fnac Genève-Balexert, avenue Louis-Casaï 27, 1214 Vernier (adresse postale 1211 Genève)\n\nHoraire annoncé : 14:00",
+      "registration": false,
+      "venue": "Fnac Genève-Balexert, avenue Louis-Casaï 27, 1214 Vernier (adresse postale 1211 Genève)",
+      "time": "14:00"
+    },
+    "7f9f0ca4-58eb-4841-8365-d49acc46c4c6": {
+      "id": "7f9f0ca4-58eb-4841-8365-d49acc46c4c6",
+      "title": "Dédicace de Magali Lafourcade — Ingérences",
+      "type": "Dédicace",
+      "area": "Île-de-France",
+      "country": "FR",
+      "town": "Paris",
+      "date": "2027-01-13",
+      "end": "2027-01-13",
+      "description": "Séance de dédicace annoncée. De 19 h 00 à 21 h 00. Inscription proposée par la librairie.\n\nLieu : Ici Librairie, 25 boulevard Poissonnière, 75002 Paris\n\nHoraire annoncé : 19:00",
+      "registration": false,
+      "venue": "Ici Librairie, 25 boulevard Poissonnière, 75002 Paris",
+      "time": "19:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

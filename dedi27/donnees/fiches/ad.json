@@ -1,0 +1,87 @@
+{
+  "events": {
+    "ad1c1061-45ff-431a-9d3f-1fd27c792d78": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-06-27",
+      "description": "Pour sa 15e édition, le Salon du Roman Historique de Levallois, rendez-vous estival incontournable, se tiendra les 27 et 28 juin au coeur du Parc de la Planchette, avec plus d’une centaine d’auteurs en littérature générale, près d’une trentaine en jeunesse et une vingtaine en bande dessinée. Deux jours bucoliques de dédicaces, rencontres, conférences, prix des lecteurs et ateliers… sous la présidence d’Adélaïde de Clermont-Tonnerre, lauréate du Grand Prix du roman de l’Académie française et du Prix Renaudot 2025. En partenariat avec quatre librairies levalloisiennes, Les Beaux Titres, Sevezen, Bulles de Salon et CharlyLit, il y en aura pour tous les lecteurs, petits et grands, érudits ou néophytes, passionnés ou occasionnels. Et pour prolonger le plaisir, des transats de lecture à l’ombre des marronniers invitent à la détente entre deux découvertes. Des aventures à lire sur place… ou à emporter ! Bonne lecture à tous.",
+      "end": "2026-06-28",
+      "id": "ad1c1061-45ff-431a-9d3f-1fd27c792d78",
+      "point": [
+        48.8946,
+        2.2874
+      ],
+      "registration": false,
+      "title": "15 eme salon du roman historique de Levallois",
+      "town": "Levallois-Perret",
+      "type": "Salon"
+    },
+    "ad1d981e-85d0-4cff-b928-2b9f6b69024b": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-09",
+      "description": "Rencontre et dédicace avec le photoreporter Patrick Chauvel autour de son livre Éclats de guerre (Calmann-Lévy). Réservation proposée par l'organisateur via Eventbrite : https://www.eventbrite.fr/e/rencontre-et-dedicace-avec-patrick-chauvel-tickets-2003618486830\n\nLe 09/11/2026 de 19 h à 21 h.\nLieu : Ici Librairie, 25 boulevard Poissonnière, 75002 Paris.\n\nCrédit image : Ji-Elle — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Page de description : https://commons.wikimedia.org/wiki/File:Patrick_Chauvel-Salon_du_livre_en_Bretagne_2012.jpg. Portrait de Patrick Chauvel au Salon du livre en Bretagne en 2012, non photographie de l'événement parisien de 2026. Image source non modifiée.",
+      "end": "2026-11-09",
+      "id": "ad1d981e-85d0-4cff-b928-2b9f6b69024b",
+      "point": [
+        48.8711917,
+        2.3438479
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Patrick Chauvel — Éclats de guerre",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "ad560044-5620-4f38-b8e4-d595c3730f69": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Le jeudi 5 novembre à la mairie de Foix (Ariège), je donnerai une conférence à 20h30, autour du livre Florilangues. Cet ouvrage collectif regroupe 35 textes littéraires issus de 16 langues dites \"régionales\", avec leurs traductions en français ainsi qu'une mise en contexte. Il est préfacé par l'académicienne Barbara Cassin et le linguiste Bernard Cerquiglini, et a été conçu par le collectif Pour les littératures en langues régionales à l'école, dont je suis le coordonnateur. Une séance de dédicaces suivra la conférence et les échanges avec le public. Organisé par l'Université Populaire du Pays de Foix.",
+      "end": "2026-11-05",
+      "id": "ad560044-5620-4f38-b8e4-d595c3730f69",
+      "point": [
+        42.9701,
+        1.609
+      ],
+      "registration": false,
+      "title": "Conférence sur Florilangues",
+      "town": "Foix",
+      "type": "Dédicace"
+    },
+    "ade1bdca-c169-48cd-b640-08c17a94d5c8": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-08-07",
+      "description": "Au pied du massif des Fiz et face au Mont-Blanc, le Salon International du Livre de Montagne est un événement phare de l'été, temps fort de rencontres et d’échanges, de découvertes, de frissons ou de joie partagée.",
+      "end": "2026-08-09",
+      "id": "ade1bdca-c169-48cd-b640-08c17a94d5c8",
+      "point": [
+        45.9579,
+        6.7507
+      ],
+      "registration": false,
+      "title": "Salon international du livre - 36ème édition",
+      "town": "Passy",
+      "type": "Salon"
+    },
+    "adffd92b-9bea-4efe-9d82-65f47e98f962": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2027-03-20",
+      "description": "Salon régional réunissant auteurs et éditeurs de différents genres : roman, polar, histoire, BD, poésie et autres ouvrages. La mairie annonce environ 70 participants, les 20 et 21 mars 2027. Entrée libre. Horaires de cette édition à confirmer.\n\nLieu : Salle des fêtes, 1 avenue de l’Hôtel de Ville, 41600 Lamotte-Beuvron",
+      "end": "2027-03-21",
+      "id": "adffd92b-9bea-4efe-9d82-65f47e98f962",
+      "point": [
+        47.599031,
+        2.023456
+      ],
+      "practical": "Entrée libre et gratuite ; Acceslibre signale des places de stationnement adaptées au lieu.",
+      "registration": false,
+      "title": "Printemps des livres en Sologne",
+      "town": "Lamotte-Beuvron",
+      "type": "Salon",
+      "venue": "Salle des fêtes, 1 avenue de l’Hôtel de Ville, 41600 Lamotte-Beuvron"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

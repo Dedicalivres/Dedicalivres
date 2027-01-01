@@ -1,0 +1,198 @@
+{
+  "events": {
+    "a52ae7ae-879c-4ac0-b24d-f6afa194e8e1": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-08-27",
+      "description": "Le temps d'une matinée, la librairie itinérante La Semeuse de mots a l'honneur de recevoir Antoine Tricot dans le cadre de la parution de son dernier livre \"9-3 : une Histoire plurielle de la Seine-Saint-Denis\" (Éditions du Seuil).",
+      "end": "2026-08-27",
+      "id": "a52ae7ae-879c-4ac0-b24d-f6afa194e8e1",
+      "point": [
+        44.9069,
+        4.6443
+      ],
+      "registration": false,
+      "title": "Rencontre avec l'auteur Antoine Tricot (séance de dédicaces)",
+      "town": "Vernoux-en-Vivarais",
+      "type": "Dédicace"
+    },
+    "a538cb08-414c-4cdd-a5a2-cf83805597ac": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-13",
+      "description": "Rencontre avec Marie HL autour de son deuxième ouvrage Les Cailloux, paru chez Abrapalabra en 2026, abordant les traces de la violence et la transmission à travers des voix féminines.\n\nDate : 13/11/2026 ; horaire : à partir de 19 h 30.\nLieu : Librairie Le Nouvel Équipage, 104 rue Alexandre-Dumas, 75020 Paris.\nVisuel : photographie d'ambiance NON officielle, sans lien avec les participants ou l'affiche de l'événement.",
+      "end": "2026-11-13",
+      "id": "a538cb08-414c-4cdd-a5a2-cf83805597ac",
+      "point": [
+        48.855284,
+        2.39962
+      ],
+      "registration": false,
+      "title": "Rencontre avec Marie HL — Les Cailloux",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "a54bc69a-2fa3-4cba-a2ee-b133081227dc": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2027-04-24",
+      "description": "Rencontres d’écrivains, lecteurs et vignerons autour de la littérature et du vin. Samedi 14h30–19h, dimanche 10h–18h. Programme détaillé et réservations auprès de l’organisateur.\n\nInscription : Lien organisateur depuis la page du Dôme\n\nAccessibilité : Accès PMR du théâtre : 18 rue Molière ; modalités des autres espaces à confirmer\n\nLieu : Théâtre Le Dôme, place de la République, Saumur (accès PMR 18 rue Molière)\n\nHoraire annoncé : 14:30",
+      "end": "2027-04-25",
+      "id": "a54bc69a-2fa3-4cba-a2ee-b133081227dc",
+      "point": [
+        47.260686,
+        -0.076423
+      ],
+      "practical": "Lien organisateur depuis la page du Dôme · Accès PMR du théâtre : 18 rue Molière ; modalités des autres espaces à confirmer",
+      "registration": false,
+      "time": "14:30",
+      "title": "Journées nationales du Livre et du Vin — 31e édition",
+      "town": "Saumur",
+      "type": "Salon",
+      "venue": "Théâtre Le Dôme, place de la République, Saumur (accès PMR 18 rue Molière)"
+    },
+    "a55c7245-4b13-40a4-bb1c-142ab4d30f38": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-10-19",
+      "description": "La rencontre débutera par une \"Lecture à voix nue\" au cours de laquelle Valentine Goby lira quelques extraits de ses romans, choisis pour illustrer le thème du festival 2026 : Résistances, organisé par l'Association des librairies indépendantes d'Occitanie. L'entretien qui suivra permettra d'évoquer certaines formes de résistance, présentes dans les livres de cette autrice passionnée par l'histoire et la transmission : résistance au racisme, au nazisme, lutte face au handicap, résistance politique mais aussi poétique et sensorielle. \nInscription souhaitée par mail à librairiecheminsdencre@orange.fr ou par téléphone au 05.65.46.22.95.",
+      "end": "2026-10-19",
+      "id": "a55c7245-4b13-40a4-bb1c-142ab4d30f38",
+      "point": [
+        44.5817,
+        2.3895
+      ],
+      "registration": false,
+      "title": "Rencontre littéraire avec Valentine Goby",
+      "town": "Conques-en-Rouergue",
+      "type": "Dédicace"
+    },
+    "a55d8f65-3d96-4f30-ba41-a07b333c77f5": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-04-03",
+      "description": "La Fête du livre jeunesse se déroule du 31 mars au 4 avril 2027 ; le week-end public est les 3–4 avril. Rencontres, lectures, expositions, spectacles et dédicaces dans plusieurs lieux. L’essentiel des activités est gratuit ; cinéma Le Zola et ateliers de la MIETE font exception. Informations d’accessibilité et espaces de change sur le site officiel.\n\nLieu : Salle Raphaël-de-Barros, 251 cours Émile-Zola ; MLIS, 247 cours ; CCVA, 234 cours Émile-Zola, et lieux partenaires, 69100 Villeurbanne\n\nHoraire annoncé : Samedi 10 h–19 h ; dimanche 10 h–18 h (trois sites principaux)",
+      "end": "2027-04-04",
+      "id": "a55d8f65-3d96-4f30-ba41-a07b333c77f5",
+      "point": [
+        45.767985,
+        4.888533
+      ],
+      "practical": "Gratuit sauf exceptions précisées · Selon activité, vérifier billetterie officielle · Page officielle dédiée ; espaces de change MLIS, salle Raphaël-de-Barros et Cantina",
+      "registration": false,
+      "time": "Samedi 10 h–19 h ; dimanche 10 h–18 h (trois sites principaux)",
+      "title": "Fête du livre jeunesse de Villeurbanne – week-end public",
+      "town": "Villeurbanne",
+      "type": "Festival",
+      "venue": "Salle Raphaël-de-Barros, 251 cours Émile-Zola ; MLIS, 247 cours ; CCVA, 234 cours Émile-Zola, et lieux partenaires, 69100 Villeurbanne"
+    },
+    "a56578bc-dabd-415f-954b-5e9f70acdfb9": {
+      "area": "Jura",
+      "country": "CH",
+      "date": "2027-06-26",
+      "description": "Festival consacré aux auteurs du Jura et aux livres sur la région. La deuxième édition propose des rencontres avec les écrivains, samedi de 10 h à 18 h et dimanche de 10 h à 17 h. La Société jurassienne d’émulation annonce sa présence le samedi.\n\nLieu : Espace Auguste Viatte, rue Pierre-Péquignat 9, Porrentruy\n\nHoraire annoncé : 10:00",
+      "end": "2027-06-27",
+      "id": "a56578bc-dabd-415f-954b-5e9f70acdfb9",
+      "point": [
+        47.417308807373,
+        7.07427358627319
+      ],
+      "registration": false,
+      "time": "10:00",
+      "title": "Jurassic’Livres – 2e édition",
+      "town": "Porrentruy",
+      "type": "Festival",
+      "venue": "Espace Auguste Viatte, rue Pierre-Péquignat 9, Porrentruy"
+    },
+    "a569bc24-ef77-42df-9d9a-b58f2788ce71": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2027-01-12",
+      "description": "Johana Gustawsson présente Les Ombres de Lidingö et dédicace ses livres à la librairie L’Armitière.\n\nLieu : Librairie L’Armitière, 66 rue Jeanne d’Arc, 76000 Rouen\n\nHoraire annoncé : 18:00–20:00",
+      "end": "2027-01-12",
+      "id": "a569bc24-ef77-42df-9d9a-b58f2788ce71",
+      "point": [
+        49.443187,
+        1.091363
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Johana Gustawsson · Les Ombres de Lidingö",
+      "town": "Rouen",
+      "type": "Dédicace",
+      "venue": "Librairie L’Armitière, 66 rue Jeanne d’Arc, 76000 Rouen"
+    },
+    "a5988d56-85e0-4ccf-af66-92b22b314190": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-11-07",
+      "description": "Le jeune auteur écrivain et essayiste de l'Yonne, Cédric Leroux, sera en séance de dédicace ce samedi 7 novembre au Cultura d'Auxerre (89).\n\nIl vous y présentera son roman saga de science-fiction-fantasy : Les Portes Cristallines au-delà des Monts. Trois tomes sont publiés sur cinq, donc le dernier tome 3 en février 2026. Il présentera également un essai qui développe plusieurs sciences autour des mécaniques de notre vie et de nos sentiments en tant qu'essayiste.\n\nIl sera ravi de vous rencontrer et de partager avec vous lors de cette séance.\n\nBien à vous !",
+      "end": "2026-11-07",
+      "id": "a5988d56-85e0-4ccf-af66-92b22b314190",
+      "point": [
+        47.7939,
+        3.5821
+      ],
+      "registration": false,
+      "title": "Séance de dédicace au Cultura d'Auxerre",
+      "town": "Auxerre",
+      "type": "Dédicace"
+    },
+    "a5cddc8e-1922-41ca-8f5a-efa414dc4b30": {
+      "area": "Wallonie",
+      "country": "BE",
+      "date": "2027-01-28",
+      "description": "Rencontre avec Tom Newlands autour de son premier roman Ici, maintenant.\n\nLieu : Librairie Le Point Virgule, 1 rue Lelièvre, 5000 Namur",
+      "end": "2027-01-28",
+      "id": "a5cddc8e-1922-41ca-8f5a-efa414dc4b30",
+      "registration": false,
+      "title": "Rencontre avec Tom Newlands – Ici, maintenant",
+      "town": "Namur",
+      "type": "Autre",
+      "venue": "Librairie Le Point Virgule, 1 rue Lelièvre, 5000 Namur"
+    },
+    "a5da59f0-94fe-4212-a34f-b17fe8851cba": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-12-05",
+      "description": "Découvrez la Fête du Livre de Saint-Genest-Lerpt : dates, programme, auteurs invités, dédicaces, animations, exposants et toutes les informations pratiques pour votre visite.",
+      "end": "2026-12-05",
+      "id": "a5da59f0-94fe-4212-a34f-b17fe8851cba",
+      "point": [
+        45.4529,
+        4.3307
+      ],
+      "registration": false,
+      "title": "Fête du Livre de Saint-Genest-Lerpt",
+      "town": "Saint-Genest-Lerpt",
+      "type": "Salon"
+    },
+    "a5faeb6d-c721-4b31-9b39-900c60c6d0d7": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "a5faeb6d-c721-4b31-9b39-900c60c6d0d7",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "Rencontre dédicace",
+      "town": "Saint-Rémy",
+      "type": "Dédicace"
+    },
+    "a5df3c5c-cbf1-461e-afec-c9679920c1b9": {
+      "id": "a5df3c5c-cbf1-461e-afec-c9679920c1b9",
+      "title": "Dédicace Fanny Anderson — Lauren et moi",
+      "type": "Dédicace",
+      "area": "Île-de-France",
+      "country": "FR",
+      "town": "Paris",
+      "date": "2027-01-06",
+      "end": "2027-01-06",
+      "description": "Entrée libre et gratuite ; discussion suivie d’une dédicace, au rez-de-chaussée. Horaire de fin non annoncé.\n\nLieu : Les Mots à la Bouche, 37 rue Saint-Ambroise, 75011 Paris\n\nHoraire annoncé : 19:00",
+      "registration": false,
+      "venue": "Les Mots à la Bouche, 37 rue Saint-Ambroise, 75011 Paris",
+      "time": "19:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

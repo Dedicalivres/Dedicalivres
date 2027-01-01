@@ -1,0 +1,936 @@
+{
+  "events": [
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-12-30",
+      "description": "Dédicace du livre de pâtisserie Empreintes avec Jessica Prealpato, de 18h à 20h.\n\nLieu : Librairie café Les Caractères, 15–17 rue du Maréchal Bosquet, 40000 Mont-de-Marsan\n\nHoraire annoncé : 18:00",
+      "end": "2026-12-30",
+      "id": "8d56c457-b740-42fd-bb6b-a8ded69345d6",
+      "point": [
+        43.889091,
+        -0.504643
+      ],
+      "registration": false,
+      "time": "18:00",
+      "title": "Dédicace de Jessica Prealpato – Empreintes",
+      "town": "Mont-de-Marsan",
+      "type": "Dédicace",
+      "venue": "Librairie café Les Caractères, 15–17 rue du Maréchal Bosquet, 40000 Mont-de-Marsan"
+    },
+    {
+      "area": "Provence-Alpes-Côte d'Azur",
+      "country": "FR",
+      "date": "2026-12-30",
+      "description": "Rencontre avec l’autrice et dédicaces de ses œuvres. Entrée gratuite. Horaire : 10h00–12h00.\n\nLieu : Café-librairie Une petite histoire, 3 place Jean Léa\n\nHoraire annoncé : 10:00",
+      "end": "2026-12-30",
+      "id": "013aa4b9-8144-4680-b4ab-4deba56abc94",
+      "registration": false,
+      "time": "10:00",
+      "title": "Rencontre et dédicace avec Bérénice Pichat",
+      "town": "Aiguilles",
+      "type": "Dédicace",
+      "venue": "Café-librairie Une petite histoire, 3 place Jean Léa"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-29",
+      "description": "Échange avec l’auteur d’Odyssée funambule. Horaire : 19h00–20h00.\n\nLieu : Librairie Livres in Room, 29 rue du Général Leclerc\n\nHoraire annoncé : 19:00",
+      "end": "2026-12-29",
+      "id": "db1297e0-99e5-46fb-8ed9-daedcf582296",
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre avec Nicolas Deleau – Odyssée funambule",
+      "town": "Saint-Pol-de-Léon",
+      "type": "Autre",
+      "venue": "Librairie Livres in Room, 29 rue du Général Leclerc"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-29",
+      "description": "Rencontre avec l’illustratrice les 29 et 30 décembre à partir de 14h. Accès gratuit.\n\nLieu : Office de tourisme de Brocéliande, 1 place du Roi Saint-Judicaël\n\nHoraire annoncé : 14:00",
+      "end": "2026-12-30",
+      "id": "565227fd-3b94-4c43-8d54-e31fbf61743f",
+      "registration": false,
+      "time": "14:00",
+      "title": "Rencontre et dédicace avec Katell Noël – Les Veilleurs de l’hiver",
+      "town": "Paimpont",
+      "type": "Dédicace",
+      "venue": "Office de tourisme de Brocéliande, 1 place du Roi Saint-Judicaël"
+    },
+    {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-12-28",
+      "description": "Rencontre et dédicace avec Julien Medard à la librairie Évadez-vous.\n\nLieu : Librairie Évadez-vous, 1 rue du 14 Juillet",
+      "end": "2026-12-28",
+      "id": "b4886ed0-d2f7-4260-bfcf-cace8435d2c0",
+      "registration": false,
+      "title": "Dédicaces de Julien Medard à Cosne sur Loire",
+      "town": "Cosne-Cours-sur-Loire",
+      "type": "Dédicace",
+      "venue": "Librairie Évadez-vous, 1 rue du 14 Juillet"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-12-27",
+      "description": "Rencontre consacrée à la monographie Sempé, Trésors retrouvés.\n\nLieu : Librairie L’Usage du Papier, 76 rue des Bains\n\nHoraire annoncé : 16:30",
+      "end": "2026-12-27",
+      "id": "e51a9de7-a9bc-4b7f-9b30-de3418fc5fb3",
+      "registration": false,
+      "time": "16:30",
+      "title": "Rencontre et dédicace avec Yves Cheminant – Sempé, Trésors retrouvés",
+      "town": "Trouville-sur-Mer",
+      "type": "Dédicace",
+      "venue": "Librairie L’Usage du Papier, 76 rue des Bains"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-12-26",
+      "description": "Échange avec l’écrivain sur ses romans, ses voyages et son parcours. Accès libre dans la limite des places disponibles.\n\nLieu : Hôtel de ville, place Littré\n\nHoraire annoncé : 20:30",
+      "end": "2026-12-26",
+      "id": "0a2b7f14-4274-4348-bfa8-1bf9f1f6b4f0",
+      "registration": false,
+      "time": "20:30",
+      "title": "Rencontre littéraire avec Jean-Christophe Rufin à Avranches",
+      "town": "Avranches",
+      "type": "Autre",
+      "venue": "Hôtel de ville, place Littré"
+    },
+    {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-20",
+      "description": "Balade commentée avec Éric Boutaud et Pascal Delétage, auteurs de « Limoges Architecture – 6 balades dans la ville », puis dédicace à la librairie Anecdotes. Départ du pont Saint-Martial à 9 h, fin à 11 h. Gratuit sur inscription : maison.architecture.limousin@gmail.com.\n\nSource : Maison de l’architecture du Limousin (Licence Ouverte 2.0). Visuel : La Geste Éditions.",
+      "end": "2026-12-20",
+      "id": "f0bc9daf-8848-41cf-8b45-615b5726fe51",
+      "registration": false,
+      "title": "Randonnée et dédicace avec Éric Boutaud et Pascal Delétage — Limoges Architecture",
+      "town": "Limoges",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-12-19",
+      "description": "Patricia Mazzeo présente et dédicace ses ouvrages, dont « Le Dernier Bus », à l’Espace culturel E.Leclerc de Pithiviers.",
+      "end": "2026-12-19",
+      "id": "e82fb57f-c1e7-4a0d-966d-5c18cafbaa15",
+      "point": [
+        48.1805,
+        2.2501
+      ],
+      "registration": false,
+      "title": "Dédicace Éditions-Mazzeo",
+      "town": "Pithiviers",
+      "type": "Dédicace"
+    },
+    {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-19",
+      "description": "Laurent Bonneau échange autour de ses bandes dessinées, puis dédicace ses ouvrages à la bibliothèque Flora Tristan, 1 place d’Armagnac. De 16 h à 18 h. Entrée libre, dès 15 ans.\n\nSource : Bibliothèques de Bordeaux (Licence Ouverte 2.0). Visuel : Laurent Bonneau.",
+      "end": "2026-12-19",
+      "id": "8dd456a4-58a0-40e2-9aae-2a11bd9a2cc0",
+      "point": [
+        44.821274,
+        -0.550768
+      ],
+      "registration": false,
+      "title": "Rencontre BD et dédicace avec Laurent Bonneau",
+      "town": "Bordeaux",
+      "type": "Dédicace"
+    },
+    {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-19",
+      "description": "À La Poissonne Rit Nantaise, l’autrice jeunesse Anne Rivière partage ses contes de Noël avec les familles. Après la lecture, place au goûter et aux échanges. Il sera possible de repartir avec un livre dédicacé.\n\nSamedi 19 décembre, de 16 h à 17 h 30, au 23 rue Voltaire à Nantes. Dès 4 ans, avec un adulte. 10 € par duo adulte-enfant, 5 € par personne supplémentaire. Inscription : lesmarinsdelapoissonne@gmail.com.\n\nCrédits : La Poissonne Rit (visuel) ; Nantes Centre-ville (données, Licence Ouverte 2.0).",
+      "end": "2026-12-19",
+      "id": "8a30262a-3e2b-4fa8-829c-7c8fb3bd7ea0",
+      "point": [
+        47.211557,
+        -1.566793
+      ],
+      "registration": false,
+      "title": "Lecture-goûter et dédicace avec Anne Rivière — Contes de Noël",
+      "town": "Nantes",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-12-18",
+      "description": "Cédric Leroux présente et dédicace sa saga de science-fiction et de fantasy « Les Portes Cristallines au-delà des Monts » à l’Auchan de Gien, vendredi 18 décembre, de 10 h à 18 h.",
+      "end": "2026-12-18",
+      "id": "d59a5040-9c18-4ab7-9c1a-d26a275ac795",
+      "point": [
+        47.688935,
+        2.621914
+      ],
+      "registration": false,
+      "title": "Séance de dédicace - Auchan Gien (45)",
+      "town": "Gien",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Provence-Alpes-Côte d'Azur",
+      "country": "FR",
+      "date": "2026-12-18",
+      "description": "Grande conférence sur Alexandre le Grand, sa tombe perdue depuis des millénaires et les derniers secrets archéologiques et historiques. Raconté par l'auteur Alexandre Schoedler lors de la soirée de conférence, avec une vidéo exclusive. Suivi d'un verre de l'amitié avec l'auteur et les spectateurs. Sur réservation uniquement, dans la limite des places disponibles. Séance de dédicace en fin de soirée en bord de mer, dans l'enceinte de l'Atrium de la célèbre villa Kérylos. Une soirée d'exception !",
+      "end": "2026-12-18",
+      "id": "bc9ec711-56fd-4651-897c-73c70304fd8c",
+      "point": [
+        43.7081,
+        7.3324
+      ],
+      "registration": false,
+      "title": "Conférence-dédicace : Alexandre le Grand, l’assassinat, le tombeau perdu et les derniers mystères",
+      "town": "Beaulieu-sur-Mer",
+      "type": "Dédicace"
+    },
+    {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-18",
+      "description": "Luca Erbetta, Clotilde Bruneau et Didier Poli dédicacent leurs bandes dessinées à L’Échappée Bulle, 5 rue du Général-Leclerc à Issy-les-Moulineaux. Parmi les albums présentés : « Loki ».\n\nIllustration : couverture du livre, Catalogue général de la BnF.",
+      "end": "2026-12-18",
+      "id": "8b2ec598-f526-47bc-bcc8-4245d64e603f",
+      "point": [
+        48.826681,
+        2.27893
+      ],
+      "registration": false,
+      "title": "Dédicace de Luca Erbetta, Clotilde Bruneau et Didier Poli",
+      "town": "Issy-les-Moulineaux",
+      "type": "Dédicace"
+    },
+    {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-16",
+      "description": "Lecture-goûter en famille avec Valentine Redoules autour de « Grignote la grenouille », dès 4 ans. À La Poissonne Rit Nantaise, 23 rue Voltaire, de 15 h à 16 h 30. Tarif : 10 € pour un duo parent-enfant, 5 € par personne supplémentaire. Inscription : lesmarinsdelapoissonne@gmail.com.\n\nSource : Nantes Centre-ville (Licence Ouverte 2.0). Visuel : La Poissonne Rit.",
+      "end": "2026-12-16",
+      "id": "e1119abf-f5f9-479a-b129-af803ae6092e",
+      "point": [
+        47.211557,
+        -1.566793
+      ],
+      "registration": false,
+      "title": "Lecture-goûter avec Valentine Redoules — Grignote la grenouille",
+      "town": "Nantes",
+      "type": "Autre"
+    },
+    {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-16",
+      "description": "Amélie Nothomb dédicace « L’Adolescence du perroquet », en présence de Juliette Nothomb, à la Fnac de Lille, 20 rue Saint-Nicolas. De 16 h à 19 h 30.\n\nIllustration : couverture du livre, Catalogue général de la BnF.",
+      "end": "2026-12-16",
+      "id": "612c54a8-903e-4b7f-af60-8f537e35f434",
+      "point": [
+        50.636012,
+        3.064724
+      ],
+      "registration": false,
+      "title": "Dédicace d’Amélie Nothomb en présence de Juliette Nothomb",
+      "town": "Lille",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-13",
+      "description": "A l’occasion de la parution du livre \"Le Prince des toilettes\", Mojenn Éditions et l’Espace Satori vous invitent un moment de rencontre et d'échange le 13 décembre prochain.\n\nAu programme : \n\nRencontre : Discussions Échanges avec les auteurs de la maison d'édition.\n\nMoment d'accueil : Un café partagé dans une atmosphère chaleureuse et ouverte tous.\n\nDécouverte culturelle : Présentation du livre Le Prince des toilettes et des univers littéraires de Mojenn Éditions.\n\nUn rendez-vous convivial et humain pour promouvoir l'accès la lecture et faire vivre le tissu culturel local.\n\nLes artistes présents : Léon Samoth, Nicolas Skinner, Léia Selyne, Clémence Le Goff, Claire-Chantal Charvet, Karen Orman & Olivier Le Gal",
+      "end": "2026-12-13",
+      "id": "cba54b50-9cc0-46d8-b4d5-6890e843651e",
+      "point": [
+        47.9847,
+        -3.3694
+      ],
+      "registration": false,
+      "title": "Café - Dédicaces à l'espace Satori (berné 56)",
+      "town": "Berné",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-13",
+      "description": "Première édition des Plumes du Ponant à La PAM, 56 rue d’Aiguillon à Brest. Rencontres et dédicaces avec des autrices et auteurs du territoire, lectures et ateliers. De 11 h à 18 h.",
+      "end": "2026-12-13",
+      "id": "4c291070-eb2e-418d-8ed0-24b9f3bfb11b",
+      "point": [
+        48.4085,
+        -4.4996
+      ],
+      "registration": false,
+      "title": "Salon \"Le Plumes du Ponant\"",
+      "town": "Brest",
+      "type": "Salon"
+    },
+    {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-12",
+      "description": "Anne-Lise Boutin et Fabienne Muet présentent et dédicacent le conte musical « Fille Tempête » à la BFM de Limoges. Deux créneaux : de 10 h à 12 h 30 et de 13 h 30 à 15 h.\n\nSource : BFM de Limoges (Licence Ouverte 2.0). Visuel : Anne-Lise Boutin.",
+      "end": "2026-12-12",
+      "id": "fb14cb05-69ce-4475-86ed-b0d8e42761da",
+      "point": [
+        45.826614,
+        1.259146
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Anne-Lise Boutin et Fabienne Muet — Fille Tempête",
+      "town": "Limoges",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-12",
+      "description": "📚 Katell Poquet en dédicace à la Fnac de Pontivy\n\nCe samedi 12 décembre, de 10 h à 18 h 30, venez rencontrer Katell Poquet à la Fnac de Pontivy. Elle vous fera découvrir ses romans et vous parlera des légendes qui nourrissent son imaginaire. L’occasion de repartir avec un livre dédicacé, pour vous ou à glisser sous le sapin. 🎄",
+      "end": "2026-12-12",
+      "id": "f1e90683-27c6-4637-8f42-7b6717b9e19c",
+      "point": [
+        48.0663,
+        -2.9697
+      ],
+      "registration": false,
+      "title": "Dédicaces FNAC Pontivy",
+      "town": "Pontivy",
+      "type": "Dédicace"
+    },
+    {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-12",
+      "description": "À la médiathèque Gambetta, découverte de « Nous sommes venus en France », projection d’archives et rencontre-dédicace avec Mathias Gardet, de 16 h 45 à 17 h 45. Entrée gratuite. Lecture collective à partir de 14 h, sur inscription au 02 38 68 45 45.\n\nSource : Médiathèques d’Orléans (Licence Ouverte 2.0). Visuel : Mathias Gardet.",
+      "end": "2026-12-12",
+      "id": "ea378059-bf30-4acf-99a6-cfd2602465c0",
+      "point": [
+        47.90731,
+        1.900591
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Mathias Gardet — Nous sommes venus en France",
+      "town": "Orléans",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-12",
+      "description": "Fleur Meuron dédicace son thriller « Jusqu’à la rupture » le samedi 12 décembre, de 10 h à 18 h, à l’Espace culturel E.Leclerc, 4 boulevard Charles-de-Gaulle, 29480 Le Relecq-Kerhuon.",
+      "end": "2026-12-12",
+      "id": "841ee3f9-6457-4a04-8110-b7619cfaad8a",
+      "point": [
+        48.399742,
+        -4.406599
+      ],
+      "registration": false,
+      "title": "Dédicace de Fleur Meuron",
+      "town": "Le Relecq-Kerhuon",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-12-12",
+      "description": "Julien Bouchez présente et dédicace « Crimes en famille » à la P’tite Boutique. Une enquête historique fondée sur des archives familiales.",
+      "end": "2026-12-12",
+      "id": "76a6ad4f-16f4-4cea-a9ce-5a72fafab53b",
+      "point": [
+        50.3785,
+        3.1004
+      ],
+      "registration": false,
+      "title": "Rencontre/dédicace Julien Bouchez",
+      "town": "Douai",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-12-12",
+      "description": "Salon littéraire et pop culture à la salle des fêtes de Saint-Papoul, 7 avenue de l’Évêché. Rencontres, dédicaces, ateliers et animations. Entrée gratuite.",
+      "end": "2026-12-13",
+      "id": "6d24db69-37ef-426e-b154-a26d9e6b6ce0",
+      "point": [
+        43.329901,
+        2.034665
+      ],
+      "registration": false,
+      "title": "5e Salon Saint-Papoul se livre — 2026",
+      "town": "Saint-Papoul",
+      "type": "Salon"
+    },
+    {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-12-12",
+      "description": "Le jeune auteur écrivain et essayiste de l'Yonne, Cédric Leroux, sera en séance de dédicace ce samedi 12 décembre à l'Hyper U de Cosne Cours sur Loire (58).\n\nIl vous y présentera son roman saga de science-fiction-fantasy : Les Portes Cristallines au-delà des Monts. Trois tomes sont publiés sur cinq, donc le dernier tome 3 en février 2026. Il présentera également un essai qui développe plusieurs sciences autour des mécaniques de notre vie et de nos sentiments en tant qu'essayiste.\n\nIl sera ravi de vous rencontrer et de partager avec vous lors de cette séance.\n\nVous pouvez découvrir des extraits sur : \nSaga → https://portescristallines.fr/extraits-scenes/\nEssai → https://portescristallines.fr/partage-extrait-de-onie-96.../\n\nBien à vous !",
+      "end": "2026-12-12",
+      "id": "6379b564-ac45-403b-91bb-8568601df7e0",
+      "point": [
+        47.414,
+        2.9419
+      ],
+      "registration": false,
+      "title": "Séance de dédicace - Hyper U Cosne Cours sur Loire (58)",
+      "town": "Cosne-Cours-sur-Loire",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-12",
+      "description": "Marie-Claude Guéguen présente et dédicace « Avance, n’aie pas peur… » à la librairie Livres in Room, 29 rue du Général-Leclerc. De 10 h 30 à 12 h 30.",
+      "end": "2026-12-12",
+      "id": "32d2a0b3-a9df-49e1-90f0-e20d0e0d2ea1",
+      "point": [
+        48.6743,
+        -3.989
+      ],
+      "registration": false,
+      "title": "Dédicace de Marie-Claude Guéguen – Avance, n'aie pas peur…",
+      "town": "Saint-Pol-de-Léon",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-12-12",
+      "description": "Jul'ys Thild auteure de romantasy yong adulte vient présenter sa nouveauté les héroïnes de l'Olympe chez le Héron d'argent de 10 h à 18h.\nLe parking est gratuit, le métro est face du Leclerc. Venez nombreux !",
+      "end": "2026-12-12",
+      "id": "261029ff-6b85-4cf1-b68b-6065aabe0008",
+      "point": [
+        49.3833,
+        1.0909
+      ],
+      "registration": false,
+      "title": "Dédicaces de July'S Thild",
+      "town": "Saint-Étienne-du-Rouvray",
+      "type": "Dédicace"
+    },
+    {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-12",
+      "description": "Rencontres et dédicaces avec Blandine Aubin, Johan Leynaud et Bastien Quignon, lectures et ateliers jeunesse. Médiathèque de Lezennes, 20 place de la République, de 14 h à 18 h. Entrée libre. Accès adapté aux personnes à mobilité réduite.\n\nSource : Ville de Lezennes (Licence Ouverte 2.0). Visuel : Johan Leynaud, Éditions Sarbacane.",
+      "end": "2026-12-12",
+      "id": "1c6b161e-f3dc-4d20-acf8-1d70c901840e",
+      "point": [
+        50.614525,
+        3.116023
+      ],
+      "registration": false,
+      "title": "4e Salon du livre jeunesse de Lezennes",
+      "town": "Lezennes",
+      "type": "Salon"
+    },
+    {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-12",
+      "description": "Sophie Fontanel présente « Shéhérazade et la 602e nuit » au Théâtre du Nord, place du Général-de-Gaulle à Lille. De 15 h à 16 h 30. Gratuit sur réservation auprès de l’Institut du monde arabe-Tourcoing : accueil@ima-tourcoing.fr.\n\nSource : Institut du monde arabe-Tourcoing (Licence Ouverte 2.0). Visuel : Éditions Seghers.",
+      "end": "2026-12-12",
+      "id": "181f8958-ddf6-479d-b502-5bf5c848e6aa",
+      "point": [
+        50.636383,
+        3.063835
+      ],
+      "registration": false,
+      "title": "Rencontre avec Sophie Fontanel — Shéhérazade et la 602e nuit",
+      "town": "Lille",
+      "type": "Autre"
+    },
+    {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-11",
+      "description": "Lucie Baratte échange avec le public autour de ses livres, puis dédicace ses ouvrages à la médiathèque André-Malraux, place de la République. De 18 h 15 à 19 h 30, gratuit. Accessibilité visuelle et motrice annoncée.\n\nSource : Pôle lecture publique du CALN (Licence Ouverte 2.0). Visuel : Eric Le Brun.",
+      "end": "2026-12-11",
+      "id": "ce3d7956-76a3-407c-b037-bf74e45965c9",
+      "registration": false,
+      "title": "Rencontre et dédicace avec Lucie Baratte",
+      "town": "Lisieux",
+      "type": "Dédicace"
+    },
+    {
+      "area": "",
+      "country": "BE",
+      "date": "2026-12-11",
+      "description": "Justine Cunha dédicace « Fleur Bleue », la BD scénarisée par Alexandre Arlène, à la librairie Brüsel, boulevard Anspach 100. De 15 h à 18 h.",
+      "end": "2026-12-11",
+      "id": "cd98fb6a-12e2-4fd9-934d-28371f0e24a7",
+      "registration": false,
+      "title": "Dédicace de Justine Cunha — Fleur Bleue",
+      "town": "Bruxelles",
+      "type": "Dédicace"
+    },
+    {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-11",
+      "description": "Sabri Giroud présente et dédicace « La Palestine en 50 portraits », avant un repas partagé. À La Pointe Emmaüs, 21 route de la Pointe du Raz. De 18 h 15 à 22 h, entrée libre.\n\nSource : La Obra (Licence Ouverte 2.0). Visuel : Strollad La Obra.",
+      "end": "2026-12-11",
+      "id": "beaa66d1-8c91-4335-8644-56b957901c76",
+      "point": [
+        48.030161,
+        -4.616331
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Sabri Giroud — La Palestine en 50 portraits",
+      "town": "Primelin",
+      "type": "Dédicace"
+    },
+    {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-11",
+      "description": "Bérénice Pichat présente « Un marché noir » à la librairie De fil en page, 2 avenue Jean-Moulin, à Château-Arnoux-Saint-Auban. De 19 h à 21 h, gratuit.\n\nIllustration : couverture du livre, Catalogue général de la BnF.",
+      "end": "2026-12-11",
+      "id": "083e12e0-55fc-48a2-9ebc-be2e3c63a383",
+      "point": [
+        44.092846,
+        6.008813
+      ],
+      "registration": false,
+      "title": "Rencontre avec Bérénice Pichat — Un marché noir",
+      "town": "Château-Arnoux-Saint-Auban",
+      "type": "Autre"
+    },
+    {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-10",
+      "description": "Marianne Bouillon Baker présente son témoignage « Je suis la fille de Joséphine Baker » au musée départemental de la Résistance et de la Déportation, 52 allée des Demoiselles. De 18 h 30 à 20 h. Entrée libre dans la limite des places disponibles. Accès adapté aux personnes à mobilité réduite.\n\nSource : Département de la Haute-Garonne (Licence Ouverte 2.0). Visuel : Éditions Glyphe.",
+      "end": "2026-12-10",
+      "id": "9710def0-3626-415a-ab6b-a16629a11440",
+      "point": [
+        43.589067,
+        1.456827
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Marianne Bouillon Baker",
+      "town": "Toulouse",
+      "type": "Dédicace"
+    },
+    {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-09",
+      "description": "Isabelle Guérin présente et dédicace « La Femme endettée » à la médiathèque Jean-Pierre Melville, 79 rue Nationale. De 19 h à 21 h, gratuit. Réservation conseillée ; renseignements : 01 53 82 76 76. Accès adapté aux personnes à mobilité réduite.\n\nSource : Que faire à Paris (Licence Ouverte 2.0). Visuel : Christel Martin.",
+      "end": "2026-12-09",
+      "id": "fcb1845d-07ba-4d9c-8880-e8d793c39fe2",
+      "point": [
+        48.826787,
+        2.36644
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Isabelle Guérin — La Femme endettée",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-09",
+      "description": "Rencontre et dédicace d’Elvire Cassan pour « L’Odyssée des Dys », dans le cadre de l’exposition de Lou Sarda sur les handicaps invisibles. À 14 h 30 à la galerie du Forum de la BFM, 2 place Aimé-Césaire. Accès libre.\n\nSource : BFM de Limoges (Licence Ouverte 2.0). Visuel : Lou Sarda.",
+      "end": "2026-12-09",
+      "id": "48ea9c37-3d60-4c2e-a364-990774744579",
+      "point": [
+        45.826614,
+        1.259146
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Elvire Cassan — L’Odyssée des Dys",
+      "town": "Limoges",
+      "type": "Dédicace"
+    },
+    {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-09",
+      "description": "Lectures en ukrainien et en français et échange autour des poèmes de Yuliya Musakovska. Théâtre Le Puits-Manu, Grand Mail, de 20 h 30 à 22 h. Entrée libre, dès 15 ans.\n\nSource : Ville de Beaugency (Licence Ouverte 2.0). Visuel : Les fous de bassan !",
+      "end": "2026-12-09",
+      "id": "0f1384f4-65d8-48a9-a68f-7fcca5342665",
+      "registration": false,
+      "title": "Lecture-rencontre avec Yuliya Musakovska",
+      "town": "Beaugency",
+      "type": "Autre"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-12-08",
+      "description": "Pierre Lemaitre présente et dédicace « Les Belles Promesses » à la librairie Bookstore, 27 place Georges-Clemenceau, à Biarritz. Pour les modalités d’inscription, renseignez-vous auprès de la librairie.\n\nPhoto d’archive : ManoSolo13241324, CC0 1.0.",
+      "end": "2026-12-08",
+      "id": "b6d423e5-465c-4273-b3f6-4c0af9bb0aa2",
+      "point": [
+        43.482161,
+        -1.559247
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace de Pierre Lemaitre – Bookstore Biarritz",
+      "town": "Biarritz",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-12-08",
+      "description": "Guillaume Sire présente et dédicace « Chante méchante » à la librairie Au bonheur des livres, 52 rue des Dames, à Paris.\n\nPhoto d’archive : Jibay3170, CC BY 4.0. Crédit et licence : https://commons.wikimedia.org/wiki/File:Guillaume_Sire.jpg",
+      "end": "2026-12-08",
+      "id": "97a19a08-95a4-4bd9-8fe2-b4131c5765ae",
+      "point": [
+        48.883883,
+        2.321506
+      ],
+      "registration": false,
+      "title": "Rencontre et signature de Guillaume Sire – Au bonheur des livres",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-07",
+      "description": "Hammour Ziada et sa traductrice Marcella Rubino échangent autour du roman « L’Incident du pain perdu et autres affaires cocasses » au Collège international des traducteurs littéraires, place Félix Rey. De 18 h 30 à 20 h. Entrée libre dans la limite des places disponibles.\n\nSource : agenda d’Arles (Licence Ouverte 2.0). Visuel : Association ATLAS.",
+      "end": "2026-12-07",
+      "id": "3b90b85f-74b8-49ea-9c9c-ff4bda803d7e",
+      "registration": false,
+      "title": "Rencontre avec Hammour Ziada et Marcella Rubino",
+      "town": "Arles",
+      "type": "Autre"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-06",
+      "description": "Rencontres et dédicaces autour du livre au centre socioculturel d’Elven.",
+      "end": "2026-12-06",
+      "id": "a189eb48-a96a-41bb-970a-85d5c47892c3",
+      "point": [
+        47.7319,
+        -2.5955
+      ],
+      "registration": false,
+      "title": "Généraliste Salon du livre d'Elven 6 décembre 2026 Elven (56)",
+      "town": "Elven",
+      "type": "Salon"
+    },
+    {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-06",
+      "description": "Rencontres autour du haïku et des arts japonais, avec une dédicace de Frédéric Soreau pour « Jardins extraordinaires du Japon ». Espace Andrée Chedid, 60 rue du Général Leclerc, de 10 h à 18 h. Gratuit, sans inscription.\n\nSource : Espace Andrée Chedid (Licence Ouverte 2.0). Visuel : Kaoru Tsuzawa.",
+      "end": "2026-12-06",
+      "id": "927cf62a-3eb6-413f-b8b8-97a3599ce96b",
+      "point": [
+        48.824524,
+        2.274148
+      ],
+      "registration": false,
+      "title": "Salon du haïku — éditeurs, auteurs et dédicaces",
+      "town": "Issy-les-Moulineaux",
+      "type": "Salon"
+    },
+    {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-12-06",
+      "description": "Camille Chardonnier sera présente au marché de Noël de Jarny, place Génot. Le marché se tient de 10 h à 18 h.",
+      "end": "2026-12-06",
+      "id": "7f8e4955-136c-489a-b001-67ace003d759",
+      "point": [
+        49.1491,
+        5.8739
+      ],
+      "registration": false,
+      "title": "Marché de Noël",
+      "town": "Jarny",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-06",
+      "description": "La librairie Caf&Book réunit à Morlaix des autrices et auteurs de romance, des artisans et des producteurs locaux pour son marché de Noël. Des ateliers créatifs sont aussi proposés.",
+      "end": "2026-12-06",
+      "id": "1166aecf-7945-49de-9cc0-d320be7097af",
+      "point": [
+        48.5971,
+        -3.8215
+      ],
+      "registration": false,
+      "title": "Marché de Noël Romance",
+      "town": "Morlaix",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-12-05",
+      "description": "Dans le cadre du programme du Réseau des bibliothèques Médoc Cœur de Presqu’île : Voyages ! Voyages ! Expériences sensorielles\n\nAprès une formation à l’École Duperré et aux Arts Décoratifs de Paris, Anne-Lise Boutin a travaillé pour de grands journaux internationaux avant de se consacrer à l’illustration de livres. Elle a illustré une cinquantaine d’ouvrages jeunesse chez de nombreux éditeurs et a reçu le Prix Albertine Jeunesse 2024 pour Les frères Zzli. Son univers graphique, mêlant encre, feutres, papiers découpés et collages numériques, s’inspire du merveilleux, des arts populaires et de la nature.\n\nEn présence de la librairie La petite fourmi rouge.",
+      "end": "2026-12-05",
+      "id": "f7b14e3f-7270-41eb-999a-9c372ec09460",
+      "point": [
+        45.1402,
+        -0.8557
+      ],
+      "registration": false,
+      "title": "Rencontre dédicace avec Anne-Lise Boutin, illustratrice",
+      "town": "Saint-Laurent-Médoc",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-12-05",
+      "description": "Venez rencontrer des auteurs, dessinateurs et éditeurs de BD à l’Espace Japy, allée de la Filature. Au programme : dédicaces, expositions et ateliers. Les deux jours de 10 h à 18 h, entrée libre.",
+      "end": "2026-12-06",
+      "id": "e8095624-e6cc-457e-9d55-c13db678dadd",
+      "point": [
+        47.477,
+        6.843
+      ],
+      "registration": false,
+      "title": "43e Fête de la BD d'Audincourt",
+      "town": "Audincourt",
+      "type": "Festival"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-12-05",
+      "description": "Coucou!! Les fêtes approchent, vous êtes à la recherche d'un cadeau sympa et inédit pour vous ou vos petits monstres?\nVotre P'tite Boutique vous propose de rencontrer Emilie Malaquin-Lapawa ce samedi 5 décembre dès 14h.\nComme d'hab, rapide présentation piquée sur Babelio:\n\"Née à Lille en 1982, Émilie Malaquin-Lapawa s'intéresse très tôt à l’écriture, et occupe une grande partie de ses loisirs à écrire.\nAprès un bac littéraire, elle s'oriente vers des études de droit, puis s'engage dans le secteur bancaire.\nElle n’abandonne pas cependant l’écriture et écrit des nouvelles fantastiques et deux polars, sans toutefois oser les faire lire.\nEn 2016, elle est à l'origine de EML-Écriture, un cabinet d’écrivain public, dans la commune de Masny.\nCette nouvelle orientation professionnelle lui permet de reprendre ses manuscrits, écrits entre 2009 et 2014.\nLe sorcier vaudou voit ainsi le jour le 31 octobre 2017.\nQue ce soir au travers de nouvelles fantastiques, de récits de vie ou de témoignages et polars, Émilie Malaquin-Lapawa fait la part belle à l'humain, et tente d'interroger les différentes émotions ressenties par ses personnages, pour les restituer au mieux aux lecteurs.\"\nUne excellente occasion de soutenir une autrice locale et découvrir de la littérature jeunesse de qualité (la littérature adulte est pas mal aussi. Jamais mis les pieds en Pologne mais le \"Dragon de Cracovie\" m'a donné envie d'aller y passer des vacances!!😊)",
+      "end": "2026-12-05",
+      "id": "dd60d177-e639-4fa9-be46-e6342b5336cb",
+      "point": [
+        50.379896,
+        3.094897
+      ],
+      "registration": false,
+      "title": "Rencontre/dédicace Emilie Malaquin-Lapawa",
+      "town": "Douai",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-12-05",
+      "description": "Cédric Leroux est annoncé en dédicace le samedi 5 décembre 2026 à l’Espace culturel E.Leclerc de Coulanges-lès-Nevers (boulevard Beauregard). L’archive 2026 de l’auteur confirme cette étape ; l’horaire de la séance et les ouvrages présentés précisément ne sont pas documentés. Source : agenda des anciens événements de l’auteur.",
+      "end": "2026-12-05",
+      "id": "da82e2c3-29d5-47af-90b7-2fbe67b5fe5a",
+      "point": [
+        47.0157,
+        3.2005
+      ],
+      "registration": false,
+      "title": "Séance de dédicace - Espace culture E.Leclerc Coulanges lès Nevers (58)",
+      "town": "Coulanges-lès-Nevers",
+      "type": "Dédicace"
+    },
+    {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-05",
+      "description": "Patricia Abadie présente notamment son roman sentimental Il a suffi d’une rencontre (Les 3 Colonnes). De 10 h à 12 h 30. Gratuit. Contact et modalités : mediatheque@checy.fr, 02 45 48 18 02. Public annoncé : dès 12 ans ; accessibilité moteur.\nLieu : La Canopée, Rue de la Herpinière, 45430 Chécy.\nSource : Agenda de Chécy, relayé par Orléans Métropole — https://openagenda.com/fr/orleans-metropole/events/rencontre-dedicace-avec-patricia-abadie — mise à jour le 21 septembre 2026 — Licence Ouverte 2.0 (Etalab).\nAttribution du visuel : CHÉCY.\nVisuel officiel référencé pour validation humaine ; vérifier le crédit et les éventuels droits tiers avant diffusion.\nFiche candidate issue de la veille Dédicalivres.\nSource à vérifier : https://openagenda.com/fr/orleans-metropole/events/rencontre-dedicace-avec-patricia-abadie\nÀ compléter et relire avant validation.",
+      "end": "2026-12-05",
+      "id": "d8a232ea-d1ac-46a8-98d2-cc07627ba8ba",
+      "point": [
+        47.891765,
+        2.029105
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Patricia Abadie",
+      "town": "Chécy",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-05",
+      "description": "Premier Salon du livre jeunesse de Roscoff à l’Abri du Canot de Sauvetage. L’occasion de rencontrer les autrices et auteurs de romans, de bandes dessinées et d’albums, avec Rosk’Home et Le Chant de la Marée.",
+      "end": "2026-12-06",
+      "id": "cac315d3-e10a-4923-af89-377d3ab372e4",
+      "point": [
+        48.723025,
+        -3.981476
+      ],
+      "registration": false,
+      "title": "Salon du livre jeunesse",
+      "town": "Roscoff",
+      "type": "Salon"
+    },
+    {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-12-05",
+      "description": "Le 5 décembre, Nora Edis dédicacera sa romance de Noël \"Le Séminaire de Noël\" de 15h à 17. ❤️",
+      "end": "2026-12-05",
+      "id": "aee100c8-e5b3-4241-b75d-6bb1775485b5",
+      "point": [
+        47.4819,
+        -0.5629
+      ],
+      "registration": false,
+      "title": "Dédicace de Nora Edis à Les Grimoires de Lorphé",
+      "town": "Angers",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-12-05",
+      "description": "Découvrez la Fête du Livre de Saint-Genest-Lerpt : dates, programme, auteurs invités, dédicaces, animations, exposants et toutes les informations pratiques pour votre visite.",
+      "end": "2026-12-05",
+      "id": "a5da59f0-94fe-4212-a34f-b17fe8851cba",
+      "point": [
+        45.4529,
+        4.3307
+      ],
+      "registration": false,
+      "title": "Fête du Livre de Saint-Genest-Lerpt",
+      "town": "Saint-Genest-Lerpt",
+      "type": "Salon"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-12-05",
+      "description": "Festival de bande dessinée et d’illustration à la salle Jean-Dasté. Rencontres, dédicaces, expositions et ateliers. Samedi de 14 h à 19 h, dimanche de 10 h à 18 h. Entrée : 3 € la journée, 5 € le week-end ; gratuit pour les moins de 12 ans accompagnés.",
+      "end": "2026-12-06",
+      "id": "a3ef5e52-5d53-4e80-b462-1fd83d08e7bc",
+      "point": [
+        45.528582,
+        4.617496
+      ],
+      "registration": false,
+      "title": "28e Festival BD'Art — Rive-de-Gier",
+      "town": "Rive-de-Gier",
+      "type": "Festival"
+    },
+    {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-05",
+      "description": "Présentation du premier roman Tuer le vieux (Flammarion). Dédicace en accès libre de 17 h 30 à 18 h, rencontre de 18 h à 19 h avec inscription conseillée. Source complémentaire : https://www.lorientbretagnesudtourisme.fr/fr/fiche/rencontre-dedicace-avec-daria-marx-lorient_TFOY935179039923/. Lieu : Librairie Au vent des mots, 7 rue du Port, 56100 Lorient. Source : https://www.lorient-agglo.bzh/index.php?L=2&cHash=59552449d0386bc135197e56be06e471&id=254&tx_news_pi1%5Bnews%5D=239306. À REVOIR — Visuel et droits à confirmer. Ne pas publier sans résolution des réserves. ILLUSTRATION DE REMPLACEMENT — Tuer le vieux — Daria Marx, Flammarion. ISBN/EAN : 9782080158789. Source : Bibliothèque nationale de France (BnF), service Couvertures du Catalogue général. Date de récupération : 30/11/2026. Image JPEG 797 × 1240 px, fichier transmis par l’administrateur et contrôle visuel effectué : titre et auteur conformes. Conditions de réutilisation : https://api.bnf.fr/fr/api-service-couvertures-du-catalogue-general. Le visuel représente le livre, pas l’affiche du rendez-vous. Couverture BnF transférée vers R2 le 30/11/2026 (rapport du service d’envoi : succès). Source et date de récupération conservées. Les réserves non liées au visuel demeurent ; ne pas soumettre avant contrôle des conditions pratiques et de l’affichage. Transfert R2 : JPEG optimisé via sips, cible maximale 1000 px et qualité 80, rapport local du 30/11/2026. Vérifier le rendu R2 dans ADMIN. Les autres réserves et la validation humaine restent obligatoires.\nFiche candidate issue de la veille Dédicalivres.\nSource à vérifier : https://www.lorient-agglo.bzh/index.php?L=2&cHash=59552449d0386bc135197e56be06e471&id=254&tx_news_pi1%5Bnews%5D=239306\nÀ compléter et relire avant validation.",
+      "end": "2026-12-05",
+      "id": "90e1643b-3df5-4f6f-ae9e-8f52fdd56f66",
+      "point": [
+        47.747874,
+        -3.362528
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Daria Marx — Tuer le vieux",
+      "town": "Lorient",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-12-05",
+      "description": "Rencontres et dédicaces autour de la fantasy, du fantastique et de la science-fiction à la Ferme d’Ayau. Samedi de 10 h à 18 h, dimanche de 10 h à 17 h. Entrée gratuite.",
+      "end": "2026-12-06",
+      "id": "5ed6993d-ac54-4eb2-a96d-56f380e135b4",
+      "point": [
+        48.791,
+        2.653
+      ],
+      "registration": false,
+      "title": "3e Salon du livre de l'Imaginaire de Roissy-en-Brie",
+      "town": "Roissy-en-Brie",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-05",
+      "description": "Je serai en dédicace à l'Espace Culturel de Plougastel-Daoulas, le samedi 5 décembre pour vous présenter mon nouveau roman : Jusqu'à la rupture. \n\nCe thriller psychologique vous plongera dans le côté sombre des jeux vidéo éducatifs...\n\nRendez-vous entre 10h et 18h.",
+      "end": "2026-12-05",
+      "id": "561f4984-a154-4e4f-bcb4-57526c935fce",
+      "point": [
+        48.3628,
+        -4.3912
+      ],
+      "registration": false,
+      "title": "Dédicace de Fleur Meuron",
+      "town": "Plougastel-Daoulas",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-05",
+      "description": "🎨 𝗥𝗘𝗡𝗖𝗢𝗡𝗧𝗥𝗘 𝗘𝗧 𝗗𝗘𝗗𝗜𝗖𝗔𝗖𝗘 | Votre Espace Culturel de Scaër a le plaisir d’accueillir Anna Preden, artiste rospordinoise passionnée par la langue bretonne et la culture celte, pour une séance de dédicaces autour de son calendrier 2027 inédit !\n\n📅 Samedi 5 décembre\n🕒 À partir de 15h\n\nFruit de plusieurs années de travail, ce calendrier propose 12 peintures originales accompagnées de citations en breton, en français et en anglais. Un univers féerique et poétique qui met à l’honneur la richesse de la culture celte.\n\nRéalisé en collaboration avec le réseau Div Yezh, ce projet est également solidaire : une partie des bénéfices sera reversée à deux associations engagées pour la langue bretonne et l'environnement.",
+      "end": "2026-12-05",
+      "id": "4975bc00-cdd3-4354-8520-a736030ae78d",
+      "point": [
+        48.0268,
+        -3.7267
+      ],
+      "registration": false,
+      "title": "Dédicace Anne Preden",
+      "town": "Scaër",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-12-05",
+      "description": "Auteurs et artisans se retrouvent au gymnase de l’Amphithéâtre de Rodez pour un marché de Noël : rencontres, dédicaces et créations artisanales. Entrée gratuite.",
+      "end": "2026-12-06",
+      "id": "36aa7a0f-0b30-438a-8e1f-0a1904eef09c",
+      "point": [
+        44.3591,
+        2.5699
+      ],
+      "registration": false,
+      "title": "Salon L&M : Elles aiment la Romance & Noël",
+      "town": "Rodez",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-05",
+      "description": "📖 𝗥𝗘𝗡𝗖𝗢𝗡𝗧𝗥𝗘 𝗘𝗧 𝗗𝗘𝗗𝗜𝗖𝗔𝗖𝗘 | Votre Espace Culturel de Scaër a le plaisir d’accueillir le Guiscrivite Bryan Christien, créateur du compte @bhistoirefr sur les réseaux sociaux, pour une séance de dédicaces de son tout premier livre : « La folle histoire de France », publié aux éditions Larousse.\n\n📅 Samedi 5 décembre\n🕙 10h00 – 12h00 / 14h00 – 17h00\n\nÀ travers ce livre, plongez dans une Histoire de France méconnue, insolite et décalée, remplie d’anecdotes surprenantes : un roi mort après avoir bu trop froid, ou encore une guerre ayant éclaté entre la France et le Mexique à cause de pâtisseries.",
+      "end": "2026-12-05",
+      "id": "259e8ffb-ef07-45a1-9246-42524ea47be8",
+      "point": [
+        48.022928,
+        -3.71839
+      ],
+      "registration": false,
+      "title": "Dédicace Bryan Christien",
+      "town": "Scaër",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-05",
+      "description": "27e édition du Salon du livre jeunesse « En faim de contes » le samedi 5 décembre 2026, de 9 h 30 à 12 h et de 14 h à 18 h, à l'école Louis-Guilloux, allée des Écoliers, 22440 Ploufragan. 24 auteurs et illustrateurs jeunesse annoncés, dont Thomas Scotto et Andrée Prigent ; dédicaces, lectures, exposition des écoles et ateliers de fabrication de marque-pages. Entrée gratuite. Sources : Saint-Brieuc Armor Agglomération et Côtes d'Armor Tourisme. Point carte indicatif de Ploufragan.",
+      "end": "2026-12-05",
+      "id": "089b1db5-2cd3-4af8-9cc8-40b3acb605a0",
+      "point": [
+        48.489,
+        -2.796
+      ],
+      "registration": false,
+      "title": "27e Salon du livre jeunesse de Ploufragan — En faim de contes",
+      "town": "Ploufragan",
+      "type": "Salon"
+    }
+  ],
+  "next": 60,
+  "period": "2026-12",
+  "schema": "dedi27.archives/1"
+}

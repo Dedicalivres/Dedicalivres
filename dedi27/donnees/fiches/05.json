@@ -1,0 +1,117 @@
+{
+  "events": {
+    "0527af42-40b3-46e6-8819-d48a41d9f066": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-08-07",
+      "description": "Participez au Festival du Livre dans la Haute Tinée ! Au Camp des Fourches, au village de St Etienne de Tinée et à la station d&#039;Auron.    Venez célébrer la littérature sous toute ses formes avec la présence de plus de 40 auteurs et éditeurs à découvrir ou redécouvrir, des séances de dédicaces, des débats et des contes captivants. Vous pourrez échanger avec les écrivains et partager votre passions pour la lecture.    Un rendez-vous incontournable pour tous les amoureux des livres et de l&#039;évasion littéraire.    Vendredi 07 août 2026 - matin : Rendez-vous à Saint Etienne de Tinée ( marché hebdomadaire le matin)    &lt;img class=&quot;alignnone wp-image-14219 &quot; src=&quot;https://ete.auron.com/wp-content/uploads/2022/07/Festival-du-livre-St-Etienne.png&quot; alt=&quot;&quot; width=&quot;499&quot; height=&quot;566&quot; /&gt;  Vendredi 07 août 2026 - après-midi : Direction Saint Dalmas Le Selvage et Le Camp des Fourches    &lt;img class=&quot;alignnone wp-image-14216 &quot; src=&quot;https://ete.auron.com/wp-content/uploads/2022/07/Visite-du-camp-des-fourches-7-aout.png&quot; alt=&quot;&quot; width=&quot;493&quot; height=&quot;304&quot; /&gt;  Samedi 08 août 2026 : Le fest",
+      "end": "2026-08-08",
+      "id": "0527af42-40b3-46e6-8819-d48a41d9f066",
+      "point": [
+        44.2597,
+        6.9252
+      ],
+      "registration": false,
+      "title": "12ème Festival du Livre de la Haute Tinée 2026",
+      "town": "Saint-Étienne-de-Tinée",
+      "type": "Festival"
+    },
+    "053c1d1c-b59b-49f4-a5ed-138250bbb49d": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2027-01-21",
+      "description": "Rencontre organisée par Amavada avec le LASLAR de l’Université de Caen.\n\nLieu : Pôle culturel Lorge, 9 rue Neuve Bourg l’Abbé, 14000 Caen\n\nHoraire annoncé : 18:30",
+      "end": "2027-01-21",
+      "id": "053c1d1c-b59b-49f4-a5ed-138250bbb49d",
+      "point": [
+        49.181673,
+        -0.379471
+      ],
+      "registration": false,
+      "time": "18:30",
+      "title": "Rencontre avec Olivier Neveux – Brecht et les mauvais temps nouveaux",
+      "town": "Caen",
+      "type": "Autre",
+      "venue": "Pôle culturel Lorge, 9 rue Neuve Bourg l’Abbé, 14000 Caen"
+    },
+    "05765278-04cf-4a7c-b5cf-0e853c48fdc1": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-08-29",
+      "description": "{\"summary\":\"Salon du Livre à Saint-Cyprien : rencontre des auteurs catalans, échanges avec éditeurs, dédicaces, balade en bateau et défi de dictée. Gratuit, laissez-vous emporter par la passion des mots.\"}",
+      "end": "2026-08-29",
+      "id": "05765278-04cf-4a7c-b5cf-0e853c48fdc1",
+      "point": [
+        42.6205,
+        3.0139
+      ],
+      "registration": false,
+      "title": "SALON DU LIVRE",
+      "town": "Saint-Cyprien",
+      "type": "Salon"
+    },
+    "057e86f4-747e-4344-aa59-e9a665b45fd0": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-08-13",
+      "description": "Rencontre et dédicaces avec Claude Rizzo",
+      "end": "2026-08-13",
+      "id": "057e86f4-747e-4344-aa59-e9a665b45fd0",
+      "point": [
+        48.3457,
+        6.6312
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicaces avec Claude Rizzo",
+      "town": "Rambervillers",
+      "type": "Dédicace"
+    },
+    "05996fb3-6f28-4cff-82ec-c02c39ae3642": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-03-17",
+      "description": "Festival consacré à la littérature contemporaine française et francophone. Rencontres, lectures, ateliers, concerts et balades sont annoncés. Entrée libre ; programme par lieu et horaire à venir.\n\nLieu : Plusieurs lieux à Aix-en-Provence : Sciences Po Aix, Hôtel de Ville, La Manufacture et Conservatoire Darius Milhaud",
+      "end": "2027-03-21",
+      "id": "05996fb3-6f28-4cff-82ec-c02c39ae3642",
+      "practical": "Entrée libre",
+      "registration": false,
+      "title": "Festival des écrivains du Sud – 13e édition",
+      "town": "Aix-en-Provence",
+      "type": "Festival",
+      "venue": "Plusieurs lieux à Aix-en-Provence : Sciences Po Aix, Hôtel de Ville, La Manufacture et Conservatoire Darius Milhaud"
+    },
+    "05ee9010-eea5-4b25-aef5-e626ad341050": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-25",
+      "description": "La bibliothèque Simone de Beauvoir reçoit Alain Londeix et Bernard Cruveiller\nLe journaliste et écrivain Alain Londeix aussi bénévole à la bibliothèque, signe son cinquième ouvrage, Le Pont des âmes, une enquête immersive publiée aux éditions Lire Couraut.\n\nConnu pour son regard affûté et son sens du récit, l'auteur s’intéresse à un sujet aussi fascinant que mystérieux : le monde de la voyance, des médiums, et du magnétisme. À travers le portrait saisissant de Bernard Cruveiller, ancien boucher du Limousin, doté de facultés extraordinaires, Alain Londeix jette un pont entre la rationalité et l’inexplicable. \nA la salle des fêtes de St Germain les Belles",
+      "end": "2026-09-25",
+      "id": "05ee9010-eea5-4b25-aef5-e626ad341050",
+      "point": [
+        45.6027,
+        1.4874
+      ],
+      "registration": false,
+      "title": "Rencontre littéraire",
+      "town": "Saint-Germain-les-Belles",
+      "type": "Dédicace"
+    },
+    "05f551d6-3b08-4716-b130-ab9162f31552": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "05f551d6-3b08-4716-b130-ab9162f31552",
+      "point": [
+        46.8622,
+        4.1832
+      ],
+      "registration": false,
+      "title": "Rencontre avec Frédéric Abergel",
+      "town": "Étang-sur-Arroux",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

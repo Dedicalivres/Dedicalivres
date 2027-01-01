@@ -1,0 +1,148 @@
+{
+  "events": {
+    "bc154195-141f-4319-b938-b69e54408eb3": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-02-25",
+      "description": "L’autrice Elisa Shua Dusapin est annoncée pour une rencontre autour de Sauf la frontière par les éditions Zoé. Rendez-vous à 18 h 30 ; les conditions d’accès et la durée ne sont pas précisées.\n\nLieu : Librairie-café Recto Verso, 208 route de Divonne, entrée impasse du Pré Bernard, 01210 Versonnex\n\nHoraire annoncé : 18:30",
+      "end": "2027-02-25",
+      "id": "bc154195-141f-4319-b938-b69e54408eb3",
+      "point": [
+        46.302697,
+        6.097035
+      ],
+      "registration": false,
+      "time": "18:30",
+      "title": "Rencontre avec Elisa Shua Dusapin – Sauf la frontière",
+      "town": "Versonnex",
+      "type": "Autre",
+      "venue": "Librairie-café Recto Verso, 208 route de Divonne, entrée impasse du Pré Bernard, 01210 Versonnex"
+    },
+    "bc1d2bc0-00de-429d-89a7-981a75921144": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-09",
+      "description": "Le festival Quai des bulles est un évènement incontournable de l’automne pour les malouins et les inconditionnels du neuvième art.\nEt cette année, le festival de la bande dessinée et de l’image projetée vous donne rendez-vous les 9, 10 et 11 octobre 2026.\nAu Palais du Grand Large, face à la mer, vous profitez d’un joli programme.\nAinsi, le temps du festival, vous pouvez profiter des expositions de planches originales de bandes dessinées, du cinéma, des rencontres thématiques et des spectacles tout public.",
+      "end": "2026-10-11",
+      "id": "bc1d2bc0-00de-429d-89a7-981a75921144",
+      "point": [
+        48.6465,
+        -2.0066
+      ],
+      "registration": false,
+      "title": "Quai des Bulles, les 9, 10 et 11 octobre 2026 à Saint-Malo (35)",
+      "town": "Saint-Malo",
+      "type": "Festival"
+    },
+    "bc5eb4cd-4f82-4958-9ae2-27c9f8ae698b": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-31",
+      "description": "Espace Culturel - E. Leclerc, St Pierre d'Oléron\n11h00-18h00",
+      "end": "2026-08-31",
+      "id": "bc5eb4cd-4f82-4958-9ae2-27c9f8ae698b",
+      "point": [
+        45.9354,
+        -1.3008
+      ],
+      "registration": false,
+      "title": "Dédicaces - Espace Culturel E. Leclerc - St Pierre d'Oléron",
+      "town": "Saint-Pierre-d'Oléron",
+      "type": "Dédicace"
+    },
+    "bc9b5203-51de-4ba6-8f90-3dc2884ee8f8": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-04-10",
+      "description": "Salon de BD et du disque : neuf et occasion, animations, expositions et dédicaces. Samedi 14–18 h, dimanche 9–18 h. Dédicaces samedi 15–17 h, dimanche 10–12h30 et 14–17h30. Grégory Panaccione est annoncé par son éditeur Le Lombard.\n\nTarif : 3 € samedi, 4 € dimanche, pass 6 €, gratuit moins de 13 ans\n\nLieu : Parc des expositions Quimper-Cornouaille, 32 bis rue de Stang Bihan, Quimper\n\nHoraire annoncé : 14:00",
+      "end": "2027-04-11",
+      "id": "bc9b5203-51de-4ba6-8f90-3dc2884ee8f8",
+      "point": [
+        48.011363,
+        -4.098621
+      ],
+      "practical": "3 € samedi, 4 € dimanche, pass 6 €, gratuit moins de 13 ans",
+      "registration": false,
+      "time": "14:00",
+      "title": "Festival Penn Ar BD – 15e édition",
+      "town": "Quimper",
+      "type": "Festival",
+      "venue": "Parc des expositions Quimper-Cornouaille, 32 bis rue de Stang Bihan, Quimper"
+    },
+    "bc9ec711-56fd-4651-897c-73c70304fd8c": {
+      "area": "Provence-Alpes-Côte d'Azur",
+      "country": "FR",
+      "date": "2026-12-18",
+      "description": "Grande conférence sur Alexandre le Grand, sa tombe perdue depuis des millénaires et les derniers secrets archéologiques et historiques. Raconté par l'auteur Alexandre Schoedler lors de la soirée de conférence, avec une vidéo exclusive. Suivi d'un verre de l'amitié avec l'auteur et les spectateurs. Sur réservation uniquement, dans la limite des places disponibles. Séance de dédicace en fin de soirée en bord de mer, dans l'enceinte de l'Atrium de la célèbre villa Kérylos. Une soirée d'exception !",
+      "end": "2026-12-18",
+      "id": "bc9ec711-56fd-4651-897c-73c70304fd8c",
+      "point": [
+        43.7081,
+        7.3324
+      ],
+      "registration": false,
+      "title": "Conférence-dédicace : Alexandre le Grand, l’assassinat, le tombeau perdu et les derniers mystères",
+      "town": "Beaulieu-sur-Mer",
+      "type": "Dédicace"
+    },
+    "bcde103e-895d-410f-a964-0195e2536f98": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-08-14",
+      "description": "21e édition de \"La semaine acadienne\": dans le cadre de la journée thématique \"La vie au 18e siècle\" sur-mer, dédicace / vente du livre \"Normandie Nouvelle-France\" qui vient d'être publié chez In Octavo Editions\n\nCet ouvrage, réalisé par plus d’une vingtaine d’autrices et d’auteurs de la Société des Écrivains Normands, est le témoignage de leur attachement profond au Canada et plus particulièrement au Québec, attachement nourri par les rêves de conquête des rois de France, il y a bien longtemps.",
+      "end": "2026-08-14",
+      "id": "bcde103e-895d-410f-a964-0195e2536f98",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "Festival La Semaine Acadienne : dédicace / vente du livre \"Normandie Nouvelle France\"",
+      "town": "SAINT-AUBIN-SUR-MER",
+      "type": "Festival"
+    },
+    "bce52c11-6425-4d0f-96f9-a1d88ae5bb03": {
+      "area": "Genève",
+      "country": "CH",
+      "date": "2027-02-09",
+      "description": "Discussion avec Daniel de Roulet autour d’Une brève histoire de l’IA (Bayard) et avec Frédéric Kaplan autour de Dealers de mots (Actes Sud). Échange sur l’évolution de l’intelligence artificielle et sur l’exploitation économique des textes humains.\n\nLieu : Librairie du Boulevard, 34 rue de Carouge, 1205 Genève, Suisse\n\nHoraire annoncé : 18:00",
+      "end": "2027-02-09",
+      "id": "bce52c11-6425-4d0f-96f9-a1d88ae5bb03",
+      "point": [
+        46.1954574585,
+        6.1431417465
+      ],
+      "registration": false,
+      "time": "18:00",
+      "title": "Rencontre avec Daniel de Roulet et Frédéric Kaplan – Regards croisés sur l’intelligence artificielle",
+      "town": "Genève",
+      "type": "Autre",
+      "venue": "Librairie du Boulevard, 34 rue de Carouge, 1205 Genève, Suisse"
+    },
+    "bcea9c2b-b477-4d83-9f6a-54dad60be094": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-06-27",
+      "description": "Journée de rencontres entre lecteurs et écrivains sous le parrainage de Lionel Duroy. Signature de livres, balade littéraire, contes, ateliers jeunesse, stands éditoriaux et spectacle final ; restauration annoncée.\n\nLieu : Places, rues et jardins de Flassan, spectacle final place de la Fontaine, 84410 Flassan",
+      "end": "2027-06-27",
+      "id": "bcea9c2b-b477-4d83-9f6a-54dad60be094",
+      "registration": false,
+      "title": "Lire au temps des cerises – 5e édition",
+      "town": "Flassan",
+      "type": "Festival",
+      "venue": "Places, rues et jardins de Flassan, spectacle final place de la Fontaine, 84410 Flassan"
+    },
+    "bcf679dd-4835-4194-984f-7a648a9c7d1b": {
+      "id": "bcf679dd-4835-4194-984f-7a648a9c7d1b",
+      "title": "Rencontre Alexandre Gefen — Histoire culturelle de l’IA",
+      "type": "Autre",
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "town": "Uccle",
+      "date": "2027-01-07",
+      "end": "2027-01-07",
+      "description": "Rencontre littéraire annoncée. De 18 h 30 à 20 h 00. Présentation de l’ouvrage par l’auteur.\n\nLieu : Librairie Quartier Libre, 374 chaussée d’Alsemberg, 1180 Uccle (Bruxelles)\n\nHoraire annoncé : 18:30",
+      "registration": false,
+      "venue": "Librairie Quartier Libre, 374 chaussée d’Alsemberg, 1180 Uccle (Bruxelles)",
+      "time": "18:30"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

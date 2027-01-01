@@ -1,0 +1,136 @@
+{
+  "events": {
+    "85019d51-81de-44e6-8333-4835271fae51": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-19",
+      "description": "Conférence-débat avec Isabelle Duret autour de La peur de transmettre, de 20 h 30 à 22 h. Gratuite sur inscription, 60 participants maximum, à partir de 20 ans.\n\nLieu : Espace Parent-Enfant, Espace Andrée Chedid, 60 rue du Général Leclerc, 92130 Issy-les-Moulineaux\n\nHoraire annoncé : 20:30",
+      "end": "2027-01-19",
+      "id": "85019d51-81de-44e6-8333-4835271fae51",
+      "point": [
+        48.824524,
+        2.274148
+      ],
+      "practical": "Gratuit · Inscription en ligne, 60 participants maximum",
+      "registration": false,
+      "time": "20:30",
+      "title": "Rencontre avec Isabelle Duret – La peur de transmettre",
+      "town": "Issy-les-Moulineaux",
+      "type": "Autre",
+      "venue": "Espace Parent-Enfant, Espace Andrée Chedid, 60 rue du Général Leclerc, 92130 Issy-les-Moulineaux"
+    },
+    "850bd6b8-a411-4794-a195-258ee8afa5f9": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-05-28",
+      "description": "Rendez-vous du 28 au 31 mai 2026 à Épinal pour la 25e édition du festival des Imaginales !\n\nAu programme : auteurs incontournables des littératures de l’imaginaire, conférences, dédicaces, animations, expositions et bien d’autres surprises encore, pour quatre jours de festivités, de jour comme de nuit.",
+      "end": "2026-05-31",
+      "id": "850bd6b8-a411-4794-a195-258ee8afa5f9",
+      "point": [
+        48.170226,
+        6.484892
+      ],
+      "registration": false,
+      "title": "Les Imaginales",
+      "town": "Epinal",
+      "type": "Festival"
+    },
+    "854237da-c11b-4d0e-aa95-df38ec115e3b": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Rencontre autour du roman Chronique d'un royaume perdu (Grasset). Réservation obligatoire, places assises non garanties. Date : 05/11/2026, début annoncé à 19 h 30. Lieu : Librairie Millepages, 91 rue de Fontenay, 94300 Vincennes. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "854237da-c11b-4d0e-aa95-df38ec115e3b",
+      "point": [
+        48.848029,
+        2.4362261
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Ananda Devi — Chronique d'un royaume perdu",
+      "town": "Vincennes",
+      "type": "Dédicace"
+    },
+    "8545419c-9e2f-460d-8ba0-c1fecdcbd534": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-28",
+      "description": "Découvrez le Salon du Livre de l'Île de Ré – L'Île aux Livres : dates, programme, auteurs invités, dédicaces, conférences et toutes les informations pratiques pour votre visite.",
+      "end": "2026-08-30",
+      "id": "8545419c-9e2f-460d-8ba0-c1fecdcbd534",
+      "point": [
+        46.1811,
+        -1.3782
+      ],
+      "registration": false,
+      "title": "Salon du Livre de l’Île de Ré",
+      "town": "Le Bois-Plage-en-Ré",
+      "type": "Salon"
+    },
+    "855f52e0-63e1-4486-97ef-a9b88bf892d9": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-17",
+      "description": "Dédicace de Charlotte Bruno à la librairie Rayon de Soleil de Guidel, de 10h à 12h30",
+      "end": "2026-10-17",
+      "id": "855f52e0-63e1-4486-97ef-a9b88bf892d9",
+      "point": [
+        47.7938,
+        -3.4906
+      ],
+      "registration": false,
+      "title": "Dédicace de Charlotte Bruno à la librairie Rayon de Soleil de Guidel",
+      "town": "Guidel",
+      "type": "Dédicace"
+    },
+    "857c5c0e-f5c2-45ee-8dd6-3a6974c5da74": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-29",
+      "description": "À l'occasion de la parution de son septième roman publié aux éditions Astobelarra, Étienne Boyer sera présent à Mauléon.\nUn cauchemar sans nom est un thriller fantastique où les songes du personnage agissent comme un prisme qui altère le monde réel et engendre des réalités parallèles. Il sera ravi de vous parler de son roman et de vous le dédicacer si vous le souhaitez. En raison de l'espace, nous vous invitons à vous inscrire.",
+      "end": "2026-08-29",
+      "id": "857c5c0e-f5c2-45ee-8dd6-3a6974c5da74",
+      "point": [
+        43.214,
+        -0.8842
+      ],
+      "registration": false,
+      "title": "Étienne Boyer en séance de dédicaces",
+      "town": "Mauléon-Licharre",
+      "type": "Dédicace"
+    },
+    "85e245fe-5d96-465b-b4b0-db55cc022383": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-10-24",
+      "description": "À vos marque-pages, prêts ? Évadez-vous ! Depuis 2002, le Salon du Livre de Trouville-sur-Mer revient chaque année en octobre pour vous permettre de rencontrer des auteurs francophones locaux et internationaux. Une quarantaine d’écrivains sont présents, offrant au public une après-midi d’échanges, de dédicaces et de tables rondes thématiques. Des auteurs célèbres aux talents émergents,...",
+      "end": "2026-10-25",
+      "id": "85e245fe-5d96-465b-b4b0-db55cc022383",
+      "point": [
+        49.3657486,
+        0.0811587
+      ],
+      "registration": false,
+      "title": "Salon du Livre",
+      "town": "Trouville-sur-Mer",
+      "type": "Salon"
+    },
+    "85ed0169-d8ab-467c-9da9-3043c9800f9f": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-06-27",
+      "description": "Deux journées particulières sous le soleil de l'Italie !\nEttore Scola en 1977 avait réalisé son film « Une journée particulière ». \nNous reprenons son titre pour faire du week-end des 27 et 28 juin 2026 « Deux journées particulières » à Créteil en Poche sous le ciel de l’Italie !\nNous mettrons à l’honneur, le cinéma italien, les auteur-e-s italien- ne-s de tous les genres littéraires, notamment avec un hommage spécial dédié à notre ami Luca Di Fulvio. La musique italienne sera aussi notre bande son sur les airs de  Luciano Pavarotti, Andrea Bocelli, Eros Ramazzotti, Zucchero, Laura Pausini, Toto Cutugno, Adriano Celentano et bien d’autres dans tous les registres de voix.\nVenez aussi vous régaler avec la gastronomie italienne qui sera elle aussi bien présente avec ses pizzas, ses pâtes, son tiramisu, ses gelatis, ses vins de Toscane…\nRendez-vous les 27 et 28 juin 2026 prochains sous le soleil de l’Italie !",
+      "end": "2026-06-28",
+      "id": "85ed0169-d8ab-467c-9da9-3043c9800f9f",
+      "point": [
+        48.7845,
+        2.4523
+      ],
+      "registration": false,
+      "title": "Salon international du livre au format de poche",
+      "town": "Créteil",
+      "type": "Salon"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

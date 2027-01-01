@@ -1,0 +1,168 @@
+{
+  "events": {
+    "8014d7f9-6066-4975-86a0-1df90726f6eb": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-03-27",
+      "description": "Rendez-vous littéraire du week-end de Pâques, mêlant rencontres d’auteurs et d’artistes, lectures et animations autour du livre, dans différents espaces de la Cité du livre. Les dates 27–29 mars 2027 sont confirmées par la Maison du livre. Les horaires, invités et conditions particulières seront à consulter selon la programmation.\n\nLieu : Maison du livre, librairies, ateliers, places et autres espaces du centre ancien de Bécherel",
+      "end": "2027-03-29",
+      "id": "8014d7f9-6066-4975-86a0-1df90726f6eb",
+      "registration": false,
+      "title": "La Fête du Livre de Bécherel",
+      "town": "Bécherel",
+      "type": "Festival",
+      "venue": "Maison du livre, librairies, ateliers, places et autres espaces du centre ancien de Bécherel"
+    },
+    "802f1bb1-4ce2-470e-ac0b-f305ca69dce9": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Le Polar se met au vert à la maison des clubs. Festival des littératures policières, Au-delà des frontières \nExposition interactive \"Etincelles-Enquête à Libertyland(es), espace lecture, exposition photos, dédicaces d'auteurs sur le stand des librairies Caractères, L'esperluette et le Vent Délires.",
+      "end": "2026-09-26",
+      "id": "802f1bb1-4ce2-470e-ac0b-f305ca69dce9",
+      "point": [
+        43.7885,
+        -1.3946
+      ],
+      "registration": false,
+      "title": "Le salon du Polar / Le polar se met au vert",
+      "town": "Vieux-Boucau-les-Bains",
+      "type": "Salon"
+    },
+    "80354ab2-1a7e-4be5-834e-a547c52ea2b9": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-08-30",
+      "description": "Venez me retrouver à la foire commerciale de Gouy en Ternois pour découvrir la trilogie Sinner et peut être d’autres surprises.",
+      "end": "2026-08-30",
+      "id": "80354ab2-1a7e-4be5-834e-a547c52ea2b9",
+      "point": [
+        50.319384,
+        2.412165
+      ],
+      "registration": false,
+      "title": "Enirak Niamor en dédicace",
+      "town": "Gouy-en-Ternois",
+      "type": "Dédicace"
+    },
+    "803ef4d3-a42a-4307-b504-0cc16106d89c": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-20",
+      "description": "Rencontre avec Emma Doude van Troostwijk autour de Quartier de la consolation (Minuit), de 19 h 30 à 21 h. Inscription proposée sur l’annonce Librest (compte requis).\n\nLieu : Librairie Atout Livre, 203 bis avenue Daumesnil, 75012 Paris\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-20",
+      "id": "803ef4d3-a42a-4307-b504-0cc16106d89c",
+      "point": [
+        48.838987,
+        2.397827
+      ],
+      "practical": "Inscription proposée via Librest (compte requis)",
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre avec Emma Doude van Troostwijk – Quartier de la consolation",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Atout Livre, 203 bis avenue Daumesnil, 75012 Paris"
+    },
+    "80421238-d3d1-4778-8238-99a0e2d633f1": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-25",
+      "description": "Rencontre avec Frédéric Lordon autour d’Ouvertures (La Découverte), de 19 h 30 à 22 h. Inscription proposée sur Librest (compte et adresse e-mail vérifiée).\n\nLieu : Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-25",
+      "id": "80421238-d3d1-4778-8238-99a0e2d633f1",
+      "point": [
+        48.874199,
+        2.389644
+      ],
+      "practical": "Inscription proposée via compte Librest et adresse mail vérifiée",
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre avec Frédéric Lordon – Ouvertures",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris"
+    },
+    "8083ac70-d5de-4f46-81a9-04de12a1a220": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-27",
+      "description": "Rencontre avec Pascal Sévérac autour de Deligny, la vie hors langage (Amsterdam), accompagné de Wilfried Lignier. Date et heure affichées : 27/11/2026 à 19 h 30. Lieu annoncé : Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris. Horaire de fin et modalités d'inscription non confirmés sauf indication contraire.",
+      "end": "2026-11-27",
+      "id": "8083ac70-d5de-4f46-81a9-04de12a1a220",
+      "point": [
+        48.8742788,
+        2.3896709
+      ],
+      "registration": false,
+      "title": "Rencontre avec Pascal Sévérac et Wilfried Lignier — Deligny, la vie hors langage",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "808a8d4e-9b85-4dae-8e40-86e19b0ed585": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-15",
+      "description": "Rencontre et dédicace romance fantastique avec Marie Reppelin autour de « Manhattan Rivals », le 15/11/2026 de 14 h à 18 h. Librairie indépendante Le Grand Cercle, centre commercial Art de Vivre, 1 rue du Bas Noyer, 95610 Éragny. Source : programme visuel « Événements du mois — Novembre » de la librairie transmis par l'utilisateur le 30/10/2026. Horaires et présence annoncés sur l'affiche ; pas de confirmation individuelle indépendante ni de prix précisé. Localisation GPS indicative de la librairie.\n\nCrédit visuel : Librairie Mollat — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source : https://commons.wikimedia.org/wiki/File:Marie_Reppelin_(born_1994)_in_the_video_%27Marie_Reppelin_-_Affronter_la_nuit%27.png. Capture extraite d'une vidéo de la librairie Mollat présentant Marie Reppelin ; document d'archive, non réalisé lors de cette séance. Aucun recadrage ni modification du fichier source.",
+      "end": "2026-11-15",
+      "id": "808a8d4e-9b85-4dae-8e40-86e19b0ed585",
+      "point": [
+        49.0322632,
+        2.1015867
+      ],
+      "registration": false,
+      "title": "Dédicace de Marie Reppelin — Le Grand Cercle",
+      "town": "Éragny-sur-Oise",
+      "type": "Dédicace"
+    },
+    "809bc8f1-0966-455c-9314-f36591eaa98e": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "809bc8f1-0966-455c-9314-f36591eaa98e",
+      "point": [
+        48.5693,
+        2.5898
+      ],
+      "registration": false,
+      "title": "Dédicace et rencontre avec David Demouzon",
+      "town": "Cesson",
+      "type": "Dédicace"
+    },
+    "80a02b94-b2e6-43a4-8f29-176c8bd790f6": {
+      "area": "Corse",
+      "country": "FR",
+      "date": "2027-01-12",
+      "description": "Anouk Langaney présente son roman policier La doctrine Volpaggi (Hugo Publishing).\n\nLieu : Médiathèque du centre-ville (Mediateca Centru Cità), place du Théâtre, rue Favalelli, 20200 Bastia\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-12",
+      "id": "80a02b94-b2e6-43a4-8f29-176c8bd790f6",
+      "registration": false,
+      "time": "18:00",
+      "title": "Rencontre avec Anouk Langaney – La doctrine Volpaggi",
+      "town": "Bastia",
+      "type": "Autre",
+      "venue": "Médiathèque du centre-ville (Mediateca Centru Cità), place du Théâtre, rue Favalelli, 20200 Bastia"
+    },
+    "80e4b19d-935a-41ce-afa0-499e68e7dcfe": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-12",
+      "description": "Entretien avec David Foenkinos autour de Mon meilleur ami (Gallimard), mené par Laure Albernhe. Tarif : 10 €, adhérents 5 €. Réservation sur la billetterie officielle.\n\nLieu : Maison de la Poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris\n\nHoraire annoncé : 19:30",
+      "end": "2027-02-12",
+      "id": "80e4b19d-935a-41ce-afa0-499e68e7dcfe",
+      "point": [
+        48.86218,
+        2.351844
+      ],
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre avec David Foenkinos – Mon meilleur ami",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Maison de la Poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

@@ -1,0 +1,17 @@
+{
+  "events": {
+    "a4737592-2995-4e85-a923-dc675d53d670": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-10-31",
+      "description": "Pour ce 4ème salon jeunesse, une vingtaine d'auteurs  exposeront leurs livres avec dédicaces, exposition, animations, manège, jeux, ateliers ...\nProgramme complet à télécharger.",
+      "end": "2026-10-31",
+      "id": "a4737592-2995-4e85-a923-dc675d53d670",
+      "registration": false,
+      "title": "Salon du livre jeunesse et BD",
+      "town": "Le Blanc",
+      "type": "Salon"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

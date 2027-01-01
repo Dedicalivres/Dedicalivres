@@ -1,0 +1,87 @@
+{
+  "events": {
+    "a974cd7e-698f-43e8-9c46-ea4817a1ef16": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Jeudi 5 novembre 2026 à 18 h, rencontre avec Marc Endeweld autour de « L’Argent magique. Enquête sur les illusions du capitalisme français » (Seuil), animée par Jérôme Lamy à la Librairie des Halles, 1 bis rue de l’Hôtel-de-Ville, 79000 Niort. Rencontre gratuite. Informations confirmées dans l’agenda Sortir à Niort.",
+      "end": "2026-11-05",
+      "id": "a974cd7e-698f-43e8-9c46-ea4817a1ef16",
+      "point": [
+        46.325062,
+        -0.463448
+      ],
+      "registration": false,
+      "title": "Rencontre avec Marc Endeweld — L’Argent magique",
+      "town": "Niort",
+      "type": "Rencontre"
+    },
+    "a9976717-ef8f-4734-b3e2-f4e03b9bd63d": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-03",
+      "description": "Soirée littéraire consacrée à Assia Djebar, avec Kaouther Adimi et Faris Lounis, à la librairie Nouvel Équipage. Le programme de février est annoncé par la librairie.\n\nLieu : Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris\n\nHoraire annoncé : 20:00",
+      "end": "2027-02-03",
+      "id": "a9976717-ef8f-4734-b3e2-f4e03b9bd63d",
+      "point": [
+        48.855284,
+        2.39962
+      ],
+      "registration": false,
+      "time": "20:00",
+      "title": "Soirée autour d’Assia Djebar avec Kaouther Adimi et Faris Lounis",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris"
+    },
+    "a998acd0-8199-4e7c-85f2-f7e77a39c9ce": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2027-01-15",
+      "description": "Rencontre littéraire avec Anne Laurichesse autour de son ouvrage Échappées.\n\nLieu : Librairie des Signes, 17 rue Pierre Sauvage, 60200 Compiègne\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-15",
+      "id": "a998acd0-8199-4e7c-85f2-f7e77a39c9ce",
+      "point": [
+        49.419104,
+        2.8261
+      ],
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre avec Anne Laurichesse – Échappées",
+      "town": "Compiègne",
+      "type": "Autre",
+      "venue": "Librairie des Signes, 17 rue Pierre Sauvage, 60200 Compiègne"
+    },
+    "a9e84fea-5b7d-4f0f-8f80-ef1b98db8f27": {
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "date": "2026-09-05",
+      "description": "Story Heaven lance sa première édition — baptisée Saison 1 — les 5 et 6 septembre 2026 à Tour & Taxis, à Bruxelles. Ce salon littéraire entièrement consacré aux littératures de l'imaginaire et à la romance se présente comme un « sanctuaire littéraire », avec pour thème inaugural le fantastique et le merveilleux.",
+      "end": "2026-09-06",
+      "id": "a9e84fea-5b7d-4f0f-8f80-ef1b98db8f27",
+      "point": [
+        50.8551025,
+        4.3510915
+      ],
+      "registration": false,
+      "title": "Story Heaven 2026",
+      "town": "Bruxelles",
+      "type": "Salon"
+    },
+    "a9c49222-1d06-43cb-b5ae-47a73ab34a60": {
+      "id": "a9c49222-1d06-43cb-b5ae-47a73ab34a60",
+      "title": "Rencontre Christophe Gerrer — Itinéraire vagabond d’un éducateur nature",
+      "type": "Autre",
+      "area": "Provence-Alpes-Côte d'Azur",
+      "country": "FR",
+      "town": "Guillestre",
+      "date": "2027-01-21",
+      "end": "2027-01-21",
+      "description": "Rencontre avec l’auteur autour de son ouvrage sur l’éducation à la nature (L’Harmattan). De 18h à 20h. Inscription possible sur le site de la librairie ; tarif non précisé. Dédicace mentionnée par l’office de tourisme mais non explicitement confirmée par la librairie.\n\nLieu : Librairie La Page Queyras, 8 place Général Albert, 05600 Guillestre\n\nHoraire annoncé : 18:00",
+      "registration": false,
+      "venue": "Librairie La Page Queyras, 8 place Général Albert, 05600 Guillestre",
+      "time": "18:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

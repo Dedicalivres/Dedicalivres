@@ -1,0 +1,116 @@
+{
+  "events": {
+    "c41e7840-dfd8-483a-9ff4-4977bac1b56b": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-08-14",
+      "description": "Dominic Dernis viendra signer ses livres\n\nAuteurs annoncés : Dominic Dernis, Dominic Dernis Séance, Dominic Dernis Vendredi",
+      "end": "2026-08-14",
+      "id": "c41e7840-dfd8-483a-9ff4-4977bac1b56b",
+      "point": [
+        44.9281,
+        2.4416
+      ],
+      "registration": false,
+      "title": "Séance de Dédicace de Dominic Dernis",
+      "town": "Aurillac",
+      "type": "Dédicace"
+    },
+    "c472a864-a50f-48aa-a9ab-06cba242336a": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-01-14",
+      "description": "Conférence de Boualem Sansal suivie d’une dédicace et d’un cocktail-dînatoire. Accueil à 19 h, conférence de 19 h 30 à 20 h 45, dédicace et cocktail de 20 h 45 à 22 h 30. Tarif annoncé : 100 € TTC, livre inclus, réservation nécessaire sur la billetterie officielle de l’organisateur.\n\nLieu : Espace 55, 5 rue de l’Espace 55 (adresse du lieu ; billetterie indique 55 rue de l’Espace), parc du Calvi, 74330 Poisy.\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-14",
+      "id": "c472a864-a50f-48aa-a9ab-06cba242336a",
+      "practical": "Tarif annoncé : 100 € TTC. Réservation nécessaire via la billetterie officielle.",
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre avec Boualem Sansal – La possibilité d’un miracle",
+      "town": "Poisy",
+      "type": "Dédicace",
+      "venue": "Espace 55, 5 rue de l’Espace 55 (adresse du lieu ; billetterie indique 55 rue de l’Espace), parc du Calvi, 74330 Poisy."
+    },
+    "c47f82c4-9ff7-4bb6-9992-6b0682641eaf": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-09-25",
+      "description": "Événement gratuit sur inscription via notre site internet, billetterie ci-dessus  Tous les Alsaciens ont un peu d'Henri Loux chez eux. Longtemps présentes sur les tables des Winstubs et dans l ...",
+      "end": "2026-09-25",
+      "id": "c47f82c4-9ff7-4bb6-9992-6b0682641eaf",
+      "point": [
+        48.5691,
+        7.7621
+      ],
+      "registration": false,
+      "title": "Rencontre avec Paul-André Béfort",
+      "town": "Strasbourg",
+      "type": "Dédicace"
+    },
+    "c4beb4b6-ca0a-4000-87c7-329542158186": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Le salon du livre In-Libris se tient chaque année à Sorèze, dans le Tarn, au sein du cadre historique de l’abbaye-école de la Cité de Sorèze. Cet événement littéraire réunit auteurs, lecteurs et passionnés de livres autour d’une grande variété de genres : romans, fantasy, thrillers, littérature jeunesse, bandes dessinées, poésie ou essais.\n\nDans une ambiance conviviale et culturelle, les visiteurs peuvent rencontrer les écrivains présents, assister à des séances de dédicaces et échanger autour de leurs lectures et découvertes littéraires. Le charme du lieu contribue à faire du salon un rendez-vous apprécié des amateurs de littérature en Occitanie.",
+      "end": "2026-11-15",
+      "id": "c4beb4b6-ca0a-4000-87c7-329542158186",
+      "point": [
+        43.4409,
+        2.0807
+      ],
+      "registration": false,
+      "title": "Salon du livre In-Libris à Sorèze",
+      "town": "Sorèze",
+      "type": "Salon"
+    },
+    "c4d23988-cc07-4178-bc26-4aba41373693": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Présentation du roman C'était notre terre, publié aux éditions du Tripode. Date : 05/11/2026, début annoncé à 19 h 00. Lieu : Librairie Les Mots et les Choses, 30 rue de Meudon, 92100 Boulogne-Billancourt. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "c4d23988-cc07-4178-bc26-4aba41373693",
+      "point": [
+        48.8266083,
+        2.2420639
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Mathieu Belezi — C'était notre terre",
+      "town": "Boulogne-Billancourt",
+      "type": "Dédicace"
+    },
+    "c4d28ca9-959e-4429-9649-84b7f4942a31": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-08",
+      "description": "Lancement de Puissance de la démocratie (Seuil) avec Leyla Dakhli, Nicolas Delalande et Florent Guénard. De 19 h 30 à 21 h.\n\nLieu : Librairie Atout Livre, 203 bis avenue Daumesnil, 75012 Paris\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-08",
+      "id": "c4d28ca9-959e-4429-9649-84b7f4942a31",
+      "point": [
+        48.838987,
+        2.397827
+      ],
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre autour de Puissance de la démocratie avec Leyla Dakhli, Nicolas Delalande et Florent Guénard",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Atout Livre, 203 bis avenue Daumesnil, 75012 Paris"
+    },
+    "c4aa895d-48ca-41c4-85eb-6889fc13dff4": {
+      "id": "c4aa895d-48ca-41c4-85eb-6889fc13dff4",
+      "title": "Dédicace Antoine Mozziconacci et Jimmy Robert-Teyssier — LORE",
+      "type": "Dédicace",
+      "area": "Île-de-France",
+      "country": "FR",
+      "town": "Paris",
+      "date": "2027-01-14",
+      "end": "2027-01-14",
+      "description": "Entrée libre et gratuite ; discussion suivie d’une dédicace, au rez-de-chaussée. Horaire de fin non annoncé.\n\nLieu : Les Mots à la Bouche, 37 rue Saint-Ambroise, 75011 Paris\n\nHoraire annoncé : 19:00",
+      "registration": false,
+      "venue": "Les Mots à la Bouche, 37 rue Saint-Ambroise, 75011 Paris",
+      "time": "19:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

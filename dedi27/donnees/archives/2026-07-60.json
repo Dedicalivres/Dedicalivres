@@ -1,0 +1,311 @@
+{
+  "events": [
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-17",
+      "description": "L’association Le Chien jaune est née à Concarneau à l’automne 1993.\nSon nom – clin d’œil à Georges Simenon, père du célèbre commissaire Maigret dont il situa l’une des premières enquêtes dans la ville bleue – annonce d’emblée son projet : promouvoir les littératures policières auprès de tous les publics. Ainsi, tout au long de l’année, l’équipe de bénévoles du Chien jaune propose de nombreux rendez-vous pour découvrir le polar, genre littéraire populaire par essence. Le partage, la convivialité, la coopération sont les valeurs fondamentales qui animent l’équipe du Chien jaune et la portent à organiser des événements accessibles à tous : soirées polar chez des restaurateurs partenaires, ateliers de création dans le cadre du dispositif de réussite éducative, animation des temps périscolaires, interventions en milieu scolaire et accueils de loisirs, rencontres d’auteurs, projections, bourses aux livres, etc. Point d’orgue de chaque saison, le festival d’été du Chien jaune est la plus ancienne manifestation de Bretagne consacrée au genre policier. Sous son chapiteau installé près de la ville close de Concarneau, une trentaine d’auteurs et illustrateurs de polars venus de toute la France (voire de plus loin !), invités après sélection par le comité de lecture de l’association, rencontrent les visiteurs, jeunes ou moins jeunes, connaisseurs du genre ou non. Dédicaces, conférences, expositions, concert de jazz comptent parmi les temps forts de ces trois jours de fête dont l’entrée est gratuite.\nLe chemin vers le livre est parfois long et sineux, aussi l’association a-t-elle à cœur de diversifier ses actions. Chaque saison est ainsi l’occasion de nouer de nouveaux partenariats et de renforcer les anciens – notamment avec les acteurs institutionnels et associatifs du territoire de Concarneau Cornouaille Agglomération – afin d’inventer ensemble des manières originales d’amener à la lecture et, plus largement, à la culture. Créer des passerelles entre les différentes disciplines culturelles, entre les différents équipements d’un même territoire, créer du lien et des échanges entre les populations pour les inviter à s’approprier un univers qui peut paraître éloigné du quotidien, c’est toute l’ambition du Chien jaune.",
+      "end": "2026-07-19",
+      "id": "0e37be3a-ffa4-4964-b8e3-54dc34e4d7b8",
+      "point": [
+        47.891735,
+        -3.896018
+      ],
+      "registration": false,
+      "title": "Festival du Chien Jaune",
+      "town": "Concarneau",
+      "type": "Festival"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-16",
+      "description": "Un instant photo vous sera proposé jeudi 16 juillet en matinée. Pierre-Alexandre Coïc présentera son travail et son premier ouvrage intitulé « Latence, un hiver sur le quai du Guilvinec ». Le projet naît un dimanche d’hiver sur le port de pêche, avec un appareil des années 1950 qui donne aux images un atmosphère inattendue, un port silencieux et presque suspendu. La vie du quai, les traces du travail qui restent quand vient l’hiver, en 45 photos noir et blanc.",
+      "end": "2026-07-16",
+      "id": "c0b63a63-5850-42e4-beab-ce84ebf922ab",
+      "point": [
+        47.8674,
+        -4.2174
+      ],
+      "registration": false,
+      "title": "Dédicace de Pierre-Alexandre Coïc",
+      "town": "Pont-l'Abbé",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-07-16",
+      "description": "Lieu : Librairie Les vaguesh\nAdresse : 36 rue du Général Leclerc.\n Auteurs annoncés : Daniel Fraboulet. \nLes auteurs Houlgatais, fins connaisseurs du patrimoine de la Perle de la Côte Fleurie, vous attendent pour une séance de présentation et de dédicace de leur nouveau livre sur l'histoire de la ville, \"Houlgate, des seigneurs aux baigneurs\", aux éditions Cahiers du Temps.\n\nDès 18 ans.",
+      "end": "2026-07-16",
+      "id": "65eebfea-b7ef-4dea-8107-02bfbbd1afb7",
+      "point": [
+        49.297,
+        -0.0674
+      ],
+      "registration": false,
+      "title": "Dédicace avec Daniel Fraboulet et Michel Lerossignol",
+      "town": "Houlgate",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-07-16",
+      "description": "À l’occasion du marché nocturne, La Renaissance Lochoise accueille quatre auteurs du Sud Touraine en dédicace : Sylvie Pouliquen, Pascal Dubrisay, Jean-Paul Ragot et Christophe Meunier. Venez les rencontrer et vous procurer leurs livres qui vous accompagneront cet été !",
+      "end": "2026-07-16",
+      "id": "21a2964e-0270-4389-95eb-c5381352b469",
+      "point": [
+        47.1223,
+        0.9745
+      ],
+      "registration": false,
+      "title": "Soirée dédicace - La Loire à Vélo",
+      "town": "Loches",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-07-13",
+      "description": "Au cœur de l’hiver de Jean-Marc Rochette :  passer 3 mois d’hiver coupé du monde en plein Oisans, un récit particulièrement rafraîchissant ! par Marc et Isabelle Gaucherand",
+      "end": "2026-07-13",
+      "id": "ddebdff7-4c56-40e8-9a3d-bbd860135419",
+      "point": [
+        44.0244,
+        5.6496
+      ],
+      "registration": false,
+      "title": "Sieste littéraire du Bleuet",
+      "town": "Banon",
+      "type": "Autre"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-13",
+      "description": "A l'occasion du Festival médiéval à Josselin, la librairie Récréation a le plaisir d'accueillir l'auteur-illustrateur Jim Colorex.\n\nVenez découvrir son univers empreint de légendes et de féerie, et partager avec lui autour de ses œuvres pour petits et grands !\n\nIl sera présent lors du marché nocturne le lundi 13 juillet à partir de 18h, et le mardi 14 juillet toute la journée.",
+      "end": "2026-07-14",
+      "id": "4606f796-c0d7-45c0-86cc-36266384acc1",
+      "point": [
+        47.9548,
+        -2.5517
+      ],
+      "registration": false,
+      "title": "Rencontre-Dédicaces Jim Colorex - Librairie Récréation, Josselin",
+      "town": "Josselin",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-07-12",
+      "description": "Lieu : Mairie. Adresse : 21 rue des Cévennes. Présence d'auteurs annoncée. Source : https://www.ardechegrandair.com/agenda/7383230_fete-du-livre/",
+      "end": "2026-07-12",
+      "id": "b4e677ae-3e86-474e-b8c1-69973d80445a",
+      "point": [
+        45.1169,
+        4.5216
+      ],
+      "registration": false,
+      "title": "Fête du livre",
+      "town": "Lalouvesc",
+      "type": "Salon"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-07-12",
+      "description": "1er festival du livre de l'association Les Plumes de Nacre qui a pour but de promouvoir la littérature locale de la Côte de Nacre (Calvados)",
+      "end": "2026-07-12",
+      "id": "16b9a33a-7fdf-4f95-a0de-63c08b0551ea",
+      "point": [
+        49.316252,
+        -0.373688
+      ],
+      "registration": false,
+      "title": "1er Festival du livre",
+      "town": "Langrune sur Mer",
+      "type": "Festival"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-11",
+      "description": "Venez découvrir l'univers foisonnant des éditions Mojenn !\n\nLa librairie Récréation aura le plaisir d'accueillir leur créateur, l'auteur Olivier Le Gal, avec qui vous pourrez échanger autour d'une sélection d'ouvrages pour les adolescents et les adultes, y compris des éditions adaptées aux lecteurs dyslexiques.\n\nPartez à l'aventure au cœur d'histoires emplies de magie, de tension ou d'humour, dans des mondes aussi riches que diversifiés !",
+      "end": "2026-07-11",
+      "id": "64fc61e8-ea0c-4d3a-988f-b55d50cbc13b",
+      "point": [
+        47.9548,
+        -2.5517
+      ],
+      "registration": false,
+      "title": "Rencontre-Dédicaces Mojenn éditions - Librairie Récréation, Josselin",
+      "town": "Josselin",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-11",
+      "description": "Si vous suivez l'actualité de la Tanière, vous connaissez déjà ces auteurs car Audrey les recommande chaudement. \n\nLe dernier paru a été le coup de cœur du mois dernier \"Sous les vagues de Barcelone\" de Gabriel Blancard.\n\nIl vient avec Juliette Elamine que l'on ne présente plus ainsi que Magali Discours, l'autrice de \"Revoir Palerme\".\n\nNous espérons vous voir nombreux-ses pour cette rencontre avec ces trois auteurs.",
+      "end": "2026-07-11",
+      "id": "2a1e2cab-2ce7-49d8-8395-090e046c5ab5",
+      "point": [
+        47.6358,
+        -3.1568
+      ],
+      "registration": false,
+      "title": "Séance de dédicace d'auteurs de la collection Voyage Voyage",
+      "town": "Erdeven",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-07-11",
+      "description": "✨ Salon 100% Romance – 2e Édition ✨\nRejoins-nous pour un week-end inoubliable dédié à la romance ! 📚💖\nPlus de 15 maisons d’édition et 150 auteurs réunis pour célébrer l’amour sous toutes ses formes.\n📅 Samedi : 10h - 18h\n📅 Dimanche : 10h - 16h\n🌟 Before Pass (sur réservation) :\nPetit-déjeuner VIP dès 9h avec les auteurs + accès privatisé au salon 🥐☕\n🎉 After Pass (sur réservation) :\nSoirée exceptionnelle à la salle des fêtes des Andelys à partir de 20h jusqu’à 1h du matin :\n🖤 New’s Aly Romance Awards\n📚 Présentation d’auteurs\n🎶 Blind test musical\n🕺 Soirée dansante avec DJ",
+      "end": "2026-07-12",
+      "id": "2611bfb9-bf56-46e3-b621-f70bb34a5300",
+      "point": [
+        49.245779,
+        1.42127
+      ],
+      "registration": false,
+      "title": "New's Aly romance",
+      "town": "Les Andelys",
+      "type": "Salon"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-07-08",
+      "description": "Live interractif sur tiktok, sur la chaine de la librairie de l'eden deslivres pour une dédicace avec Elésia JLM",
+      "end": "2026-07-08",
+      "id": "3f7af3f2-6080-4c36-bdd8-2b44a5ed178c",
+      "point": [
+        46.8162,
+        0.551
+      ],
+      "registration": false,
+      "title": "Live dédicace Elésia JLM",
+      "town": "Châtellerault",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-07-07",
+      "description": "Présentation du livre \"Au cœur du trafic d’œuvres d’art\" de Mazé Torquato Chotil, avec la participation de la comédienne Gabriella Scheer et de la peintre Liz Luz.\n\nUn roman qui raconte un trafic international de tableaux d’exception entre le Paraguay, le Brésil et la France. Envoyée en France, Marta, agente de la Police fédérale brésilienne spécialisée dans la protection du patrimoine, mène, avec Interpol, une enquête haletante afin de démanteler un réseau où l’art devient une marchandise et où chaque œuvre volée dissimule un secret à découvrir.",
+      "end": "2026-07-07",
+      "id": "d4d21f8f-b7ad-42bd-a18b-10d6acc3f2ec",
+      "point": [
+        48.8589,
+        2.347
+      ],
+      "registration": false,
+      "title": "Au cœur du trafic d’œuvres d’art",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-04",
+      "description": "Je serai au Super U de combourg de 10h à 18h pour y dédicacer mes romans dont le dernier « Medhi ou les ombres du passé »",
+      "end": "2026-07-04",
+      "id": "e4aadc7f-20f3-413c-acd9-451944569c60",
+      "point": [
+        48.412584,
+        -1.73722
+      ],
+      "registration": false,
+      "title": "Dédicace",
+      "town": "Combourg",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-07-04",
+      "description": "Salon de la Romance en Loire Atlantique\nLe 4 et 5 juillet 2026 à Besné 44160\nEntrée gratuite",
+      "end": "2026-07-05",
+      "id": "7e6a26ef-ab20-4bb9-bf83-b9e057cab516",
+      "point": [
+        47.383305,
+        -2.07048
+      ],
+      "registration": false,
+      "title": "Salon sea book and love",
+      "town": "Besné",
+      "type": "Salon"
+    },
+    {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-07-04",
+      "description": "Gabriel Gachen dédicacera son dernier roman :\" Le dernier voyage de Pat Martigan\", ainsi que ses autres publications de 10h à 18h",
+      "end": "2026-07-04",
+      "id": "5ec59d7a-5ee8-4fe6-a4a3-bb99330877a9",
+      "point": [
+        46.325859,
+        4.810979
+      ],
+      "registration": false,
+      "title": "Dédicace",
+      "town": "Mâcon",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-07-04",
+      "description": "Dédicace du roman \"Je suis un monstre\" par Christine Adamo\nEspace Culturel Leclerc de Saint-Pierre d'Oléron\n14h00-18h00",
+      "end": "2026-07-04",
+      "id": "401bbc8c-e021-4e07-a165-4fa8aafbda8d",
+      "point": [
+        45.9354,
+        -1.3008
+      ],
+      "registration": false,
+      "title": "Dédicace Espace Culturel Leclerc Saint-Pierre d'Oléron",
+      "town": "Saint-Pierre-d'Oléron",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-07-04",
+      "description": "Parrainé par Daniel Picouly\n50 auteurs nationaux, locaux et jeunesse",
+      "end": "2026-07-04",
+      "id": "046e879f-0b9e-4a91-9ca7-140720a592df",
+      "point": [
+        43.5414,
+        5.072
+      ],
+      "registration": false,
+      "title": "Fête du livre de Saint Chamas",
+      "town": "Saint-Chamas",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-03",
+      "description": "Je serai en dédicace à la librairie Le Livre et la Plume (Concarneau), le vendredi 3 juillet, de 10h à 13h.\n\nJe présenterai mes deux livres :\n• Performants, un roman d'anticipation sur les conséquences du dépassement de soi.\n• La Nuit des Taille-Crayons, un recueil de douze nouvelles sur les dérives de la modernité.\n\nMots clés : science-fiction, dystopie, hiérarchie sociale, dépassement de soi, burnout, dérives idéologiques.",
+      "end": "2026-07-03",
+      "id": "1dbf5d5a-c699-4102-8720-b918db1afc51",
+      "point": [
+        47.8977,
+        -3.8993
+      ],
+      "registration": false,
+      "title": "Dylan Heskin en dédicace au Livre et la Plume (Concarneau)",
+      "town": "Concarneau",
+      "type": "Dédicace"
+    }
+  ],
+  "next": null,
+  "period": "2026-07",
+  "schema": "dedi27.archives/1"
+}

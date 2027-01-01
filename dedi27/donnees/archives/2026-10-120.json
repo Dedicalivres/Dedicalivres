@@ -1,0 +1,960 @@
+{
+  "events": [
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-10-06",
+      "description": "<p>Offrez-vous un agréable moment de découverte et d&#39;évasion en compagnie d’Hélène Huillet, autrice de romans de terroir et de romans historiques. Des paysages d&#39;Alsace au Quercy médiéval, ses histoires mêlent aventures, suspense, amitiés et belles histoires d&#39;amour</p>",
+      "end": "2026-10-06",
+      "id": "26a96d1a-6985-4f92-bb25-b39b14d68a2c",
+      "point": [
+        44.8492,
+        1.9027
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicaces avec Hélène Huillet",
+      "town": "Saint-Céré",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-04",
+      "description": "Lieu : Salon du Livre | Uzel | Côtes d'Armor. Adresse : Salle Kastell d'Ô<br>Place du champ de foire<br>22460 Uzel",
+      "end": "2026-10-04",
+      "id": "fbe64b8b-974b-4500-809d-4776d30d19ff",
+      "point": [
+        48.2794,
+        -2.8487
+      ],
+      "registration": false,
+      "title": "Salon du Livre | Uzel | Côtes d'Armor",
+      "town": "Uzel",
+      "type": "Salon"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-10-04",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-04",
+      "id": "f080f805-3ecf-425c-b3a9-7c932298f045",
+      "point": [
+        45.3295,
+        5.4939
+      ],
+      "registration": false,
+      "title": "Salon du livre des autrices et des auteurs de Renage avec Alice Doublier",
+      "town": "Renage",
+      "type": "Salon"
+    },
+    {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-10-04",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-04",
+      "id": "f022f981-c787-44ed-8241-3e4ba0fb3ed8",
+      "point": [
+        47.7199,
+        -1.3912
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicaces avec l’auteur Romain Potocki",
+      "town": "Châteaubriant",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-10-04",
+      "description": "Le Salon du Livre revient pour une nouvelle édition ! \n\nAu programme : de nombreuses rencontres et dédicaces avec des auteurs, illustrateurs et éditeurs, une exposition, des ateliers créatifs, un espace Troc’Livres pour échanger vos ouvrages et une tombola livresque.\n\nRetrouvez également plusieurs temps forts : inauguration, spectacle, discussions et rencontres autour de la littérature.\n\nUn moment convivial pour découvrir des livres, rencontrer des passionnés et partager le plaisir de la lecture !",
+      "end": "2026-10-04",
+      "id": "95cd2763-b912-4ddf-a294-9d05b3ba6797",
+      "point": [
+        47.6776,
+        7.2711
+      ],
+      "registration": false,
+      "title": "Salon du livre régional",
+      "town": "Illfurth",
+      "type": "Salon"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-10-04",
+      "description": "Découvrez le Salon du Livre de Saint-Martin-en-Haut : présentation, auteurs invités, programme et informations pratiques pour préparer votre visite.",
+      "end": "2026-10-04",
+      "id": "87aa3e9d-08fa-479f-b3cc-d0acb59dac52",
+      "point": [
+        45.6583,
+        4.5561
+      ],
+      "registration": false,
+      "title": "Salon du Livre de Saint-Martin-en-Haut",
+      "town": "Saint-Martin-en-Haut",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-04",
+      "description": "Chaque premier dimanche d'octobre, le Salon du livre de Malestroit réunit une cinquantaine d'auteurs, éditeurs, illustrateurs, pour des rencontres, dédicaces, conférences, animations...",
+      "end": "2026-10-04",
+      "id": "6add8f19-e220-4826-92e4-b22bf91b2169",
+      "point": [
+        47.8076,
+        -2.3867
+      ],
+      "registration": false,
+      "title": "Salon du Livre de Malestroit (Morbihan - Bretagne)",
+      "town": "Malestroit",
+      "type": "Salon"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-10-04",
+      "description": "Fondé en 2010 par Stéphane LÉVÊQUE et Sylvio BRIANTI, le Salon du Livre Pyrénéen est devenu un événement littéraire incontournable dans les Pyrénées :  Et arrive la 17e édition!",
+      "end": "2026-10-04",
+      "id": "6a8fe0e9-60c9-429b-a7cd-f875b9733cb8",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "Salon du Livre Pyrénéen (Bagnères-de-Bigorre)",
+      "town": "Bagnères-de-Bigorre",
+      "type": "Salon"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-10-04",
+      "description": "La 2ᵉ édition du salon du livre noir prépare son grand retour au cœur de la Venise du Périgord. \nEscale Polar revient à Brantôme le 4 octobre 2026 ! \nAuteurs, éditeurs, … tenez-vous prêts. \nLes inscriptions pour y participer débutent dès le mois de mars ",
+      "end": "2026-10-04",
+      "id": "533797bb-2a42-4326-bce5-b95f25577c81",
+      "point": [
+        45.3756,
+        0.6596
+      ],
+      "registration": false,
+      "title": "Salon du livre à Brantôme",
+      "town": "Brantôme en Périgord",
+      "type": "Festival"
+    },
+    {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-10-04",
+      "description": "Salon du livre à Longuyon.\n25 auteurs et plus de 200 livres en tous genres.\nDémonstration de calligraphie\nAnimation pour les petits à 15h00",
+      "end": "2026-10-04",
+      "id": "3f6d56e9-ab19-433b-99aa-3e877dbac1f3",
+      "point": [
+        49.4625,
+        5.5887
+      ],
+      "registration": false,
+      "title": "Salon du livre",
+      "town": "Longuyon",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-04",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-04",
+      "id": "3e7af91b-4c92-477c-b9d9-360239e77bf5",
+      "point": [
+        47.5599,
+        -2.5365
+      ],
+      "registration": false,
+      "title": "Rencontre avec Tangi Colombel - Auteur/acteur",
+      "town": "Ambon",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-10-04",
+      "description": "Le salon du livre de Palluau-sur-Indre reçoit, pour sa 16e édition, l’invité d’honneur Paul Saint-Bris ainsi qu’une cinquantaine d’auteurs.\nSalon du livre\nRencontres et dédicaces sont au programme. Bar et salon de thé. Possibilité de repas sur place.",
+      "end": "2026-10-04",
+      "id": "13f86114-0ce8-484f-8108-0c2b6d80cd0b",
+      "point": [
+        46.9512,
+        1.3115
+      ],
+      "registration": false,
+      "title": "Salon du livre",
+      "town": "Palluau-sur-Indre",
+      "type": "Salon"
+    },
+    {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "ff579560-c38e-454e-adc0-427138e78052",
+      "point": [
+        46.7454,
+        4.4755
+      ],
+      "registration": false,
+      "title": "Rencontre avec Frédéric Abergel",
+      "town": "Montchanin",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "df341655-3fce-46a3-a838-9ed9fbe5744d",
+      "point": [
+        43.8414,
+        4.8423
+      ],
+      "registration": false,
+      "title": "Salon Du Livre Et Ateliers Lecture, Écriture",
+      "town": "Eyragues",
+      "type": "Salon"
+    },
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "d9816534-9779-4cbe-a743-79807b3e5685",
+      "point": [
+        47.1505,
+        0.5773
+      ],
+      "registration": false,
+      "title": "Rencontre, lectures et dédicaces",
+      "town": "Saint-Épain",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Laurent Mauvignier, Prix Goncourt 2025 pour \"La Maison vide\" (éditions de Minuit), viendra présenter son oeuvre à la Maison de Tante Léonie. S'ensuivra une séance de dédicace, à 16h, en accès libre dans l'Orangerie.",
+      "end": "2026-10-03",
+      "id": "d42cc6c4-d5b0-4748-a0b4-fcbe2f7384ca",
+      "point": [
+        48.3018,
+        1.2132
+      ],
+      "registration": false,
+      "title": "Rencontre - Dédicace : Laurent Mauvignier",
+      "town": "Illiers-Combray",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Salon consacré à la romance et à ses sous-genres : dédicaces, rencontres et ateliers. Boulevard du 8 Mai 1945, salles Zaragosa, Tosi (médiathèque Alexandre Jardin) et Grégoire. Samedi 10 h–18 h ; dimanche 10 h–17 h.",
+      "end": "2026-10-04",
+      "id": "c5e7c9b7-0080-4f10-bee9-98315f8b2666",
+      "point": [
+        42.6545,
+        2.9539
+      ],
+      "registration": false,
+      "title": "L’Automne des romances",
+      "town": "Saleilles",
+      "type": "Salon"
+    },
+    {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "c3af9bac-a762-47a9-b748-d471997dcc19",
+      "point": [
+        46.6184,
+        3.7623
+      ],
+      "registration": false,
+      "title": "Dédicace de livres et rencontre avec Jean Leclercq",
+      "town": "Bourbon-Lancy",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "c257c086-e80e-4b53-9ec6-7be8a1c96147",
+      "point": [
+        49.0016,
+        2.0992
+      ],
+      "registration": false,
+      "title": "Un auteur, un roman... une rencontre",
+      "town": "Conflans-Sainte-Honorine",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "ba958d33-3501-486d-aa95-69d92781bee5",
+      "point": [
+        49.2831,
+        -0.5634
+      ],
+      "registration": false,
+      "title": "Salon du Livre « Policier & co »",
+      "town": "Creully sur Seulles",
+      "type": "Salon"
+    },
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "La Librairie Chifoumi vous donne rendez-vous le samedi 3 octobre 2026, de 10h à 17h, à la Ruche Économique de Courtenay pour la 2ᵉ édition de son Salon du livre, parrainée par Bernard Lecomte. Venez rencontrer les auteurs présents, échanger autour de leurs ouvrages et partager une journée conviviale placée sous le signe de la lecture, de la culture et des talents de notre territoire. Entrée libre.",
+      "end": "2026-10-03",
+      "id": "ba240c50-ccb4-45d2-8181-b55802a4ba59",
+      "point": [
+        48.0285,
+        3.0646
+      ],
+      "registration": false,
+      "title": "Salon du livre",
+      "town": "Courtenay",
+      "type": "Salon"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "b7073477-fbf3-428f-8476-113732426ac2",
+      "point": [
+        45.5822,
+        5.9064
+      ],
+      "registration": false,
+      "title": "Rencontre avec l'autrice illustratrice Mademoiselle Caroline",
+      "town": "Chambéry",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Présentation d'une saga de science-fiction-fantaisie, dont 3 tomes sont publiés sur 5 depuis fin 2022.\nEssai présenté sur un modèle d'échantillonnage de sciences diverses pour exposer ce qu'est la nature de l'amour en tant qu'énergie, dans sa mécanique. Ouvrage utile au développement personnel.",
+      "end": "2026-10-03",
+      "id": "b30e0e81-5254-4e9a-a023-d37077bb3b05",
+      "point": [
+        48.3695,
+        2.9317
+      ],
+      "registration": false,
+      "title": "Séance de Dédicace du jeune auteur de Bourgogne - Cédric Leroux",
+      "town": "Varennes-sur-Seine",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "a5faeb6d-c721-4b31-9b39-900c60c6d0d7",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "Rencontre dédicace",
+      "town": "Saint-Rémy",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "La médiathèque de La Madeleine vous invite à une rencontre avec l’auteur, illustrateur de bande dessinée Aurel.",
+      "end": "2026-10-03",
+      "id": "a0de7dac-b508-4c3b-a6b9-037b5f351fdf",
+      "point": [
+        50.6541,
+        3.0699
+      ],
+      "registration": false,
+      "title": "Rencontre avec l’auteur et illustrateur Aurel",
+      "town": "La Madeleine",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "9bae1668-9f37-4184-b596-af6db19b1826",
+      "point": [
+        47.7425,
+        6.8198
+      ],
+      "registration": false,
+      "title": "Médiathèques en folie ! Rencontres et dédicaces avec 10 auteurs et illustrateurs locaux",
+      "town": "Giromagny",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "📖 𝗥𝗘𝗡𝗖𝗢𝗡𝗧𝗥𝗘 𝗘𝗧 𝗗𝗘𝗗𝗜𝗖𝗔𝗖𝗘 | Votre Espace Culturel de Scaër a le plaisir d’accueillir Michel Chabanolles pour une journée de rencontre et de dédicace.\n\n📅 Samedi 3 octobre\n🕙 10h00 – 18h00\n\nAuteur de plusieurs romans publiés aux Éditions du Palémon, Michel Chabanolles mêle dans ses récits littérature, mystère et découverte des lieux bretons.\n\n📚 Retrouvez ses ouvrages dès à présent à l’Espace Culturel E.Leclerc de Scaër et venez rencontrer l’auteur le samedi 3 octobre pour échanger avec lui et faire dédicacer votre exemplaire.",
+      "end": "2026-10-03",
+      "id": "9a8dd43f-8408-4eed-b8ff-f9332e9be630",
+      "point": [
+        48.0268097,
+        -3.7020023
+      ],
+      "registration": false,
+      "title": "Dédicace de Michel Chabanolles à l'Espace Culturel de Scaër",
+      "town": "Scaër",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "941ad2e3-820c-4380-9f7e-85fa39f63493",
+      "point": [
+        48.4452,
+        7.3643
+      ],
+      "registration": false,
+      "title": "Rencontre avec Serge Weber, auteur et éditeur",
+      "town": "Ottrott",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Le Salon Bigouden du Livre revient pour une nouvelle édition ! \nRDV dans la salle du Triskell, rue Rostropovitch à Pont l'Abbé pour (re)découvrir une cinquantaine d'auteur.e.s de la région. \n\nOuverture : Samedi 03/10 de 10h à 19h et Dimanche 04/10 de 10h à 18h\n\nPetite restauration sur place",
+      "end": "2026-10-04",
+      "id": "91f20756-c92f-41ae-b321-60cc73185cfb",
+      "point": [
+        47.8674,
+        -4.2174
+      ],
+      "registration": false,
+      "title": "Salon Bigouden du Livre",
+      "town": "Pont-l'Abbé",
+      "type": "Salon"
+    },
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Un ouvrage inédit sur les sabotages et les saboteurs pendant la Seconde Guerre mondiale. Le barrage d’Éguzon a constitué un enjeu stratégique majeur durant la Seconde Guerre mondiale. Les lignes électriques issues de cet ouvrage centenaire alimentaient alors la Région parisienne et une grande partie du Grand Ouest, mais aussi les premières lignes ferroviaires électrifiées, notamment les liaisons Paris Limoges et Paris Le Mans. Conscients de son importance stratégique, les Britanniques souhaitaient son bombardement. Des équipes venues d’outre-Manche, avec le soutien actif de la Résistance locale, vont mettre en œuvre des opérations groupées de sabotages particulièrement audacieuses et inédites en France. Ce livre met en avant un épisode méconnu de l'Histoire.",
+      "end": "2026-10-03",
+      "id": "8c3e7966-ba27-4c29-bf74-91ef3bfbdfcf",
+      "point": [
+        47.253,
+        1.6672
+      ],
+      "registration": false,
+      "title": "Séance de dédicace Jean-Luc Stiver",
+      "town": "Chabris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "L'autrice Marie Boulic et l'llustratrice Stéphanie Augusseau se rencontrent pour une lecture illustrée sur le thème de la méditerranée.",
+      "end": "2026-10-03",
+      "id": "8b50f823-5a20-44d6-8812-4e93d87106f1",
+      "point": [
+        50.6078,
+        3.0215
+      ],
+      "registration": false,
+      "title": "Lecture illustrée",
+      "town": "Loos",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "84cb3714-5549-47e6-b9a9-2760b9064cf2",
+      "point": [
+        47.0579,
+        -1.5312
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Maxime Mainguet",
+      "town": "Geneston",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "809bc8f1-0966-455c-9314-f36591eaa98e",
+      "point": [
+        48.5693,
+        2.5898
+      ],
+      "registration": false,
+      "title": "Dédicace et rencontre avec David Demouzon",
+      "town": "Cesson",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "7a953da7-7636-4320-a50f-a93880d7a4f8",
+      "point": [
+        49.3748,
+        6.2382
+      ],
+      "registration": false,
+      "title": "Rencontre auteurs",
+      "town": "Basse-Ham",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Autour de son premier roman « Baya, à l'aube »",
+      "end": "2026-10-03",
+      "id": "76c8c0d9-6d6e-4c48-989e-3860caf9c4dd",
+      "point": [
+        50.6311,
+        3.0468
+      ],
+      "registration": false,
+      "title": "Rencontre avec l'autrice Malika Aït Gherbi",
+      "town": "Lille",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "6d17bfcd-7d1c-41be-a61e-63115d8afe08",
+      "point": [
+        45.758,
+        4.8351
+      ],
+      "registration": false,
+      "title": "Rencontre avec Dominique de Saint Mars",
+      "town": "Lyon",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "64464d8e-2359-42fe-92fb-f9b39c3d6fb0",
+      "point": [
+        47.5578,
+        -1.8831
+      ],
+      "registration": false,
+      "title": "Rencontre / dédicace avec René Seiller",
+      "town": "Plesse",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Pour la 5ème édition, le Salon du Livre de Creully-sur-Seulles vous propose une édition dédiée à l’univers littéraire du policier !\n\nLa médiathèque vous donne rendez-vous le samedi 3 octobre dès 10h pour une journée de rencontres et de dédicaces avec les auteur(e)s présent(e)s et d’autres surprises…",
+      "end": "2026-10-03",
+      "id": "5d51f7e7-3897-4caf-8e73-8e010c53bab5",
+      "point": [
+        49.2831,
+        -0.5634
+      ],
+      "registration": false,
+      "title": "Salon du Livre de la médiathèque de Creully-sur-Seulles",
+      "town": "Creully sur Seulles",
+      "type": "Salon"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Cette année, le Festival des livres d'en haut se tient en une seule journée et s'amarre à pleines voiles à la Gare Saint Sauveur !",
+      "end": "2026-10-03",
+      "id": "5352e3d4-f156-47c3-9131-f9d08cce014f",
+      "point": [
+        50.6311,
+        3.0468
+      ],
+      "registration": false,
+      "title": "6ème édition du Festival des livres d'en haut",
+      "town": "Lille",
+      "type": "Festival"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "4c8eb9e4-d09c-4aa1-b399-78c681dc8933",
+      "point": [
+        50.8766,
+        2.5311
+      ],
+      "registration": false,
+      "title": "Rencontre dédicace auteur",
+      "town": "Herzeele",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "4a6da203-e946-4e55-93da-69cf4d7baae0",
+      "point": [
+        44.7643,
+        1.7125
+      ],
+      "registration": false,
+      "title": "Rencontre-Dédicace avec Hélène HUILLET",
+      "town": "Gramat",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "47317057-bde0-496c-b20e-f5079ee72558",
+      "point": [
+        48.67,
+        5.89
+      ],
+      "registration": false,
+      "title": "Rencontre avec Nadège Érika",
+      "town": "Toul",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "3f50c40b-7893-49ef-a08f-b3a211caaee0",
+      "point": [
+        43.61,
+        3.8742
+      ],
+      "registration": false,
+      "title": "Rencontre : On mange quoi : des idées pour mieux se nourrir demain",
+      "town": "Montpellier",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Présentation d'une saga de science-fiction-fantaisie, dont 3 tomes sont publiés sur 5 depuis fin 2022.\nEssai présenté sur un modèle d'échantillonnage de sciences diverses pour exposer ce qu'est la nature de l'amour en tant qu'énergie, dans sa mécanique. Ouvrage utile au développement personnel.",
+      "end": "2026-10-03",
+      "id": "37e9ce42-7fcd-4c8f-bdc1-f09e7a2d4f50",
+      "point": [
+        48.3695,
+        2.9317
+      ],
+      "registration": false,
+      "title": "Séance de Dédicace du jeune auteur de Bourgogne - Cédric Leroux",
+      "town": "Varennes-sur-Seine",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "28c751f5-f192-4b16-8c85-3b1867dff8dd",
+      "point": [
+        48.8589,
+        2.347
+      ],
+      "registration": false,
+      "title": "Participation au Festival du livre et de la presse d'écologie",
+      "town": "Paris",
+      "type": "Festival"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Cette année 2026 aura lieu la dix-huitième édition du Festival de Littérature…",
+      "end": "2026-10-04",
+      "id": "284297b3-8855-4105-b95c-5779fa545ce9",
+      "point": [
+        43.3219,
+        -0.3435
+      ],
+      "registration": false,
+      "title": "Un aller-retour dans le noir",
+      "town": "PAU",
+      "type": "Festival"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Le Salon du Livre Pyrénéen un moment de rencontres et d'échanges autour du livre et des visages de la montagne des Pyrénées et d'ailleurs.\nThématique de l’édition 2026 : Cartographies\n\nPlus de 80 exposantes, des autrices et des auteurs, illustrateurs et illustratrices, photographes et des maisons d'éditions, des libraires et bouquinistes... et aussi des rencontres, des cafés littéraires, des animations jeunesse, des ateliers pour tous.tes, des expositions...\n\nSamedi 3 octobre\nLa cartographie dans les Pyrénées : représenter et s'approprier. \nAvec Philippe Abadie (IGN), Bertrand Gibert (co-auteur de Relever la montagne. Cairn, 2021), Renaud de Bellefon (historien).\n\nCartographier, c'est raconter: cartographies sensibles, radicales et contre-cartographies.\nAvec Sylvain Guyot (géographe, unive",
+      "end": "2026-10-04",
+      "id": "104df8b2-f968-429f-aaa6-db6d1a51dede",
+      "point": [
+        42.9686,
+        0.1298
+      ],
+      "registration": false,
+      "title": "17e Salon du Livre Pyrénéen",
+      "town": "Bagnères-de-Bigorre",
+      "type": "Salon"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "0bb160a9-0152-4f62-b11e-2e34f3bbffc3",
+      "point": [
+        48.8852,
+        -0.5779
+      ],
+      "registration": false,
+      "title": "Rencontre avec Guillaume Audru (auteur)",
+      "town": "Condé-en-Normandie",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "05f551d6-3b08-4716-b130-ab9162f31552",
+      "point": [
+        46.8622,
+        4.1832
+      ],
+      "registration": false,
+      "title": "Rencontre avec Frédéric Abergel",
+      "town": "Étang-sur-Arroux",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Salon du livre à Château-Arnoux par l'association l'entrée des artistes.\nEn présence de Bernar Venet, artiste plasticien enfant du pays et mondialement connu. Accompagné d’auteurs, artistes peintres et photographes.",
+      "end": "2026-10-04",
+      "id": "01ef532a-dd15-4a16-8c05-2ea78637762c",
+      "point": [
+        44.0801,
+        5.9942
+      ],
+      "registration": false,
+      "title": "Salon du livre à Château-Arnoux",
+      "town": "Château-Arnoux-Saint-Auban",
+      "type": "Salon"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "003dee42-7453-4c47-aeec-b3986b767e2d",
+      "point": [
+        45.3563,
+        4.9163
+      ],
+      "registration": false,
+      "title": "Conférence dédicace avec Gilles Leblais",
+      "town": "Sonnay",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-10-02",
+      "description": "Dans le cadre du Festival Un aller-retour dans le noir, Susana Fortes, figure de la littérature espagnole contemporaine, présente son dernier roman Les Disparus d'As Covas, suspense sombre et atmosphérique en Galice sur la disparition d'enfants jamais élucidée.\nVente de livres et dédicaces assurées par la librairie L'Escapade.",
+      "end": "2026-10-02",
+      "id": "cfebb933-642b-4038-b74a-c92bff2cc297",
+      "point": [
+        43.1679,
+        -0.5954
+      ],
+      "registration": false,
+      "title": "Culture et vous en Haut-Béarn : Rencontre avec Susana Fortes",
+      "town": "Oloron-Sainte-Marie",
+      "type": "Festival"
+    },
+    {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-10-02",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-02",
+      "id": "ca8e9df4-75f4-464f-9006-b421bd614327",
+      "point": [
+        46.6671,
+        -1.2833
+      ],
+      "registration": false,
+      "title": "Rencontre d'auteur",
+      "town": "La Chaize-le-Vicomte",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-10-02",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-02",
+      "id": "a007050f-24bd-4375-9345-fa2addf5e26b",
+      "point": [
+        46.9765,
+        -0.2466
+      ],
+      "registration": false,
+      "title": "Rencontre avec Bouzard",
+      "town": "Thouars",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-02",
+      "end": "2026-10-03",
+      "id": "8a721714-e98b-4e3d-bbf6-0efba679bff8",
+      "point": [
+        47.9448,
+        -1.2396
+      ],
+      "registration": false,
+      "title": "Bande dessinée Bulles des Près La Guerche de Bretagne 2 octobre 2026 au 3 octobre 2026 La Guerche-de-Bretagne (35)",
+      "town": "La Guerche-de-Bretagne",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-10-02",
+      "description": "L’association Mangakon organise son premier événement en Haute-Loire : la Soirée Manga à la Médiathèque. A l’occasion des @Biblis en Folie, venez découvrir une sélection de mangakas et bédéistes venus spécialement pour présenter et dédicacer leurs tomes !",
+      "end": "2026-10-02",
+      "id": "8768b218-6593-42ac-9211-49b68dd239da",
+      "point": [
+        45.2528,
+        4.0953
+      ],
+      "registration": false,
+      "title": "Soirée du Manga à la Médiathèque de Beauzac",
+      "town": "Beauzac",
+      "type": "Salon"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-10-02",
+      "description": "Víctor del Árbol est né à Barcelone en 1968. Après des études d’histoire, il a travaillé dans les services de police de la communauté autonome de Catalogne. Il est l’un des auteurs espagnols les plus traduits et les plus primés.\nEn 2018, il a été nommé chevalier des Arts et Lettres de la République française.\nDédicaces avec la librairie La Rêverie.\nAdultes",
+      "end": "2026-10-02",
+      "id": "7ba53cca-8d7f-40fd-a71e-1622cb0be96a",
+      "point": [
+        43.6932,
+        -0.2561
+      ],
+      "registration": false,
+      "title": "Biblis en folie : rencontre avec Victor del Arbol",
+      "town": "Aire-sur-l'Adour",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-10-02",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-02",
+      "id": "6b9c46b2-e959-42df-b636-86c32e90f582",
+      "point": [
+        47.7199,
+        -1.3912
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicaces avec l’auteur Romain Potocki",
+      "town": "Châteaubriant",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-10-02",
+      "description": "Rencontre et dédicace avec Éric Savoldelli",
+      "end": "2026-10-02",
+      "id": "6901a57f-a3a3-4cc4-9433-16124327228a",
+      "point": [
+        44.8646,
+        6.4333
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Éric Savoldelli",
+      "town": "Vallouise-Pelvoux",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-10-02",
+      "description": "Événement gratuit sur inscription via notre site internet, billetterie ci-dessus  Venez découvrir Opérer et espionner sous les bombes d'Adolphe Jung publié aux éditions La Nuée Bleue. Adol ...",
+      "end": "2026-10-02",
+      "id": "5c1127e0-1891-4cd5-8e9b-ee2808bb0782",
+      "point": [
+        48.5691,
+        7.7621
+      ],
+      "registration": false,
+      "title": "Rencontre avec Frank Jung et Marie-Christine Jung",
+      "town": "Strasbourg",
+      "type": "Dédicace"
+    }
+  ],
+  "next": 180,
+  "period": "2026-10",
+  "schema": "dedi27.archives/1"
+}

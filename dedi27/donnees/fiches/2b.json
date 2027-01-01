@@ -1,0 +1,35 @@
+{
+  "events": {
+    "2bf6e847-69ce-4dfd-b9a0-53f24b5a809d": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-08-09",
+      "description": "Jean-Louis Calvert dédicace son thriller Grabuge au Mas de l’Anis Rouge .\nDe 9h à 12h, à la Librairie le Roc Nantais   .\n\nRue de l’église Nant 12230 Aveyron Occitanie",
+      "end": "2026-08-09",
+      "id": "2bf6e847-69ce-4dfd-b9a0-53f24b5a809d",
+      "point": [
+        44.022527,
+        3.301563
+      ],
+      "registration": false,
+      "title": "Séance de dédicace",
+      "town": "Nant",
+      "type": "Dédicace"
+    },
+    "2bf45aa7-40ae-42d9-b64d-f85e4fe56fd7": {
+      "id": "2bf45aa7-40ae-42d9-b64d-f85e4fe56fd7",
+      "title": "Rencontre Florent Brayard — Historiciser le mal, une édition critique de Mein Kampf",
+      "type": "Autre",
+      "area": "Genève",
+      "country": "CH",
+      "town": "Genève",
+      "date": "2027-01-28",
+      "end": "2027-01-28",
+      "description": "Le chercheur présente le travail scientifique de contextualisation et de déconstruction historique du texte nazi dans l’édition critique publiée chez Fayard. Conférence en français dans le cycle sur le livre. 12h30–14h ; buffet dès 12h. Réservation : membres dès maintenant ; non-membres à partir du 4 janvier 2027, 8 h. Tarifs : 30 CHF membre, 45 CHF non-membre, 10 CHF étudiant. Dédicace non annoncée.\n\nLieu : Société de Lecture, 11 Grand’Rue, 1204 Genève\n\nHoraire annoncé : 12:30",
+      "registration": false,
+      "venue": "Société de Lecture, 11 Grand’Rue, 1204 Genève",
+      "time": "12:30"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

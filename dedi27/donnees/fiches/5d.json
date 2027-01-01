@@ -1,0 +1,102 @@
+{
+  "events": {
+    "5d3fdbb8-708e-4d79-bf5b-eec80b132d0b": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-11-21",
+      "description": "Salon du livre \nGenres littéraires : romance, feel-good,  polar, jeunesse,  thriller, fantaisie...",
+      "end": "2026-11-21",
+      "id": "5d3fdbb8-708e-4d79-bf5b-eec80b132d0b",
+      "point": [
+        46.677475,
+        0.090854
+      ],
+      "registration": false,
+      "title": "Salon du livre de Maillé (86)",
+      "town": "Maillé",
+      "type": "Salon"
+    },
+    "5d437780-038d-41d0-8589-d5eea361c4a0": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-05-22",
+      "description": "Troisième festival marseillais consacré à l'édition indépendante, avec rencontres et vente de livres. Thème annoncé : violences répressives, résistances et violences au sein du monde du livre. Programme en préparation ; le rendez-vous de soutien du 23 janvier est distinct.\n\nLieu : SOMA (55 cours Julien) et Brasserie communale (57 cours Julien), 13001 Marseille\n\nHoraire annoncé : 11:00",
+      "end": "2027-05-23",
+      "id": "5d437780-038d-41d0-8589-d5eea361c4a0",
+      "registration": false,
+      "time": "11:00",
+      "title": "Festival du livre indépendant et politique de Marseille – 3e édition",
+      "town": "Marseille",
+      "type": "Festival",
+      "venue": "SOMA (55 cours Julien) et Brasserie communale (57 cours Julien), 13001 Marseille"
+    },
+    "5d51f7e7-3897-4caf-8e73-8e010c53bab5": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Pour la 5ème édition, le Salon du Livre de Creully-sur-Seulles vous propose une édition dédiée à l’univers littéraire du policier !\n\nLa médiathèque vous donne rendez-vous le samedi 3 octobre dès 10h pour une journée de rencontres et de dédicaces avec les auteur(e)s présent(e)s et d’autres surprises…",
+      "end": "2026-10-03",
+      "id": "5d51f7e7-3897-4caf-8e73-8e010c53bab5",
+      "point": [
+        49.2831,
+        -0.5634
+      ],
+      "registration": false,
+      "title": "Salon du Livre de la médiathèque de Creully-sur-Seulles",
+      "town": "Creully sur Seulles",
+      "type": "Salon"
+    },
+    "5d72d6ae-45e0-4346-ab54-d72b2badb36f": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-30",
+      "description": "9e édition de Lire la nature, les 30 et 31 janvier, sur le thème La nature, notre commun. Rencontres entre écrivains, scientifiques et artistes, débats et performances, notamment avec Marie-Hélène Lafon et Philippe Descola. Musée ouvert gratuitement à cette occasion, de 10 h à 19 h.\n\nLieu : Musée de la Chasse et de la Nature, 62 rue des Archives, 75003 Paris\n\nHoraire annoncé : 10:00",
+      "end": "2027-01-31",
+      "id": "5d72d6ae-45e0-4346-ab54-d72b2badb36f",
+      "point": [
+        48.861498,
+        2.358616
+      ],
+      "practical": "Gratuit",
+      "registration": false,
+      "time": "10:00",
+      "title": "Lire la nature – 9e édition",
+      "town": "Paris",
+      "type": "Festival",
+      "venue": "Musée de la Chasse et de la Nature, 62 rue des Archives, 75003 Paris"
+    },
+    "5d940e32-4f33-4fb4-9def-fa8c0a4b4c89": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-21",
+      "description": "La Baie des Livres — 15e Salon du livre jeunesse du Pays de Morlaix, samedi 21 et dimanche 22 novembre 2026 de 10h à 18h, au pôle culturel Le Roudour, rue Park ar Roudour, 29600 Saint-Martin-des-Champs. Thème de l’édition : « Gourmandises » ; affiche originale de Lili Scratchy. Entrée gratuite. Dédicaces avec une vingtaine d’auteurs et illustrateurs jeunesse, rencontres, spectacles, ateliers, contes, expositions et animations en breton. Parmi les invités annoncés par l’organisateur : Estelle Faye, Isabelle Pandazopoulos, Anne Loyer, Fanny Ducassé (samedi), Marianne Barcilon (samedi), Cédric Ramadier, Vincent Bourgeau, Lili Scratchy, Hervé Le Goff, Véronique Massenot et d’autres. Les auteurs prennent des pauses ; consulter le programme pour les présences détaillées. Attention : la manifestation est présentée comme « Pays de Morlaix », mais le lieu exact est Saint-Martin-des-Champs. Sources : https://www.labaiedeslivres.com/?page_id=6252 et https://www.baiedemorlaix.bzh/fr/agenda/15e-salon-du-livre-jeunesse-du-pays-de-morlaix-fmabre029v54vpf2/ . Coordonnées cartographiques communales indicatives.",
+      "end": "2026-11-22",
+      "id": "5d940e32-4f33-4fb4-9def-fa8c0a4b4c89",
+      "point": [
+        48.574,
+        -3.844
+      ],
+      "registration": false,
+      "title": "La Baie des Livres — 15e Salon jeunesse du Pays de Morlaix",
+      "town": "Saint-Martin-des-Champs",
+      "type": "Salon"
+    },
+    "5dc65a9c-c1db-4291-b8c8-0c88606ecae4": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-06",
+      "description": "Après une première édition couronnée de succès, l’association a le plaisir de vous présenter son deuxième salon du livre! Au programme : une journée littéraire éclectique, des interventions d’auteurs et autrices, des jeux pour remporter de beaux ouvrages. Musique, poésie, animation, cuisine, BD, jeunesse, beaux livres... il y en aura pour tous les goûts! Et cerise sur gâteau, cette édition sera clôturée de beauté par un spectacle.",
+      "end": "2026-09-06",
+      "id": "5dc65a9c-c1db-4291-b8c8-0c88606ecae4",
+      "point": [
+        46.1013,
+        1.0325
+      ],
+      "registration": false,
+      "title": "Salon du Livre 2026",
+      "town": "Bellac",
+      "type": "Salon"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

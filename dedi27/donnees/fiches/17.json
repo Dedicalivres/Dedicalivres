@@ -1,0 +1,89 @@
+{
+  "events": {
+    "1725290c-faa0-43ca-8699-8540a4c9ebe9": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-13",
+      "description": "Conférence de philosophie avec Marianne Chaillan sur la place du désir amoureux et des passions dans la pensée philosophique. Tarif annoncé par la librairie : 22 €, inscription auprès de l'organisateur.\n\nDate : 13/11/2026 ; horaire : 19 h 30 à 21 h.\nLieu : Librairie Le Delta, 1 rue Cassette, 75006 Paris.\nVisuel : photographie d'ambiance NON officielle, sans lien avec les participants ou l'affiche de l'événement.",
+      "end": "2026-11-13",
+      "id": "1725290c-faa0-43ca-8699-8540a4c9ebe9",
+      "point": [
+        48.8509255,
+        2.3308125
+      ],
+      "registration": false,
+      "title": "Conférence de Marianne Chaillan — Que serions-nous sans nos passions ?",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "1739b4ab-782b-4e0b-a0ce-d03c73348a42": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-13",
+      "description": "Soirée littéraire consacrée à l’œuvre de Georges Perec avec Maxime Decout.\n\nLieu : Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris\n\nHoraire annoncé : 20:00",
+      "end": "2027-01-13",
+      "id": "1739b4ab-782b-4e0b-a0ce-d03c73348a42",
+      "point": [
+        48.855284,
+        2.39962
+      ],
+      "registration": false,
+      "time": "20:00",
+      "title": "Rencontre autour de Georges Perec avec Maxime Decout",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris"
+    },
+    "1759e2fa-e277-45be-8214-8e625ff460c2": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2027-05-28",
+      "description": "Trois journées consacrées aux illustrateurs, avec rencontres et signatures, œuvres exposées en extérieur et espace réunissant des artistes.\n\nLieu : Médiathèque, 176 boulevard Fernand Moureaux, Trouville-sur-Mer",
+      "end": "2027-05-30",
+      "id": "1759e2fa-e277-45be-8214-8e625ff460c2",
+      "point": [
+        49.366115,
+        0.080162
+      ],
+      "registration": false,
+      "title": "Trouville s’affiche",
+      "town": "Trouville-sur-Mer",
+      "type": "Festival",
+      "venue": "Médiathèque, 176 boulevard Fernand Moureaux, Trouville-sur-Mer"
+    },
+    "1780470d-6f00-4f8d-94e8-3f584a7c737e": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2027-03-14",
+      "description": "Salon du livre d’auteur organisé par PictaBook 86 avec Le Pictavien éditeur. Entrée gratuite ; les inscriptions des auteurs sont annoncées jusqu’au 8 janvier 2027.\n\nLieu : Salle Mélusine, place du Bail, 86600 Lusignan\n\nHoraire annoncé : 10 h–18 h",
+      "end": "2027-03-14",
+      "id": "1780470d-6f00-4f8d-94e8-3f584a7c737e",
+      "point": [
+        46.4404,
+        0.1186
+      ],
+      "practical": "Gratuit ; Auteurs : jusqu’au 8 janvier 2027",
+      "registration": false,
+      "time": "10 h–18 h",
+      "title": "Salon du livre",
+      "town": "Lusignan",
+      "type": "Salon",
+      "venue": "Salle Mélusine, place du Bail, 86600 Lusignan"
+    },
+    "17d1609e-e362-4b1a-a339-4de59a5a3b18": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2027-01-28",
+      "description": "Rencontre et dédicace avec Aurélien Bellanger autour de L’architecte de Notre-Dame. Début 19:30 ; fin annoncée 21:00.\n\nLieu : Librairie Bifurcations\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-28",
+      "id": "17d1609e-e362-4b1a-a339-4de59a5a3b18",
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre et dédicace avec Aurélien Bellanger – L’architecte de Notre-Dame",
+      "town": "Bourges",
+      "type": "Autre",
+      "venue": "Librairie Bifurcations"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

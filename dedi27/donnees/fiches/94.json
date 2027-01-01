@@ -1,0 +1,150 @@
+{
+  "events": {
+    "940a9364-06ee-4cf4-9d82-1a9abb4c7cd4": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2027-01-28",
+      "description": "Dédicace de Norm Konyu autour de The Space between the Trees. Horaire à confirmer.\n\nLieu : Librairie Bulles d’encre, 63 rue de la Cathédrale, 86000 Poitiers",
+      "end": "2027-01-28",
+      "id": "940a9364-06ee-4cf4-9d82-1a9abb4c7cd4",
+      "point": [
+        46.582281,
+        0.344048
+      ],
+      "registration": false,
+      "title": "Dédicace de Norm Konyu – The Space between the Trees",
+      "town": "Poitiers",
+      "type": "Dédicace",
+      "venue": "Librairie Bulles d’encre, 63 rue de la Cathédrale, 86000 Poitiers"
+    },
+    "941ad2e3-820c-4380-9f7e-85fa39f63493": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "941ad2e3-820c-4380-9f7e-85fa39f63493",
+      "point": [
+        48.4452,
+        7.3643
+      ],
+      "registration": false,
+      "title": "Rencontre avec Serge Weber, auteur et éditeur",
+      "town": "Ottrott",
+      "type": "Dédicace"
+    },
+    "941f451a-2de6-45e7-bc86-d820860323bf": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2027-02-06",
+      "description": "Festival dédié à la romance, avec rencontres, ateliers, conférences et animations les 6 et 7 février. Samedi 10 h–19 h, dimanche 10 h–17 h. Billet numérique ou imprimé requis ; lieu accessible aux personnes à mobilité réduite.\n\nLieu : Palais de la Musique et des Congrès, place de Bordeaux, 67000 Strasbourg (adresse municipale : 1 avenue Schutzenberger)\n\nHoraire annoncé : 10:00",
+      "end": "2027-02-07",
+      "id": "941f451a-2de6-45e7-bc86-d820860323bf",
+      "point": [
+        48.597185,
+        7.758422
+      ],
+      "practical": "Billet requis ; billetterie officielle. ; PMR, ascenseur et rampes annoncés.",
+      "registration": false,
+      "time": "10:00",
+      "title": "Festival Escapade – romance",
+      "town": "Strasbourg",
+      "type": "Festival",
+      "venue": "Palais de la Musique et des Congrès, place de Bordeaux, 67000 Strasbourg (adresse municipale : 1 avenue Schutzenberger)"
+    },
+    "9439914a-1f95-4366-b299-10ce84b875b1": {
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "date": "2027-02-17",
+      "description": "Soirée littéraire consacrée à deux publications d’Antoine Wauters : le recueil de fragments Notes pour passer l’hiver et le roman Au loin s’en vont les braves. Modalités de réservation à vérifier : aucun billet affiché en vente à ce jour. Théâtre accessible aux personnes à mobilité réduite, places adaptées sur demande.\n\nLieu : Théâtre Le 140, avenue Eugène Plasky 140, 1030 Schaerbeek\n\nHoraire annoncé : 19:00–21:00",
+      "end": "2027-02-17",
+      "id": "9439914a-1f95-4366-b299-10ce84b875b1",
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre avec Antoine Wauters – Notes pour passer l’hiver et Au loin s’en vont les braves",
+      "town": "Schaerbeek",
+      "type": "Autre",
+      "venue": "Théâtre Le 140, avenue Eugène Plasky 140, 1030 Schaerbeek"
+    },
+    "949dcbdc-97e1-423a-8455-0dda26d49097": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-06-06",
+      "description": "Rencontre avec Meg Andrews, auteure de comédies romantiques et romances feel-good. ",
+      "end": "2026-06-06",
+      "id": "949dcbdc-97e1-423a-8455-0dda26d49097",
+      "point": [
+        47.474128,
+        -0.628861
+      ],
+      "registration": false,
+      "title": "Dédicace ",
+      "town": "Beaucouzé",
+      "type": "Dédicace"
+    },
+    "94c2f248-24b2-403b-a0e7-f645c145ca12": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-10-11",
+      "description": "Rencontre et dédicaces avec Bertrand Munier",
+      "end": "2026-10-11",
+      "id": "94c2f248-24b2-403b-a0e7-f645c145ca12",
+      "point": [
+        48.3457,
+        6.6312
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicaces avec Bertrand Munier",
+      "town": "Rambervillers",
+      "type": "Dédicace"
+    },
+    "94d8e640-6957-4c30-ada1-556d8c2bc74e": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2027-01-09",
+      "description": "Présentation de Dieu en campagne. Horaire à confirmer.\n\nLieu : Librairie Oberlin, 22 rue de la Division Leclerc",
+      "end": "2027-01-09",
+      "id": "94d8e640-6957-4c30-ada1-556d8c2bc74e",
+      "point": [
+        48.579343,
+        7.747917
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Marie Malzac – Dieu en campagne",
+      "town": "Strasbourg",
+      "type": "Dédicace",
+      "venue": "Librairie Oberlin, 22 rue de la Division Leclerc"
+    },
+    "94db0fb8-e85e-40f1-9cee-b8b9a9b32e84": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-09-16",
+      "description": "Avec Nous aussi, Anne Godard explore les failles d’une famille bourgeoise en apparence parfaite. Un roman puissant sur l’héritage, l’appartenance et l’émancipation, porté par une écriture qui ausculte l’intime sans détour.",
+      "end": "2026-09-16",
+      "id": "94db0fb8-e85e-40f1-9cee-b8b9a9b32e84",
+      "point": [
+        42.5034,
+        3.1048
+      ],
+      "registration": false,
+      "title": "RENCONTRE LITTÉRAIRE AVEC ANNE GODARD - MAISON DES MOTS - LIBRAIRIE OXYMORE",
+      "town": "Port-Vendres",
+      "type": "Dédicace"
+    },
+    "948e06b7-7f2e-4e49-8026-3cc74cd1817f": {
+      "id": "948e06b7-7f2e-4e49-8026-3cc74cd1817f",
+      "title": "Dédicace Anita Rigins — Touch the Line",
+      "type": "Dédicace",
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "town": "Lyon",
+      "date": "2027-01-09",
+      "end": "2027-01-09",
+      "description": "Dédicace annoncée de 14 h 30 à 17 h 30. Créneaux sur réservation. Deux livres au maximum, dont Touch the Line ; un accompagnant maximum ; téléphone laissé dans une boîte pendant la séance à la mezzanine. Tarif et accès adaptés non précisés.\n\nLieu : Aux Grimoires Romantiques, 5 rue du Plat, 69002 Lyon\n\nHoraire annoncé : 14:30",
+      "registration": false,
+      "venue": "Aux Grimoires Romantiques, 5 rue du Plat, 69002 Lyon",
+      "time": "14:30"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

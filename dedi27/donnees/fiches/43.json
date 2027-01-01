@@ -1,0 +1,94 @@
+{
+  "events": {
+    "430f500a-7c15-437b-a321-88cf3a62af48": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-14",
+      "description": "Rencontre avec Carlo Grispello. Rendez-vous à la librairie Nouvel Équipage.\n\nLieu : Librairie Nouvel Équipage, 104 rue Alexandre Dumas, Paris 20e\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-14",
+      "id": "430f500a-7c15-437b-a321-88cf3a62af48",
+      "point": [
+        48.855284,
+        2.39962
+      ],
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre avec Carlo Grispello",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris"
+    },
+    "433a1069-e745-4de8-bfc5-94ddbddb5b65": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2027-09-18",
+      "description": "Un salon littéraire spécial romance jusqu'à 90 stands entre auteurs, créateurs et prestataires à la salle Les Pléïades de Louverné !\nDes animations seront prévues tout au long du week-end, dont certaines avec des lots à gagner ✨️",
+      "end": "2027-09-19",
+      "id": "433a1069-e745-4de8-bfc5-94ddbddb5b65",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "Salon du livre Thornslove : Romance sous tous ses genres",
+      "town": "Louverné",
+      "type": "Salon"
+    },
+    "433e0fd0-b8f8-41e7-b359-46757f9f49b9": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-28",
+      "description": "L'illustrateur Axel Scheffler dédicace son album Mamie Gruffalo. Date et heure affichées : 28/11/2026 à 11 h 00. Lieu annoncé : Librairie Les Nouveautés, 45 bis rue du Faubourg-du-Temple, 75010 Paris. Horaire de fin et modalités d'inscription non confirmés sauf indication contraire.",
+      "end": "2026-11-28",
+      "id": "433e0fd0-b8f8-41e7-b359-46757f9f49b9",
+      "point": [
+        48.869458,
+        2.369158
+      ],
+      "registration": false,
+      "title": "Dédicace avec Axel Scheffler — Mamie Gruffalo",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "436a9e03-f1fc-40b1-9658-89183766af6d": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-06-28",
+      "end": "2026-06-28",
+      "id": "436a9e03-f1fc-40b1-9658-89183766af6d",
+      "point": [
+        46.476425,
+        2.659927
+      ],
+      "registration": false,
+      "title": "Les Z'arts et les livres passionnément ",
+      "town": "Haut-Bocage",
+      "type": "Salon"
+    },
+    "43eae0b3-32e0-40eb-9b2d-6b3a4461d832": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-04-24",
+      "description": "Festival des carnets de voyage dessinés, avec exposition, ateliers et conférences. Les horaires, tarifs et invités de l’édition 2027 restent à préciser.\n\nLieu : Salle des fêtes, Suze-la-Rousse",
+      "end": "2027-04-25",
+      "id": "43eae0b3-32e0-40eb-9b2d-6b3a4461d832",
+      "registration": false,
+      "title": "Vent debout",
+      "town": "Suze-la-Rousse",
+      "type": "Festival",
+      "venue": "Salle des fêtes, Suze-la-Rousse"
+    },
+    "4329810c-c08d-4a26-a5c4-404ea41d85d5": {
+      "id": "4329810c-c08d-4a26-a5c4-404ea41d85d5",
+      "title": "Rencontre avec Sofia Andrukhovych — Amadoca",
+      "type": "Autre",
+      "area": "Normandie",
+      "country": "FR",
+      "town": "Rouen",
+      "date": "2027-01-25",
+      "end": "2027-01-25",
+      "description": "Rencontre littéraire annoncée. De 18 h 00 à 19 h 00.\n\nLieu : L’Armitière, 66 rue Jeanne d’Arc 76000 Rouen\n\nHoraire annoncé : 18:00",
+      "registration": false,
+      "venue": "L’Armitière, 66 rue Jeanne d’Arc 76000 Rouen",
+      "time": "18:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

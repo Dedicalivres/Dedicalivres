@@ -566,7 +566,7 @@ async function selectedBatch(execute) {
   }
   console.log("Lot manuel : " + jobs.map((row) => `${row.id} ${row.reason} PENDING ${row.target_event_id}`).join(" | "));
   if (!execute) console.log(`Empreinte PREVIEW : ${fingerprint}`);
-  return { jobs, fingerprint, retirement, brive };
+  return { jobs, fingerprint, retirement, brive, events: fingerprintData.events };
 }
 
 async function previewSelected() {
@@ -576,7 +576,12 @@ async function previewSelected() {
 }
 
 async function claimSelected() {
-  const { jobs, retirement, brive } = await selectedBatch(true);
+  const { jobs, retirement, brive, events } = await selectedBatch(true);
+  if(!brive&&!retirement&&process.env.GITHUB_ENV&&fs.existsSync('index.html')&&
+      fs.readFileSync('index.html','utf8').includes('data-dedi27-release="1"')){
+    const {approval}=await import('./dedi27-publication.mjs');
+    fs.appendFileSync(process.env.GITHUB_ENV,'DEDI27_APPROVED='+approval(events)+'\n');
+  }
   const batchId = brive?.batch_id || retirement?.retry?.new_batch_id || randomUUID();
   let claimed;
   try {

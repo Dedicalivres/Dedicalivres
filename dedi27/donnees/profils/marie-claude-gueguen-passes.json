@@ -1,0 +1,40 @@
+{
+  "events": [
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-12",
+      "description": "Marie-Claude Guéguen présente et dédicace « Avance, n’aie pas peur… » à la librairie Livres in Room, 29 rue du Général-Leclerc. De 10 h 30 à 12 h 30.",
+      "end": "2026-12-12",
+      "id": "32d2a0b3-a9df-49e1-90f0-e20d0e0d2ea1",
+      "point": [
+        48.6743,
+        -3.989
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Dédicace de Marie-Claude Guéguen – Avance, n'aie pas peur…",
+      "town": "Saint-Pol-de-Léon",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-08",
+      "description": "Le 30ᵉ Salon du livre de Plestin-les-Grèves se tiendra le dimanche 8 novembre 2026, de 10 h à 18 h, à l'espace culturel An Dour Meur, dans les Côtes-d'Armor.\n\nOrganisé par l'association Dañs Treger, ce rendez-vous littéraire réunira une cinquantaine d'auteurs et d'exposants, invitant les visiteurs à découvrir des ouvrages, à échanger avec leurs auteurs et à partager leur passion de la lecture.\n\nCette édition proposera également plusieurs conférences, notamment avec François de Beaulieu, autour de la place de la lande dans la culture bretonne, ainsi qu'avec Frédéric Veny et Stéphane Druais, qui présenteront la géologie du Yaudet.\n\nDes animations consacrées aux métiers du livre viendront enrichir cette journée, avec notamment la présence de Sylvie Tarralle, relieuse d'art, qui fera découvrir son savoir-faire autour de la restauration des ouvrages.\n\nUn rendez-vous culturel et convivial, ouvert à tous les amoureux des livres, mettant à l'honneur la littérature, le patrimoine et la culture bretonne.\n\n",
+      "end": "2026-11-08",
+      "id": "485aa840-7256-42c1-8353-92a58df20877",
+      "point": [
+        48.6508,
+        -3.6197
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "30e Salon du livre",
+      "town": "Plestin-les-Grèves",
+      "type": "Salon"
+    }
+  ],
+  "period": "passes",
+  "schema": "dedi27.profil/1"
+}

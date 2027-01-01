@@ -1,405 +1,425 @@
-<!DOCTYPE html>
-<html data-partner-metrics="on" lang="fr" class="public-ux">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!doctype html>
+<html data-dedi27-release="1" data-dedi27-auto-temporal="off" data-partner-metrics="on" data-dedi27-traffic="on" lang="fr"><head><script>document.documentElement.dataset.agendaJs="1";</script><script>
+(()=>{const q=new URLSearchParams(location.search);
+const legacyHash=['#saved-events','#agenda-map','#agenda-filters','#events-grid','#upcoming-preview','#past-events','#soumettre','#submission-form'];
+if(legacyHash.includes(location.hash)||['country','region','month'].some(x=>q.has(x))||(q.get('filtres')!=='1'&&['q','type','date'].some(x=>q.has(x))))
+ location.replace('/agenda-classique.html'+location.search+location.hash);
+})();
+</script><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://pwyetrqyiaxpzjrafpvb.supabase.co/rest/v1/rpc/v12_partner_metric https://pwyetrqyiaxpzjrafpvb.supabase.co/rest/v1/site_visits https://pwyetrqyiaxpzjrafpvb.supabase.co/rest/v1/crawler_visits; img-src 'self' https: data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'"><link rel="stylesheet" href="/dedi27/flash-actu.css"><script type="module" src="/dedi27/flash-actu.mjs"></script><script defer src="/radar/perimeter.js"></script><meta charset="utf-8"><link rel="stylesheet" href="/radar/integration.css?v=1"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="index,follow,max-image-preview:large"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; worker-src 'self'; font-src 'self'; img-src 'self' data: https://cdn.libratheque.fr https://img.openagenda.com https://lagendageek.com https://opendata.sitlor.fr https://pub-45a59368068e48578d3b1a1bb519c543.r2.dev https://upload.wikimedia.org https://www.dupuis.com https://www.loumina.fr https://www.dupuis.com https://www.loumina.fr https://lagendageek.com https://opendata.sitlor.fr https://cdn.libratheque.fr https://upload.wikimedia.org https://img.openagenda.com https://tile.openstreetmap.org https://pub-45a59368068e48578d3b1a1bb519c543.r2.dev; connect-src 'self' https://pwyetrqyiaxpzjrafpvb.supabase.co/rest/v1/rpc/v12_partner_metric https://pwyetrqyiaxpzjrafpvb.supabase.co/rest/v1/site_visits https://pwyetrqyiaxpzjrafpvb.supabase.co/rest/v1/crawler_visits; form-action 'none'; base-uri 'none'"><meta name="theme-color" content="#fbf8f0"><title>Dédicalivres — Agenda des salons du livre et dédicaces</title><meta name="description" content="Retrouvez les salons du livre, festivals, dédicaces et rencontres littéraires en France, Belgique, Suisse, Luxembourg et Monaco. Agenda gratuit et participatif."><meta property="og:title" content="Dédicalivres — Agenda des salons du livre et dédicaces"><meta property="og:description" content="Retrouvez les salons du livre, festivals, dédicaces et rencontres littéraires en France, Belgique, Suisse, Luxembourg et Monaco. Agenda gratuit et participatif."><meta property="og:type" content="website"><meta property="og:url" content="https://dedicalivres.fr/"><meta property="og:image" content="https://dedicalivres.fr/assets/brand/dedicalivres-association-light.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Dédicalivres — Agenda des salons du livre et dédicaces"><meta name="twitter:description" content="Retrouvez les salons du livre, festivals, dédicaces et rencontres littéraires en France, Belgique, Suisse, Luxembourg et Monaco. Agenda gratuit et participatif."><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://dedicalivres.fr/#association","name":"Dédicalivres","url":"https://dedicalivres.fr/","logo":"https://dedicalivres.fr/assets/brand/dedicalivres-association-light.png"},{"@type":"WebSite","@id":"https://dedicalivres.fr/#website","name":"Dédicalivres","url":"https://dedicalivres.fr/","inLanguage":"fr","publisher":{"@id":"https://dedicalivres.fr/#association"}}]}</script>
+<style>
+:root{--ink:#25271f;--muted:#595a4e;--wine:#752f27;--wine2:#5b231d;--paper:#fbf8f0;--cream:#f4efe4;--line:#dbd1c1;--sage:#e5e9d8;--gold:#e5c28d;--white:#fffdf8;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 var(--sans)}a{color:inherit}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #126373;outline-offset:3px}[hidden]{display:none!important}.wrap{max-width:1180px;width:calc(100% - 64px);margin-inline:auto}.skip{position:absolute;left:1rem;top:-100px;background:white;padding:.5rem;z-index:5}.skip:focus{top:1rem}.notice{font-size:.77rem;line-height:1.35;background:var(--cream);border-bottom:1px solid var(--line);padding:.55rem .8rem;text-align:center;color:#514837}.mast{border-bottom:1px solid var(--line)}.mast-in{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:inline-flex;align-items:center;gap:10px;font:700 29px/1 var(--serif);text-decoration:none;letter-spacing:-.035em}.brand img{width:37px;height:37px;object-fit:contain;background:#fff;border-radius:10px}.mast nav{display:flex;align-items:center;gap:26px}.mast nav a{text-decoration:none;font-size:.9rem;font-weight:650;padding:.65rem .15rem;white-space:nowrap}.mast nav a[aria-current]{color:var(--wine);box-shadow:0 2px var(--wine)}.mast nav a:last-child{padding:.49rem .85rem;border:1px solid var(--wine);border-radius:8px;color:var(--wine)}
+.hero{display:grid;grid-template-columns:1.3fr .8fr;gap:38px;align-items:stretch;padding:35px 0 25px}.hero-copy{align-self:center}.kicker{color:var(--wine);font-size:.72rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;margin:0 0 .58rem}.hero h1,.page-head h1{font:500 clamp(43px,5.4vw,82px)/.99 var(--serif);letter-spacing:-.057em;margin:0;max-width:790px;text-wrap:balance}.hero .lead,.page-head .lead{max-width:39ch;color:var(--muted);font-size:clamp(.97rem,1.8vw,1.14rem);margin:.85rem 0 0}
+.cover{background:var(--wine2);isolation:isolate;color:#fff4db;position:relative;overflow:hidden;border-radius:13px;min-height:247px;display:flex;align-items:flex-end;padding:23px 26px}.cover svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}.cover small{display:block;color:#f1d0a6;font-weight:700;font-size:.67rem;letter-spacing:.15em;text-transform:uppercase}.cover strong{display:block;font:400 clamp(22px,3vw,40px)/1 var(--serif);margin-top:.25rem;max-width:12ch;letter-spacing:-.03em}
+.finder{border:1px solid var(--line);background:var(--white);border-radius:13px;padding:14px;box-shadow:0 3px 12px #38221909}.row{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr) minmax(0,.86fr) auto;gap:10px}.field{display:grid;gap:2px;min-width:0;font-size:.73rem;font-weight:800;color:#423a33}.field input,.field select{background:#fffaf0;border:1px solid #cec2af;color:var(--ink);width:100%;height:43px;padding:0 10px;border-radius:7px;min-width:0;font-weight:480;font-size:16px}.submit{align-self:end;height:43px}.primary,.secondary,.chip{border:1px solid transparent;border-radius:8px;padding:.52rem .9rem;font-weight:750;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;min-height:42px;text-align:center}.primary{background:var(--wine);color:white}.primary:hover{background:var(--wine2)}.secondary,.chip{background:transparent;border-color:#cdbca7;color:#552d25}.secondary[aria-expanded=true],.chip[aria-pressed=true]{background:#f0e2d7;border-color:#b28971}.quick{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}.quick .chip{min-height:32px;padding:2px 9px;font-size:.78rem}.quick span{color:var(--muted);font-size:.75rem}
+.board{margin:28px 0 0}.board-top{display:flex;align-items:end;justify-content:space-between;gap:14px;margin-bottom:12px}.board-top h2,.split h2,.information h2{font:500 clamp(25px,3.8vw,44px)/1.07 var(--serif);margin:0;letter-spacing:-.037em}.count{margin:.23rem 0 0;font-size:.83rem;color:var(--muted)}.mode{display:flex;gap:7px;flex-shrink:0}.mode button{min-height:39px;font-size:.82rem;padding:.38rem .66rem}.layout{display:grid;grid-template-columns:minmax(0,1fr) 294px;gap:20px;align-items:start}.cards{display:grid;gap:8px}.card{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:13px;align-items:center;min-height:98px;padding:10px 12px;background:var(--white);border:1px solid var(--line);border-radius:11px}.datebox{height:60px;display:grid;place-content:center;text-align:center;color:var(--wine2);background:var(--cream);border-radius:8px;font-size:.68rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase}.datebox b{font:500 27px/.98 var(--serif);letter-spacing:-.04em}.card h3{margin:1px 0;font:700 clamp(17px,2.1vw,24px)/1.12 var(--serif);letter-spacing:-.025em}.card h3 a{text-decoration:none}.card h3 a:hover{text-decoration:underline}.card p{margin:0;color:var(--muted);font-size:.8rem;overflow-wrap:anywhere}.card .kind{color:var(--wine);text-transform:uppercase;letter-spacing:.1em;font-size:.61rem;font-weight:800}.tag{display:inline-block;background:var(--sage);font-size:.72rem;padding:.23rem .49rem;color:#37442d;font-weight:730;border-radius:5px;margin-top:.25rem}.tag.warn{background:#f0e1ce;color:#653623}.arrow{display:flex;width:44px;height:44px;align-items:center;justify-content:center;text-decoration:none;color:var(--wine);font-size:1.2rem;border:1px solid var(--line);border-radius:999px}.aside{display:grid;gap:12px}.panel{padding:16px;background:var(--cream);border-radius:11px;border:1px solid var(--line)}.panel strong{display:block;font:700 20px/1.16 var(--serif)}.panel p{font-size:.88rem;color:var(--muted);margin:.45rem 0}.panel a,.back,.text-link{color:var(--wine);font-weight:750;text-underline-offset:.2em}.panel.green{background:var(--sage);border-color:#d3d9c2}.panel.sand{background:#f5e8d5}.addon{background:var(--cream);border:1px solid var(--line);padding:14px;border-radius:10px;margin-bottom:10px}.addon p{margin:.4rem 0}.addon a{color:var(--wine);font-weight:750}.schematic{display:block;width:100%;height:110px;border-radius:7px;background:#e8e8d3}.empty{padding:1rem;border:1px dashed #bda88d;border-radius:9px}.page-head{padding:25px 0 21px}.page-head h1{font-size:clamp(34px,6vw,67px);margin-top:.6rem}.split{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:18px}.information{background:var(--white);border:1px solid var(--line);padding:17px;border-radius:12px}.information p{margin:.5rem 0}.information h2,.split h2{font-size:clamp(23px,3.5vw,36px)}.highlight{background:#f3e5d7;border:1px solid #dcbca5;padding:.7rem;border-radius:8px;margin:.7rem 0}.highlight del{color:#5d4434}.site-foot{margin-top:42px;border-top:1px solid var(--line);background:var(--cream);padding:19px 0;color:var(--muted);font-size:.82rem}.site-foot a{color:var(--wine)}.site-foot .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:870px){.layout{grid-template-columns:minmax(0,1fr) 240px}.row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.cover{min-height:212px}}
+@media(max-width:650px){.wrap{width:calc(100% - 30px)}.notice{font-size:.68rem;padding:.43rem .6rem}.mast-in{min-height:58px}.brand{font-size:21px;gap:5px}.brand img{width:25px;height:25px}.mast nav{gap:9px}.mast nav a{font-size:.73rem;padding:.37rem 0}.mast nav a:last-child{padding:.32rem .44rem}.mast nav{flex-wrap:wrap}.mast .optional{display:none}.hero{display:block;padding:18px 0 14px}.hero h1{font-size:clamp(34px,9vw,54px);max-width:15ch}.hero .lead{margin:.5rem 0 0;font-size:.91rem;line-height:1.35}.cover{display:none}.kicker{font-size:.64rem;margin-bottom:.39rem}.finder{padding:9px}.row{gap:6px}.row label:first-child{grid-column:span 2}.field{font-size:.64rem}.field input,.field select{height:37px;padding:0 6px}.submit{grid-column:span 2;width:100%;height:39px;min-height:39px}.quick{margin-top:7px;gap:6px}.quick span{display:none}.quick .chip{min-height:36px;font-size:.74rem}.board{margin-top:18px}.board-top{align-items:center;gap:6px;margin-bottom:9px}.board-top h2{font-size:clamp(24px,6.6vw,38px)}.mode button{min-height:44px;padding:.25rem .42rem;font-size:.72rem}.mode{gap:4px;flex-shrink:1}.count{font-size:.74rem}.layout,.split{display:block}.aside{margin-top:14px}.card{grid-template-columns:46px minmax(0,1fr) 40px;gap:8px;min-height:79px;padding:7px}.datebox{height:51px}.datebox b{font-size:23px}.card h3{font-size:18px;line-height:1.1}.card p{font-size:.75rem}.tag{font-size:.65rem;padding:1px 5px}.arrow{width:40px;height:44px;border:0}.card .kind{font-size:.58rem}.information+.information{margin-top:10px}.site-foot{margin-top:25px}.page-head{padding-top:16px}}
+@media(max-width:345px){.mast nav{gap:6px}.mast nav a{font-size:.68rem}.brand{font-size:18px}.mode button{font-size:.63rem}}
 
-  <title>Dédicalivres — Association et agenda littéraire francophone</title>
+/* DEDI27-07 : identité, confort de lecture et contrôles sans ressources distantes. */
+:root{color-scheme:light;--surface-input:#fffaf0;--accent-border:#cdbca7;--tag-ink:#37442d;--warn-bg:#f0e1ce;--warn-ink:#653623;--focus:#126373}
+:root[data-tone=night]{color-scheme:dark;--ink:#f3eee1;--muted:#d0c6b7;--wine:#f3ad9c;--wine2:#824d40;--paper:#1c1a17;--cream:#27231e;--line:#5e5045;--sage:#30362a;--white:#25211d;--gold:#e5c28d;--surface-input:#201d19;--accent-border:#806d5d;--tag-ink:#e0e9ce;--warn-bg:#443326;--warn-ink:#ffe1b9;--focus:#7ce6dd}
+:root[data-contrast=1]{--ink:#13151a;--muted:#30343b;--wine:#174c74;--wine2:#0e3555;--paper:#fff;--cream:#eef1f5;--line:#76808d;--sage:#e4edfa;--white:#fff;--surface-input:#fff;--accent-border:#507187;--tag-ink:#16375a;--warn-bg:#ffe8b8;--warn-ink:#4e3300;--focus:#182fbd}
+:root[data-tone=night][data-contrast=1]{--ink:#fff;--muted:#edeef5;--wine:#bbdcff;--wine2:#214d73;--paper:#14161a;--white:#1e2128;--cream:#23262e;--line:#9299a6;--sage:#26394d;--surface-input:#171b22;--accent-border:#a4aeb9;--tag-ink:#deeeff;--warn-bg:#634710;--warn-ink:#fff1b1;--focus:#c3ddff}
+:root[data-reading=1] {--serif:Verdana,Arial,sans-serif;--sans:Verdana,Arial,sans-serif}
+:root[data-reading=1] body{letter-spacing:.025em;word-spacing:.065em;line-height:1.75}
+:root[data-reading=1] :is(h1,h2,h3,.brand){letter-spacing:0;line-height:1.14}
+:root[data-reading=1] .hero h1{font-size:clamp(34px,4.35vw,64px)}
+:root[data-reading=1] .mast-in{min-height:77px}
+:root[data-text=large]{font-size:112.5%}
+:root[data-text=larger]{font-size:125%}
+:root[data-text]:not([data-text=normal]) .row{grid-template-columns:repeat(2,minmax(0,1fr))}
+:root[data-tone=night] .notice,:root[data-contrast=1] .notice,.field,.secondary,.chip,.highlight del {color:var(--ink)}
+.field input,.field select{background:var(--surface-input);border-color:var(--accent-border)}
+.tag{color:var(--tag-ink)}.tag.warn{background:var(--warn-bg);color:var(--warn-ink)}
+:root[data-tone=night] .primary{background:#a75444;color:#fff}
+:root[data-tone=night][data-contrast=1] .primary{background:#214d73;color:#fff}
+:root[data-tone=night] .panel.sand,:root[data-tone=night] .highlight,:root[data-contrast=1] .highlight{background:var(--warn-bg);color:var(--warn-ink);border-color:var(--line)}
+:root[data-tone=night] .chip[aria-pressed=true],:root[data-tone=night] .secondary[aria-expanded=true]{background:var(--sage);border-color:var(--accent-border)}
+:root[data-contrast=1] .tag:before{content:'✓ ';font-weight:900}:root[data-contrast=1] .tag.warn:before{content:'! ';font-weight:900}
+:root[data-contrast=1] .cover{display:none}:root[data-contrast=1] .hero{grid-template-columns:1fr}
+:root[data-tone=night] .brand img{background:#f8edda}
+:root[data-contrast=1] .panel.sand{background:var(--warn-bg)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline-color:var(--focus)}
+.mast-in{min-height:91px}
+.brand img{width:93px;height:76px;border-radius:10px;background:transparent}
+.mast nav{flex-wrap:wrap;justify-content:flex-end;column-gap:17px}
+.mast nav a:last-child{padding:.65rem .15rem;border:0;border-radius:0;color:inherit}
+.access-button{border:1px solid var(--accent-border);background:var(--white);color:var(--wine);font-weight:750;border-radius:8px;min-height:42px;padding:4px 10px}
+.access-button:hover{background:var(--cream)}
+.hero-copy{border-left:3px solid #c69b58;padding-left:13px}
+#near-status:not(:empty){padding:.25rem .25rem 0;font-size:.81rem;color:var(--muted)}
+button[aria-pressed=true]{border-width:2px}
+#prefs-dialog{width:min(calc(100vw - 24px),33rem);max-height:calc(100vh - 26px);border:1px solid var(--line);border-radius:13px;background:var(--white);color:var(--ink);padding:17px}
+#prefs-dialog::backdrop{background:#190f09a6}
+.dialog-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.dialog-head h2{margin:0;font:700 1.4rem/1.2 var(--serif)}
+.pref-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pref-grid label{display:grid;gap:4px;font-size:.86rem;font-weight:700}
+.pref-grid input,.pref-grid select{accent-color:var(--wine)}
+.pref-grid select{color:var(--ink);background:var(--surface-input);border:1px solid var(--line);border-radius:6px;max-width:100%;height:44px}
+.pref-grid .check{display:flex;align-items:center;gap:8px;min-height:44px}
+.pref-grid .check input{width:19px;height:19px;flex-shrink:0}
+#prefs-dialog p{font-size:.82rem}#prefs-dialog details{font-size:.82rem}
+.pref-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:.7rem}
+.prefs-report{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.4;color:var(--muted)}
+#saved-region{margin:.5rem 0}
+.note-mini{color:var(--muted);font-size:.79rem}
+@media(max-width:650px){.brand img{width:62px;height:52px}.mast-in{min-height:68px}.mast nav{gap:7px}.mast nav a:last-child{padding:.37rem 0}.access-button{min-height:44px;padding:3px 6px;font-size:.72rem}.hero-copy{padding-left:9px}.quick .chip{min-height:40px}.pref-grid{grid-template-columns:1fr}.mast .optional{display:none}}
+@media(max-width:385px){.mast nav{gap:6px}.mast-in{gap:5px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:0s!important;transition-duration:0s!important}}
 
-  <meta
-    name="description"
-    content="L’association Dédicalivres rassemble les salons du livre, festivals, dédicaces et rencontres avec des autrices et auteurs en France, Belgique, Luxembourg, Suisse et Monaco."
-  />
-  <link rel="canonical" href="https://dedicalivres.fr/" />
-  <meta name="theme-color" content="#3A1C71" />
-  <link rel="icon" href="/favicon.ico?v=table-02" sizes="any" />
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=table-02" />
-  <link rel="icon" type="image/svg+xml" href="/assets/brand/favicon-table-rencontres.svg" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=table-02" />
-  <meta property="og:title" content="Dédicalivres — Association et agenda littéraire francophone" />
-  <meta
-    property="og:description"
-    content="L’association qui rapproche les autrices et auteurs de leur lectorat grâce à un agenda littéraire francophone participatif et vérifié."
-  />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://dedicalivres.fr/" />
-  <meta property="og:image" content="https://dedicalivres.fr/assets/brand/dedicalivres-association-light.png" />
-  <meta name="twitter:card" content="summary_large_image" />
+#prefs-dialog button.secondary,.mode button.secondary{color:var(--ink);border-color:var(--accent-border)}
+.quick a[data-candidature]{white-space:nowrap}
+@media(max-width:650px){.hero{padding-top:15px;padding-bottom:12px}.quick{margin-top:5px}}
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://dedicalivres.fr/#association",
-        "name": "Dédicalivres",
-        "url": "https://dedicalivres.fr/",
-        "logo": "https://dedicalivres.fr/assets/brand/dedicalivres-association-light.png",
-        "description": "Association dédiée à la visibilité des rencontres littéraires francophones."
-      },
-      {
-        "@type": "WebSite",
-        "@id": "https://dedicalivres.fr/#website",
-        "name": "Dédicalivres",
-        "url": "https://dedicalivres.fr/",
-        "publisher": {
-          "@id": "https://dedicalivres.fr/#association"
-        }
-      }
-    ]
-  }
-  </script>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
-  <link
-    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700;800;900&display=swap"
-    rel="stylesheet"
-  />
-
-  <link rel="preload" as="image" href="assets/brand/logo-3d-clair.webp?v=logo3d-1" />
-
-  <link rel="stylesheet" href="style.css?v=site-ux-01" />
-  <link rel="stylesheet" href="mascot-guide.css?v=guide-6" />
-  <link rel="stylesheet" href="ludique.css?v=site-ux-01" />
-  <link rel="stylesheet" href="accessibilite.css?v=site-ux-01" />
-  <link rel="stylesheet" href="agenda-premium.css?v=premium-1-p1-6b-1" />
-  <link rel="stylesheet" href="local-preferences.css?v=site-ux-01" />
-  <link rel="stylesheet" href="hotte-widget-public.css?v=hotte-widget-02" />
-<link rel="stylesheet" href="/partner-widgets.css?v=partners-ulule-01" />
-</head>
-
-<body data-agenda-mode="global">
-
-<header class="header public-header">
-  <div class="container header-inner">
-
-    <a href="index.html" aria-label="Accueil Dédicalivres">
-      <img src="/assets/brand/table-rencontres-352.jpg" class="logo" width="52" height="52" alt="Dédicalivres" />
-    </a>
-
-    <nav aria-label="Navigation principale">
-      <a href="index.html#agenda" aria-current="page">
-        <svg class="nav-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 9h16M8 3v4M16 3v4" stroke-linecap="round"/><rect x="7.5" y="12" width="2.4" height="2.4" rx=".5" stroke="none" fill="currentColor"/><rect x="14.1" y="12" width="2.4" height="2.4" rx=".5" stroke="none" fill="currentColor"/></svg>
-        <span>Agenda</span>
-      </a>
-      <a href="salons-du-livre.html">
-        <svg class="nav-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20v-8l8-6 8 6v8" stroke-linejoin="round"/><path d="M9 20v-5h6v5" stroke-linejoin="round"/><path d="M12 6V3h5l-1.5 1.5L17 6h-5" stroke-linejoin="round"/></svg>
-        <span>Salons &amp; Festivals</span>
-      </a>
-      <a href="dedicaces.html">
-        <svg class="nav-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 5.5l3 3L9 18l-4 1 1-4 9.5-9.5z" stroke-linejoin="round"/><path d="M13.5 7.5l3 3" stroke-linecap="round"/></svg>
-        <span>Dédicaces</span>
-      </a>
-      <a href="/auteurs/">
-        <svg class="nav-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3"/><path d="M6 20c.6-4 2.6-6 6-6s5.4 2 6 6" stroke-linecap="round"/></svg>
-        <span>Autrices et auteurs</span>
-      </a>
-      <a href="temoignages.html">
-        <svg class="nav-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h11a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H9l-4 3v-3H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1z" stroke-linejoin="round"/><path d="M20 9v6a2 2 0 0 1-2 2" stroke-linecap="round"/></svg>
-        <span>Témoignages</span>
-      </a>
-      <a href="widget-partenaires.html">
-        <svg class="nav-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 8l-4 4 4 4M15 8l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span>Widget</span>
-      </a>
-      <button type="button" class="a11y-nav-btn" aria-expanded="false" aria-controls="a11y-menu" aria-label="Options d’accessibilité et d’ambiance" disabled>
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="4.4" r="2.1"/><path d="M12 7.2c-2.8 0-5.2-.5-6.9-1l-.5 1.9c1.5.5 3.4.9 5.4 1v3.2l-2.5 7.2 1.9.7 2.3-6.4h.6l2.3 6.4 1.9-.7-2.5-7.2V9.1c2-.1 3.9-.5 5.4-1l-.5-1.9c-1.7.5-4.1 1-6.9 1z"/></svg>
-        <span>Confort</span>
-      </button>
-      <a href="soumettre.html" class="nav-submit-link">
-        <svg class="nav-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l16-7-7 16-2.5-6.5L4 12z" stroke-linejoin="round"/></svg>
-        <span>Soumettre</span>
-      </a>
-    </nav>
-
-  </div>
-</header>
-
-<section class="hero hero-home hero-banner-menu association-hero" aria-label="Dédicalivres, association littéraire francophone">
-  <div class="association-hero-backdrop">
-    <div class="association-hero-copy">
-      <p class="association-hero-kicker">Association culturelle francophone</p>
-      <strong>Le livre crée des rencontres. Nous les rendons visibles.</strong>
-      <p>
-        Un agenda participatif et vérifié pour rapprocher lecteurs, autrices, auteurs,
-        librairies et organisateurs.
-      </p>
-    </div>
-
-    <div class="association-hero-brand">
-      <img
-        class="brand-logo brand-logo--clair"
-        src="assets/brand/logo-3d-clair.webp?v=logo3d-1"
-        width="820"
-        height="687"
-        alt="Dédicalivres Association, l’agenda qui rapproche les autrices et auteurs de leur lectorat"
-        decoding="async"
-        fetchpriority="high"
-      />
-      <img
-        class="brand-logo brand-logo--sombre"
-        data-src="assets/brand/logo-3d-sombre.webp?v=logo3d-1"
-        width="1536"
-        height="1024"
-        alt=""
-        aria-hidden="true"
-        decoding="async"
-      />
-    </div>
-
-    <div class="association-hero-territories">
-      <span>Agenda littéraire francophone</span>
-      <p>France · Belgique · Luxembourg · Suisse · Monaco</p>
-      <small>Salons, festivals, dédicaces et rencontres avec des autrices et auteurs.</small>
-      <a href="#agenda">Explorer l’agenda</a>
-    </div>
-  </div>
-
-</section>
-
-<section class="home-magazine container" aria-labelledby="home-magazine-title">
-  <div class="home-magazine-card">
-    <div>
-      <p class="home-magazine-kicker">Une association au service du livre</p>
-      <h1 id="home-magazine-title">Salons du livre, festivals littéraires et dédicaces d’autrices et d’auteurs francophones</h1>
-      <p>
-        Salons, festivals, dédicaces et rencontres avec des autrices et auteurs :
-        l’association Dédicalivres rassemble les rendez-vous littéraires à venir.
-      </p>
-
-      <div class="home-magazine-actions">
-        <a class="btn-primary" href="#agenda">Explorer les événements</a>
-        <a class="btn-secondary" href="/evenement/index.html">Tous les salons, festivals et dédicaces</a>
-        <a class="btn-secondary" href="soumettre.html">Soumettre un événement</a>
-      </div>
-    </div>
-
-    <div class="home-magazine-grid" aria-label="Accès rapides">
-      <a class="home-magazine-tile primary" href="#agenda">
-        <strong>Événements à venir</strong>
-      </a>
-      <a class="home-magazine-tile purple" href="#saved-events">
-        <strong>Mes repères</strong>
-      </a>
-      <a class="home-magazine-tile" href="#agenda-map">
-        <strong>Carte en direct</strong>
-      </a>
-    </div>
-  </div>
-</section>
-
-<section class="container dpw-promotion" data-dpw-slot="promotion" hidden aria-labelledby="dpw-promotion-title"><div class="dpw-promotion-heading"><h2 id="dpw-promotion-title">Les projets que nous soutenons</h2><a class="btn-secondary" href="/partenaires/">Tous les projets partenaires&nbsp;<span aria-hidden="true">→</span></a></div><div class="dpw-promotion-grid" data-dpw-list></div></section>
-<main class="container">
-  <section class="home-discovery section" aria-label="Découvrir les événements">
-    <form action="index.html#agenda" method="get" class="discovery-geography">
-      <label>Pays<select id="discovery-country" name="country"><option value="">Tous les pays</option></select></label>
-      <label>Région<select id="discovery-region" name="region"><option value="">Toutes les régions</option></select></label>
-      <button type="submit" class="btn-secondary">Voir les événements</button>
-    </form>
-    <form action="agenda.html" method="get" class="discovery-nearby">
-      <input type="hidden" name="autour" value="1" />
-      <label>Autour de moi — rayon<select name="rayon" aria-label="Rayon autour de moi"><option value="10">10 km</option><option value="25" selected>25 km</option><option value="50">50 km</option><option value="100">100 km</option></select></label>
-      <button type="submit" class="btn-secondary">Ouvrir l’agenda à proximité</button>
-      <small>Votre position ne sera demandée qu’après un clic sur « Autour de moi » dans l’agenda.</small>
-    </form>
-  </section>
+:root{--violet:#6a4088;--violet-deep:#4d2c68;--lav:#eee5f4;--ink:#25222a;--wine:var(--violet);--wine2:var(--violet-deep)}
+:root:not([data-tone=night]):not([data-contrast=1]){--paper:#fbf8f2;--cream:#f1e9f4;--accent-border:#aa92b8}
+:root[data-tone=night]{--ink:#f7edf7;--muted:#e3cce4;--wine:#eeaff6;--wine2:#703973;--paper:#211423;--cream:#302034;--line:#6e5074;--sage:#33403a;--white:#2b1d2f;--surface-input:#27192b;--accent-border:#a47ba7;--warn-bg:#513449;--warn-ink:#ffdfec;--focus:#c0e9fb}
+:root:not([data-contrast=1]) .hero-copy{border-color:#9c6eb0}
+:root:not([data-contrast=1]) .cover svg rect{fill:#4d2c68}
+:root:not([data-contrast=1]) .cover svg circle:first-of-type{fill:#6d4181}
+:root[data-tone=night]:not([data-contrast=1]) .cover svg rect{fill:#3e2044}
+:root[data-tone=night]:not([data-contrast=1]) .cover svg circle:first-of-type{fill:#632e67}
+:root[data-tone=night]:not([data-contrast=1]) .primary{background:#86478b;color:#fff}
+:root[data-contrast=1]{--wine:#174c74;--wine2:#0e3555}
+:root[data-tone=night][data-contrast=1]{--ink:#fff;--muted:#edeef5;--wine:#bbdcff;--wine2:#214d73;--paper:#14161a;--white:#1e2128;--cream:#23262e;--line:#9299a6;--sage:#26394d;--surface-input:#171b22;--accent-border:#a4aeb9;--tag-ink:#deeeff;--warn-bg:#634710;--warn-ink:#fff1b1;--focus:#c3ddff}
+html:not([data-contrast=1]) .quick .chip,html:not([data-contrast=1]) .mode .secondary{color:var(--wine);border-color:var(--accent-border)}
+html:not([data-tone=night]):not([data-contrast=1]) .datebox,html:not([data-tone=night]):not([data-contrast=1]) .quick .chip[aria-pressed=true]{background:#eee5f4}
+html:not([data-tone=night]):not([data-contrast=1]) .cover svg path:nth-of-type(3){fill:#e2c4e6}
+.brand img{object-fit:contain}html[data-agenda-js="1"] main:has(> .agenda-intro:only-child){min-height:100vh}@media(max-width:780px){#catalogue-origin{min-height:3rem}}@media(max-width:380px){#catalogue-origin{min-height:4rem}}.fresh{min-height:1.75rem;color:var(--muted);font-size:.77rem;padding-top:.45rem}
+.fresh[data-cache="1"]{margin-top:.4rem;padding:.5rem .65rem;background:var(--warn-bg);color:var(--warn-ink);border-radius:8px}
 
 
-  <section id="agenda" class="section">
+.map-panel [hidden]{display:none!important}.leaflet-stage{height:clamp(290px,49vw,480px);width:100%;isolation:isolate;border:1px solid var(--line);border-radius:16px;background:var(--map-sea,#cbdbe8)}
+@media(max-width:650px){
+ .map-panel.addon,.map-fallback.addon{padding:9px}
+ .leaflet-stage{height:clamp(355px,60vh,520px);height:clamp(355px,60svh,520px)}
+ .map-panel .map-tools{margin:0 0 .45rem}
+ .map-panel .map-legend,.map-fallback .map-legend{margin:.5rem 0 0}
+}
+.map-panel .map-base>.map-fallback{margin:0;padding:0;border:0}
+.map-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.leaflet-stage .leaflet-land{fill:var(--map-land,#f2ecdc);stroke:var(--wine,#683260);pointer-events:none}
 
-    <h2>Événements à venir</h2>
-    <a class="agenda-regions-entry" href="#territoires-pilotes">
-      <svg class="agenda-regions-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Z"/><path d="M9 3v15M15 6v15"/></svg>
-      <span class="agenda-regions-copy"><strong>Explorer les régions</strong><span>Choisissez d’abord un pays pour accéder à ses régions.</span></span>
-      <span class="agenda-regions-arrow" aria-hidden="true">→</span>
-    </a>
+.leaflet-city{color:#382538;font-size:.76rem;font-weight:700;white-space:nowrap;text-shadow:0 0 4px white,0 0 3px white}
+.leaflet-appointment span{display:grid;place-items:center;width:34px;height:34px;border:2px solid white;color:white;background:var(--marker-bg,#2f6fed);color:var(--marker-ink,#fff);border-radius:50%;font-weight:750;box-shadow:0 2px 6px #0005}
+.leaflet-stage .leaflet-popup-content ul{padding-inline-start:1rem;margin-block:0}.leaflet-stage .leaflet-popup-content a{color:#561b56}
+.map-tools,.profile-jump{display:flex;flex-wrap:wrap;gap:.45rem;margin-block:.6rem}
+.profile-jump .chip{text-align:left}.author-bio p{white-space:pre-line}.author-meetings h2:focus{outline:2px solid var(--wine);outline-offset:3px}
 
-    <div id="agenda-map" class="agenda-map-showcase agenda-discovery-showcase">
-      <div class="map-teaser">
-        <div>
-          <strong>Carte et calendrier en direct</strong>
-        </div>
-      </div>
+.event-sheet{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(14px,3vw,32px);max-width:1080px;margin:0 auto}
+.event-sheet.has-poster{grid-template-columns:minmax(0,1.14fr) minmax(0,.86fr)}
+.event-sheet .information{margin:0 0 14px;padding:clamp(16px,3vw,30px)}
+.event-sheet .information h2{font-size:clamp(23px,3.8vw,40px);line-height:1.13}
+.event-sheet .secondary{color:var(--ink);border-color:var(--accent-border)}
+.event-place{font-weight:680;color:var(--ink);margin:.65rem 0 0}
+.event-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:1.1rem 0 0}
+.event-poster{margin:0;align-self:start;border-radius:20px;overflow:hidden;border:1px solid var(--accent-border);background:var(--cream)}
+.event-poster a{display:block;color:var(--ink);text-decoration:none}
+.event-poster a:focus-visible{outline-offset:-4px}
+.event-poster img{display:block;width:100%;height:auto;max-height:590px;object-fit:contain;background:var(--cream)}
+.event-poster figcaption{padding:10px 14px;font-size:.84rem;font-weight:650;border-top:1px solid var(--line);display:flex;justify-content:space-between}
+@media(max-width:680px){.event-sheet.has-poster{grid-template-columns:minmax(0,1fr);gap:12px}.event-poster img{max-height:490px}.event-sheet .information{margin-bottom:0}.event-sheet .event-practical section+section{margin-top:12px}}
 
-      <div class="agenda-discovery-grid">
-        <section class="agenda-calendar-panel" aria-labelledby="agenda-calendar-title">
-          <div class="agenda-calendar-head">
-            <div>
-              <p class="category-kicker">Explorer par date</p>
-              <h3 id="agenda-calendar-title">Calendrier des rencontres</h3>
-            </div>
+.contribution-entry{max-width:42rem}.contribution-entry .contribution-form{display:inline-flex;align-items:center;min-height:44px;max-width:100%;white-space:normal;text-align:left}.contribution-contact{margin-top:1rem}
 
-            <div class="agenda-calendar-controls" aria-label="Navigation du calendrier">
-              <button id="calendar-prev" class="calendar-nav-btn" type="button" aria-label="Mois précédent">‹</button>
-              <strong id="calendar-current-month">Mois</strong>
-              <button id="calendar-next" class="calendar-nav-btn" type="button" aria-label="Mois suivant">›</button>
-            </div>
-          </div>
+.author-page>p:first-child,.profile-jump{max-width:900px;margin-inline:auto}
+.profile-jump{margin-block:14px 18px}
+.author-page .profile-jump .chip,.author-page .author-meetings .secondary{color:var(--ink);border-color:var(--accent-border)}
+.author-page .profile-jump button:focus-visible,.author-page .author-meetings button:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
 
-          <div class="agenda-calendar-shortcuts" aria-label="Raccourcis de dates">
-            <button type="button" data-calendar-shortcut="today">Aujourd’hui</button>
-            <button type="button" data-calendar-shortcut="tomorrow">Demain</button>
-            <button type="button" data-calendar-shortcut="month">Ce mois</button>
-          </div>
+.agenda-share{margin:0 0 12px}.agenda-share [hidden]{display:none!important}.agenda-share input{width:100%;min-width:0}.agenda-share #agenda-share-panel{margin-top:.65rem}
 
-          <div class="agenda-calendar-weekdays" aria-hidden="true">
-            <span>Lun</span>
-            <span>Mar</span>
-            <span>Mer</span>
-            <span>Jeu</span>
-            <span>Ven</span>
-            <span>Sam</span>
-            <span>Dim</span>
-          </div>
+.poster-handoff{margin-top:.7rem;font-size:.88rem}.poster-handoff summary{cursor:pointer;min-height:44px;display:list-item;padding:.65rem 0}.poster-handoff img{width:180px;height:180px;max-width:100%;object-fit:contain;display:block;margin:.25rem 0 .55rem}@media (max-width:680px), (hover:none) and (pointer:coarse){.poster-handoff{display:none}}
 
-          <div id="agenda-calendar-grid" class="agenda-calendar-grid" aria-live="polite"></div>
+.guest-invite{margin:.65rem 0;padding:.85rem 1rem;border:1px solid var(--accent-border);border-radius:14px;background:var(--white);max-width:34rem}.guest-invite[hidden]{display:none}.guest-invite p{margin:0 0 .45rem}.guest-invite .actions,.guest-actions{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}.guest-layout{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:start;gap:1rem}.guest-layout .information{min-width:0}.guest-feed{list-style:none;padding:0;display:grid;gap:.8rem;margin:1rem 0 0}.guest-bubble{width:fit-content;max-width:100%;padding:.75rem .9rem;border:1px solid var(--accent-border);border-radius:5px 16px 16px 16px;box-sizing:border-box;overflow-wrap:anywhere}.guest-bubble.mine{justify-self:end;border-radius:16px 5px 16px 16px}.guest-bubble p{margin:.3rem 0 0;white-space:pre-wrap}.guest-choice{margin:.7rem 0;padding:.65rem .6rem;border:1px solid var(--accent-border);border-radius:10px;min-width:0}.guest-stars{display:flex;flex-wrap:wrap;gap:.2rem}.guest-star{position:relative;display:grid;place-items:center;min-height:44px;min-width:44px;border:1px solid transparent;border-radius:8px;cursor:pointer;font-size:1.55rem;color:var(--wine)}.guest-star input{position:absolute;width:1px;height:1px;opacity:0}.guest-star .star-fill{display:none}.guest-star:has(input:checked) .star-fill,.guest-star:has(~ .guest-star input:checked) .star-fill{display:inline}.guest-star:has(input:checked) .star-line,.guest-star:has(~ .guest-star input:checked) .star-line{display:none}.guest-star:has(input:focus-visible){outline:2px solid currentColor;outline-offset:1px}.guest-form textarea{min-height:6rem;width:100%;box-sizing:border-box;color:var(--ink);background:var(--white);border:1px solid var(--accent-border);border-radius:12px;padding:.65rem;font:inherit;resize:vertical}.guest-count{margin:.65rem 0}
+@media (max-width:650px){.guest-layout{grid-template-columns:minmax(0,1fr)}}
+.agenda-map-open{display:grid;gap:8px;align-content:start;scroll-margin-top:5rem}.agenda-map-open>[data-close-agenda-map]{justify-self:start}
 
-          <div class="agenda-calendar-footer">
-            <p id="agenda-calendar-selection">Sélectionnez une date.</p>
-            <button id="calendar-clear-date" class="calendar-clear-btn" type="button" hidden>
-              Toutes les dates
-            </button>
-          </div>
-        </section>
+/* Navigation principale et raccourcis : mêmes cibles, même rythme. */
+.mast nav .mast-action{display:inline-flex;align-items:center;justify-content:center;min-height:44px;
+ padding:.35rem .7rem;border:1px solid var(--accent-border);border-radius:8px;
+ background:var(--white);color:var(--wine);font:750 .86rem/1.2 var(--sans);white-space:nowrap;box-shadow:none}
+.mast nav .mast-action:hover,.mast nav .mast-action[aria-current="page"]{background:var(--cream)}
+.mast nav .mast-action[aria-current="page"]{border-color:var(--wine);box-shadow:inset 0 -2px var(--wine)}
+.mast nav .mast-action:focus-visible,.agenda-share [data-share-agenda]:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.agenda-share [data-share-agenda]{color:var(--wine);border-color:var(--accent-border)}
+.quick .quick-candidature{white-space:nowrap}
+.quick .caption-compact{display:none}
+@media(max-width:650px){
+ .mast nav .mast-action{font-size:.76rem;padding-inline:.46rem}
+ .quick{gap:5px}
+ .quick .chip{min-height:44px;padding-inline:.4rem;font-size:.73rem;line-height:1.15;white-space:nowrap}
+}
+@media(max-width:430px){
+ .quick .chip{padding-inline:.25rem}
+ .quick button .caption-full{display:none}
+ .quick button .caption-compact{display:inline;color:inherit;font:inherit}
+ .quick [data-quick="clear-near"]{order:1}
+}
+@media(max-width:370px){
+ .mast .brand img{width:46px;height:44px}
+ .mast nav .mast-action{font-size:.72rem;padding-inline:.32rem}
+ .quick .quick-candidature .caption-full{display:none}
+ .quick .quick-candidature .caption-compact{display:inline;color:inherit;font:inherit}
+}
+@media(min-width:371px){
+ .quick .quick-candidature .caption-full{display:inline;color:inherit;font:inherit}
+}
+.quick button .caption-full{color:inherit;font:inherit}
+@media(min-width:431px){.quick button .caption-full{display:inline}}
 
-        <section class="agenda-map-panel-block" aria-label="Vue carte des événements">
-          <div class="ux-actions">
+.map-legend{display:flex;flex-wrap:wrap;gap:.45rem .9rem;margin:.75rem 0;padding:0;list-style:none;color:var(--text);font-size:.875rem;line-height:1.35}
+.map-legend li{display:inline-flex;align-items:center;gap:.36rem;white-space:nowrap}
+.map-legend i{width:.9rem;height:.9rem;flex:none;border:1px solid #fff;border-radius:50%;background:var(--marker-bg);box-shadow:0 0 0 1px var(--line)}
+.geo-map .map-marker{background:var(--marker-bg,#2f6fed);color:var(--marker-ink,#fff)}
 
-            <button
-              id="mobile-map-toggle"
-              class="btn-secondary mobile-map-toggle"
-              type="button"
-            >
-              Carte en direct
-            </button>
+.card .kind.kind-coded{display:inline-flex;align-items:center;gap:.36rem;margin:0 0 .24rem;padding:.13rem .5rem .13rem .33rem;border:1px solid var(--line);border-radius:1rem;color:var(--text);background:var(--surface,transparent);background:color-mix(in srgb,var(--marker-bg) 13%,transparent);font-size:.72rem;letter-spacing:.045em;line-height:1.35}
+.kind-coded::before{content:'';flex:none;width:.65rem;height:.65rem;border-radius:50%;border:1px solid white;box-shadow:0 0 0 1px var(--line);background:var(--marker-bg)}
+.poster-credit{display:block;margin:.35rem .65rem .6rem;font-size:.8rem;line-height:1.35}.poster-credit a{color:inherit;text-decoration:underline}
+.near-summary{margin:.5rem 0 .85rem}.near-summary p{margin:0 0 .45rem}.near-summary .secondary{color:var(--text);border-color:var(--line)}
+</style>
+<style id="dedi27-night-09">
+/* Uniquement la nuit standard. Le thème jour et le contraste renforcé sont indépendants. */
+html[data-tone="night"]:not([data-contrast="1"]) .finder label.field{color:var(--ink)}
+html[data-tone="night"]:not([data-contrast="1"]) .pref-grid label{color:var(--ink)}
+html[data-tone="night"]:not([data-contrast="1"]) .panel .kicker{color:var(--wine)}
 
-            <button id="locate-me" class="btn-secondary" type="button">
-              Me localiser
-            </button>
+html[data-tone="night"]:not([data-contrast="1"]){
+ --paper:#19151e; --cream:#221b29; --white:#282131; --surface-input:#201925;
+ --ink:#f7f1f8; --muted:#d5c9da; --wine:#e4c3fb; --wine2:#c299e8;
+ --line:#64536e; --accent-border:#a28caf; --focus:#96e7de;
+ --sage:#263c35; --tag-ink:#cdf1dc; --warn-bg:#48303b; --warn-ink:#ffdbb8;
+}
+html[data-tone="night"]:not([data-contrast="1"]) .primary{background:#dcbafb;color:#26152e}
+html[data-tone="night"]:not([data-contrast="1"]) .primary:hover{background:#ead2ff;color:#26152e}
+html[data-tone="night"]:not([data-contrast="1"]) :is(.quick .chip,.mode .secondary,.pref-actions .secondary,.calendar-export .secondary,.cards > button[data-quick="more"]){color:var(--wine);border-color:var(--accent-border)}
+html[data-tone="night"]:not([data-contrast="1"]) :is(.quick .chip[aria-pressed=true],.mode .secondary[aria-expanded=true]){background:#49365c;border-color:#c5a5e0;color:#f6e5ff}
+html[data-tone="night"]:not([data-contrast="1"]) :is(.primary,.secondary,.chip,.access-button){transition:none}
+html[data-tone="night"]:not([data-contrast="1"]) .hero-copy{border-color:#a47cc0}
+html[data-tone="night"]:not([data-contrast="1"]) .field input::placeholder{color:#c1b2c7;opacity:1}
+html[data-tone="night"]:not([data-contrast="1"]) .field :is(input,select){border-color:var(--accent-border)}
+html[data-tone="night"]:not([data-contrast="1"]) .datebox{background:#3a2a46;color:#f1d7ff}
+html[data-tone="night"]:not([data-contrast="1"]) .tag.warn:before{content:'! ';font-weight:900}
+html[data-tone="night"]:not([data-contrast="1"]) .cover svg rect{fill:#342642}
+html[data-tone="night"]:not([data-contrast="1"]) .cover svg circle:first-of-type{fill:#553666}
+html[data-tone="night"]:not([data-contrast="1"]) .cover svg path:nth-of-type(3){fill:#c5a5db}
+html[data-tone="night"]:not([data-contrast="1"]) .cover small{color:#efdaf9}
+html[data-tone="night"]:not([data-contrast="1"]) .notice{background:#221b29;color:var(--muted)}
+html[data-tone="night"]:not([data-contrast="1"]) :is(a,button,input,select,summary):focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+</style>
 
-            <label class="map-radius-control" for="location-radius">
-              <span>Rayon</span>
-              <select id="location-radius" aria-label="Rayon de recherche autour de ma position">
-                <option value="10">10 km</option>
-                <option value="25" selected>25 km</option>
-                <option value="50">50 km</option>
-                <option value="100">100 km</option>
-              </select>
-            </label>
+<style id="dedi27-recette-11">
+:root{font-size:15px}
+.hero h1{font-size:clamp(42px,4.7vw,72px);line-height:1.04}
+.hero .lead{font-size:clamp(.95rem,1.55vw,1.08rem)}
+.cover{min-height:218px;background:#eee6f3}
+.cover svg{display:block}
+.cover .art-bg{fill:#eee6f3}.cover .art-ring{stroke:#d9c8e3}.cover .art-left{fill:#f9f2df;stroke:#845e93}.cover .art-right{fill:#dfcbe8;stroke:#845e93}.cover .art-mark{fill:#75508e}.cover .art-lines{stroke:#896b99}
+html[data-tone="night"]:not([data-contrast="1"]) .cover .art-bg{fill:#2d203a}
+html[data-tone="night"]:not([data-contrast="1"]) .cover .art-ring{stroke:#4e3b61}
+html[data-tone="night"]:not([data-contrast="1"]) .cover .art-left{fill:#e9d8bd;stroke:#ba9bc9}
+html[data-tone="night"]:not([data-contrast="1"]) .cover .art-right{fill:#b097c1;stroke:#ba9bc9}
+html[data-tone="night"]:not([data-contrast="1"]) .cover .art-mark{fill:#e2c4fa}
+html[data-tone="night"]:not([data-contrast="1"]) .cover .art-lines{stroke:#705882}
+html[data-tone="night"]:not([data-contrast="1"]) .aside .panel.sand{background:#332637;border-color:#795c7c;color:#f5eaf7}
+html[data-tone="night"]:not([data-contrast="1"]) .aside .panel.sand p{color:#e1cce5}
+html[data-tone="night"]:not([data-contrast="1"]) .aside .panel.sand a{color:#e4c3fb}
+.geo-map{width:100%;aspect-ratio:640/380;position:relative;margin:10px 0;background:#dcebed;border:1px solid #9bb9bb;border-radius:8px;isolation:isolate}
+.geo-bg{width:100%;height:100%;display:block;border-radius:8px}.geo-bg .land{fill:#efe5cc;stroke:#86796d;stroke-width:1;stroke-linejoin:round}.map-places{fill:#4a4b41;font-size:12px;paint-order:stroke;stroke:#f6f1e2;stroke-width:2px;stroke-linejoin:round}
+.map-marker{position:absolute;transform:translate(-50%,-50%);width:29px;height:29px;padding:0;border:2px solid #fff;background:#5a3876;color:#fff;border-radius:50%;font-weight:850;font-size:.73rem;line-height:1;box-shadow:0 1px 5px #1c142674}
+.map-marker:hover,.map-marker[aria-expanded=true]{z-index:1;background:#253f2c;color:#fff}
+html[data-tone="night"] .geo-map{background:#263b47;border-color:#66808a} html[data-tone="night"] .geo-bg .land{fill:#504548;stroke:#978590}
+html[data-tone="night"] .map-places{fill:#f9edda;stroke:#3b3038}html[data-tone="night"] .map-marker{background:#ddc1f5;color:#2e1940;border-color:#3a254a}
+html[data-tone="night"] .map-marker[aria-expanded=true]{background:#d6ecd9;color:#233625;border-color:#335a3a}
+#map-selection ul{margin:.5rem 0;padding-left:1.35rem}
+@media(max-width:650px){.hero h1{font-size:clamp(30px,8.35vw,48px)}.hero .lead{font-size:.92rem}.map-marker{width:26px;height:26px}.geo-map{margin-top:8px}}
+</style>
 
-            <p id="locate-status" class="locate-status" aria-live="polite"></p>
+<style id="dedi27-discovery">
+.campaign-home{margin-top:30px;padding:17px;border:1px solid var(--line);border-radius:12px;background:var(--cream)}
+.campaign-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:12px}.campaign-head h2,.campaign-text h3{margin:0;font:700 clamp(19px,2.4vw,27px)/1.16 var(--serif)}
+.campaign-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.campaign-card{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);background:var(--white);border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.campaign-card img{width:100%;height:100%;min-height:110px;aspect-ratio:3/2;object-fit:contain;background:var(--cream)}
+.campaign-text{padding:10px 12px}.campaign-text p{margin:.25rem 0}.campaign-text h3{font-size:clamp(16px,2vw,22px)}
+.partner-rencontres{display:grid;grid-template-columns:minmax(0,1fr) clamp(150px,27vw,300px);align-items:center;gap:clamp(12px,3vw,30px);margin-bottom:1rem}.partner-rencontres img{display:block;width:100%;height:auto;border-radius:12px}.partner-rencontres .page-head{margin-bottom:0}@media(max-width:640px){.partner-rencontres{grid-template-columns:1fr}.partner-rencontres img{width:min(156px,100%);justify-self:start}}.partner-note{color:var(--muted)}
+.author-search{max-width:480px}
+.author-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:12px}
+.author-card{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.author-card img{width:100%;height:150px;object-fit:contain;background:var(--cream);display:block}
+.author-card h2{margin:0;padding:10px;font:700 1.24rem/1.2 var(--serif)}
+.author-card h2 a,.author-meetings a{color:var(--wine)}
+.author-magazine{max-width:900px;margin-inline:auto;overflow:hidden;border:1px solid var(--line);border-radius:17px;background:var(--cream)}
+.author-visual{min-height:180px;display:flex;justify-content:center;align-items:center;background:radial-gradient(ellipse at center,var(--white),var(--cream));padding:16px 16px 26px}
+.author-avatar{display:block;width:auto;max-width:100%;height:auto;max-height:490px;object-fit:contain}
+.author-profile-content{position:relative;margin:-15px auto 0;width:min(760px,calc(100% - 24px));padding:20px clamp(14px,4vw,44px);border:1px solid var(--line);border-bottom:0;border-radius:20px 20px 0 0;background:var(--white)}
+.author-profile-content h1{font:500 clamp(31px,5.75vw,66px)/1.03 var(--serif);margin:0 0 .45rem}
+.author-bio{max-width:64ch}.author-bio h2,.author-meetings h2{font:700 clamp(21px,3vw,30px)/1.18 var(--serif);margin:1rem 0 .4rem}.author-bio p{white-space:pre-line}.author-meetings{max-width:900px;margin:17px auto}.event-author-links{margin-top:12px}
+.discover-mobile{display:none}
+@media(max-width:650px){.discover-mobile{display:flex;gap:17px;padding:.5rem 0 .58rem;font-size:.81rem}.discover-mobile a{color:var(--wine);font-weight:750}.mast [data-nav-discover]{display:none}.author-visual{padding:10px 10px 22px}.author-avatar{max-height:340px}.campaign-head{align-items:flex-start;flex-direction:column;gap:5px}.campaign-grid{grid-template-columns:1fr}.campaign-card{grid-template-columns:minmax(0,107px) minmax(0,1fr)}}
+</style>
+<style id="dedi27-history">
+.book-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;padding:0;list-style:none}
+.book-list li,.archive-form{border-radius:8px;background:var(--white);border:1px solid var(--line);padding:10px}
+.book-list p{margin:.25rem 0;color:var(--muted)}
+.archive-form{display:flex;align-items:end;gap:12px;flex-wrap:wrap;max-width:560px}
+.month-nav{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.month-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;margin:9px 0}
+.month-grid>*{min-height:33px;padding:3px;text-align:center;border-radius:4px;line-height:1.15}
+.month-grid>span{color:var(--muted)}.month-date{display:block}.month-grid button{background:var(--white);color:var(--wine);border:1px solid var(--line);font-weight:750}
+.month-grid button[aria-pressed=true]{border:2px solid var(--wine)}
+.month-grid small{display:inline-flex;align-items:center;justify-content:center;min-inline-size:1.55em;padding:.1em .33em;border-radius:999px;margin-top:3px;background:#d9ebde;color:#17452e;font-size:.72em;line-height:1.2;font-weight:800;font-variant-numeric:tabular-nums}
+html[data-tone="night"] .month-grid small{background:#aee8c2;color:#132d21}
+html[data-contrast="1"] .month-grid small{background:#ffe287;color:#1a1100;outline:1px solid currentColor}
+.month-nav .chip{color:var(--wine)}
+.archive-form .field select{min-width:170px}.author-event>.note-mini{margin:2px 8px 8px}
+</style>
+<style id="dedi27-responsive-grid">
+/* Un document, même ordre de lecture. Les colonnes suivent l’espace réellement disponible. */
+:root{--content-gap:clamp(12px,2vw,24px)}
+.layout{gap:var(--content-gap)}
+.board .mode,.mast nav{flex-wrap:wrap}
+.quick .chip,.board .mode button,.agenda-map-open>[data-close-agenda-map],.map-tools [data-map-fit]{min-height:44px}
+.agenda-map-open>[data-close-agenda-map],.map-tools [data-map-fit]{color:var(--ink);border-color:var(--accent-border)}
+.leaflet-stage .leaflet-bar.leaflet-control-zoom a{width:44px;height:44px;line-height:44px}
+.month-grid button{min-height:44px}
+@media(min-width:651px) and (max-width:1100px){
+ .wrap{width:calc(100% - 48px)}
+ .mast-in{min-height:70px}
+ .mast-in nav{gap:10px;justify-content:flex-end}
+ .mast .optional{display:none}
+ .hero{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:var(--content-gap);padding-block:20px 16px}
+ .hero h1{font-size:clamp(33px,4.7vw,53px)}
+ .cover{min-height:0}
+ .row{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .board{margin-top:22px}
+ .layout{grid-template-columns:minmax(0,1fr)}
+ .aside{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+ .aside .panel{min-width:0;overflow-wrap:anywhere}
+ .leaflet-stage{height:clamp(370px,54vh,560px);height:clamp(370px,54svh,560px)}
+ .campaign-card{grid-template-columns:minmax(0,105px) minmax(0,1fr)}
+}
+@media(min-width:651px) and (max-width:920px){
+ .mast .mast-in [data-nav-discover]{display:none}
+ .discover-mobile{display:flex;flex-wrap:wrap;gap:6px 16px;padding:0 0 .45rem;font-size:.86rem}
+ .discover-mobile a{display:inline-flex;align-items:center;min-height:36px;color:var(--wine);font-weight:750}
+ .hero .lead{margin-top:.55rem}
+ .event-poster img{max-height:min(65vh,600px)}
+}
+@media(min-width:900px) and (max-width:1100px) and (orientation:landscape){
+ .layout{grid-template-columns:minmax(0,1fr) clamp(210px,23vw,255px)}
+ .aside{grid-template-columns:minmax(0,1fr)}
+ .row{grid-template-columns:minmax(0,1.45fr) minmax(0,.84fr) minmax(0,.96fr) auto}
+ .leaflet-stage{height:clamp(360px,61vh,510px);height:clamp(360px,61svh,510px)}
+}
+@media(max-width:650px){
+ .aside{grid-template-columns:minmax(0,1fr)}
+ .leaflet-stage .leaflet-bar.leaflet-control-zoom a{width:40px;height:44px}
+}
+</style>
+<style>
+/* Recette locale : les deux actions de Mes repères restent distinctes et tactiles. */
+.saved-actions{display:flex;flex-wrap:wrap;gap:.45rem 1rem}
+.saved-actions>a{display:inline-flex;align-items:center;min-height:44px}
+</style>
+<link rel="stylesheet" href="/dedi27/visuels/visuels.css">
+<script defer src="/dedi27/visuels/racine-visuels.js"></script>
+<style>.cover.cover-aquarelle{min-height:0;padding:0;align-self:center;border:1px solid var(--line);background:var(--cream)}.cover-aquarelle img{width:100%;height:auto;display:block}html[data-tone="night"] .cover-aquarelle img{filter:brightness(.91) saturate(.92)}html[data-contrast="1"] .cover.cover-aquarelle{display:none}html[data-contrast="1"] .hero{grid-template-columns:1fr}</style>
+<link rel="stylesheet" href="/dedi27/partenaires/vitrines.css"><script defer src="/dedi27/partenaires/vitrines.js"></script><link rel="stylesheet" href="/dedi27/partenaires/jauge.css?v=15"><script defer src="/dedi27/partenaires/jauge-donnees.js?v=14"></script><script defer src="/dedi27/partenaires/jauge.js?v=13"></script>
+<style id="bannieres-dedi27">
+.hero.dedi-banner,.dedi27-brand-strip{position:relative;isolation:isolate;overflow:hidden;border:1px solid #6c506e;background:#23182a;color:#fbf4ff}
+.hero.dedi-banner{display:grid;grid-template-columns:1fr;gap:0;align-items:center;margin:20px 0 24px;padding:0;min-height:clamp(320px,40vw,410px);border-radius:20px}
+.hero.dedi-banner .hero-copy{position:relative;z-index:2;align-self:center;border:0;width:58%;padding:clamp(24px,4vw,48px)}
+.hero.dedi-banner h1{font-size:clamp(37px,5.1vw,64px);letter-spacing:-.043em;color:#fbf4ff;text-wrap:balance}
+.hero.dedi-banner .kicker{color:#ecd3fb}.hero.dedi-banner .lead{color:#efe1f1;line-height:1.43}
+.hero.dedi-banner .cover.cover-aquarelle{position:absolute;inset:0 0 0 auto;width:79%;height:100%;min-height:0;align-self:auto;border:0;border-radius:0;background:none;z-index:-2}
+.hero.dedi-banner .cover-aquarelle img{width:100%;height:100%;object-fit:cover;object-position:68% 50%;filter:none}
+.hero.dedi-banner:before,.dedi27-brand-strip:before{content:'';position:absolute;inset:0;z-index:-1;
+background:linear-gradient(90deg,#23182a 0%,#23182a 23%,#23182af5 31%,#23182ada 40%,#23182a77 52%,#23182a12 72%)}
+.dedi27-brand-strip{display:flex;align-items:center;min-height:84px;padding:14px 18px;margin-block:14px;border-radius:12px}
+.dedi27-brand-strip span{position:relative;z-index:1;max-width:72%;font:600 clamp(17px,2.1vw,25px)/1.12 var(--serif);color:#fbf4ff}
+.dedi27-brand-strip img{position:absolute;inset:0 0 0 auto;width:68%;height:100%;max-width:none;object-fit:cover;object-position:68% 51%;border-radius:0;z-index:-2}
+.dedi27-brand-strip:before{background:linear-gradient(90deg,#23182a 16%,#23182a 32%,#23182adc 53%,#23182a14 86%)}
+@media(min-width:651px){.hero.dedi-banner .cover-aquarelle img{object-position:right bottom}}
+@media(max-width:650px){
+.hero.dedi-banner{min-height:0;border-radius:17px}
+.hero.dedi-banner .hero-copy{width:100%;padding:24px 20px clamp(139px,44vw,290px)}
+.hero.dedi-banner h1{font-size:clamp(31px,8.7vw,46px)}
+.hero.dedi-banner .cover.cover-aquarelle{inset:auto 0 0;width:100%;height:auto;aspect-ratio:16/9}
+.hero.dedi-banner .cover-aquarelle img{height:auto}
+.hero.dedi-banner .cover-aquarelle:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#23182a 0%,#23182a77 25%,#23182a00 62%)}
+.hero.dedi-banner:before{display:none}
+}
+html[data-text="large"] .hero.dedi-banner h1{font-size:clamp(38px,5.9vw,76px)}
+html[data-text="larger"] .hero.dedi-banner h1{font-size:clamp(42px,6.6vw,84px)}
+html[data-contrast="1"] :is(.hero.dedi-banner,.dedi27-brand-strip){background:var(--white);border-color:var(--accent-border)}
+html[data-contrast="1"] :is(.hero.dedi-banner .cover-aquarelle,.dedi27-brand-strip img,.hero.dedi-banner:before,.dedi27-brand-strip:before){display:none}
+html[data-contrast="1"] .hero.dedi-banner{min-height:0}
+html[data-contrast="1"] .hero.dedi-banner .hero-copy{width:100%;padding:24px}
+html[data-contrast="1"] :is(.hero.dedi-banner h1,.hero.dedi-banner .kicker,.hero.dedi-banner .lead,.dedi27-brand-strip span){color:var(--ink)}
+</style>
+<style id="galerie-campagnes-dedi27">
+@media(min-width:651px){
+.campaign-grid.campaign-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.8vw,22px);grid-auto-rows:1fr}
+.campaign-gallery .campaign-card{grid-template-columns:minmax(0,1fr);grid-template-rows:clamp(218px,23vw,300px) 1fr;border-radius:12px}
+.campaign-gallery .dedi-vitrine-cover-link{grid-row:1;display:grid;place-items:center;min-width:0;min-height:0;
+padding:10px;background:radial-gradient(ellipse at center,var(--cream),var(--white));border-bottom:1px solid var(--line);overflow:hidden}
+.campaign-gallery .dedi-vitrine-cover-link img{display:block;width:100%;height:100%;min-height:0;aspect-ratio:auto;object-fit:contain;background:none;transition:transform .18s ease}
+.campaign-gallery .dedi-vitrine-cover-link:is(:hover,:focus-visible) img{transform:scale(1.035)}
+.campaign-gallery .dedi-vitrine-cover-link:focus-visible{outline-offset:-4px}
+.campaign-gallery .campaign-text{grid-row:2;display:flex;flex-direction:column;align-items:flex-start;min-width:0;gap:6px;padding:14px 16px}
+.campaign-gallery .campaign-text .kicker{margin:0}
+.campaign-gallery .campaign-text h3{margin:0;font-size:clamp(19px,2.1vw,27px);overflow-wrap:anywhere}
+.campaign-gallery .campaign-text .dedi-vitrine-cta{margin-top:auto}
+@media(prefers-reduced-motion:reduce){.campaign-gallery .dedi-vitrine-cover-link img{transition:none;transform:none!important}}
+}
+</style>
 
-            <div class="map-legend-inline" aria-label="Légende de la carte en direct">
-              <span class="map-legend-title">Légende :</span>
-              <span><i class="legend-dot legend-salon"></i>Salon</span>
-              <span><i class="legend-dot legend-festival"></i>Festival</span>
-              <span><i class="legend-dot legend-dedicace"></i>Dédicace</span>
-            </div>
-
-          </div>
-
-          <aside
-            class="map-panel"
-            id="map-panel"
-            aria-label="Carte des événements"
-          >
-            <div id="map"></div>
-          </aside>
-        </section>
-      </div>
-    </div>
-
-  <section id="current-events" class="section current-events" aria-labelledby="current-events-title">
+<style id="affiches-portraits">
+.hero.dedi-banner{min-height:0;margin:12px 0 20px;background:var(--white);border:1px solid var(--line);border-radius:16px}
+.hero.dedi-banner:before{display:none}
+.hero.dedi-banner .hero-copy{width:100%;padding:clamp(18px,3vw,34px);border:0}
+.hero.dedi-banner h1{color:var(--ink);font-size:clamp(32px,4.6vw,57px);max-width:22ch;line-height:1.04}
+.hero.dedi-banner .kicker{color:var(--wine)}.hero.dedi-banner .lead{color:var(--muted)}
+.brand span{white-space:nowrap;letter-spacing:-.04em}.brand{min-width:0;text-decoration:none}
+.card.card-avec-affiche{grid-template-columns:64px 72px minmax(0,1fr) auto}
+.affiche-deja-referencee{object-fit:contain;display:block;width:72px;height:90px;border-radius:4px;background:var(--cream)}
+.partner-rencontres{display:block}
+.mini-art-row{grid-template-columns:1fr}
+@media(max-width:650px){.hero.dedi-banner .hero-copy{padding:18px 15px 19px}.hero.dedi-banner h1{font-size:clamp(31px,8.6vw,45px)}.card.card-avec-affiche{grid-template-columns:45px 48px minmax(0,1fr) 32px}.affiche-deja-referencee{width:48px;height:64px}.card .arrow{width:32px}.brand span{font-size:clamp(19px,5vw,25px)}}
+</style>
+<link rel="stylesheet" href="/dedi27/identite/lecture-v3.css">
+<link rel="canonical" href="https://dedicalivres.fr/"><script src="/dedi27/metricool-opt-in.js" defer></script>
+<style id="agenda-type-accents">
+/* Palette héritée de la légende de la carte. Pas de changement en contraste renforcé. */
+html:not([data-contrast="1"]) .card[data-event]{--type-accent:color-mix(in srgb,var(--marker-bg) 67%,#16101c)}
+html[data-tone="night"]:not([data-contrast="1"]) .card[data-event]{--type-accent:color-mix(in srgb,var(--marker-bg) 52%,#fff)}
+html:not([data-contrast="1"]) .card[data-event] .datebox{
+ background:color-mix(in srgb,var(--marker-bg) 13%,var(--white));
+ color:var(--ink);
+ box-shadow:inset 0 0 0 2px var(--type-accent)
+}
+html:not([data-contrast="1"]) .card[data-event] .arrow{color:var(--type-accent)}
+@media(forced-colors:active){
+ html:not([data-contrast="1"]) .card[data-event] .datebox{outline:1px solid CanvasText;outline-offset:-1px}
+ html:not([data-contrast="1"]) .card[data-event] .arrow{color:LinkText}
+}
+</style>
+<link rel="stylesheet" href="/dedi27/visuels/canva/implantation.css">
+<link rel="stylesheet" href="/dedi27/visuels/canva/menu-vignette.css?v=texture-01">
+<link rel="stylesheet" href="/dedi27/visuels/canva/rubriques.css?v=texture-01">
+<script defer src="/partenaires/campagnes-config.js"></script><script defer src="/partner-metrics.js"></script><script defer src="/dedi27/dedi27-site-metrics.js"></script><style>.seo-region-list{display:flex;flex-wrap:wrap;gap:.45rem 1.1rem;list-style:none;padding:.3rem 0 1rem;margin:0}.seo-region-list a{text-decoration:underline;text-underline-offset:.18em}section[aria-labelledby="seo-regions"] details{margin:.5rem 0}section[aria-labelledby="seo-regions"] summary{cursor:pointer;font-weight:600}</style><style>.approximate-marker span,.map-marker.approximate-marker{border-style:dashed!important;border-width:3px!important}.map-accuracy{font-size:.85rem;line-height:1.45;margin:.65rem 0}.map-accuracy a{color:inherit}</style><style id="dedi27-seo-fallback-css">.dedi27-seo-fallback .events-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin:1rem 0}.dedi27-seo-fallback .event-card{padding:1rem;border:1px solid var(--line);border-radius:12px;background:var(--white)}.dedi27-seo-fallback .card-image:empty{display:none}.dedi27-seo-fallback .card-title{font-size:1.05rem;line-height:1.35}.dedi27-seo-fallback .card-meta{display:grid;gap:.3rem;color:var(--muted);font-size:.875rem}.dedi27-seo-fallback .card-footer{margin-top:.7rem}.dedi27-seo-fallback .card-image{width:64px;max-height:90px;object-fit:contain;float:left;margin-right:.6rem}</style></head>
+<body><a href="#contenu" class="skip">Aller au contenu</a>
+<div class="notice"><strong>Agenda littéraire associatif</strong> · France et francophonie</div>
+<header class="mast menu-canva"><div class="wrap mast-in"><a class="brand" href="#agenda" aria-label="Dédicalivres, accueil"><span>Dédicalivres</span></a><nav aria-label="Navigation principale"><a class="mast-action" data-nav="agenda" href="#agenda">Agenda</a><a class="mast-action radar-nav" href="/radar/?installer=1" aria-label="Mon Radar"><svg class="radar-target" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 12L19.1 4.9A10 10 0 0 1 22 12Z" fill="currentColor" fill-opacity=".12" stroke="none"/><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6.4"/><circle cx="12" cy="12" r="2.6"/><path d="M12 12L19.1 4.9"/><circle cx="16.9" cy="14.9" r="1.3" fill="currentColor" stroke="none"/></svg>Mon Radar</a><a class="optional" data-nav="candidatures" href="#candidatures">Candidater à un salon</a><a class="mast-action" data-nav="contribuer" href="#contribuer">Contribuer</a><a data-nav="autrices-auteurs" data-nav-discover href="#autrices-auteurs">Autrices et auteurs</a><a data-nav="partenaires" data-nav-discover href="#partenaires">Partenaires</a><button type="button" class="access-button mast-action" id="open-prefs" aria-haspopup="dialog">Accessibilité</button></nav></div><div class="wrap discover-mobile"><a href="#autrices-auteurs">Autrices et auteurs</a><a href="#partenaires">Partenaires</a><a href="#reperes">Mes repères</a><a href="#archives">Archives 2026</a></div></header>
+<div id="catalogue-origin" class="wrap fresh" role="status">Chargement de l’agenda…</div><noscript><p><a href="/agenda-litteraire.html">Consulter l’agenda littéraire sans JavaScript</a> · <a href="/soumettre.html">Proposer une rencontre</a></p></noscript><main id="contenu" class="wrap" data-rubrique="agenda" tabindex="-1"><section class="page-head agenda-intro"><p class="kicker">Agenda littéraire francophone</p><h1>Trouvez votre prochaine rencontre autour du livre.</h1><p class="lead">Salons, dédicaces et rencontres, près de chez vous ou le temps d’un voyage.</p></section><section id="current-events" class="dedi27-seo-fallback current-events" aria-labelledby="current-events-title">
     <h2 id="current-events-title">Aujourd’hui et en cours</h2>
     <p>Les dates annoncées, sans indication des horaires d’ouverture.</p>
     <div id="current-events-grid" class="events-grid" aria-live="polite"><p>Aucun événement annoncé aujourd’hui. <a href="#events-grid">Voir les prochains événements</a>.</p></div>
-  </section>
-    <details id="saved-events" class="section saved-events-section is-empty" aria-labelledby="saved-events-title">
-      <summary><strong>Mes repères</strong><span id="saved-summary-count">0 favoris · 0 critères suivis</span><span class="saved-panel-hint">Cliquer pour développer</span></summary>
-      <div class="saved-events-body">
-      <div class="saved-events-head">
-        <div>
-          <p class="category-kicker">Mes repères</p>
-          <h2 id="saved-events-title">Mes événements sauvegardés</h2>
-        </div>
-        <button id="clear-favorites" class="btn-secondary" type="button">Vider mes favoris</button>
-      </div>
-      <div id="favorites-list" class="favorites-list" aria-live="polite">
-        <article class="empty-state">Aucun favori pour le moment.</article>
-      </div>
-    <section id="local-discoveries" aria-labelledby="local-title">
-      <h3 id="local-title">Mes critères favoris</h3>
-      <p>Ajoutez plusieurs suivis indépendants, par exemple les salons en Bretagne et les dédicaces en Belgique. Chaque ajout conserve les précédents (20 maximum).</p>
-      <div class="local-criteria-picker">
-        <label>Pays<select id="local-country"><option value="">Tous les pays</option></select></label>
-        <label>Région<select id="local-region"><option value="">Toutes les régions</option></select></label>
-        <label>Type de rencontre<select id="local-type"><option value="">Tous les types</option></select></label>
-      </div>
-      <p id="local-selection" aria-live="polite">Tous les événements</p>
-      <button id="local-save-search" class="btn-secondary" type="button">Ajouter ce suivi</button>
-      <button id="local-copy-filters" class="btn-secondary" type="button">Reprendre les filtres de l’agenda</button>
-      <p id="local-rule-count" aria-live="polite"></p>
-      <ul id="local-rules"></ul>
-      <h3 id="local-count">Chargement des nouveautés…</h3>
-      <p>À votre retour, retrouvez ici les nouveaux événements. Ils restent visibles jusqu’à « Marquer comme vu ».</p>
-      <ul id="local-results"></ul>
-      <button id="local-seen" class="btn-secondary" type="button" disabled>Marquer comme vu</button>
-      <p id="local-feedback" role="status"></p>
-      <details><summary>Confidentialité et effacement</summary>
-      <p>Seuls le pays, la région et le type choisis sont mémorisés pour le suivi, pas le texte de recherche, le mois ni la position. Aucune notification n’est envoyée lorsque le site est fermé.</p>
-      <p>Vos favoris et critères restent dans ce navigateur, sur cet appareil. Ils peuvent être perdus si vous effacez les données du site ou utilisez la navigation privée. Les personnes utilisant ce même profil de navigateur peuvent les consulter. Aucun e-mail n’est envoyé pour ces suivis.</p>
-      <button id="local-clear" class="btn-secondary" type="button">Effacer mes données locales de favoris et de profil</button>
-      </details>
-    </section>
-      </div>
-    </details>
-
-    <p id="results-count" data-static-event-preview-count="true">Aperçu des prochains événements</p>
-
-    <div class="filters" id="agenda-filters">
-
-      <input
-        id="search-input"
-        type="search"
-        placeholder="Rechercher un événement, une ville…"
-      />
-
-      <select id="country-filter" aria-label="Filtrer par pays">
-        <option value="">Tous les pays</option>
-      </select>
-
-      <select id="region-filter">
-        <option value="">Toutes les subdivisions</option>
-      </select>
-
-      <select id="type-filter">
-        <option value="">Tous les types</option>
-        <option>Salon</option>
-        <option>Festival</option>
-        <option>Dédicace</option>
-        <option>Autre</option>
-      </select>
-
-      <select id="date-filter">
-        <option value="">Tous les mois</option>
-      </select>
-
-      <button id="apply-filters" class="btn-primary" type="button">
-        Filtrer
-      </button>
-
-      <button id="reset-filters" class="btn-secondary" type="button">
-        Réinitialiser
-      </button>
-
-    </div>
-
-    <details id="upcoming-preview" class="upcoming-preview">
-      <summary>Prochains événements — développer le catalogue</summary>
-    <!-- STATIC-EVENT-PREVIEW:home:START -->
+  </section><section class="dedi27-seo-fallback" aria-labelledby="dedi27-fallback-title"><h2 id="dedi27-fallback-title">Prochaines rencontres littéraires</h2><p>Une sélection des rencontres de l’agenda. Les fiches restent accessibles sans JavaScript.</p><p id="results-count" data-static-event-preview-count="true">Aperçu des prochains événements</p><!-- STATIC-EVENT-PREVIEW:home:START -->
 <section id="events-grid" class="events-grid" aria-live="polite">
 <article class="event-card type-autre" data-event-id="0f4cb878-2bec-4dfa-8df5-d0db1b23ba85" data-static-event-preview="true">
   <div class="card-image"></div>
@@ -594,129 +614,1136 @@
   </div>
 </article>
 </section>
-<!-- STATIC-EVENT-PREVIEW:home:END -->
-    </details>
-
-    <details id="past-events" class="past-events-section">
-      <summary>
-        <span>Événements passés</span>
-        <small id="past-events-count">Chargement…</small>
-      </summary>
-
-      <div
-        id="past-events-grid"
-        class="events-grid past-events-grid"
-        aria-live="polite"
-      ></div>
-    </details>
-
-  </section>
-
-  <section id="territoires-pilotes" class="container seo-text-block" aria-labelledby="territoires-pilotes-title"><h2 id="territoires-pilotes-title">Explorer les régions</h2><p>Pour naviguer par région, sélectionnez d’abord le pays concerné.</p><nav aria-label="Agendas par pays"><p><a href="evenements-litteraires-france.html">France</a> · <a href="evenements-litteraires-belgique.html">Belgique</a> · <a href="evenements-litteraires-suisse.html">Suisse</a> · <a href="evenements-litteraires-luxembourg.html">Luxembourg</a> · <a href="evenements-litteraires-monaco.html">Monaco</a></p></nav></section>
-</main>
-
-<footer class="site-footer container" aria-label="Pied de page Dédicalivres">
-  <div class="site-footer-card">
-    <div class="site-footer-brand">
-      <strong>Association Dédicalivres</strong>
-      <p>Agenda associatif des rencontres autour du livre.</p>
-
-      <nav class="site-footer-nav" aria-label="Navigation secondaire">
-        <a href="index.html#agenda">Agenda</a>
-        <a href="/partenaires/" data-dpw-slot="directory-link" hidden>Projets partenaires</a>
-        <a href="salons-du-livre.html">Salons & Festivals</a>
-        <a href="dedicaces.html">Dédicaces</a>
-        <a href="/evenement/index.html">Tous les événements</a>
-        <a href="temoignages.html">Témoignages</a>
-        <a href="manifeste.html">Manifeste</a>
-        <a href="widget-partenaires.html">Widget partenaires</a>
-        <a href="soumettre.html">Soumettre</a>
-      </nav>
-
-      <nav class="site-footer-country-nav" aria-label="Agendas littéraires par pays">
-        <a href="index.html?country=FR#agenda">France</a>
-        <a href="evenements-litteraires-belgique.html">Belgique</a>
-        <a href="evenements-litteraires-luxembourg.html">Luxembourg</a>
-        <a href="evenements-litteraires-suisse.html">Suisse</a>
-        <a href="evenements-litteraires-monaco.html">Monaco</a>
-      </nav>
-
-      <nav class="site-footer-nav site-footer-legal" aria-label="Navigation légale">
-        <a href="mentions-legales.html">Mentions légales</a>
-        <a href="confidentialite.html">Confidentialité</a>
-        <a href="conditions-utilisation.html">Conditions d’utilisation</a>
-      </nav>
-    </div>
-
-    <div class="site-footer-contact">
-      <a class="btn-primary" href="mailto:dedicalivres@gmail.com?subject=Contact%20D%C3%A9dicalivres">
-        Contacter Dédicalivres
-      </a>
-      <a class="btn-secondary" href="https://www.instagram.com/dedicalivres/" target="_blank" rel="noopener noreferrer">
-        Instagram @dedicalivres
-      </a>
-    </div>
-
-    <p class="site-footer-small">
-      Données participatives vérifiées. Infos officielles : site de l’organisateur.
-    </p>
-  </div>
-</footer>
-
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-
-<script src="config.js?v=shared-client-1"></script>
-<script src="geography.js?v=v1-francophone-20260620-map-authors"></script>
-<script src="event-canonical.js?v=1"></script>
-<script src="local-preferences.js?v=site-ux-01"></script>
-<script src="app.js?v=calendar-startup-1"></script>
-
-<script src="tracking-v4.js?v=shared-client-1"></script>
-<script src="ui-effects-v6.js?v=7.7.5"></script>
-<script src="ludique.js?v=site-ux-01" defer></script>
-<script src="accessibilite.js?v=site-ux-01" defer></script>
-<script src="agenda-premium.js?v=premium-1-p1-6b-1" defer></script>
-<script src="hotte-widget-runtime.js?v=hotte-widget-02" defer data-hotte-public></script>
-<script src="/partenaires/vitrines-links.js?v=orpheus-public-01" defer></script>
-<script src="/partner-widgets.js?v=images-webp-01" defer data-dpw-public></script>
-
+<!-- STATIC-EVENT-PREVIEW:home:END --></section></main>
+<section class="wrap" aria-labelledby="seo-regions"><h2 id="seo-regions">Explorer les agendas littéraires par territoire</h2><details open><summary>Salons, dédicaces et rencontres par pays</summary><ul class="seo-region-list"><li><a href="/evenements-litteraires-france">France</a></li><li><a href="/evenements-litteraires-belgique">Belgique</a></li><li><a href="/evenements-litteraires-suisse">Suisse</a></li><li><a href="/evenements-litteraires-luxembourg">Luxembourg</a></li><li><a href="/evenements-litteraires-monaco">Monaco</a></li><li><a href="/evenements-litteraires-bruxelles">Bruxelles</a></li><li><a href="/evenements-litteraires-geneve">Genève</a></li></ul></details><details><summary>Les régions de France métropolitaine</summary><ul class="seo-region-list"><li><a href="/evenements-litteraires-auvergne-rhone-alpes">Auvergne-Rhône-Alpes</a></li><li><a href="/evenements-litteraires-bourgogne-franche-comte">Bourgogne-Franche-Comté</a></li><li><a href="/evenements-litteraires-bretagne">Bretagne</a></li><li><a href="/evenements-litteraires-centre-val-de-loire">Centre-Val de Loire</a></li><li><a href="/evenements-litteraires-corse">Corse</a></li><li><a href="/evenements-litteraires-grand-est">Grand Est</a></li><li><a href="/evenements-litteraires-hauts-de-france">Hauts-de-France</a></li><li><a href="/evenements-litteraires-ile-de-france">Île-de-France</a></li><li><a href="/evenements-litteraires-normandie">Normandie</a></li><li><a href="/evenements-litteraires-nouvelle-aquitaine">Nouvelle-Aquitaine</a></li><li><a href="/evenements-litteraires-occitanie">Occitanie</a></li><li><a href="/evenements-litteraires-pays-de-la-loire">Pays de la Loire</a></li><li><a href="/evenements-litteraires-provence-alpes-cote-azur">Provence-Alpes-Côte d’Azur</a></li></ul></details></section><footer class="site-foot"><div class="wrap"><span>Dédicalivres · Agenda littéraire associatif</span><a href="#autrices-auteurs">Autrices et auteurs</a><a href="#partenaires">Les projets partenaires</a><a href="#archives">Archives 2026</a><a href="#reperes">Mes repères</a><a href="#livre-or">Livre d’or</a><a href="#association">L’association et la Hotte</a></div></footer>
+<dialog id="prefs-dialog" aria-labelledby="prefs-title">
+<div class="dialog-head"><h2 id="prefs-title">Accessibilité et confidentialité</h2><form method="dialog"><button class="secondary" type="submit">Fermer</button></form></div>
+<p>Réglages propres à ce navigateur. Ils se combinent entre eux.</p>
+<div class="pref-grid">
+<label>Ambiance<select id="theme"><option value="auto">Automatique (appareil)</option><option value="day">Jour</option><option value="night">Nuit</option></select></label>
+<label>Taille du texte<select id="text-size"><option value="normal">Normale</option><option value="large">Agrandie</option><option value="larger">Très grande</option></select></label>
+<label class="check"><input type="checkbox" id="reading"> Lecture aérée / dyslexie</label>
+<label class="check"><input type="checkbox" id="contrast"> Daltonisme / contraste renforcé</label>
+<label class="check"><input type="checkbox" id="remember"> Mémoriser mes filtres sur cet appareil</label>
+</div>
+<p id="store-status" role="status"></p><p class="note-mini">L’effacement retire aussi tes favoris et ton avis local du livre d’or.</p>
+<p>« Me localiser » demande l’autorisation du navigateur. Les coordonnées restent en mémoire le temps du calcul et ne sont ni stockées ni envoyées.</p>
+<div class="pref-actions"><button type="button" class="secondary" id="erase-local">Effacer mes données locales</button></div>
+</dialog>
 <script>
-(function () {
-  "use strict";
+document.addEventListener('DOMContentLoaded',()=>{
+const homeHero=document.querySelector('main > .agenda-intro');
+const posterRefs = Object.create(null);
+function wiredPoster(e,width,height){const src=posterRefs[e.id];return src?'<img class="affiche-deja-referencee" src="'+esc(src)+'" alt="'+esc('Affiche : '+e.title)+'" width="'+width+'" height="'+height+'" loading="lazy" decoding="async" referrerpolicy="no-referrer">':'';}
+document.addEventListener('error',ev=>{const img=ev.target;if(img instanceof HTMLImageElement&&img.classList.contains('affiche-deja-referencee')){img.closest('.card')?.classList.remove('card-avec-affiche');img.remove();}},true);
+const events=[];
+let ready=false;
+const main=document.querySelector('main');
+const applied={q:'',type:'',area:'',week:false}; let optional=''; let draft={...applied};let lastFocus='',lastScroll=0,previous='';
+const norm=v=>v.normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase().trim();
+const esc=v=>String(v??'').replace(/[<>&"']/g,t=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&#39;'})[t]);
 
-  function loadScript(src) {
-    if (document.querySelector(`script[src="${src}"]`)) return;
+const prefix='dedi27-13:';
+const weekMs=7*24*60*60*1000;
+const fallback={theme:'auto',text:'normal',reading:false,contrast:false,remember:false};
+let accessibleStorage=true;
+function read(key){try{return JSON.parse(localStorage.getItem(prefix+key)||'null')}catch{accessibleStorage=false;return null}}
+function write(key,value){try{if(value===null)localStorage.removeItem(prefix+key);else localStorage.setItem(prefix+key,JSON.stringify(value));return true}catch{accessibleStorage=false;return false}}
+const stored=read('prefs')||{};
+let settings={...fallback,
+ theme:['auto','day','night'].includes(stored.theme)?stored.theme:'auto',
+ text:['normal','large','larger'].includes(stored.text)?stored.text:'normal',
+ reading:stored.reading===true,contrast:stored.contrast===true,remember:stored.remember===true};
+const themeQuery=matchMedia('(prefers-color-scheme: dark)');
+function applyReading(){
+ const root=document.documentElement;
+ const tone=settings.theme==='auto'?(themeQuery.matches?'night':'day'):settings.theme;
+ Object.assign(root.dataset,{tone,text:settings.text,reading:settings.reading?'1':'0',contrast:settings.contrast?'1':'0'});
+}
+applyReading();themeQuery.addEventListener?.('change',applyReading);
+const zones=new Set(['Bretagne','Pays de la Loire','Belgique']);
+const types=new Set(['Salon','Dédicace','Rencontre']);
+function activeCache(value){return value && Number.isFinite(value.until) && value.until>Date.now() && value.until<=Date.now()+weekMs}
+const bookmarkId=id=>typeof id==='string'&&/^[a-z0-9-]{1,90}$/.test(id);
+function bookmarkMap(rows){
+ return new Map((Array.isArray(rows)?rows:[]).filter(row=>Array.isArray(row)&&bookmarkId(row[0])).map(([id,label])=>[id,typeof label==='string'?label.slice(0,200):'']));
+}
+const bookmarks=read('reperes');
+const saved=bookmarkMap(bookmarks?.events),savedAuthors=bookmarkMap(bookmarks?.authors);
+function persistBookmarks(){return write('reperes',{events:[...saved],authors:[...savedAuthors]});}
+const savedData=read('saved');
+if(savedData){
+ if(!bookmarks&&activeCache(savedData)&&Array.isArray(savedData.ids)){
+  for(const id of savedData.ids)if(bookmarkId(id))saved.set(id,'');
+  if(persistBookmarks())write('saved',null);
+ }else write('saved',null);
+}
+function canonicalTerritory(value){
+ return value==="Provence-Alpes-Côte d'Azur"?'Provence-Alpes-Côte d’Azur':value;
+}
+const filtersCache=read('filters');
+if(settings.remember&&activeCache(filtersCache)){
+ Object.assign(applied,{q:typeof filtersCache.q==='string'?filtersCache.q.slice(0,100):'',
+ area:typeof filtersCache.area==='string'?canonicalTerritory(filtersCache.area.slice(0,80)):'',type:typeof filtersCache.type==='string'?filtersCache.type.slice(0,20):'',week:filtersCache.week===true});
+ Object.assign(draft,applied);
+}else if(filtersCache)write('filters',null);
+function rememberFilters(){
+ if(!settings.remember)return;
+ write('filters',{q:applied.q.slice(0,100),area:applied.area,type:applied.type,week:applied.week,until:Date.now()+weekMs});
+}
+const shareTypes=new Set(['Salon','Festival','Dédicace','Rencontre','Autre']);
+const sharedKeys=['filtres','q','territoire','type','weekend','date'];
+let calendarMonth='',calendarDay='';
+function strictAgendaDate(value){
+ if(typeof value!=='string'||value.length!==10||!/^(?:19[0-9]{2}|20[0-9]{2}|21[0-9]{2})-[0-9]{2}-[0-9]{2}$/.test(value))return '';
+ const parsed=new Date(value+'T12:00:00Z');
+ return Number.isFinite(parsed.getTime())&&parsed.toISOString().slice(0,10)===value?value:'';
+}
+const cleanShareText=(value,max)=>String(value??'').replace(/[\u0000-\u001f\u007f]/g,' ').slice(0,max).trim();
+function sharedFilters(params){
+ if(params.get('filtres')!=='1')return null;
+ const type=params.get('type')||'',date=strictAgendaDate(params.get('date'));
+ return {date,q:cleanShareText(params.get('q'),100),area:canonicalTerritory(cleanShareText(params.get('territoire'),80)),type:shareTypes.has(type)?type:'',week:!date&&params.get('weekend')==='1'};
+}
+const radarAPI=window.DediPerimeter;
+const incomingRadar=new URLSearchParams(location.search).has('radar');
+let radarContext=radarAPI?.readURL(location.href)||null,radarInvalid=incomingRadar&&!radarContext,localRadarSuggestion=null;
+const fromShare=radarContext||radarInvalid?null:sharedFilters(new URLSearchParams(location.search));
+if(radarContext||radarInvalid){
+ Object.assign(applied,{q:'',type:'',area:'',week:false});Object.assign(draft,applied);
+}
+if(fromShare){
+ const {date,...filters}=fromShare;
+ Object.assign(applied,filters);Object.assign(draft,filters);
+ if(date){calendarDay=date;calendarMonth=date.slice(0,7);}
+}
+function clearRadarContext(){
+ radarContext=null;radarInvalid=false;localRadarSuggestion=null;
+ const url=new URL(location.href);
+ if(url.searchParams.has('radar')){
+  for(const key of ['radar','rmode','rregion','rtown','rradius','rtypes','filtres'])url.searchParams.delete(key);
+  history.replaceState(history.state,'',url);
+ }
+}
+function clearIncomingShare(){
+ const url=new URL(location.href);
+ if(radarContext||radarInvalid||url.searchParams.get('filtres')!=='1')return;
+ for(const key of sharedKeys)url.searchParams.delete(key);
+ history.replaceState(history.state,'',url);
+}
+function agendaShareUrl(filters,day=calendarDay){
+ if(radarContext&&radarAPI)return radarAPI.writeURL(new URL('/?filtres=1#agenda',location.origin),radarContext);
+ const url=new URL(location.pathname,location.origin);
+ url.searchParams.set('filtres','1');
+ const q=cleanShareText(filters.q,100),area=cleanShareText(filters.area,80);
+ if(q)url.searchParams.set('q',q);
+ if(area)url.searchParams.set('territoire',area);
+ if(shareTypes.has(filters.type))url.searchParams.set('type',filters.type);
+ const date=strictAgendaDate(day);
+ if(date)url.searchParams.set('date',date);else if(filters.week)url.searchParams.set('weekend','1');
+ url.hash='agenda';
+ return url.href;
+}
+async function shareAgenda(button){
+ const panel=main.querySelector('#agenda-share-panel');
+ const field=panel.querySelector('input'),status=panel.querySelector('[role=status]');
+ field.value=agendaShareUrl(applied);panel.hidden=false;button.setAttribute('aria-expanded','true');
+ try{
+  await navigator.clipboard.writeText(field.value);
+  status.textContent='Lien copié.';
+ }catch{
+  status.textContent='Copie le lien dans le champ ci-dessous.';
+  if(field.isConnected){field.focus({preventScroll:true});field.select();}
+ }
+}
+const points=Object.create(null);
+const pointPrecision=Object.create(null);
+let localities=Object.create(null),verifiedEventPoints=Object.create(null),registryAsOf="",localityRequest=null;
+function loadLocalities(){
+ return localityRequest??=fetch('/dedi27/cartographie/localities.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(data=>{
+  if(data?.schema!=='dedi27.localities/1'||typeof data.localities!=='object')throw Error();
+  localities=data.localities;verifiedEventPoints=data.verifiedEvents||Object.create(null);registryAsOf=data.catalogueAsOf||"";
+ }).catch(()=>{localityRequest=null;});
+}
+function approximatePoint(e){return pointPrecision[e.id]==='locality';}
+function locationLabel(e){return approximatePoint(e)?' · repère à la commune':pointPrecision[e.id]==='place'?' · repère du lieu ou complexe':'';}
+function mapAccuracy(es){
+ const approximate=es.filter(approximatePoint).length;
+ const missing=es.filter(e=>!points[e.id]).length;
+ return '<p class="map-accuracy" role="note">'+(approximate?approximate+' repère'+(approximate===1?'':'s')+' à la commune (contour pointillé). L’adresse exacte n’est pas géocodée. ':'')+(missing?missing+' rencontre'+(missing===1?'':'s')+' sans repère, accessible'+(missing===1?'':'s')+' dans la liste. ':'')+'<small>Adresses et lieux : <a href="https://geoservices.ign.fr/geocodage" target="_blank" rel="noopener noreferrer">IGN</a> · Communes : <a href="https://geo.api.gouv.fr/decoupage-administratif/communes" target="_blank" rel="noopener noreferrer">API Géo</a> · <a href="https://www.geonames.org/export/" target="_blank" rel="noopener noreferrer">GeoNames</a></small></p>';
+}
+const nearRadius=80;
+let nearbyDistances=null, nearbyMessage='', nearRequest=0;
+function nearDistances(rows,coordinates,latitude,longitude){
+ const center=[latitude,longitude],distances=new Map();
+ if(!radarAPI?.isPoint(center))return null;
+ for(const e of rows){const point=coordinates[e.id];if(!radarAPI.goodPoint(point))continue;distances.set(e.id,radarAPI.distance(center,point));}
+ return distances;
+}
+function nearPick(rows,distances){
+ if(!distances)return {rows,mode:'all'};
+ const sorted=rows.filter(e=>distances.has(e.id)).sort((a,b)=>distances.get(a.id)-distances.get(b.id));
+ const within=sorted.filter(e=>distances.get(e.id)<=nearRadius);
+ return within.length?{rows:within,mode:'within'}:sorted.length?{rows:sorted.slice(0,5),mode:'further'}:{rows,mode:'unlocated'};
+}
+function near(){
+ const req=++nearRequest;
+ const status=document.querySelector('#near-status');
+ if(!status)return;
+ function fail(error){
+  if(req!==nearRequest||previous!=='agenda')return;
+  nearbyMessage=(error?.code===1?'Localisation non autorisée. ':error?.code===3?'La localisation a pris trop de temps. ':'Position introuvable sur cet appareil. ')+'Tu peux rechercher par ville ou territoire.';
+  const current=document.querySelector('#near-status');if(current)current.textContent=nearbyMessage;
+ }
+ const geo=typeof navigator==='object'?navigator.geolocation:null;
+ if(!geo){fail();return;}
+ status.textContent='Recherche de ta position…';
+ try{
+  geo.getCurrentPosition(({coords})=>{
+   if(req!==nearRequest||previous!=='agenda')return;
+   const distances=nearDistances(events,points,coords?.latitude,coords?.longitude);
+   if(!distances){fail();return;}
+   // A successful location request supersedes a previously searched town/territory.
+   // Keep the user's type and calendar filters, never persist coordinates.
+   const cleared=Boolean(applied.q||applied.area||draft.q||draft.area);
+   applied.q='';applied.area='';draft.q='';draft.area='';
+   clearRadarContext();clearIncomingShare();rememberFilters();
+   localRadarSuggestion=radarAPI.nearestTown(radarAPI.townsFromRegistry({localities}),[coords.latitude,coords.longitude]);
+   nearbyDistances=distances;nearbyMessage=cleared?'Localisation active : la recherche de ville et le territoire précédents ont été effacés.':'Localisation active : les rencontres sont classées par distance.';allShown=12;
+   home();
+   const title=main.querySelector('#results-title');title?.focus({preventScroll:true});title?.scrollIntoView?.({block:'start'});
+  },fail,{timeout:10000,maximumAge:60000,enableHighAccuracy:false});
+ }catch{fail();}
+}
+function drawPrefs(){
+ const el=id=>document.getElementById(id);
+ el('theme').value=settings.theme;el('text-size').value=settings.text;
+ for(const k of ['reading','contrast','remember'])el(k).checked=settings[k];
+ el('store-status').textContent=accessibleStorage?'Préférences et repères sur ce navigateur. Les filtres mémorisés expirent après 7 jours.':'Stockage bloqué par le navigateur : réglages conservés pour cette ouverture seulement.';
+}
+function bindPrefs(){
+ const d=document.querySelector('#prefs-dialog');
+ document.querySelector('#open-prefs').addEventListener('click',()=>{drawPrefs();d.showModal()});
+ d.addEventListener('change',event=>{
+  const k=event.target.id;
+  if(k==='theme')settings.theme=event.target.value;
+  else if(k==='text-size')settings.text=event.target.value;
+  else if(['reading','contrast','remember'].includes(k))settings[k]=event.target.checked;
+  else return;
+  if(k==='remember'){if(settings.remember)rememberFilters();else write('filters',null)}
+  write('prefs',settings); applyReading(); drawPrefs();
+ });
+ document.querySelector('#erase-local').addEventListener('click',()=>{
+  for(const key of ['prefs','filters','saved','reperes','guestbook-review','guestbook-invite-day'])write(key,null);
+  settings={...fallback};saved.clear();savedAuthors.clear();guestInviteDay='';nearbyDistances=null;nearbyMessage='';nearRequest++;clearRadarContext();
+  Object.assign(applied,{q:'',type:'',area:'',week:false});Object.assign(draft,applied);calendarDay='';calendarMonth='';clearIncomingShare();
+  applyReading();route(false);drawPrefs();
+ });
+}
+function bookmarkButton(kind,id,pressed){
+ const action=pressed?'Retirer de Mes repères':'Garder dans Mes repères';
+ return '<button class="secondary" type="button" data-bookmark-kind="'+kind+'" data-bookmark-id="'+esc(id)+'" aria-pressed="'+pressed+'">'+action+'</button>';
+}
+function toggleBookmark(button){
+ const {bookmarkKind:kind,bookmarkId:id}=button.dataset;
+ if(!bookmarkId(id)||!['event','author'].includes(kind))return;
+ const event=kind==='event',map=event?saved:savedAuthors;
+ const item=event?byId(id):discoveryState?.authors.find(a=>a.slug===id);
+ const added=!map.has(id);
+ if(!added)map.delete(id);
+ else if(item)map.set(id,String(event?item.title:item.name).slice(0,200));
+ else return;
+ persistBookmarks();
+ if(previous==='reperes'){
+  showSaved();document.getElementById(event?'saved-events':'saved-authors')?.focus();return;
+ }
+ button.textContent=map.has(id)?'Retirer de Mes repères':'Garder dans Mes repères';
+ button.setAttribute('aria-pressed',String(map.has(id)));
+ updateGuestInvite(added);
+ const status=main.querySelector('[data-bookmark-status]');
+ if(status)status.textContent=accessibleStorage?(map.has(id)?'Ajouté à Mes repères.':'Retiré de Mes repères.'):'Stockage indisponible : ce changement ne vaut que pour cette ouverture.';
+}
+const bookmarkCount=()=>saved.size+savedAuthors.size;
+function bookmarkCountText(){
+ const n=bookmarkCount();
+ return n+' favori'+(n===1?'':'s')+' dans Mes repères';
+}
+function localCalendarDay(d=new Date()){
+ return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
+}
+let guestInviteDay=read('guestbook-invite-day')||'';
+function updateGuestInvite(added){
+ const count=main.querySelector('[data-bookmark-count]'), invite=main.querySelector('[data-guest-invite]');
+ if(count)count.textContent=bookmarkCountText();
+ const today=localCalendarDay();
+ if(!added||!invite||guestInviteDay===today||read('guestbook-invite-day')===today)return;
+ guestInviteDay=today;
+ write('guestbook-invite-day',today);
+ invite.hidden=false;
+}
+const bookmarkStatus=()=>'<p class="note-mini" data-bookmark-status role="status"></p><p class="note-mini" data-bookmark-count>'+bookmarkCountText()+'</p>'+
+ '<aside hidden class="guest-invite" data-guest-invite aria-label="Invitation au livre d’or"><p>Un retour sur Dédicalivres ? Tu peux laisser quelques étoiles ou un mot.</p><div class="actions"><a class="text-link" href="#livre-or">Ouvrir le livre d’or</a><button type="button" class="secondary" data-guest-dismiss>Pas maintenant</button></div></aside>';
+function guestbookPage(){
+ main.innerHTML='<header class="page-head"><a class="back" href="#agenda">← Retour à l’agenda</a><p class="kicker">Les mots de la communauté</p><h1>Livre d’or</h1><p class="lead">Un mot pour nous dire ce qui t’aide ou pourrait être plus simple.</p></header><section class="information"><h2>Partager ton expérience</h2><p>Le formulaire officiel permet de proposer un témoignage à l’association. Les témoignages publics sont relus avant publication.</p><a class="primary" href="/temoignages.html">Consulter ou laisser un témoignage</a></section>';
+}
+function upcomingSavedAuthorLinks(links,catalogue,authors,from){
+ const grouped=new Map();
+ for(const link of links){
+  const event=catalogue.get(link.event);
+  if(!authors.has(link.slug)||!event||event.endISO<from)continue;
+  if(!grouped.has(link.slug))grouped.set(link.slug,new Map());
+  grouped.get(link.slug).set(event.id,event);
+ }
+ return new Map([...grouped].map(([slug,items])=>[slug,[...items.values()].sort((a,b)=>a.startISO.localeCompare(b.startISO)).slice(0,3)]));
+}
+function showSaved(){
+ const catalogue=new Map(events.map(e=>[e.id,e]));
+ const links=upcomingSavedAuthorLinks(discoveryState?.links||[],catalogue,savedAuthors,todayISO);
+ const names=new Map((discoveryState?.authors||[]).map(a=>[a.slug,a.name]));
+ function absent(name,msg,kind,id){
+  return '<div class="information"><h3>'+esc(name)+'</h3><p class="note-mini">'+msg+'</p>'+bookmarkButton(kind,id,true)+'</div>';
+ }
+ const eventRows=[...saved].map(([id,label])=>{
+  const e=catalogue.get(id);
+  return e?'<div>'+card(e)+bookmarkButton('event',id,true)+'</div>':
+   absent(label||'Rencontre enregistrée','Hors du catalogue actuel. Le repère est conservé.','event',id);
+ });
+ const authorRows=[...savedAuthors].map(([slug,label])=>{
+  if(!names.has(slug))return absent(label||'Profil enregistré',discoveryState===null?'Annuaire en cours de chargement.':!discoveryState.authors_ok?'Annuaire momentanément indisponible.':'Profil absent de l’annuaire actuel.','author',slug);
+  const items=links.get(slug)||[];
+  return '<div class="information"><h3><a href="#autrice-auteur/'+esc(slug)+'">'+esc(names.get(slug))+'</a></h3>'+
+   (items.length?'<p class="note-mini">Prochaines présences vérifiées dans le relevé :</p><ul>'+items.map(e=>'<li class="mini-art-row"><a href="#fiche/'+esc(e.id)+'">'+esc(e.title)+'</a> · '+esc(e.full)+' · '+esc(e.city)+'</li>').join('')+'</ul>':
+    '<p class="note-mini">Aucune présence à venir liée dans ce relevé. Consulte le profil pour en savoir plus.</p>')+
+   bookmarkButton('author',slug,true)+'</div>';
+ });
+ main.innerHTML='<div class="page-head"><a class="back" href="#agenda">← Retour à l’agenda</a><h1>Mes repères</h1><p class="lead">Des favoris gardés dans ce navigateur, sans compte ni notification.</p><p class="guest-count">'+bookmarkCountText()+'</p><div class="actions saved-actions"><a class="text-link" href="#livre-or">Ouvrir le livre d’or</a><a class="text-link" href="#autrices-auteurs">Parcourir les profils d’auteurs</a></div></div>'+
+ '<section class="author-meetings"><h2 id="saved-events" tabindex="-1">Rencontres</h2><div class="cards">'+(eventRows.join('')||'<p class="empty">Aucune rencontre sauvegardée.</p>')+'</div></section>'+
+ '<section class="author-meetings"><h2 id="saved-authors" tabindex="-1">Auteurs et autrices</h2><div class="cards">'+(authorRows.join('')||'<p class="empty">Aucun profil sauvegardé.</p>')+'</div></section>'+
+ '<p class="note-mini">'+(accessibleStorage?'Ces favoris restent ici jusqu’à leur retrait ou à l’effacement des données locales. Les informations correspondent au dernier relevé disponible. Vérifie la fiche officielle avant de te déplacer.':'Stockage indisponible : les favoris ne sont gardés que pour cette ouverture.')+'</p>';
+}
 
-    const script = document.createElement("script");
-    script.src = src;
-    script.async = true;
-    document.body.appendChild(script);
+const filterAgenda=(withDay=true,withWeek=true)=>events.filter(e=>(!withDay||(calendarDay?(e.startISO<=calendarDay&&e.endISO>=calendarDay):(!todayISO||e.endISO>=todayISO)))&&(!withWeek||!applied.week||e.week)&&(!applied.type||applied.type===e.type)&&(!applied.area||applied.area===e.area||applied.area===countryNames[e.country]||applied.area===e.rawArea)&&norm(applied.q).split(/\s+/).every(t=>norm(e.city+' '+esc(e.title)+' '+e.venue).includes(t)));
+function agendaSelection(withDay=true,withWeek=true){
+ const rows=filterAgenda(withDay,withWeek);
+ if(radarInvalid)return {rows:[],mode:'radar',radar:true,invalid:true};
+ if(radarContext&&radarAPI){
+  const result=radarAPI.select(rows,radarContext,{towns:radarAPI.townsFromRegistry({localities}),points,precisions:pointPrecision,today:withDay&&!calendarDay?todayISO:''});
+  return {...result,mode:'radar',radar:true,invalid:result.mode==='invalid'};
+ }
+ return nearPick(rows,nearbyDistances);
+}
+const selection=(withDay=true,withWeek=true)=>agendaSelection(withDay,withWeek).rows;
+function radarLink(){
+ const u=new URL('/radar/?installer=1',location.origin);
+ if(!radarAPI)return {url:u.href,label:'Découvrir Mon Radar'};
+ if(radarContext)return {url:radarAPI.writeURL(u,radarContext),label:'Ouvrir mon Radar avec ce périmètre'};
+ const types=applied.type?[applied.type]:radarAPI.TYPES, radius=80;
+ if(localRadarSuggestion&&nearbyDistances){const t=localRadarSuggestion.town;return {url:radarAPI.writeURL(u,{mode:'city',town:t.id,radius,types}),label:'Installer Mon Radar autour de '+t.town+' (repère communal)'};}
+ const towns=radarAPI.townsFromRegistry({localities}),q=String(applied.q||'').trim();
+ if(q){const matches=towns.filter(t=>norm(t.town)===norm(q)&&(!applied.area||[t.area,countryNames[t.country]].includes(applied.area)));if(matches.length===1)return {url:radarAPI.writeURL(u,{mode:'city',town:matches[0].id,radius,types}),label:'Installer Mon Radar autour de '+matches[0].town};}
+ if(!q&&applied.area){const matches=[...new Set(events.filter(e=>e.rawArea===applied.area).map(e=>radarAPI.regionKey(e.country,e.rawArea)))];if(matches.length===1)return {url:radarAPI.writeURL(u,{mode:'region',region:matches[0],radius,types}),label:'Installer Mon Radar avec ce territoire'};}
+ return {url:u.href,label:'Installer Mon Radar et choisir mon périmètre'};
+}
+const radarLogo="<img class=\"radar-brand\" src=\"/radar/icone-192.png\" alt=\"\" width=\"42\" height=\"42\" loading=\"lazy\" decoding=\"async\">";
+const radarIcon="<svg class=\"radar-target\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 12L19.1 4.9A10 10 0 0 1 22 12Z\" fill=\"currentColor\" fill-opacity=\".12\" stroke=\"none\"/><circle cx=\"12\" cy=\"12\" r=\"10\"/><circle cx=\"12\" cy=\"12\" r=\"6.4\"/><circle cx=\"12\" cy=\"12\" r=\"2.6\"/><path d=\"M12 12L19.1 4.9\"/><circle cx=\"16.9\" cy=\"14.9\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/></svg>";
+function radarDetail(e){
+ let link=radarLink();
+ if(!radarContext&&radarAPI&&!localRadarSuggestion){const towns=radarAPI.townsFromRegistry({localities}),matches=towns.filter(t=>t.country===e.country&&t.town===e.city&&radarAPI.regionKey(t.country,t.area)===radarAPI.regionKey(e.country,e.rawArea));if(matches.length===1)link={url:radarAPI.writeURL(new URL('/radar/?installer=1',location.origin),{mode:'city',town:matches[0].id,radius:80,types:radarAPI.TYPES})};}
+ const menu=document.querySelector('.radar-nav');if(menu)menu.href=link.url;
+ return "<aside class=\"radar-cta radar-cta--compact\" data-radar-cta aria-label=\"Mon Radar gratuit\"><img class=\"radar-brand\" src=\"/radar/icone-192.png\" alt=\"\" width=\"42\" height=\"42\" loading=\"lazy\" decoding=\"async\"><div class=\"radar-cta-copy\"><p class=\"radar-kicker\">MON RADAR · GRATUIT</p><p class=\"radar-title\">D’autres rencontres près de vous ?</p><p class=\"radar-text\">Retrouvez les prochains événements littéraires autour de votre commune.</p></div><a class=\"radar-cta-link\" href=\"URL_PLACEHOLDER\">Installer Mon Radar<svg class=\"radar-target\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 12L19.1 4.9A10 10 0 0 1 22 12Z\" fill=\"currentColor\" fill-opacity=\".12\" stroke=\"none\"/><circle cx=\"12\" cy=\"12\" r=\"10\"/><circle cx=\"12\" cy=\"12\" r=\"6.4\"/><circle cx=\"12\" cy=\"12\" r=\"2.6\"/><path d=\"M12 12L19.1 4.9\"/><circle cx=\"16.9\" cy=\"14.9\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/></svg></a></aside>".replace('URL_PLACEHOLDER',esc(link.url));
+}
+function radarPanel(result){
+ const link=radarLink();
+ const menu=document.querySelector('.radar-nav');if(menu)menu.href=link.url;
+ const warning=result.radar?(result.invalid?'Périmètre Radar non valide ou commune absente : aucun résultat n’est élargi automatiquement.':(radarContext.mode==='city'?'Autour de '+radarAPI.townParts(radarContext.town).town+' · '+radarContext.radius+' km, depuis le repère communal.':'Territoire Radar · '+(radarAPI.regionParts(radarContext.region)?.area||radarAPI.regionParts(radarContext.region)?.country))+ ' · '+(radarContext.types.length?radarContext.types.join(', '):'Aucun type sélectionné')+'. '+(result.missing?result.missing+' rencontre(s) sans position exclue(s) du rayon. ':'')+(result.approximate?'Distances approximatives lorsque le repère est communal ou lié à un lieu. ':'')+'Les dates et le week-end peuvent affiner la liste ici ; le lien Radar transmet seulement ce périmètre.'): '';
+ return '<aside class="radar-cta" id="radar-perimeter" aria-label="Mon Radar gratuit">'+radarLogo+'<div class="radar-cta-copy"><p class="radar-kicker">NOUVEAU · GRATUIT</p><p class="radar-title">Ne manquez plus les rencontres près de chez vous.</p><p class="radar-text">Installez Mon Radar pour retrouver votre agenda local en un geste.</p></div><a class="radar-cta-link" href="'+esc(link.url)+'">Découvrir Mon Radar'+radarIcon+'</a>'+(warning?'<div class="radar-context" role="status"><p>'+esc(warning)+'</p><button class="secondary" type="button" data-quick="clear-radar">Quitter le périmètre Radar</button></div>':'')+'</aside>';
+}
+const byId=id=>events.find(e=>e.id===id)||historical.get(id);
+function canvaThumb(e){const t=norm(e.type||'').toLowerCase();const c=t.includes('dedicace')?'dedicaces':(t.includes('salon')||t.includes('festival'))?'salons':'autres';return '<img class="canva-vignette canva-decor" src="/dedi27/visuels/canva/'+c+'.webp" width="72" height="96" loading="lazy" decoding="async" alt="">';}
+function card(e,distance=null){return '<article class="card'+(posterRefs[e.id]?' card-avec-affiche':' card-avec-canva')+'" data-event="'+e.id+'" style="'+mapMarkerLook([e]).style+'"><div class="datebox" aria-label="'+esc(e.full)+'"><b>'+e.day+'</b>'+esc(e.month)+'</div>'+(posterRefs[e.id]?wiredPoster(e,76,96):canvaThumb(e))+'<div><p class="kind kind-coded">'+esc(e.type)+'</p><h3><a id="open-'+e.id+'" href="#fiche/'+e.id+'">'+esc(e.title)+'</a></h3><p>'+esc(e.city)+(Number.isFinite(distance)?' · env. '+Math.round(distance)+' km':'')+(e.time?' · '+esc(e.time):'')+'</p>'+(e.change?'<span class="tag warn">'+esc(e.change)+'</span>':'')+'</div><a class="arrow" href="#fiche/'+e.id+'" aria-label="Voir '+esc(e.title)+'">↗</a></article>'}
+function options(items,value){return items.map(([k,label])=>'<option value="'+esc(k)+'"'+(k===value?' selected':'')+'>'+label+'</option>').join('')}
+
+let activeGroup='';
+const bounds={west:-6,east:10,south:41,north:52};
+let paths=[], contoursRequest;
+function contours(){
+ return contoursRequest??=fetch('/dedi27/cartographie/contours.json').then(r=>{
+  if(!r.ok)throw Error('Contours indisponibles');
+  return r.json();
+ }).then(data=>{
+  if(!Array.isArray(data)||!data.length||!data.every(ring=>Array.isArray(ring)&&ring.length>=3&&ring.every(p=>Array.isArray(p)&&p.length===2&&p.every(Number.isFinite))))throw Error('Tracé invalide');
+  paths=data;
+ }).catch(()=>{contoursRequest=null;});
+}
+function mapGeometry(events,draw=false){
+ const pts=events.filter(e=>points[e.id]&&points[e.id][0]>=bounds.south&&points[e.id][0]<=bounds.north&&points[e.id][1]>=bounds.west&&points[e.id][1]<=bounds.east);
+ if(!pts.length)return {pts,groups:[],paths:'',labels:''};
+ const ys=pts.map(e=>points[e.id][0]),xs=pts.map(e=>points[e.id][1]);
+ let west=Math.min(...xs),east=Math.max(...xs),south=Math.min(...ys),north=Math.max(...ys);
+ const centerX=(east+west)/2,centerY=(south+north)/2;
+ const spreadY=Math.max(1.7,(north-south)*1.28),spreadX=Math.max(2.6,(east-west)*1.30,spreadY*1.65/.7);
+ const height=380,width=640;
+ const x=lon=>width/2+(lon-centerX)/spreadX*width;
+ const y=lat=>height/2+(centerY-lat)/spreadY*height;
+ const project=(lon,lat)=>[x(lon),y(lat)].map(n=>Math.round(n*10)/10);
+ const drawn=!draw?'':paths.map(ring=>'<path d="'+ring.map(([lon,lat],i)=>(i?'L':'M')+project(lon,lat).join(' ')).join(' ')+'Z"/>').join('');
+ const names=[[2.35,48.86,'Paris'],[-1.55,47.22,'Nantes'],[4.35,50.85,'Bruxelles'],[4.84,45.76,'Lyon'],[-.58,44.84,'Bordeaux']];
+ const labels=names.map(([lon,lat,name])=>[...project(lon,lat),name]).filter(([a,b])=>a>46&&a<width-58&&b>16&&b<height-17).map(([a,b,name])=>'<circle cx="'+a+'" cy="'+b+'" r="2"/><text x="'+(a+6)+'" y="'+(b-5)+'">'+name+'</text>').join('');
+ const sets=new Map();
+ for(const event of pts){
+   const [lat,lon]=points[event.id];const [a,b]=project(lon,lat);
+   const cx=Math.round(a/38),cy=Math.round(b/45),id='g'+cx+'-'+cy;
+   const cell=sets.get(id)||{id,items:[],x:0,y:0};
+   cell.items.push(event);cell.x+=a;cell.y+=b;sets.set(id,cell);
+ }
+ const groups=[...sets.values()].map(g=>({...g,x:g.x/g.items.length/width*100,y:g.y/g.items.length/height*100}));
+ groups.sort((a,b)=>a.y-b.y||a.x-b.x);
+ return {pts,groups,paths:drawn,labels};
+}
+const mapKinds=[
+ ['Salon','#3a1c71','#fff','S'],
+ ['Festival','#ff6b35','#24110a','F'],
+ ['Dédicace','#16803c','#fff','D'],
+ ['Autre','#2f6fed','#10101c','•']
+];
+function mapMarkerLook(rows){
+ const kinds=mapKinds.filter(([name])=>rows.some(row=>(['Salon','Festival','Dédicace'].includes(row.type)?row.type:'Autre')===name));
+ if(kinds.length===1){
+  const [name,color,ink,symbol]=kinds[0];
+  return {style:'--marker-bg:'+color+';--marker-ink:'+ink,label:name,content:rows.length===1?symbol:rows.length};
+ }
+ const stops=kinds.map(([,color],i)=>color+' '+(100*i/kinds.length).toFixed(2)+'% '+(100*(i+1)/kinds.length).toFixed(2)+'%').join(',');
+ return {style:'--marker-bg:radial-gradient(circle,#24182d 0 52%,transparent 55%),conic-gradient('+stops+');--marker-ink:#fff',label:kinds.map(([name])=>name).join(', '),content:rows.length};
+}
+function mapLegend(){
+ return '<ul class="map-legend" aria-label="Légende des repères">'+mapKinds.map(([name,color])=>
+ '<li><i aria-hidden="true" style="--marker-bg:'+color+'"></i>'+ (name==='Autre'?'Autres rencontres':name)+'</li>').join('')+'</ul>';
+}
+function fallbackMap(es){
+ const geo=mapGeometry(es,true), missing=es.length-geo.pts.length;
+ if(!geo.pts.length)return '<section class="addon" aria-label="Carte des rencontres"><strong>Carte des rencontres</strong><p>Aucun point disponible pour ces résultats. La liste reste accessible.</p></section>';
+ const current=geo.groups.find(g=>g.id===activeGroup);
+ const marker=g=>{
+  const look=mapMarkerLook(g.items);
+  return '<button type="button" class="map-marker'+(g.items.some(approximatePoint)?' approximate-marker':'')+'" style="'+look.style+';left:'+g.x.toFixed(2)+'%;top:'+g.y.toFixed(2)+'%" data-marker="'+g.id+'" aria-expanded="'+(activeGroup===g.id)+'" aria-controls="map-selection" aria-label="'+esc((g.items.length===1?'Carte : '+g.items[0].title+', '+g.items[0].city:g.items.length+' rencontres sur ce repère')+' · '+look.label+(g.items.some(approximatePoint)?' · repère à la commune':''))+'">'+look.content+'</button>';
+ };
+ return '<section class="addon map-fallback" aria-label="Carte des rencontres"><p class="map-sr">'+geo.pts.length+' rencontres situées sur la carte'+(missing?' · '+missing+' uniquement dans la liste':'')+'</p>'+
+ '<div class="geo-map"><svg class="geo-bg" viewBox="0 0 640 380" aria-hidden="true"><g class="land">'+geo.paths+'</g><g class="map-places">'+geo.labels+'</g></svg>'+geo.groups.map(marker).join('')+'</div>'+mapLegend()+mapAccuracy(es)+
+ '<div id="map-selection" aria-live="polite">'+(current?'<ul>'+current.items.map(e=>'<li><a href="#fiche/'+e.id+'">'+esc(e.title)+' · '+esc(e.city)+locationLabel(e)+'</a></li>').join('')+'</ul>':'')+'</div>'+
+ '<small>Fond de carte : <a href="https://www.naturalearthdata.com/about/terms-of-use/" target="_blank" rel="noopener noreferrer">Natural Earth</a></small></section>';
+}
+
+const mapData=new WeakMap(), liveMaps=new Map();
+let mapEngine, agendaMapReturn=null;
+function loadMapEngine(){
+ if(window.L?.version==='1.9.4')return Promise.resolve(window.L);
+ if(!mapEngine)mapEngine=Promise.all(['css','js'].map(kind=>new Promise((resolve,reject)=>{
+  const el=document.createElement(kind==='css'?'link':'script');
+  el.integrity=kind==='css'?'sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=':'sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=';
+  el.onload=resolve;el.onerror=()=>{el.remove();reject(new Error('Leaflet indisponible'));};
+  if(kind==='css'){el.rel='stylesheet';el.href='/dedi27/cartographie/leaflet.css';}
+  else {el.src='/dedi27/cartographie/leaflet.js';}
+  document.head.append(el);
+ }))).then(()=>window.L).catch(err=>{mapEngine=null;throw err;});
+ return mapEngine;
+}
+function liveMap(es){
+ const geo=mapGeometry(es), missing=es.length-geo.pts.length;
+ if(!geo.pts.length)return fallbackMap(es);
+ return '<section class="addon map-panel" aria-label="Carte interactive des rencontres">'+
+ '<p class="map-sr">'+geo.pts.length+' rencontres situées sur la carte'+(missing?' · '+missing+' uniquement dans la liste':'')+'</p>'+
+ '<div class="map-ready" hidden><div class="map-tools"><button class="chip" type="button" data-map-fit>Recentrer</button></div>'+
+ '<div class="leaflet-stage" role="region" aria-label="Carte, utilise les boutons plus et moins pour zoomer"></div>'+mapLegend()+mapAccuracy(es)+
+ '<p class="map-sr" data-map-info aria-live="polite"></p></div>'+
+ '<div class="map-base">'+fallbackMap(es)+'</div></section>';
+}
+async function mountMap(panel,restore=null){
+ const es=mapData.get(panel);if(!es)return;
+ const geo=mapGeometry(es);
+ const stage=panel.querySelector('.leaflet-stage');
+ try{
+  const [engine]=await Promise.allSettled([loadMapEngine(),contours()]);
+  if(!panel.isConnected)return;
+  if(engine.status==='rejected'){
+   const land=panel.querySelector('.map-base .land');if(land&&paths.length)land.innerHTML=mapGeometry(es,true).paths;
+   throw engine.reason;
   }
-
-  function onIdle(callback) {
-    if ("requestIdleCallback" in window) {
-      window.requestIdleCallback(callback, { timeout: 2200 });
-      return;
-    }
-
-    window.setTimeout(callback, 900);
+  const L=engine.value;
+  const ready=panel.querySelector('.map-ready');
+  ready.hidden=false;panel.querySelector('.map-base').hidden=true;
+  const map=L.map(stage,{scrollWheelZoom:false,attributionControl:true,maxZoom:17,zoomAnimation:false,fadeAnimation:false,markerZoomAnimation:false});
+  liveMaps.set(panel,map);
+  map.attributionControl.setPrefix(false);
+  map.attributionControl.addAttribution('<a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a>');
+  const zoom=map.zoomControl;
+  for(const [selector,label] of [['.leaflet-control-zoom-in','Zoom avant'],['.leaflet-control-zoom-out','Zoom arrière']]){
+   const control=zoom.getContainer().querySelector(selector);control.setAttribute('aria-label',label);control.title=label;
   }
-
-  loadScript("mascot-guide.js?v=guide-7");
-
-  onIdle(function () {
-    loadScript("author-search-index.js?v=v1-francophone-20260620-author-chips");
-
-    if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
-      loadScript("custom-cursor.js?v=7.7.5");
-    }
-  });
-
-  if (window.location.hash === "#soumettre" || window.location.hash === "#submission-form") {
-    window.location.replace("soumettre.html");
+  // Keep the local map under the street tiles, even if only some tiles load.
+  const localPane=map.createPane('localMapBackground');
+  localPane.style.zIndex='190';localPane.style.pointerEvents='none';
+  if(paths.length)L.polygon(paths.map(ring=>[ring.map(([lon,lat])=>[lat,lon])]),{pane:'localMapBackground',className:'leaflet-land',interactive:false,weight:1,fillOpacity:1}).addTo(map);
+  for(const [lat,lon,name] of [[48.86,2.35,'Paris'],[47.22,-1.55,'Nantes'],[50.85,4.35,'Bruxelles'],[45.76,4.84,'Lyon'],[44.84,-.58,'Bordeaux']])
+   L.marker([lat,lon],{pane:'localMapBackground',icon:L.divIcon({className:'leaflet-city',html:name,iconSize:[68,18]}),interactive:false,keyboard:false,zIndexOffset:-1000}).addTo(map);
+  const fitted=()=>map.fitBounds(geo.pts.map(e=>points[e.id]),{padding:[24,24],maxZoom:9,animate:false});
+  if(restore)map.setView(restore.center,restore.zoom,{animate:false});else fitted();
+  let markerToRestore=null;
+  const same=new Map();
+  for(const e of geo.pts){const xy=points[e.id],key=xy.map(n=>n.toFixed(5)).join(',');if(!same.has(key))same.set(key,{xy,rows:[]});same.get(key).rows.push(e);}
+  for(const {xy,rows} of same.values()){
+   const look=mapMarkerLook(rows),label=(rows.length===1?rows[0].title:rows.length+' rencontres · '+rows[0].city)+' · '+look.label+(rows.some(approximatePoint)?' · repère à la commune':'');
+   const marker=L.marker(xy,{title:label,icon:L.divIcon({className:'leaflet-appointment'+(rows.some(approximatePoint)?' approximate-marker':''),html:'<span style="'+look.style+'" aria-hidden="true">'+look.content+'</span>',iconSize:[34,34],iconAnchor:[17,17]})}).addTo(map);
+   marker.getElement().setAttribute('aria-label',label);
+   const ul=document.createElement('ul');ul.className='map-art-list';
+   for(const e of rows){const li=document.createElement('li'),a=document.createElement('a');a.href='#fiche/'+encodeURIComponent(e.id);a.textContent=e.title+' · '+e.city+locationLabel(e);li.append(a);ul.append(li);}
+   const openingRestored=restore?.eventId&&rows.some(e=>e.id===restore.eventId);
+   marker.bindPopup(ul,{maxWidth:260,autoPan:!openingRestored});
+   if(openingRestored)markerToRestore=marker;
+   let firstOpen=true;
+   marker.on('popupopen',()=>{
+    const exact=firstOpen&&openingRestored?[...ul.querySelectorAll('a')].find(a=>a.hash==='#fiche/'+encodeURIComponent(restore.eventId)):null;
+    firstOpen=false;
+    (exact||ul.querySelector('a'))?.focus({preventScroll:true});
+   });
+   marker.on('popupclose',()=>{if(panel.isConnected&&document.activeElement===document.body)marker.getElement()?.focus({preventScroll:true});});
   }
-})();
-</script>
+  if(markerToRestore){markerToRestore.openPopup();markerToRestore.getPopup().options.autoPan=true;}
+  panel.querySelector('[data-map-fit]').addEventListener('click',fitted);
+  const info=panel.querySelector('[data-map-info]');
+  let tileFailed=false;
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
+   maxZoom:17,referrerPolicy:'origin',
+   attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+  }).on('loading',()=>{tileFailed=false;})
+    .on('tileerror',()=>{tileFailed=true;})
+    .on('load',()=>{
+     const message=tileFailed?'Fond de rues partiellement ou temporairement indisponible. Les repères restent visibles.':'';
+     if(info.textContent!==message)info.textContent=message;
+    }).addTo(map);
+ }catch(error){
+  console.warn('Carte interactive indisponible :', error);
+  liveMaps.get(panel)?.remove();liveMaps.delete(panel);
+  panel.querySelector('.map-ready').hidden=true;panel.querySelector('.map-base').hidden=false;
+ }
+}
+function refreshInteractiveMap(rows,restore=null){
+ const panel=main.querySelector('.map-panel');if(!panel)return;
+ mapData.set(panel,rows);mountMap(panel,restore);
+}
+new MutationObserver(()=>{
+ for(const [panel,map] of liveMaps)if(!panel.isConnected){map.remove();liveMaps.delete(panel);}
+}).observe(main,{childList:true,subtree:true});
 
-<script defer src="/partner-metrics.js"></script></body>
-</html>
+function extra(es){
+ if(!optional)return '';
+ if(optional==='calendrier')return monthPanel(selection(false,false));
+ if(optional==='carte')return '<div class="agenda-map-open" tabindex="-1" role="region" aria-label="Carte de la sélection"><button class="chip" type="button" data-close-agenda-map>Retour à la liste</button>'+liveMap(es)+'</div>';
+ if(!es.length)return '<section class="addon">Aucune rencontre dans cette sélection.</section>';
+ return '<section class="addon" aria-label="Calendrier des résultats"><strong>Calendrier de la sélection</strong><ul>'+es.map(e=>'<li><a href="#fiche/'+e.id+'">'+esc(e.full)+' · '+esc(e.title)+'</a></li>').join('')+'</ul></section>';
+}
+
+let discoveryState=null;
+let authorQuery='';
+const officialAuthors='https://dedicalivres.fr/auteurs/';
+const partnerVitrines=window.DediVitrines;
+function campaignSlug(c){
+ return Object.keys(partnerVitrines).find(slug=>partnerVitrines[slug].campaign===c.url || (slug==='orpheus-down'&&c.url==='https://fr.ulule.com/orpheus-down--broche-jaspage/'))||'';
+}
+function activePartnerCampaign(c){
+ const day=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Paris'}).format(new Date());
+ return !!c&&discoveryState?.partners_ok===true&&strictAgendaDate(c.ends)&&c.ends>=day;
+}
+function tracedVitrine(c,slug,v){
+ const expected={
+  'le-chien-du-forgeron':{id:1,project:241123,url:'https://fr.ulule.com/le-chien-du-forgeron/'},
+  'orpheus-down':{id:2,project:240849,url:'https://fr.ulule.com/orpheus-down-broche-jaspage/'}
+ }[slug];
+ if(!expected||!activePartnerCampaign(c)||Number(c.partner_id)!==expected.id||v.campaign!==expected.url)return '';
+ const input=c.url==='https://fr.ulule.com/orpheus-down--broche-jaspage/'&&slug==='orpheus-down'?expected.url:c.url;
+ if(input!==expected.url)return '';
+ const u=new URL(expected.url);u.searchParams.set('ul_campaign','presale_'+expected.project);u.searchParams.set('ul_source','dedicalivres');u.searchParams.set('ul_medium','vitrine');return u.href;
+}
+function partnerMedia(slug,name){return '/dedi27/partenaires/'+slug+'/'+name;}
+function campaignCard(c,placement){
+ const slug=campaignSlug(c),v=partnerVitrines[slug],alt=esc(c.title),metricId=Number(c.partner_id)||0,href='#vitrine/'+slug;
+ const img=v?'<img loading="lazy" decoding="async" alt="" src="'+partnerMedia(slug,v.cover)+'">':'';
+ return '<article class="campaign-card"'+(Number.isSafeInteger(metricId)&&metricId>0?' data-pm-id="'+metricId+'" data-pm-placement="'+esc(placement)+'" data-pm-target="'+esc(c.url)+'"':'')+'>'+(v?'<a class="dedi-vitrine-cover-link" href="'+href+'" aria-label="Découvrir '+alt+'">'+img+'</a>':'')+'<div class="campaign-text"><p class="kicker">Projet soutenu · Ulule</p><h3>'+alt+'</h3><p>'+esc(c.by)+(c.ends?' · jusqu’au '+civilBrief.format(civil(c.ends)):'')+'</p>'+(v?DediOeuf.markup(slug):'')+
+ (v?'<a class="primary dedi-vitrine-cta" href="'+href+'">Découvrir la vitrine</a>':'<p class="note-mini">Vitrine en préparation</p>')+'</div></article>';
+}
+function partnerDetail(slug){
+ const v=Object.hasOwn(partnerVitrines,slug)?partnerVitrines[slug]:null;
+ if(!v){main.innerHTML='<div class="page-head"><a class="back" href="#partenaires">← Retour aux partenaires</a><h1>Vitrine introuvable</h1></div>';return;}
+ const cover=partnerMedia(slug,v.cover),portrait=partnerMedia(slug,v.portrait);
+ const parisDay=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Paris'}).format(new Date());
+ const closed=/^\d{4}-\d{2}-\d{2}$/.test(v.ends)&&v.ends<parisDay;
+ const c=(discoveryState?.campaigns||[]).find(c=>campaignSlug(c)===slug);
+ const destination=closed?'':tracedVitrine(c,slug,v);
+ const campaignId=destination?Number(c.partner_id):0;
+ const campaignState=closed?'<p role="status"><strong>Collecte terminée</strong></p><a class="text-link" href="#partenaires">Voir les projets partenaires →</a>':destination?DediOeuf.markup(slug)+'<a class="primary dedi-vitrine-cta" href="'+esc(destination)+'" target="_blank" rel="noopener noreferrer">Voir la campagne sur Ulule ↗</a>':'<p role="status">'+(discoveryState===null?'Vérification de la campagne…':'Campagne non confirmée dans le relevé actuel.')+'</p><a class="text-link" href="/partenaires/">Voir les projets partenaires →</a>';
+  main.innerHTML='<a class="back" href="#partenaires">← Retour aux partenaires</a><article class="dedi-vitrine"'+(Number.isSafeInteger(campaignId)&&campaignId>0?' data-pm-id="'+campaignId+'" data-pm-placement="vitrine" data-pm-target="'+esc(v.campaign)+'"':'')+'>'+
+ '<header class="dedi-vitrine-hero"><div class="dedi-vitrine-copy"><p class="kicker">'+esc(v.genre)+'</p><h1>'+esc(v.title)+'</h1>'+
+ '<p class="lead">'+esc(v.tagline)+'</p><p><strong>'+esc(v.author)+'</strong> · Fin de campagne annoncée : '+civilLong.format(civil(v.ends))+'</p>'+campaignState+'</div>'+
+ '<figure><img alt="'+esc('Visuel de la campagne '+v.title)+'" src="'+cover+'" decoding="async"></figure></header>'+
+ '<section class="information dedi-vitrine-story"><p class="kicker">Le récit</p><h2>'+esc(v.storyTitle)+'</h2><p>'+esc(v.synopsis)+'</p></section>'+
+ (closed?'':'<section class="information dedi-vitrine-packs"><h2>Les contreparties</h2><p class="note-mini">Aperçus des packs. Tarifs et disponibilité à vérifier sur Ulule.</p>'+
+ v.packs.map(pack=>'<details><summary>'+esc(pack.label)+'</summary><img src="'+partnerMedia(slug,pack.image)+'" alt="'+esc('Visuel de la contrepartie '+pack.label)+'" loading="lazy" decoding="async"></details>').join('')+'</section>')+
+ '<section class="information dedi-vitrine-author"><h2>L’autrice</h2><img src="'+portrait+'" alt="'+esc('Portrait de '+v.author)+'" loading="lazy" decoding="async"><h3>'+esc(v.author)+'</h3><p>'+esc(v.bio)+'</p>'+(slug==='le-chien-du-forgeron'&&discoveryState?.authors.some(a=>a.slug==='katell-poquet')?'<a class="text-link" href="/auteurs/katell-poquet/">Voir son portrait public →</a>':'')+'</section>'+
+ '<p class="partner-note">Dédicalivres relaie cette campagne et ne collecte aucun paiement.</p></article>';
+}
+function campaignHome(){
+ const featured=(discoveryState?.campaigns||[]).filter(c=>c.home&&activePartnerCampaign(c)).slice(0,2);
+ if(!featured.length)return '';
+ return '<section class="campaign-home" aria-labelledby="campaign-home-title"><div class="campaign-head"><div><p class="kicker">Projets partenaires</p><h2 id="campaign-home-title">Les projets que nous soutenons</h2></div><a class="text-link" href="#partenaires">Tous les projets partenaires →</a></div><div class="campaign-grid">'+featured.map(c=>campaignCard(c,'accueil')).join('')+'</div></section>';
+}
+function discoveryHeader(title,lead){
+ return '<div class="page-head"><a class="back" href="#agenda">← Retour à l’agenda</a><h1>'+title+'</h1><p class="lead">'+lead+'</p></div>';
+}
+function partners(){
+ const rows=(discoveryState?.campaigns||[]).filter(activePartnerCampaign);
+ main.innerHTML='<div class="partner-rencontres" data-pm-id="0" data-pm-placement="partenaires">'+discoveryHeader('Les projets que nous soutenons','Un espace dédié aux initiatives littéraires et culturelles sélectionnées par l’association.')+'<img class="canva-table canva-decor" src="/dedi27/visuels/canva/table.webp" width="720" height="720" alt="" decoding="async"></div><p class="partner-note">Dédicalivres ne collecte aucun paiement. Les contributions éventuelles se font directement sur la plateforme du projet.</p>'+(rows.length?'<div class="campaign-grid campaign-gallery">'+rows.map(c=>campaignCard(c,'partenaires')).join('')+'</div>':'<p class="empty">'+(discoveryState===null?'Chargement des projets…':discoveryState.partners_ok?'Aucun projet actif en ce moment.':'Les projets sont momentanément indisponibles.')+'</p>');
+}
+function authorRows(q){
+ const rows=(discoveryState?.authors||[]).filter(a=>norm(a.name).includes(norm(q)));
+ const board=document.querySelector('#author-grid'),count=document.querySelector('#author-count');
+ if(!board)return;
+ count.textContent=rows.length+' profil'+(rows.length===1?'':'s');
+ board.innerHTML=rows.length?rows.map(a=>'<article class="author-card">'+(a.portrait?'<img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="'+esc(a.portrait)+'" alt="">':'')+'<h2><a href="#autrice-auteur/'+esc(a.slug)+'">'+esc(a.name)+'</a></h2></article>').join(''):
+  '<p class="empty">'+(discoveryState===null?'Chargement de l’annuaire…':!discoveryState.authors_ok?'Annuaire momentanément indisponible.':'Aucun profil pour cette recherche.')+'</p>';
+}
+function authorsPage(){
+ main.innerHTML=discoveryHeader('Autrices et auteurs','Retrouve leurs portraits, leurs univers et leurs rencontres annoncées.')+
+ '<label class="field author-search">Rechercher un nom<input type="search" id="author-query" placeholder="Nom ou pseudonyme" value="'+esc(authorQuery)+'"></label><p class="count" id="author-count" role="status"></p><div id="author-grid" class="author-grid"></div>';
+ authorRows(authorQuery);
+}
+
+const bookRecords = {
+ 'katell-poquet':[
+  ['Il fut un temps, l’Atlantide : et, tel le phénix, elle renaît de ses cendres','2026','9798274213370','cb487471388'],
+  ['Une perle d’espoir, dans l’eau noire','2025','9798265686701','cb487581570']],
+ 'norbert-lafond-kempf':[
+  ['Descendance/Renaissance','2026','9791097830304','cb48745597d'],
+  ['Conséquences','2025','9782956637776','cb487200811'],
+  ['Fièvre dans l’Antarctique : Inattendu 2 (nouvelle édition)','2025','9782956637790','cb48629302q']]
+};
+const historical=new Map();
+const profileEvents=new Map();
+const timelineOpened=new Set();
+let profileMapOpen='';
+let archiveMonth='',archiveNext=null,archiveData=[],archiveMsg='',archiveRequest=0,archiveRetry=null,archivePending=false;
+const validArchiveMonth=m=>typeof m==='string'&&/^2026-(?:0[1-9]|1[0-2])$/.test(m);
+function books(slug){
+ const rows=bookRecords[slug]||[];
+ return '<section class="author-meetings"><h2 id="profile-books" tabindex="-1">Livres parus · Catalogue de la BnF</h2>'+(rows.length?
+ '<p class="note-mini">Notices vérifiées pour cette fiche. Sélection non exhaustive.</p><ul class="book-list">'+rows.map(([t,y,isbn,ark])=>'<li><strong>'+esc(t)+'</strong><p>'+y+' · ISBN '+isbn+'</p><a class="text-link" href="https://catalogue.bnf.fr/ark:/12148/'+ark+'" target="_blank" rel="noopener noreferrer">Notice BnF →</a></li>').join('')+'</ul>':
+ '<p>Aucune notice BnF n’a encore été rapprochée de ce profil. Cela ne signifie pas que la personne n’a pas publié.</p>')+'</section>';
+}
+async function requestTimeline(slug,period){
+ const key=slug+'|'+period;
+ if(profileEvents.has(key))return;
+ profileEvents.set(key,{pending:true,rows:[]});
+ try{
+  const response=await fetch('/dedi27/donnees/profils/'+encodeURIComponent(slug)+'-'+period+'.json');
+  if(!response.ok)throw Error();
+  const data=await response.json();if(data.schema!=='dedi27.profil/1'||data.period!==period)throw Error();
+  profileEvents.set(key,{pending:false,rows:data.events.map(r=>{
+    const e=translate(r);e.presenceVerified=r.presenceVerified===true;
+    historical.set(e.id,e);
+    return e;
+  })});
+ }catch{profileEvents.set(key,{pending:false,failed:true,rows:[]});}
+ if(location.hash==='#autrice-auteur/'+slug)updateTimeline(slug);
+}
+function profileList(section,title,state,archive){
+ return '<section class="author-meetings"><h2'+(section==='up'?' tabindex="-1"':'')+'>'+title+'</h2>'+
+ (state?.pending?'<p role="status">Chargement…</p>':state?.failed?'<p role="status">Les rencontres sont momentanément indisponibles.</p><button class="secondary" type="button" data-profile-retry="'+(archive?'passes':'avenir')+'">Réessayer</button>':state?.rows.length?
+ '<div class="cards">'+state.rows.map(e=>'<div class="author-event">'+card(e)+(e.presenceVerified?'<p class="note-mini">Présence vérifiée</p>':'')+'</div>').join('')+'</div>':
+ !archive?'<p>Aucune rencontre à venir dans cette sélection.</p>':'<p>Aucune rencontre passée dans cette sélection.</p>')+'</section>';
+}
+function updateTimeline(slug){
+ const node=document.querySelector('#profile-timeline');if(!node)return;
+ const hadFocus=document.activeElement?.dataset.profileMap;
+ const up=profileEvents.get(slug+'|avenir'),past=profileEvents.get(slug+'|passes'),opened=timelineOpened.has(slug);
+ const markers=[...new Map([...(up?.rows||[]),...(opened?(past?.rows||[]):[])].map(e=>[e.id,e])).values()];
+ node.innerHTML=profileList('up','Rencontres à venir',up||{pending:true},false)+
+ '<section class="author-meetings"><h2 id="profile-past" tabindex="-1">Rencontres passées</h2><button class="secondary" type="button" data-profile-past="'+esc(slug)+'" aria-expanded="'+opened+'">'+(opened?'Masquer les rencontres passées':'Consulter les rencontres passées')+'</button></section>'+
+ (opened&&past?profileList('past','Historique publié',past,true):'')+
+ '<section class="author-meetings"><h2 id="profile-map" tabindex="-1">Carte des rencontres</h2><p>La carte situe les rencontres affichées. Pour y inclure l’historique, ouvre d’abord les rencontres passées.</p><button class="secondary" type="button" data-profile-map="'+esc(slug)+'" aria-expanded="'+(profileMapOpen===slug)+'">'+(profileMapOpen===slug?'Masquer la carte des rencontres':'Afficher la carte des rencontres')+'</button>'+(profileMapOpen===slug?liveMap(markers):'')+'</section>';
+ if(profileMapOpen===slug)refreshInteractiveMap(markers);
+ if(hadFocus)node.querySelector('[data-profile-map]')?.focus({preventScroll:true});
+}
+function archivePage(month){
+ const optionsMonth=Array.from({length:12},(_,i)=>'2026-'+String(i+1).padStart(2,'0'));
+ const monthFormat=new Intl.DateTimeFormat('fr-FR',{month:'long',year:'numeric',timeZone:'UTC'});
+ const shownMonth=validArchiveMonth(month)?month:archiveMonth;
+ main.innerHTML=discoveryHeader('Archives 2026','Le contenu est conservé. Choisis un mois pour charger uniquement les rencontres de cette période.')+
+ '<form id="archive-form" class="finder archive-form"><label class="field">Mois à consulter<select name="month" required><option value="">Choisir un mois</option>'+optionsMonth.map(m=>'<option value="'+m+'"'+(shownMonth===m?' selected':'')+'>'+monthFormat.format(civil(m+'-01'))+'</option>').join('')+'</select></label><button class="primary" type="submit">Consulter</button></form><div id="archive-results"></div>';
+ drawArchives();
+ if(validArchiveMonth(month)&&month!==archiveMonth)loadArchive(month);
+}
+function drawArchives(){
+ const area=document.querySelector('#archive-results');if(!area)return;
+ area.setAttribute('aria-busy',String(archivePending));
+ area.innerHTML='<p class="count" role="status">'+esc(archiveMsg)+'</p><div class="cards">'+archiveData.map(card).join('')+'</div>'+
+  (archiveRetry!==null?'<button class="secondary" type="button" data-archive-retry>Réessayer</button>':archiveNext!==null?'<button class="secondary" type="button" data-archive-more>Afficher les rencontres suivantes</button>':'');
+}
+function parseArchivePage(data,month,offset){
+ if(!validArchiveMonth(month)||data?.schema!=='dedi27.archives/1'||data.period!==month||
+    !Number.isSafeInteger(offset)||offset<0||offset%60!==0||
+    !Array.isArray(data.events)||data.events.length>60||
+    (data.next!==null&&(data.next!==offset+60||data.events.length!==60)))throw Error('Page d’archives invalide');
+ const ids=new Set();
+ const events=data.events.map(row=>{
+  if(!publicEventId(row?.id)||ids.has(row.id)||typeof row.title!=='string'||!row.title.trim()||
+     !strictAgendaDate(row.date)||!strictAgendaDate(row.end)||row.end<row.date||
+     !row.date.startsWith(month+'-'))throw Error('Rencontre archivée invalide');
+  ids.add(row.id);return row;
+ });
+ return {events,next:data.next};
+}
+async function loadArchive(month,offset=0){
+ if(!validArchiveMonth(month)||!Number.isSafeInteger(offset)||offset<0||offset%60!==0)return;
+ const request=++archiveRequest;
+ const sameMonth=archiveMonth===month;archiveMonth=month;
+ if(!offset&&!sameMonth)archiveData=[];
+ archiveNext=null;archiveRetry=null;archivePending=true;
+ archiveMsg=offset?'Chargement de la suite…':'Chargement du mois choisi…';drawArchives();
+ try{
+  const r=await fetch('/dedi27/donnees/archives/'+month+'-'+offset+'.json');
+  if(!r.ok)throw Error();
+  const data=parseArchivePage(await r.json(),month,offset);
+  if(request!==archiveRequest)return;
+  const rows=data.events.map(translate);
+  const known=new Set((offset?archiveData:[]).map(e=>e.id));
+  if(rows.some(e=>known.has(e.id)))throw Error('Rencontre dupliquée entre pages');
+  for(const e of rows)historical.set(e.id,e);
+  archiveData=offset?[...archiveData,...rows]:rows;archiveNext=data.next;
+  archiveMsg=archiveData.length?archiveData.length+' rencontres archivées affichées.':'Aucune rencontre dans la copie d’archives de ce mois.';
+ }catch{
+  if(request!==archiveRequest)return;
+  archiveRetry=offset;
+  archiveMsg=offset?'La suite n’a pas pu être chargée. Les rencontres déjà affichées restent accessibles.':'Ce mois n’a pas pu être chargé. Cela ne veut pas dire qu’il est vide.';
+ }
+ archivePending=false;drawArchives();
+}
+function monthPanel(base){
+ const m=calendarMonth||(todayISO||'2026-12-01').slice(0,7);
+ const f=civil(m+'-01'),n=new Date(f);n.setUTCMonth(n.getUTCMonth()+1,0);
+ const days=Array.from({length:n.getUTCDate()},(_,i)=>m+'-'+String(i+1).padStart(2,'0'));
+ const title=new Intl.DateTimeFormat('fr-FR',{month:'long',year:'numeric',timeZone:'UTC'}).format(f);
+ return '<section class="addon month-view" aria-label="Calendrier mensuel"><div class="month-nav"><button type="button" class="chip" data-month="-1" aria-label="Mois précédent">←</button><strong>'+title+'</strong><button type="button" class="chip" data-month="1" aria-label="Mois suivant">→</button></div><div class="month-grid">'+
+ ['Lun','Mar','Mer','Jeu','Ven','Sam','Dim'].map(x=>'<span>'+x+'</span>').join('')+'<span aria-hidden="true"></span>'.repeat((f.getUTCDay()+6)%7)+
+ days.map(d=>{
+  const count=base.filter(e=>e.startISO<=d&&e.endISO>=d).length;
+  return count?'<button type="button" data-date-day="'+d+'" aria-pressed="'+(calendarDay===d)+'" aria-label="'+civilLong.format(civil(d))+' : '+count+' rencontre'+(count===1?'':'s')+'">'+'<span class="month-date">'+Number(d.slice(-2))+'</span><small aria-hidden="true">'+count+'</small></button>':'<span>'+Number(d.slice(-2))+'</span>';
+ }).join('')+'</div>'+'<p class="note-mini">Choisis un jour pour filtrer la liste. Une rencontre sur plusieurs jours apparaît sur chaque date concernée.</p></section>';
+}
+
+function profile(slug){
+ const a=discoveryState?.authors.find(a=>a.slug===slug);
+ if(!a){main.innerHTML=discoveryHeader(discoveryState===null?'Chargement du profil…':'Profil introuvable','Consulte les profils de l’annuaire.')+'<a class="text-link" href="#autrices-auteurs">← Revenir à l’annuaire</a>';return;}
+ main.innerHTML='<div class="author-page"><p><a class="back" href="#autrices-auteurs">← Autrices et auteurs</a></p><article class="author-magazine">'+
+ (a.portrait?'<div class="author-visual"><img class="author-avatar" src="'+esc(a.portrait)+'" alt="'+esc('Portrait de '+a.name)+'" decoding="async" referrerpolicy="no-referrer"></div>':'')+
+ '<div class="author-profile-content"><p class="kicker">Portrait littéraire</p><h1>'+esc(a.name)+'</h1>'+
+ (a.bio?'<section class="author-bio"><h2>À propos</h2><p>'+esc(a.bio)+'</p></section>':'<p class="note-mini">Biographie non renseignée dans l’annuaire public.</p>')+
+ '<p class="note-mini">Sélection des rencontres concordantes avec les fiches publiques. D’autres présences peuvent être en cours de vérification.</p>'+
+ '<a class="text-link" href="'+officialAuthors+encodeURIComponent(a.slug)+'/" target="_blank" rel="noopener noreferrer">Voir la fiche officielle et ses liens →</a><div class="actions">'+bookmarkButton('author',a.slug,savedAuthors.has(a.slug))+'</div>'+bookmarkStatus()+'</div></article>'+
+ '<nav class="profile-jump" aria-label="Dans ce portrait">'+[['profile-timeline','Rencontres à venir'],['profile-past','Rencontres passées'],['profile-map','Carte'],['profile-books','Livres parus']].map(([id,label])=>'<button class="chip" type="button" data-profile-jump="'+id+'">'+label+'</button>').join('')+'</nav><div id="profile-timeline"></div>'+books(slug)+'</div>';
+ updateTimeline(slug);requestTimeline(slug,'avenir');
+}
+function authorLinks(id){
+ const found=(discoveryState?.links||[]).filter(x=>x.event===id).map(x=>discoveryState.authors.find(a=>a.slug===x.slug)).filter(Boolean);
+ return found.length?'<section class="information"><p class="kicker">Présences vérifiées</p><ul>'+found.map(a=>'<li><a class="text-link" href="#autrice-auteur/'+esc(a.slug)+'">'+esc(a.name)+'</a></li>').join('')+'</ul></section>':'';
+}
+function parsePublicDiscovery(data){
+ if(data?.schema!=='dedi27.decouvrir/1'||typeof data.authors_ok!=='boolean'||typeof data.partners_ok!=='boolean'||
+    !Array.isArray(data.authors)||!Array.isArray(data.campaigns)||!Array.isArray(data.links))throw Error('Annuaire invalide');
+ const slugs=new Set(data.authors.map(a=>a?.slug).filter(x=>typeof x==='string'&&/^[a-z0-9][a-z0-9-]{0,119}$/.test(x)));
+ const seen=new Set();
+ const links=data.links.filter(x=>{
+  if(x?.presenceVerified!==true||!slugs.has(x.slug)||!publicEventId(x.event))return false;
+  const key=x.slug+'|'+x.event;if(seen.has(key))return false;seen.add(key);return true;
+ }).map(({slug,event})=>({slug,event}));
+ return {...data,links};
+}
+async function loadDiscovery(){
+ try{
+  const r=await fetch('/dedi27/decouvrir-public.json',{cache:'no-store'});if(!r.ok)throw Error();
+  discoveryState=parsePublicDiscovery(await r.json());
+ }catch{discoveryState={authors_ok:false,partners_ok:false,authors:[],campaigns:[],links:[]};}
+ const key=location.hash.slice(1).split('/')[0];
+ if(['autrices-auteurs','autrice-auteur','partenaires','vitrine','reperes'].includes(key))route(false);
+ else if(ready&&(!key||key==='agenda')&&!document.querySelector('.campaign-home')){
+   const html=campaignHome();
+   if(html)main.insertAdjacentHTML('beforeend',html);
+ }else if(ready&&key==='fiche'&&!document.querySelector('.event-author-links')){
+   const id=location.hash.slice(1).split('/')[1];const html=authorLinks(id);
+   if(html)main.insertAdjacentHTML('beforeend','<div class="event-author-links">'+html+'</div>');
+ }
+}
+
+
+function home(restoreMap=null){
+ refreshAgendaDay();
+ const currentSelection=agendaSelection();const {rows:es,mode:nearMode}=currentSelection;
+ const activeFilters=!!(calendarDay||applied.week||applied.type||applied.area||applied.q);
+ const nearHint=nearMode==='within'?'Dans un rayon d’environ 80 km, du plus proche au plus éloigné. Distances estimées depuis les repères disponibles, parfois au centre de la commune.':
+  nearMode==='further'?'Aucune rencontre géolocalisée à moins de 80 km'+(activeFilters?' avec ces filtres':'')+'. Voici les plus proches au-delà.':
+  nearMode==='unlocated'?(es.length?'Les rencontres de cette sélection n’ont pas de coordonnées. Voici la liste non triée par distance.':'Aucun résultat avec les filtres actuels.'):'';
+ const nearSummary=nearHint?'<div class="near-summary" id="near-result" role="status"><p>'+esc(nearHint)+'</p>'+
+   (nearMode!=='within'&&activeFilters?'<button class="secondary" type="button" data-quick="near-all">Élargir à toutes les rencontres</button>':'')+'</div>':'';
+
+ if(!main.contains(homeHero))main.replaceChildren(homeHero);
+ while(homeHero.nextSibling)homeHero.nextSibling.remove();
+ const content=
+ '<form class="finder" id="search"><div class="row"><label class="field">Ville ou mot-clé<input type="search" name="q" placeholder="Ex. Guillac, dédicace…" maxlength="100" value="'+esc(draft.q)+'"></label><label class="field">Territoire<select name="area">'+territories(draft.area)+'</select></label><label class="field">Type de rencontre<select name="type">'+options([['','Tous les types'],['Salon','Salons'],['Festival','Festivals'],['Dédicace','Dédicaces'],['Rencontre','Rencontres'],['Autre','Autres']],draft.type)+'</select></label><button class="primary submit" type="submit">Rechercher</button></div><div class="quick"><button class="chip" type="button" data-quick="near" aria-label="Me localiser"><span aria-hidden="true" class="caption-full">Me localiser</span><span aria-hidden="true" class="caption-compact">Localiser</span></button>'+(nearbyDistances?'<button class="chip" type="button" data-quick="clear-near">Quitter la localisation</button>':'')+'<button class="chip" type="button" data-quick="week" aria-label="Ce week-end" aria-pressed="'+applied.week+'"><span aria-hidden="true" class="caption-full">Ce week-end</span><span aria-hidden="true" class="caption-compact">Week-end</span></button><button class="chip" type="button" data-quick="salon" aria-pressed="'+(applied.type==='Salon')+'">Salons</button><a class="chip quick-candidature" href="#candidatures" aria-label="Candidater à un salon"><span class="caption-full" aria-hidden="true">Candidater à un salon</span><span class="caption-compact" aria-hidden="true">Candidater</span></a>'+(applied.week?'<span>Dates de l’agenda en cours</span>':'')+'</div><div id="near-status" role="status">'+esc(nearbyMessage)+'</div></form>'+
+ radarPanel(currentSelection)+
+ '<section class="flash-actu" data-dedi-flash hidden aria-labelledby="dedi-flash-title"><h2 id="dedi-flash-title">Flash actu</h2><ul></ul></section>'+
+ '<section class="board"><div class="board-top"><div><h2 id="results-title" tabindex="-1">'+(calendarDay?esc(civilLong.format(civil(calendarDay))):applied.week?'Ce week-end':'À venir')+'</h2><p class="count" aria-live="polite">'+es.length+' rencontre'+(es.length===1?'':'s')+(applied.area?' · '+esc(applied.area):'')+(nearMode==='within'||nearMode==='further'?' · par distance':'')+'</p>'+(calendarDay?'<button class="chip" type="button" data-clear-day>Retirer la date</button>':'')+'</div><div class="mode"><button class="secondary" data-view="carte" type="button" aria-expanded="'+(optional==='carte')+'">'+(optional==='carte'?'Masquer la carte':'Carte')+'</button><button class="secondary" data-view="calendrier" type="button" aria-expanded="'+(optional==='calendrier')+'">'+(optional==='calendrier'?'Masquer le calendrier':'Calendrier')+'</button></div></div>' +nearSummary+'<div class="agenda-share"><button class="secondary" type="button" data-share-agenda aria-controls="agenda-share-panel" aria-expanded="false">Partager cette recherche</button><div id="agenda-share-panel" hidden><label class="field">Lien de la recherche<input type="url" readonly></label><p class="note-mini" role="status"></p><p class="note-mini">Le lien reprend la ville ou le mot-clé saisi, le territoire, le type et, au choix, le jour sélectionné ou le filtre week-end. Il ne contient pas ta position. Les résultats du week-end évoluent à chaque semaine.</p></div></div><div class="layout"><div>'+extra(es)+'<div class="cards">'+(es.length?es.slice(0,allShown).map(e=>card(e,currentSelection.radar?currentSelection.distances?.get(e.id):nearMode==='within'||nearMode==='further'?nearbyDistances.get(e.id):null)).join('')+(es.length>allShown?'<button class="secondary" type="button" data-quick="more">Afficher plus de rencontres</button>':''):(applied.week?'<p class="empty">Aucune rencontre référencée ce week-end avec ces critères. <button class="chip" type="button" data-quick="week">Voir les prochaines rencontres</button></p>':'<p class="empty">Aucune rencontre ne correspond à ces critères. <button class="chip" data-quick="reset">Effacer les filtres</button></p>'))+'</div></div><aside class="aside" aria-label="Accès utiles"><section class="panel green"><p class="kicker">Auteurs et autrices</p><strong>Où candidater ?</strong><p>Retrouvez les fiches qui comportent des informations d’inscription.</p><a href="#candidatures">Voir les fiches avec inscriptions →</a></section><section class="panel"><p class="kicker">Agenda participatif</p><strong>Une rencontre manque&nbsp;?</strong><p>Proposez une rencontre ou signalez une correction. Chaque proposition est relue.</p><a href="#contribuer">Contribuer à l’agenda →</a></section><section class="panel sand"><p class="kicker">Une initiative à part</p><strong>La Hotte littéraire</strong><p>Un projet de l’association, distinct des rencontres de l’agenda.</p><a href="#association">Comprendre l’initiative →</a></section></aside></div></section>'+campaignHome();
+ main.insertAdjacentHTML('beforeend',content);
+ if(optional==='carte')refreshInteractiveMap(es,restoreMap);
+}
+const officialOrigin='https://dedicalivres.fr';
+function legacyOfficialEvent(id){return officialOrigin+'/event.html?id='+encodeURIComponent(id);}
+let publicAddressRequest;
+function choosePublicEventAddress(index,id){
+ const path=index?.schema==='dedi27.adresses/1'&&publicEventId(id)&&Object.hasOwn(index.events||{},id)?index.events[id]:'';
+ return typeof path==='string'&&/^\/evenement\/[a-z0-9-]+\.html$/.test(path)?officialOrigin+path:legacyOfficialEvent(id);
+}
+async function setPublicEventLink(id,link){
+ if(!link||!publicEventId(id))return;
+ try{
+  publicAddressRequest??=fetch('/dedi27/adresses-publiques.json').then(r=>{if(!r.ok)throw Error();return r.json();})
+   .catch(()=>{publicAddressRequest=undefined;return null;});
+  const index=await publicAddressRequest;
+  if(link.isConnected)link.href=choosePublicEventAddress(index,id);
+ }catch{}
+}
+let detailReturn='#agenda';
+async function directDetail(id){
+ const hash='#fiche/'+id;
+ main.innerHTML='<div class="page-head"><a class="back" href="#agenda">← Retour à l’agenda</a><h1>Chargement de la fiche…</h1></div>';
+ try{
+  const r=await fetch('/dedi27/donnees/fiches/'+id.slice(0,2)+'.json');
+  if(location.hash!==hash)return;
+  if(r.status===404){detail(null,id);return;}
+  if(!r.ok)throw Error();
+  const data=await r.json();
+  if(data.schema!=='dedi27.fiches/1')throw Error();
+  const row=data.events?.[id];if(!row||row.id!==id){detail(null,id);return;}
+  const e=translate(row);historical.set(id,e);
+  if(location.hash===hash)detail(e);
+ }catch{if(location.hash===hash)main.innerHTML='<div class="page-head"><a class="back" href="#agenda">← Retour à l’agenda</a><h1>Fiche temporairement indisponible</h1><p>Tu peux consulter sa <a class="text-link" href="https://dedicalivres.fr/event.html?id='+encodeURIComponent(id)+'">version officielle</a>.</p></div>';}
+}
+
+async function mountVisuels(e,sheet){
+ if(!sheet?.isConnected)return;
+ const p=await DediVisuels.afficheAutorisee(e.id);
+ if(!sheet.isConnected)return;
+ const type=norm(e.type||'').toLowerCase();const c=type.includes('dedicace')?'dedicaces':(type.includes('salon')||type.includes('festival'))?'salons-festivals':'autres';
+ const fallback='/assets/event-generic/'+c+'.webp';
+ const side=document.createElement('aside');side.className='col-visuels';side.setAttribute('aria-label','Visuel de la rencontre');
+ const figure=document.createElement('figure');figure.className='illustration-dedi';
+ const img=new Image();img.referrerPolicy='no-referrer';img.decoding='async';
+ const cap=document.createElement('figcaption');
+ function showGeneric(){figure.dataset.imageKind='generic';img.alt='Illustration de catégorie Dédicalivres';cap.textContent='Visuel de catégorie Dédicalivres — pas une affiche officielle.';img.src=fallback;}
+ if(p?.src){figure.className='event-poster';img.alt='Affiche : '+e.title;const a=document.createElement('a');a.href=p.source;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Affiche officielle · '+p.credit;cap.append(a);img.addEventListener('error',()=>{figure.className='illustration-dedi';showGeneric()},{once:true});img.src=p.src;}
+ else if(posterRefs[e.id]){figure.className='event-poster';img.alt='Visuel référencé : '+e.title;cap.textContent='Visuel déjà référencé par Dédicalivres.';img.addEventListener('error',()=>{figure.className='illustration-dedi';showGeneric()},{once:true});img.src=posterRefs[e.id];}
+ else showGeneric();
+ figure.append(img,cap);side.append(figure);sheet.classList.add('has-poster');sheet.append(side);
+}
+
+function detail(e,id){
+ if(!e){main.innerHTML='<div class="page-head"><a class="back" href="#agenda">← Retour à l’agenda</a><h1>Fiche introuvable dans cet agenda</h1>'+(publicEventId(id)?'<p><a class="text-link" href="https://dedicalivres.fr/event.html?id='+encodeURIComponent(id)+'">Chercher cette fiche sur le site actuel</a></p>':'')+'</div>';return;}
+ const back=detailReturn.startsWith('#archives')?'Retour aux archives':detailReturn==='#reperes'?'Retour à Mes repères':detailReturn.startsWith('#autrice-auteur/')?'Retour au portrait':'Retour à l’agenda';
+ main.innerHTML='<div class="page-head"><a class="back" href="'+esc(detailReturn)+'">← '+back+'</a><p class="kicker" style="margin-top:1rem">'+esc(e.type)+'</p><h1>'+esc(e.title)+'</h1></div>'+
+ '<div class="event-sheet"><div class="event-practical"><section class="information"><p class="kicker">Date et lieu</p><h2>'+esc(e.full)+'</h2>'+(e.eventStatus==='cancelled'?'<p role="status"><strong>Événement annulé</strong></p>':e.eventStatus==='rescheduled'?'<p role="status"><strong>Événement reporté</strong></p>':e.eventStatus==='postponed'?'<p role="status"><strong>Événement reporté — date ou durée à confirmer</strong></p>':'')+
+ (e.venue||e.city!=='Commune non renseignée'?'<p class="event-place">'+esc(e.venue||e.city)+'</p>':'')+
+ (e.time?'<p><strong>'+esc(e.time)+'</strong> · heure du lieu</p>':'')+
+ (approximatePoint(e)?'<p class="map-accuracy">Repère sur la carte : commune, pas l’adresse exacte.</p>':pointPrecision[e.id]==='place'?'<p class="map-accuracy">Repère du lieu ou complexe, pas nécessairement son entrée exacte.</p>':'')+
+ (e.id==='af452e13-6b5d-4372-9c38-5caef088accb'?'<p role="status"><strong>Date historique à confirmer :</strong> l’affiche d’origine annonce le 23 octobre 2026 (14 h–19 h), le relevé ultérieur le 30 octobre. Consulte la fiche officielle.</p>':'')+
+ radarDetail(e)+
+ (needsCatalogueText(e)?'<div data-catalogue-text role="status">Chargement des informations complémentaires…</div>':(e.practical?'<p>'+esc(e.practical)+'</p>':'')+(e.description?'<p>'+esc(e.description)+'</p>':''))+
+ (e.old?'<div class="highlight"><b>Horaire modifié</b><br><del>'+esc(e.old)+'</del> → <strong>'+esc(e.time)+'</strong><br><small>Mis à jour le '+esc(e.when)+'</small></div>':'')+
+ '<div class="event-actions"><a class="text-link" data-official-event href="'+esc(e.official)+'" target="_blank" rel="noopener noreferrer">'+(e.sourcePrivee?'Voir la source officielle →':'Voir la fiche officielle →')+'</a>'+
+ bookmarkButton('event',e.id,saved.has(e.id))+'</div>'+bookmarkStatus()+'</section>'+
+ (e.stands&&!candidatureAffichable(e)?(e.deadlineISO&&e.deadlineISO<todayISO?'<section class="information"><p class="kicker">Inscriptions</p><h2>Échéance passée</h2><p>Date limite annoncée : '+esc(e.deadline)+'</p></section>':''):e.stands?'<section class="information"><p class="kicker">Inscriptions</p><h2>'+esc(e.stands)+'</h2><p>Échéance : '+esc(e.deadline)+'</p><p>Vérifiez l’état et le lien d’inscription sur la fiche officielle.</p><a class="text-link" href="#candidatures">Autres salons et candidatures →</a></section>':'')+
+ '</div></div><div class="event-author-links">'+authorLinks(e.id)+'</div>';
+ if(!e.sourcePrivee)setPublicEventLink(e.id,main.querySelector('[data-official-event]'));
+ if(needsCatalogueText(e))appendCatalogueText(e,main.querySelector('[data-catalogue-text]'));
+ mountVisuels(e,main.querySelector('.event-sheet'));
+}
+function candidatureAffichable(e){return Boolean(e.stands&&(!e.deadlineISO||e.deadlineISO>=todayISO)&&e.endISO>=todayISO);}
+function pages(key,id){
+ if(key==='candidatures'){const eligible=events.filter(candidatureAffichable);main.innerHTML='<div class="page-head"><a class="back" href="#agenda">← Retour à l’agenda</a><p class="kicker">Auteurs, autrices et exposants</p><h1>Candidater à un salon</h1><p class="lead">Les échéances d’inscription, séparées des dates de visite.</p></div><div class="cards">'+eligible.map(e=>'<section class="information"><div><p class="kicker">Inscriptions renseignées sur la fiche officielle</p><h2><a href="#fiche/'+e.id+'">'+esc(e.title)+'</a></h2><p>'+esc(e.city)+' · Échéance renseignée : <b>'+esc(e.deadline)+'</b></p><p><a class="text-link" href="'+e.official+'" target="_blank" rel="noopener noreferrer">Vérifier sur la fiche officielle</a></p></div></section>').join('')+'</div>'+(!eligible.length?'<p class="empty">Aucune candidature à afficher pour le moment.</p>':'');return;}
+ if(key==='contribuer'){const e=byId(id);main.innerHTML='<div class="page-head"><a class="back" href="'+(e?'#fiche/'+e.id:'#agenda')+'">← Retour</a><h1>Contribuer à l’agenda</h1><p class="lead">'+(e?'Signaler une correction pour « '+esc(e.title)+' ».':'Il manque une rencontre à l’agenda ? Proposez-la gratuitement.')+'</p></div><section class="information contribution-entry">'+'<h2>'+(e?'Signaler une correction':'Proposer une rencontre')+'</h2><p>'+(e?'La correction peut être signalée depuis la fiche officielle.':'Le formulaire actuel de Dédicalivres s’ouvre sur le site public.')+'</p><a class="primary contribution-form" rel="noreferrer" href="'+(e?'https://dedicalivres.fr/event.html?id='+encodeURIComponent(e.id):'https://dedicalivres.fr/soumettre.html')+'">'+(e?'Ouvrir la fiche officielle':'Ouvrir le formulaire officiel')+'</a></section>';return;}
+ main.innerHTML='<div class="page-head"><a class="back" href="#agenda">← Retour à l’agenda</a><h1>L’association</h1><p class="lead">Dédicalivres rapproche les lecteurs, les autrices et les auteurs autour de rencontres physiques.</p></div><section class="information" aria-labelledby="association-contact"><h2 id="association-contact">Contacter l’association</h2><p>Une question ou une idée pour Dédicalivres ? Écris-nous.</p><a class="text-link" href="mailto:dedicalivres@gmail.com">dedicalivres@gmail.com</a></section><section class="information"><p class="kicker">À part de l’agenda</p><h2>La Hotte littéraire</h2><p>Une initiative distincte présentée au bon endroit, sans fenêtre qui masque la lecture de l’agenda.</p><a class="text-link" href="https://dedicalivres.fr/hotte-noel/">Accéder à la Hotte littéraire →</a></section>';
+}
+let previousProfile='#agenda';
+function route(anchor=true){
+ refreshAgendaDay();
+ const [key,id]=location.hash.slice(1).split('/'); let next=key||'agenda';
+ if(next==='fiche'&&previous==='archives')detailReturn=archiveMonth?'#archives/'+archiveMonth:'#archives';
+ else if(next==='fiche'&&previous==='reperes')detailReturn='#reperes';
+ else if(next==='fiche'&&previous==='autrice-auteur')detailReturn=previousProfile;
+ else if(next==='fiche'&&previous!=='fiche')detailReturn='#agenda';
+ if(next==='demo-reperes')next='reperes';
+ if(next==='autrice-auteur')previousProfile='#autrice-auteur/'+encodeURIComponent(id||'');
+ if(!['agenda','fiche','contribuer','candidatures','association','reperes','autrices-auteurs','autrice-auteur','partenaires','vitrine','archives','livre-or'].includes(next))next='agenda';
+ if(['agenda','candidatures','contribuer','autrices-auteurs','partenaires','archives','association','reperes','livre-or'].includes(next))main.dataset.rubrique=next;else delete main.dataset.rubrique;
+ for(const a of document.querySelectorAll('[data-nav]')) {if(a.dataset.nav===(next==='fiche'?'agenda':next==='vitrine'?'partenaires':next))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}
+ if(next==='agenda'){if(catalogueUnavailable)showCatalogueUnavailable();else home(previous==='fiche'?agendaMapReturn:null);agendaMapReturn=null;}else if(next==='fiche'){const e=byId(id);if(e)detail(e);else if(/^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/.test(id||''))directDetail(id);else detail(null);}else if(next==='reperes')showSaved();else if(next==='livre-or')guestbookPage();else if(next==='autrices-auteurs')authorsPage();else if(next==='autrice-auteur')profile(id);else if(next==='partenaires')partners();else if(next==='vitrine')partnerDetail(id);else if(next==='archives')archivePage(id);else pages(next,id);
+
+ if(next!=='agenda'){
+ }
+ if(anchor && next==='agenda' && previous==='fiche'){
+  const returning=history.state?.dedi27AgendaPosition;
+  const scroll=returning?.scroll??lastScroll,focus=returning?.focus??lastFocus;
+  window.scrollTo(0,scroll);
+  (document.getElementById(focus)||document.querySelector('#results-title'))?.focus({preventScroll:true});
+ }
+ else if(anchor){window.scrollTo(0,0);main.focus({preventScroll:true});}
+ previous=next;
+ document.dispatchEvent(new CustomEvent('dedi27:route-view',{detail:{route:next}}));
+}
+main.addEventListener('input',e=>{if(e.target.id==='author-query'){authorQuery=e.target.value;authorRows(authorQuery);return;}if(e.target.form?.id==='search')draft[e.target.name]=e.target.value});
+main.addEventListener('submit',e=>{e.preventDefault();if(e.target.id==='archive-form'){const month=new FormData(e.target).get('month');if(validArchiveMonth(month)){const hash='#archives/'+month;if(location.hash===hash)loadArchive(month);else location.hash=hash;}return;}if(e.target.id!=='search')return;clearRadarContext();Object.assign(draft,Object.fromEntries(new FormData(e.target)));Object.assign(applied,draft);allShown=12;clearIncomingShare();rememberFilters();home();document.querySelector('#results-title').focus({preventScroll:true});});
+main.addEventListener('click',e=>{
+ const b=e.target.closest('button'),link=e.target.closest('a[href^="#fiche/"]');
+ const standardClick=e.button===0&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey;
+ if(standardClick&&previous==='agenda'&&link){
+  const eventId=link.hash.split('/')[1];
+  lastFocus='open-'+eventId;lastScroll=window.scrollY;
+  const map=optional==='carte'?liveMaps.get(main.querySelector('.map-panel')):null;
+  if(map){const center=map.getCenter();agendaMapReturn={center:[center.lat,center.lng],zoom:map.getZoom(),eventId:link.closest('.leaflet-popup')?eventId:null};}
+  else agendaMapReturn=null;
+  try{
+   history.replaceState({...history.state,dedi27AgendaPosition:{focus:lastFocus,scroll:lastScroll}},'');
+   history.pushState({dedi27DetailFromAgenda:link.hash},'',link.href);
+  }catch{return;}
+  e.preventDefault();nearRequest++;route();return;
+ }
+ if(standardClick&&previous==='fiche'&&e.target.closest('a.back[href="#agenda"]')&&history.state?.dedi27DetailFromAgenda===location.hash){
+  e.preventDefault();history.back();return;
+ }
+ if(b?.hasAttribute('data-share-agenda')){shareAgenda(b);return;}
+ if(b?.dataset.profileJump){const d=document.getElementById(b.dataset.profileJump);const h=d?.matches('h2')?d:d?.querySelector('h2');h?.scrollIntoView({block:'center'});h?.focus({preventScroll:true});return;}
+ if(b?.dataset.marker){const id=b.dataset.marker;activeGroup=activeGroup===id?'':id;
+  if(previous==='autrice-auteur')updateTimeline(location.hash.split('/')[1]);else home();
+  main.querySelector('[data-marker="'+id+'"]')?.focus({preventScroll:true});return;}
+ if(b?.dataset.profileRetry){const slug=location.hash.split('/')[1],period=b.dataset.profileRetry;profileEvents.delete(slug+'|'+period);requestTimeline(slug,period);updateTimeline(slug);main.querySelector(period==='avenir'?'#profile-timeline h2':'#profile-past')?.focus();return;}
+ if(b?.dataset.profilePast){const slug=b.dataset.profilePast;if(timelineOpened.has(slug))timelineOpened.delete(slug);else{timelineOpened.add(slug);requestTimeline(slug,'passes');}updateTimeline(slug);main.querySelector('[data-profile-past]')?.focus();return;}
+ if(b?.dataset.profileMap){const slug=b.dataset.profileMap;profileMapOpen=profileMapOpen===slug?'':slug;updateTimeline(slug);return;}
+ if(b?.hasAttribute('data-archive-retry')&&archiveRetry!==null){loadArchive(archiveMonth,archiveRetry);return;}
+ if(b?.hasAttribute('data-archive-more')&&archiveNext!==null){loadArchive(archiveMonth,archiveNext);return;}
+ if(b?.dataset.month){const m=calendarMonth||(todayISO||'2026-12-01').slice(0,7);const d=civil(m+'-01');d.setUTCMonth(d.getUTCMonth()+Number(b.dataset.month));const month=iso(d).slice(0,7);if(strictAgendaDate(month+'-01'))calendarMonth=month;home();main.querySelector('[data-month="'+b.dataset.month+'"]')?.focus({preventScroll:true});return;}
+ if(b?.dataset.dateDay){const day=strictAgendaDate(b.dataset.dateDay);if(!day)return;
+  calendarDay=calendarDay===day?'':day;
+  if(calendarDay){calendarMonth=day.slice(0,7);applied.week=false;draft.week=false;rememberFilters();}
+  clearIncomingShare();allShown=12;home();main.querySelector('[data-date-day="'+b.dataset.dateDay+'"]')?.focus({preventScroll:true});return;}
+ if(b?.hasAttribute('data-clear-day')){calendarDay='';clearIncomingShare();allShown=12;home();main.querySelector('#results-title')?.focus({preventScroll:true});return;}
+ if(b?.hasAttribute('data-guest-dismiss')){
+  b.closest('[data-guest-invite]').hidden=true;
+  main.querySelector('[data-bookmark-id]')?.focus();return;
+ }
+ if(b?.dataset.bookmarkId){toggleBookmark(b);return;}
+ if(b?.dataset.quick==='more'){const previousCount=allShown;allShown+=12;home();main.querySelectorAll('.card h3 a')[previousCount]?.focus();return;}
+ if(b?.dataset.quick==='near'){near();return;}
+ if(b?.dataset.quick==='near-all'){
+  calendarDay='';calendarMonth='';draft={q:'',type:'',area:'',week:false};Object.assign(applied,draft);allShown=12;
+  clearIncomingShare();rememberFilters();home();main.querySelector('#results-title')?.focus();return;
+ }
+ if(b?.dataset.quick==='clear-radar'){clearRadarContext();allShown=12;home();main.querySelector('#results-title')?.focus();return;}
+ if(b?.dataset.quick==='clear-near'){nearRequest++;nearbyDistances=null;nearbyMessage='';localRadarSuggestion=null;home();main.querySelector('[data-quick="near"]').focus({preventScroll:true});return;}
+ if(b?.hasAttribute('data-close-agenda-map')){
+  optional='';agendaMapReturn=null;home();
+  const toggle=main.querySelector('[data-view="carte"]');toggle?.focus({preventScroll:true});toggle?.scrollIntoView({block:'nearest'});
+  return;
+ }
+ if(b?.dataset.view){
+  const key=b.dataset.view;optional=optional===key?'':key;
+  home();
+  const panel=optional==='carte'?main.querySelector('.agenda-map-open'):null;
+  if(panel){panel.focus({preventScroll:true});panel.scrollIntoView({block:'start'});}
+  else main.querySelector('[data-view="'+key+'"]')?.focus({preventScroll:true});
+  return;
+ }
+ if(b?.dataset.quick){const key=b.dataset.quick;if(key==='salon'||key==='reset')clearRadarContext();if(key==='week'){draft.week=!applied.week;if(draft.week)calendarDay='';}if(key==='salon')draft.type=applied.type==='Salon'?'':'Salon';
+ if(key==='reset'){calendarDay='';calendarMonth='';draft={q:'',type:'',area:'',week:false};nearbyDistances=null;nearbyMessage='';nearRequest++;}Object.assign(applied,draft);allShown=12;clearIncomingShare();rememberFilters();home();(main.querySelector('[data-quick="'+key+'"]')||main.querySelector('input')).focus({preventScroll:true});}
+});
+document.querySelector('.skip').addEventListener('click',e=>{e.preventDefault();main.focus()});
+
+
+let allShown=12;
+let todayISO='';
+const civilLong=new Intl.DateTimeFormat('fr-FR',{dateStyle:'full',timeZone:'UTC'});
+const civilBrief=new Intl.DateTimeFormat('fr-FR',{dateStyle:'medium',timeZone:'UTC'});
+const monthShort=new Intl.DateTimeFormat('fr-FR',{month:'short',timeZone:'UTC'});
+const countryNames={FR:'France',BE:'Belgique',CH:'Suisse',LU:'Luxembourg',MC:'Monaco'};
+const civil=iso=>new Date(iso+'T12:00:00Z');
+const iso=d=>d.toISOString().slice(0,10);
+function parisAgendaDay(now=new Date()){
+ const parts=new Intl.DateTimeFormat('fr-FR',{timeZone:'Europe/Paris',day:'2-digit',month:'2-digit',year:'numeric'}).formatToParts(now);
+ const part=key=>parts.find(x=>x.type===key)?.value||'';
+ return part('year')+'-'+part('month')+'-'+part('day');
+}
+function refreshAgendaDay(){
+ const next=parisAgendaDay();
+ if(next===todayISO)return;
+ todayISO=next;
+ const [sat,sun]=aroundWeekend(next);
+ for(const e of events)e.week=e.startISO<=sun&&e.endISO>=sat;
+}
+function catalogueStatus(asOf,count,now=new Date(),cached=false){
+ const received=new Date(asOf);
+ if(!Number.isFinite(received.getTime()))return 'Date du relevé indisponible. Vérifie la fiche officielle avant tout déplacement.';
+ const moment=new Intl.DateTimeFormat('fr-FR',{dateStyle:'short',timeStyle:'short',timeZone:'Europe/Paris'}).format(received);
+ const stale=now-received>=86400000;
+ const prefix=cached?'Copie hors connexion':'Copie locale · catalogue non actualisé en direct';
+ return prefix+' · relevé du '+moment+' (Paris) · '+count+' rencontre'+(count===1?'':'s')+' dans le relevé.'+
+ (cached||stale?' Vérifie la fiche officielle avant tout déplacement.':'');
+}
+function aroundWeekend(today){
+ const d=civil(today), wd=d.getUTCDay();
+ const s=new Date(d), e=new Date(d);
+ s.setUTCDate(d.getUTCDate()+(wd===0?0:6-wd));e.setTime(s.getTime()+86400000);
+ return [iso(s),iso(wd===0?s:e)];
+}
+function translate(r) {
+ const d=civil(r.date),end=civil(r.end);
+ const type=['Salon','Festival','Dédicace','Rencontre','Autre'].includes(r.type)?r.type:'Autre';
+ const [sat,sun]=aroundWeekend(todayISO);
+ const registration=r.registration?'Informations d’inscription disponibles':'';
+ const area=r.country==='FR'? (canonicalTerritory(r.area)||'France') : (countryNames[r.country]||r.area||'Autre territoire');
+ delete points[r.id];delete pointPrecision[r.id];
+ const geo=radarAPI?.registryPoint(r,{localities,verifiedEvents:verifiedEventPoints,catalogueAsOf:registryAsOf},catalogueSnapshotAsOf);
+ if(geo?.point){points[r.id]=geo.point;pointPrecision[r.id]=geo.precision==='commune'?'locality':geo.precision;}
+
+ const title=r.id==='4c291070-eb2e-418d-8ed0-24b9f3bfb11b'&&r.title==='Salon "Le Plumes du Ponant"'?'Salon « Les Plumes du Ponant »':r.title;
+ return {id:r.id,startISO:r.date,endISO:r.end,title,type,city:r.town||'Commune non renseignée',area,country:r.country,rawArea:canonicalTerritory(r.area),
+   venue:r.venue||'',
+   time:r.time?r.time.replace(':',' h '):'',practical:r.practical||'',visite:'Sur l’agenda public',day:d.getUTCDate(),month:monthShort.format(d),
+   full:r.date===r.end?civilLong.format(d):civilBrief.format(d)+' → '+civilBrief.format(end),
+   week:r.date<=sun&&r.end>=sat,stands:registration,
+   deadlineISO:r.registrationEnd||'',
+   deadline:r.registrationEnd?civilBrief.format(civil(r.registrationEnd)):'Non renseignée',
+   description:r.description||'',detail:'Cet aperçu reprend les champs publics structurés. Pour les informations complémentaires et les éventuels changements, ouvre la fiche officielle.',
+   eventStatus:r.eventStatus||"scheduled",sourcePrivee:false,official:legacyOfficialEvent(r.id)};
+}
+function territories(value){
+ const areas=new Set(events.flatMap(e=>[e.area,countryNames[e.country],...(['Bruxelles-Capitale','Genève'].includes(e.rawArea)?[e.rawArea]:[])]).filter(Boolean));
+ if(value)areas.add(value);
+ return options([['','Tous les territoires'],...[...areas].sort((a,b)=>a.localeCompare(b,'fr')).map(v=>[v,esc(v)])],value);
+}
+const publicEventId=id=>typeof id==='string'&&/^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/.test(id);
+function parsePublicCatalogue(data,now=new Date()){
+ if(data?.schema!=='dedi27.live/1'||typeof data.asOf!=='string'||!Number.isFinite(Date.parse(data.asOf))||
+    Date.parse(data.asOf)>now.getTime()+300000||!strictAgendaDate(data.today)||!strictAgendaDate(data.from)||
+    !strictAgendaDate(data.before)||data.from>=data.before||
+    !Array.isArray(data.events)||!data.events.length||data.events.length>10000)throw Error('Catalogue invalide');
+ const ids=new Set();
+ const events=data.events.map(row=>{
+  if(!publicEventId(row?.id)||ids.has(row.id)||typeof row.title!=='string'||!row.title.trim()||row.title.length>500||
+     !strictAgendaDate(row.date)||!strictAgendaDate(row.end)||row.end<row.date||
+     !['FR','BE','CH','LU','MC'].includes(row.country)||!shareTypes.has(row.type)||
+     typeof row.area!=='string'||typeof row.town!=='string'||typeof row.registration!=='boolean')throw Error('Rencontre invalide');
+  if(row.point!==undefined&&(!Array.isArray(row.point)||row.point.length!==2||!row.point.every(Number.isFinite)||
+     Math.abs(row.point[0])>90||Math.abs(row.point[1])>180))throw Error('Position invalide');
+  ids.add(row.id);
+  const {id,title,type,area,country,town,date,end,registration,point}=row;
+  const publicText=(v,n)=>typeof v==='string'&&v.trim().length<=n?v.trim():'';
+  const venue=publicText(row.venue,250), practical=publicText(row.practical,350), description=publicText(row.description,10000);
+  const time=typeof row.time==='string'&&/^([01]\d|2[0-3]):[0-5]\d$/.test(row.time)?row.time:'';
+
+  return {id,title,type,area,country,town,date,end,registration,...(point?{point}:{}),...(venue?{venue}:{}),...(time?{time}:{}),...(practical?{practical}:{}),...(description?{description}:{}),...(row.eventStatus==='rescheduled'?{eventStatus:'rescheduled'}:{}),
+   ...(row.registration===true&&strictAgendaDate(row.registrationEnd)?{registrationEnd:row.registrationEnd}:{})};
+ });
+ return {asOf:data.asOf,events};
+}
+let catalogueTextDeferred=false,catalogueSnapshotAsOf='',catalogueDetailRequest=null;
+function needsCatalogueText(e){return catalogueTextDeferred&&events.includes(e);}
+async function appendCatalogueText(e,box){
+ if(!box||!box.isConnected)return;
+ try{
+  const snapshot=catalogueSnapshotAsOf;
+  catalogueDetailRequest??=fetch('/dedi27/catalogue-public.json',{cache:'no-store'}).then(async response=>{
+   if(!response.ok)throw Error('Catalogue complet indisponible');
+   const doc=parsePublicCatalogue(await response.json());
+   if(doc.asOf!==snapshot)throw Error('Relevés différents');
+   return new Map(doc.events.map(row=>[row.id,row]));
+  }).catch(error=>{catalogueDetailRequest=null;throw error;});
+  const rows=await catalogueDetailRequest;
+  if(!box.isConnected||snapshot!==catalogueSnapshotAsOf)return;
+  const row=rows.get(e.id);
+  if(!row||row.date!==e.startISO||row.end!==e.endISO||(row.venue||'')!==e.venue)throw Error('Fiche modifiée');
+  const paragraphs=[row.practical,row.description].filter(Boolean).map(text=>{const p=document.createElement('p');p.textContent=text;return p;});
+  box.replaceChildren(...paragraphs);box.removeAttribute('role');
+ }catch{
+  if(box.isConnected)box.textContent='Informations complémentaires momentanément indisponibles. Consulte la fiche officielle ci-dessous.';
+ }
+}
+let catalogueUnavailable=false;
+function showCatalogueUnavailable(){
+ main.replaceChildren(homeHero);
+ main.insertAdjacentHTML('beforeend','<div class="page-head"><h2>Agenda indisponible</h2><p>Le catalogue à venir n’a pas pu être chargé. Les archives se consultent séparément.</p><button class="primary" type="button" id="retry-load">Réessayer</button> <a class="text-link" href="#archives">Consulter les archives 2026</a></div>');
+ main.querySelector('#retry-load').onclick=loadCatalogue;
+}
+async function loadCatalogue(){
+ const localityLoad=loadLocalities();
+ const status=document.querySelector('#catalogue-origin');
+ todayISO=parisAgendaDay();
+ if(false && 'serviceWorker' in navigator&&isSecureContext){
+  try{
+   await navigator.serviceWorker.register('./accueil-sw.js');await navigator.serviceWorker.ready;
+   if(!navigator.serviceWorker.controller)await new Promise(resolve=>{
+    const t=setTimeout(resolve,750);navigator.serviceWorker.addEventListener('controllerchange',()=>{clearTimeout(t);resolve()},{once:true});
+   });
+  }catch{}
+ }
+ try{
+  let response,doc,deferred=false;
+  try{
+   response=await fetch('/dedi27/catalogue-index.json',{cache:'no-store'});if(!response.ok)throw Error();
+   const index=await response.json();if(index.schema!=='dedi27.index/1')throw Error('Index invalide');
+   doc=parsePublicCatalogue({...index,schema:'dedi27.live/1'});deferred=true;
+  }catch{
+   response=await fetch('/dedi27/catalogue-public.json',{cache:'no-store'});if(!response.ok)throw Error();
+   doc=parsePublicCatalogue(await response.json());
+  }
+  catalogueTextDeferred=deferred;catalogueSnapshotAsOf=doc.asOf;catalogueDetailRequest=null;
+  const blended=[...doc.events].sort((a,b)=>a.date.localeCompare(b.date));
+  await localityLoad;
+  catalogueUnavailable=false;
+  const verifiedPosters=await Promise.all(blended.map(async row=>[row.id,await DediVisuels.afficheAutorisee(row.id)]));
+  for(const key of Object.keys(posterRefs))delete posterRefs[key];
+  for(const [id,p] of verifiedPosters)if(p)posterRefs[id]=p.src;
+  events.splice(0,events.length,...blended.map(translate));
+  const cached=response.headers.get('X-DEDI27-Origine')==='cache';
+  status.dataset.cache=cached?'1':'0';
+  status.textContent=catalogueStatus(doc.asOf,doc.events.length,new Date(),cached);
+  ready=true;route(false);loadDiscovery();
+ }catch{
+  status.dataset.cache='1';
+  if(ready&&events.length){
+   status.textContent='Actualisation indisponible. Le dernier relevé vérifié reste affiché. Consulte la fiche officielle avant de te déplacer.';
+   return;
+  }
+  status.textContent='Agenda public indisponible : aucun relevé exploitable.';
+  catalogueUnavailable=true;ready=true;route(false);loadDiscovery();
+ }
+}
+// Preserve the indexable canonical territorial anchors, while normal visitor clicks
+// enter the unified agenda with the chosen territory and keep all filters usable.
+document.querySelector('section[aria-labelledby="seo-regions"]')?.addEventListener('click',ev=>{
+ const a=ev.target.closest('a[href]');
+ if(!a||ev.defaultPrevented||ev.button!==0||ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.altKey)return;
+ const path=new URL(a.href,location.href).pathname;
+ if(!/^\/evenements-litteraires-[a-z-]+(?:\.html)?$/.test(path))return;
+ const label=a.textContent.trim();
+ const area=label==='Bruxelles'?'Bruxelles-Capitale':canonicalTerritory(label);
+ if(!area)return;
+ ev.preventDefault();
+ location.assign(agendaShareUrl({q:'',area,type:'',week:false},''));
+});
+bindPrefs();window.addEventListener('hashchange',()=>{nearRequest++;if(ready)route()});loadCatalogue();
+},{once:true});
+</script></body></html>

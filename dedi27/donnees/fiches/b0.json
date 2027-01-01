@@ -1,0 +1,118 @@
+{
+  "events": {
+    "b02efd7f-77ac-4027-961e-b33f940cdeb3": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2027-05-27",
+      "description": "Festival jeunesse et BD, anniversaire des 40 ans. L’organisateur donne carte blanche à des invités pour choisir deux ouvrages ; programme et noms à venir. OpaleBD distingue journées scolaires jeudi-vendredi 9–17 h, et ouverture samedi-dimanche 10–19 h (à confirmer auprès de l’organisateur).\n\nLieu : Quasar et salle des fêtes, centre-ville, Cherbourg-en-Cotentin",
+      "end": "2027-05-30",
+      "id": "b02efd7f-77ac-4027-961e-b33f940cdeb3",
+      "registration": false,
+      "title": "Festival du Livre de jeunesse et de bande dessinée de Cherbourg-en-Cotentin – 40e édition",
+      "town": "Cherbourg-en-Cotentin",
+      "type": "Festival",
+      "venue": "Quasar et salle des fêtes, centre-ville, Cherbourg-en-Cotentin"
+    },
+    "b03e2e01-4904-4e6f-8d9a-5b63e8d7f994": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-24",
+      "description": "Je présenterai mon nouveau roman, un feel good Le Temps du Lotus à l'espace culturel Leclerc de Quimperlé de 10h à 18h",
+      "end": "2026-10-24",
+      "id": "b03e2e01-4904-4e6f-8d9a-5b63e8d7f994",
+      "point": [
+        47.8558,
+        -3.5586
+      ],
+      "registration": false,
+      "title": "Dédicace du Temps du Lotus",
+      "town": "Quimperlé",
+      "type": "Dédicace"
+    },
+    "b0637d02-a77e-45ee-bc8b-4266d808c22d": {
+      "area": "Vaud",
+      "country": "CH",
+      "date": "2027-01-16",
+      "description": "Vernissage du livre La saison haute d’Alice Kübler, à 15 h.\n\nLieu : Librairie Basta! Chauderon, rue du Petit-Rocher 4, 1003 Lausanne\n\nHoraire annoncé : 15:00",
+      "end": "2027-01-16",
+      "id": "b0637d02-a77e-45ee-bc8b-4266d808c22d",
+      "point": [
+        46.5243072509766,
+        6.62618112564087
+      ],
+      "registration": false,
+      "time": "15:00",
+      "title": "Rencontre avec Alice Kübler – La saison haute",
+      "town": "Lausanne",
+      "type": "Autre",
+      "venue": "Librairie Basta! Chauderon, rue du Petit-Rocher 4, 1003 Lausanne"
+    },
+    "b08b76d9-f8db-4f1b-b2e5-018747b31043": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Mercredi 4 novembre 2026 de 19 h à 21 h, rencontre autour de « Demeure » avec Diglee à la librairie Les Nouveautés, 45 bis rue du Faubourg-du-Temple, 75010 Paris. La fiche événement individuelle Librest indique 19 h–21 h, tandis que le résumé mensuel mentionne 18 h–21 h dans sa description : retenir l’horaire de la fiche individuelle et recontrôler auprès de la librairie en cas de doute.",
+      "end": "2026-11-04",
+      "id": "b08b76d9-f8db-4f1b-b2e5-018747b31043",
+      "point": [
+        48.869458,
+        2.369158
+      ],
+      "registration": false,
+      "title": "Rencontre avec Diglee — Demeure",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "b0a432a5-9292-4c90-a53f-88f505a3dc1d": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2027-01-29",
+      "description": "25e Festival de la Biographie sur le thème Le biographe et la part d’imaginaire, sous la co-présidence de Brigitte Fossey et Jessica L. Nelson. Rencontres, débats, lectures, projections et dédicaces. Vendredi 29 janvier de 14 h à 19 h, samedi 30 et dimanche 31 de 10 h à 19 h. Entrée libre. Programme détaillé annoncé mi-janvier.\n\nLieu : Carré d’Art – Jean Bousquet, 16 place de la Maison Carrée, 30000 Nîmes",
+      "end": "2027-01-31",
+      "id": "b0a432a5-9292-4c90-a53f-88f505a3dc1d",
+      "point": [
+        43.838113,
+        4.35543
+      ],
+      "practical": "Entrée libre",
+      "registration": false,
+      "title": "Festival de la Biographie – 25e édition",
+      "town": "Nîmes",
+      "type": "Festival",
+      "venue": "Carré d’Art – Jean Bousquet, 16 place de la Maison Carrée, 30000 Nîmes"
+    },
+    "b0a7b6cb-708e-40c2-a8ec-e8087e578cba": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-10-17",
+      "description": "Rencontre/dédicace avec Bertrand Crapez le 17/10/2026 à la P'tite Boutique des Horreurs au 53 rue des Ferronniers 59500 Douai",
+      "end": "2026-10-17",
+      "id": "b0a7b6cb-708e-40c2-a8ec-e8087e578cba",
+      "point": [
+        50.379896,
+        3.094897
+      ],
+      "registration": false,
+      "title": "Rencontre/dédicace Bertrand Crapez",
+      "town": "Douai",
+      "type": "Dédicace"
+    },
+    "b0f916ad-e5f9-493b-80e9-7f05e7e7d55c": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-11-06",
+      "description": "L'auteur ondrais Jean-Michel Brunel nous invite à découvrir son roman historique, \"Il faut sauver Bayonne\". A travers, une intrigue mêlant aventure, histoire et fiction, il nous transporte au XVIIe siècle et fait revivre Bayonne et ses environs à l'époque du Roi-Soleil.\n\nUne soirée pour découvrir l'univers de son roman et échanger avec l'auteur, suivie d'une séance de dédicaces.\n\nAccès libre. Adultes.",
+      "end": "2026-11-06",
+      "id": "b0f916ad-e5f9-493b-80e9-7f05e7e7d55c",
+      "point": [
+        43.5624,
+        -1.4581
+      ],
+      "registration": false,
+      "title": "Présentation du livre \"Il faut sauver Bayonne \"",
+      "town": "Ondres",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

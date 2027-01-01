@@ -1,0 +1,82 @@
+{
+  "events": {
+    "22086f2d-1274-49ee-86e1-da3b01f2fc19": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-09-23",
+      "description": "Bonjour,\nJuste ce petit commentaire pour vous informer que je serai en dédicace demain matin, jour de marché, devant la librairie/tabac/presse de Samoëns.\nJe me ferai un plaisir de partager  mon dernier roman, La conjecture des hirondelles, avec les lecteurs.\nJe vous laisse ce lien vers mon dossier de presse : http://cdh.soratu.fr/dossierdepresse.html\nainsi qu'un aperçu en audio-livre illustré : https://www.youtube.com/watch?v=rc73gTijvsE\n\nBien à vous\nThierry Lefebvre\n\n",
+      "end": "2026-09-23",
+      "id": "22086f2d-1274-49ee-86e1-da3b01f2fc19",
+      "point": [
+        46.0762,
+        6.7553
+      ],
+      "registration": false,
+      "title": "Thierry Lefebvre en dédicace à Samoëns",
+      "town": "Samoëns",
+      "type": "Dédicace"
+    },
+    "2237a006-5be0-4643-b608-c3c8b868f0c3": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-28",
+      "description": "J'aurai le plaisir de dédicacer les livres que j'ai écrits et illustrés.\nCette séance aura lieu de 10h à 15h à la Médiathèque de Milly la Forêt (91490)\n43 rue Langlois\nLa médiathèque se trouve derrière l'Office de Tourisme - accès par le parc du Moustier",
+      "end": "2026-11-28",
+      "id": "2237a006-5be0-4643-b608-c3c8b868f0c3",
+      "point": [
+        48.401704,
+        2.458279
+      ],
+      "registration": false,
+      "title": "Séance de dédicaces",
+      "town": "Milly-la-Forêt",
+      "type": "Dédicace"
+    },
+    "225a2ba1-1b13-421a-9221-4cf923c6fa1e": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-09-29",
+      "description": "Rencontre Francois Henri Désérable & Lilia Hassaine",
+      "end": "2026-09-29",
+      "id": "225a2ba1-1b13-421a-9221-4cf923c6fa1e",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "Ouverture du Salon du livre",
+      "town": "Senlis",
+      "type": "Salon"
+    },
+    "22609688-bb64-41c4-9eca-0292787fb1e7": {
+      "area": "Monaco",
+      "country": "MC",
+      "date": "2026-09-05",
+      "description": "Le Salon International du Livre de Monaco ouvrira à nouveau ses portes au Grimaldi Forum. Ce lieu deviendra une cité des mots où se croiseront romanciers, essayistes, scientifiques, historiens, penseurs et amoureux de littérature,",
+      "end": "2026-09-06",
+      "id": "22609688-bb64-41c4-9eca-0292787fb1e7",
+      "point": [
+        43.7310164,
+        7.4209592
+      ],
+      "registration": false,
+      "title": "Salon International du Livre de Monaco 2026: 5-6 septembre Grimaldi Forum",
+      "town": "Monaco",
+      "type": "Salon"
+    },
+    "22a6915c-17a3-473d-9d06-6e10c6e2c259": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-10-16",
+      "description": "Pour leur 20e édition, les Entretiens de Bibracte-Morvan offriront un moment privilégié de réflexion collective, de débats et de création pour inviter à interroger ce qui nous relie aux territoires que nous traversons, façonnons ou imaginons, à travers les récits de paysages.\n\nVendredi : Conférence, table ronde, rencontres et soirée conviviale à la Maison du Beuvray, Centre culturel Marcel Corneloup.\n\nÀ partir de 13h30 : accueil à la Maison du Beuvray \nComptoir éphémère tenu par la librairie autunoise La Promesse de l’Aube\n\n14h00 : mot d’accueil et introduction par l’équipe du Grand Site de France\n\n14h30-16h00 :  L’invention du paysage comme nouveau regard sur le monde, conférence de Jean-Marc Besse\nPhilosophe et historien du paysage, Jean-Marc Besse est directeur de recherche au CNRS (lab",
+      "end": "2026-10-17",
+      "id": "22a6915c-17a3-473d-9d06-6e10c6e2c259",
+      "point": [
+        46.919,
+        4.0928
+      ],
+      "registration": false,
+      "title": "20e entretiens de Bibracte : récits de paysages.",
+      "town": "Saint-Léger-sous-Beuvray",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

@@ -1,0 +1,134 @@
+{
+  "events": {
+    "8c1911f6-a27c-4e65-bce5-eb01f5dfe345": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-12",
+      "description": "François-Henri Désérable présente son roman « Le Palais » (Gallimard), une histoire dans l'univers du vin, lors d'une rencontre en librairie.\n\nDate : 12/11/2026 ; horaire : 19 h à 21 h.\nLieu : Le Chat se livre, 19 rue de Campo-Formio, 75013 Paris.\nVisuel : photographie d'ambiance sous licence Unsplash, NON officielle et sans lien avec l'affiche de l'événement.",
+      "end": "2026-11-12",
+      "id": "8c1911f6-a27c-4e65-bce5-eb01f5dfe345",
+      "point": [
+        48.834619,
+        2.359656
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec François-Henri Désérable — Le Palais",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "8c372db1-f1be-459a-b0cd-6c1da98332c6": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-03",
+      "description": "Rencontre et dédicace avec Laureline Amanieux autour du beau livre bilingue Le Domaine des Étangs, réalisé avec la photographe Charlotte de Rosnay (Albin Michel). Horaire à confirmer auprès de la librairie.\n\nLieu : Librairie Maruani, 171 boulevard Vincent Auriol, 75013 Paris",
+      "end": "2027-02-03",
+      "id": "8c372db1-f1be-459a-b0cd-6c1da98332c6",
+      "point": [
+        48.831989,
+        2.360313
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Laureline Amanieux – Le Domaine des Étangs",
+      "town": "Paris",
+      "type": "Dédicace",
+      "venue": "Librairie Maruani, 171 boulevard Vincent Auriol, 75013 Paris"
+    },
+    "8c3e7966-ba27-4c29-bf74-91ef3bfbdfcf": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Un ouvrage inédit sur les sabotages et les saboteurs pendant la Seconde Guerre mondiale. Le barrage d’Éguzon a constitué un enjeu stratégique majeur durant la Seconde Guerre mondiale. Les lignes électriques issues de cet ouvrage centenaire alimentaient alors la Région parisienne et une grande partie du Grand Ouest, mais aussi les premières lignes ferroviaires électrifiées, notamment les liaisons Paris Limoges et Paris Le Mans. Conscients de son importance stratégique, les Britanniques souhaitaient son bombardement. Des équipes venues d’outre-Manche, avec le soutien actif de la Résistance locale, vont mettre en œuvre des opérations groupées de sabotages particulièrement audacieuses et inédites en France. Ce livre met en avant un épisode méconnu de l'Histoire.",
+      "end": "2026-10-03",
+      "id": "8c3e7966-ba27-4c29-bf74-91ef3bfbdfcf",
+      "point": [
+        47.253,
+        1.6672
+      ],
+      "registration": false,
+      "title": "Séance de dédicace Jean-Luc Stiver",
+      "town": "Chabris",
+      "type": "Dédicace"
+    },
+    "8c42c0b4-06f1-4cea-867f-e3364ac48ab2": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2027-02-19",
+      "description": "13e rendez-vous consacré aux arts du livre : 72 exposants professionnels annoncés, autour de la reliure, du papier, de l'illustration et de la gravure. Le thème 2027 associe magie et cartes ; conférences participatives et stages associés. Billetterie organisateur : pass 1 jour 13 € sur place, 2 jours 23 €, 3 jours 29 € ; tarifs réduits en ligne selon billet.\n\nLieu : Salle de la Closerie, route de Méron, 49260 Montreuil-Bellay",
+      "end": "2027-02-21",
+      "id": "8c42c0b4-06f1-4cea-867f-e3364ac48ab2",
+      "registration": false,
+      "title": "Salon Anima Libri 2027",
+      "town": "Montreuil-Bellay",
+      "type": "Salon",
+      "venue": "Salle de la Closerie, route de Méron, 49260 Montreuil-Bellay"
+    },
+    "8c66fc26-c927-4a2e-be3e-5fb5e5489d34": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-16",
+      "description": "Rencontre autour des livres Les Trois Sœurs ne sont plus à l'abri de Milena Csergo et Ophélie, j'étais un récit de Milène Tournier (éditions Théâtrales). Date et heure affichées : 16/11/2026 à 19 h 30. Lieu annoncé : Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris. Horaire de fin et modalités d'inscription non confirmés sauf indication contraire.",
+      "end": "2026-11-16",
+      "id": "8c66fc26-c927-4a2e-be3e-5fb5e5489d34",
+      "point": [
+        48.8742788,
+        2.3896709
+      ],
+      "registration": false,
+      "title": "Rencontre avec Milena Csergo et Milène Tournier — Écritures théâtrales",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "8c6c569e-00cb-4005-b73d-c2de2d266162": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-10-24",
+      "description": "Deuxième édition du salon consacré au roman policier et à la romance, avec rencontres et dédicaces, dans les salles Anne-Sylvestre et Maria-Estampe à Puygouzon, près d’Albi. Édition relatée par la presse locale après le salon.",
+      "end": "2026-10-25",
+      "id": "8c6c569e-00cb-4005-b73d-c2de2d266162",
+      "point": [
+        43.89216,
+        2.17008
+      ],
+      "registration": false,
+      "title": "Passionnément Livres",
+      "town": "Puygouzon",
+      "type": "Salon"
+    },
+    "8c7b1b68-ba49-4da9-9144-8ba18a9e89de": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-01-21",
+      "description": "Rencontre avec Peter Szendy autour de Conspirer. Éthique et politique de la respiration (La Découverte). Réservation recommandée auprès de la librairie ; heure de fin et tarif non précisés.\n\nLieu : Librairie L’Œil Cacodylate, 31 rue Auguste-Comte, 69002 Lyon\n\nHoraire annoncé : 19:15",
+      "end": "2027-01-21",
+      "id": "8c7b1b68-ba49-4da9-9144-8ba18a9e89de",
+      "point": [
+        45.75343,
+        4.830475
+      ],
+      "practical": "Réservation recommandée par courriel",
+      "registration": false,
+      "time": "19:15",
+      "title": "Rencontre avec Peter Szendy – Conspirer",
+      "town": "Lyon",
+      "type": "Autre",
+      "venue": "Librairie L’Œil Cacodylate, 31 rue Auguste-Comte, 69002 Lyon"
+    },
+    "8ce07ec0-9746-4df3-997b-67242ea45bf6": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-07",
+      "description": "Samedi 7 novembre 2026, à la médiathèque de La Bouëxière : atelier « Le pays des rêves » avec l’autrice-illustratrice Rosalinde Bonnet, de 10 h 30 à 11 h 30, sur inscription et à partir de 4 ans, suivi d’une vente-dédicace de 11 h 30 à 12 h 30. Organisé dans le cadre des Rencontres Auteurs et Illustrateurs du réseau des médiathèques de Liffré-Cormier Communauté. Réservation de l’atelier auprès de la médiathèque : 02 99 62 67 43. Source : programme officiel 2026 du réseau.",
+      "end": "2026-11-07",
+      "id": "8ce07ec0-9746-4df3-997b-67242ea45bf6",
+      "point": [
+        48.18475,
+        -1.439743
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Rosalinde Bonnet — La Bouëxière",
+      "town": "La Bouëxière",
+      "type": "Rencontre"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

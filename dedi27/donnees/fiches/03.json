@@ -1,0 +1,69 @@
+{
+  "events": {
+    "03a0b85f-3286-4f39-ac11-85159af19f12": {
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "date": "2027-01-23",
+      "description": "François Emmanuel présente La Relation Chavín et échange avec le libraire Sami El-Hage. Entrée libre, à 12 h.\n\nLieu : Maison CFC, 14 place des Martyrs, 1000 Bruxelles\n\nHoraire annoncé : 12:00",
+      "end": "2027-01-23",
+      "id": "03a0b85f-3286-4f39-ac11-85159af19f12",
+      "practical": "Gratuit",
+      "registration": false,
+      "time": "12:00",
+      "title": "Rencontre avec François Emmanuel – La Relation Chavín",
+      "town": "Bruxelles",
+      "type": "Autre",
+      "venue": "Maison CFC, 14 place des Martyrs, 1000 Bruxelles"
+    },
+    "03e43a30-b2ab-45cb-a9ea-f7ed6ccea5f8": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-04-03",
+      "description": "Salon jeunesse et familial sur le thème de l’eau, avec onze auteurs et illustrateurs annoncés, travaux d’élèves, contes, ateliers et jeux. Accès libre. Créneaux 9 h 30–12 h 30 et 14–17 h.\n\nLieu : Salle Mistral, rue des Compagnons, 13310 Saint-Martin-de-Crau\n\nHoraire annoncé : 09:30–12:30 et 14:00–17:00",
+      "end": "2027-04-03",
+      "id": "03e43a30-b2ab-45cb-a9ea-f7ed6ccea5f8",
+      "registration": false,
+      "time": "09:30",
+      "title": "Salon du livre jeunesse – 25e édition",
+      "town": "Saint-Martin-de-Crau",
+      "type": "Salon",
+      "venue": "Salle Mistral, rue des Compagnons, 13310 Saint-Martin-de-Crau"
+    },
+    "03f20386-3f43-49c3-8fa1-627d1ccf4a2c": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-04-02",
+      "description": "13e festival BD, avec Félix Delep et David Sala, autour des 250 ans de Casterman. Le vendredi 2 avril, rencontres et masterclass gratuites sur inscription au cinéma Pathé d’Annecy ; les 3 et 4 avril, salon et dédicaces à Sévrier. Tarifs salon : moins de 12 ans gratuit, 12–18 ans 1 €, adulte 4 €, pass deux jours 6 €. Deux albums personnels maximum par personne et par jour.\n\nLieu : Salon au Complexe d’Animation, 2000 route d’Albertville, 74320 Sévrier ; vendredi au cinéma Pathé Annecy\n\nHoraire annoncé : Vendredi 10 h 30–17 h 30 (Annecy) ; samedi 10 h–19 h ; dimanche 10 h–18 h (Sévrier)",
+      "end": "2027-04-04",
+      "id": "03f20386-3f43-49c3-8fa1-627d1ccf4a2c",
+      "point": [
+        45.864409,
+        6.139989
+      ],
+      "practical": "Vendredi gratuit sur inscription ; salon 0/1/4 €, pass 6 €. ; Vendredi inscription requise ; règlement dédicaces et quotas sur site. ; Salon accessible, parking PMR, coupe-file et gratuité accompagnant selon conditions.",
+      "registration": false,
+      "time": "Vendredi 10 h 30–17 h 30 (Annecy) ; samedi 10 h–19 h ; dimanche 10 h–18 h (Sévrier)",
+      "title": "Festival Sévrier BD – 13e édition",
+      "town": "Sévrier",
+      "type": "Festival",
+      "venue": "Salon au Complexe d’Animation, 2000 route d’Albertville, 74320 Sévrier ; vendredi au cinéma Pathé Annecy"
+    },
+    "03f49d91-b9bf-4afd-9c6d-2267599091b7": {
+      "area": "Provence-Alpes-Côte d'Azur",
+      "country": "FR",
+      "date": "2026-11-20",
+      "description": "29e Fête du Livre du Var, vendredi 20, samedi 21 et dimanche 22 novembre 2026, 10h-19h, Palais Neptune, place Besagne, 83000 Toulon. Environ 350 auteurs, débats, conférences, rencontres, dédicaces, ateliers et Prix des lecteurs du Var. Président d'honneur Sylvain Tesson ; invités notamment Christophe Ono-dit-Biot, Richard Malka, Annick Cojean et Norbert Tafzi. Gulf Stream éditeur annonce Ariel Holzl. Entrée libre. Sources : Département du Var (programme officiel 2026), fetedulivreduvar.fr et visuel éditeur. Point carte approximatif (centre de Toulon).",
+      "end": "2026-11-22",
+      "id": "03f49d91-b9bf-4afd-9c6d-2267599091b7",
+      "point": [
+        43.125,
+        5.934
+      ],
+      "registration": false,
+      "title": "29e Fête du Livre du Var — Toulon",
+      "town": "Toulon",
+      "type": "Salon"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

@@ -1,0 +1,69 @@
+{
+  "events": {
+    "bba2bff2-ef46-4a76-9c42-0057a48e573d": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-11-24",
+      "description": "Jean-Christophe Rufin en rencontre et dédicace pour « La Folie Sainte-Hélène » (Les enquêtes d’Aurel le consul), mardi 24 novembre 2026 de 17 h à 19 h à la librairie Les Volcans, 80 boulevard François-Mitterrand, 63000 Clermont-Ferrand.\n\nCrédit visuel : Claude Truong-Ngoc — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Source : https://commons.wikimedia.org/wiki/File:Jean-Christophe_Rufin_par_Claude_Truong-Ngoc_juin_2013.jpg. Portrait de Jean-Christophe Rufin en juin 2013 ; document d'archive ne représentant pas cette rencontre. Aucun recadrage ni modification du fichier source.",
+      "end": "2026-11-24",
+      "id": "bba2bff2-ef46-4a76-9c42-0057a48e573d",
+      "point": [
+        45.777,
+        3.087
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace de Jean-Christophe Rufin – Les Volcans",
+      "town": "Clermont-Ferrand",
+      "type": "Dédicace"
+    },
+    "bbb48872-cf1f-4b46-88e4-162dfd2b6189": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2027-02-11",
+      "description": "Rencontre avec Hervé Hamon à l’occasion de la parution de son roman Trajectoire de l’électron libre, à partir de 18 h 45.\n\nLieu : Librairie La Boîte à livres, 19 rue Nationale, 37000 Tours\n\nHoraire annoncé : 18:45",
+      "end": "2027-02-11",
+      "id": "bbb48872-cf1f-4b46-88e4-162dfd2b6189",
+      "point": [
+        47.39499,
+        0.686755
+      ],
+      "registration": false,
+      "time": "18:45",
+      "title": "Rencontre avec Hervé Hamon – Trajectoire de l’électron libre",
+      "town": "Tours",
+      "type": "Autre",
+      "venue": "Librairie La Boîte à livres, 19 rue Nationale, 37000 Tours"
+    },
+    "bbc7235e-f71f-407d-b66b-8a1ab38dd9cf": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "L’association 56 boulevard du livre organise un salon du livre le samedi 14 novembre 2026, de 10 h à 19 h, dans la Galerie Lanester.\nUne vingtaine d’auteurs seront présents pour rencontrer les lecteurs et faire découvrir leurs ouvrages.\nAu programme : des auteurs aux univers variés, avec des romans policiers, des romans, des livres jeunesse, de la poésie, des romans historiques, de la fantasy et bien d’autres découvertes littéraires.\nDES ANIMATIONS TOUT AU LONG DE LA JOURNÉE\nCette édition sera ponctuée d’animations gratuites ouvertes aux visiteurs, pour faire de la littérature une expérience vivante, créative et ludique.\n 1/ Une Detective Party dans les allées de la galerie\nUn mystérieux manuscrit ancien a disparu… Les visiteurs sont invités à mener l’enquête ! Grâce à une feuille de route remise sur le salon, ils devront parcourir les allées de la galerie pour découvrir des indices affichés sur les vitrines de 10 boutiques participantes et tenter de démasquer le voleur parmi les auteurs présents. Une enquête grandeur nature qui mêlera observation, déduction et découverte. (Des chocolats seront offerts à ceux qui découvriront l’identité du mystérieux voleur)\n2/ Des ateliers et des contes dans une boutique vacante\nUne boutique vacante accueillera également plusieurs rendez-vous :\n•\tDe 11 h à 12 h : un atelier créatif proposé par Cultura (création de marque page).\n•\tDe 14 h à 15 h : un atelier d’aquarelle animé par Pierre Varési.\n•\tÀ 16 h : un moment de contes avec Jean-Marc Derouen.\nUN RENDEZ-VOUS POUR TOUS LES CURIEUX\nQue l’on soit passionné de lecture, amateur de découvertes ou simplement en quête d’une sortie originale, ce salon du livre sera l’occasion de rencontrer des auteurs, d’échanger autour de leurs ouvrages et de partager un moment convivial en famille ou entre amis.\nRendez-vous le samedi 14 novembre 2026, de 10 h à 19 h, à la Galerie Lanester.\n\n\n",
+      "end": "2026-11-14",
+      "id": "bbc7235e-f71f-407d-b66b-8a1ab38dd9cf",
+      "point": [
+        47.7639726,
+        -3.3444489
+      ],
+      "registration": false,
+      "title": "Salon du livre de la Galerie Lanester",
+      "town": "Lanester",
+      "type": "Salon"
+    },
+    "bb723a30-5951-489e-b7ac-6e99bb1ffb5e": {
+      "id": "bb723a30-5951-489e-b7ac-6e99bb1ffb5e",
+      "title": "Rencontre Rima Hassan — Palestine errante",
+      "type": "Autre",
+      "area": "Île-de-France",
+      "country": "FR",
+      "town": "Paris",
+      "date": "2027-01-21",
+      "end": "2027-01-21",
+      "description": "Rencontre autour de l’ouvrage Palestine errante (La Fabrique). Début 19h30. Fin, conditions d’accès et séance de signature non précisées.\n\nLieu : Librairie Le Pied à Terre, 9 rue Custine, 75018 Paris\n\nHoraire annoncé : 19:30",
+      "registration": false,
+      "venue": "Librairie Le Pied à Terre, 9 rue Custine, 75018 Paris",
+      "time": "19:30"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

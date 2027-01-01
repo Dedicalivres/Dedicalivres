@@ -1,0 +1,71 @@
+{
+  "events": {
+    "8d56c457-b740-42fd-bb6b-a8ded69345d6": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-12-30",
+      "description": "Dédicace du livre de pâtisserie Empreintes avec Jessica Prealpato, de 18h à 20h.\n\nLieu : Librairie café Les Caractères, 15–17 rue du Maréchal Bosquet, 40000 Mont-de-Marsan\n\nHoraire annoncé : 18:00",
+      "end": "2026-12-30",
+      "id": "8d56c457-b740-42fd-bb6b-a8ded69345d6",
+      "point": [
+        43.889091,
+        -0.504643
+      ],
+      "registration": false,
+      "time": "18:00",
+      "title": "Dédicace de Jessica Prealpato – Empreintes",
+      "town": "Mont-de-Marsan",
+      "type": "Dédicace",
+      "venue": "Librairie café Les Caractères, 15–17 rue du Maréchal Bosquet, 40000 Mont-de-Marsan"
+    },
+    "8d9c21c1-f4ba-4ae4-b500-cef412ae1b53": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-24",
+      "description": "Premier tome d'une nouvelle série ancrée en Bretagne, qui met en scène Ariane Caradec, une journaliste au caractère bien trempé. La disparition de candidates au concours de Miss Bretagne l'engage dans une enquête policière où les femmes jouent leur rôle à tous les niveaux !",
+      "end": "2026-07-24",
+      "id": "8d9c21c1-f4ba-4ae4-b500-cef412ae1b53",
+      "point": [
+        47.8674,
+        -4.2174
+      ],
+      "registration": false,
+      "title": "Dédicace de Anne-Sophie Cloarec",
+      "town": "Pont-l'Abbé",
+      "type": "Dédicace"
+    },
+    "8dbeec83-ed09-42c5-90bf-7b18d00062d5": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-11-18",
+      "description": "EXplorations",
+      "end": "2026-11-18",
+      "id": "8dbeec83-ed09-42c5-90bf-7b18d00062d5",
+      "point": [
+        43.6007,
+        1.4328
+      ],
+      "registration": false,
+      "title": "Rencontre avec l’auteur et illustrateur Laurent Moreau",
+      "town": "Toulouse",
+      "type": "Dédicace"
+    },
+    "8dd456a4-58a0-40e2-9aae-2a11bd9a2cc0": {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-19",
+      "description": "Laurent Bonneau échange autour de ses bandes dessinées, puis dédicace ses ouvrages à la bibliothèque Flora Tristan, 1 place d’Armagnac. De 16 h à 18 h. Entrée libre, dès 15 ans.\n\nSource : Bibliothèques de Bordeaux (Licence Ouverte 2.0). Visuel : Laurent Bonneau.",
+      "end": "2026-12-19",
+      "id": "8dd456a4-58a0-40e2-9aae-2a11bd9a2cc0",
+      "point": [
+        44.821274,
+        -0.550768
+      ],
+      "registration": false,
+      "title": "Rencontre BD et dédicace avec Laurent Bonneau",
+      "town": "Bordeaux",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

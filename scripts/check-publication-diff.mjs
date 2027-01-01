@@ -131,11 +131,13 @@ try {
 }
 
 
+const {enabled,publication}=await import('./dedi27-publication.mjs');
+const exactDedi27=enabled()?await publication('verify'):new Set();
 const changed =
   new Set([
     ...command([
       "diff",
-      "--name-only",
+      "--name-only", "--no-renames", "HEAD",
     ]),
 
     ...command([
@@ -301,7 +303,7 @@ if (changed.has(progressiveManifestPath)) {
 const deleted =
   command([
     "diff",
-    "--diff-filter=D",
+    "--diff-filter=D", "--no-renames", "HEAD",
     "--name-only",
   ]);
 
@@ -438,7 +440,7 @@ const unexpected =
     ...changed,
   ].filter(
     (path) =>
-      !allowed(path)
+      !allowed(path) && !exactDedi27.has(path)
   );
 
 

@@ -1,0 +1,82 @@
+{
+  "events": {
+    "f8079d2b-d928-4830-8b1f-3715807707cf": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-10-18",
+      "description": "La Bibliothèque Pour Tous de Jullouville ouvrira la nouvelle saison des rencontres-entretiens 2026-2027, le DIMANCHE 18 OCTOBRE 2026 à 15H, avec Hugo BORIS, écrivain, lauréat de nombreux prix, parrain des rencontres littéraires de la bibliothèque. \n\nIl en a été le 1er invité en 2022 et sera le 27e. Il nous parlera de l'ensemble de son oeuvre et en particulier de son nouvel ouvrage paru en 2026 aux éditions l'Iconoclaste : \" Regarde moi tomber mon amour\" : l'histoire d'un secouriste de haute montagne, aguerri et passionné pour qui tout va basculer à la suite d'un sauvetage qui tourne mal. L'entretien sera mené par Yves Bourget et sera suivi d'une séance de dédicace et d'un moment d'échange autour d'un verre.\n\nIl est  prudent de réserver jusqu'au 17 octobre au 06 16 51 15 76.\n\nL’Invitée du m",
+      "end": "2026-10-18",
+      "id": "f8079d2b-d928-4830-8b1f-3715807707cf",
+      "point": [
+        48.7627,
+        -1.5291
+      ],
+      "registration": false,
+      "title": "Rencontre, entretien et dédicace avec Hugo Boris",
+      "town": "Jullouville",
+      "type": "Dédicace"
+    },
+    "f86542d2-28e0-455c-8eeb-2d227285d6f7": {
+      "area": "Luxembourg",
+      "country": "LU",
+      "date": "2027-01-12",
+      "description": "Lecture d’extraits des deux romans Qui mourra verra et Et si… ? de Jean-Michel Gaudron dans les Mardis littéraires. Réservation obligatoire auprès de la bibliothèque (bibliotheque-events@vdl.lu).\n\nLieu : Cercle Cité, auditoire Henri Beck, rue Genistre, 1623 Luxembourg\n\nHoraire annoncé : 18:30–19:30",
+      "end": "2027-01-12",
+      "id": "f86542d2-28e0-455c-8eeb-2d227285d6f7",
+      "registration": false,
+      "time": "18:30",
+      "title": "Rencontre avec Jean-Michel Gaudron – Mardis littéraires",
+      "town": "Luxembourg",
+      "type": "Autre",
+      "venue": "Cercle Cité, auditoire Henri Beck, rue Genistre, 1623 Luxembourg"
+    },
+    "f8790660-fcc5-465a-b202-b7b6998c60cd": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-06-13",
+      "description": "ℰ́𝓋ℯ́𝓃ℯ𝓂ℯ𝓃𝓉 𝒹ℯ́𝒹𝒾𝒸𝒶𝒸ℯ 𝒶̀ 𝓁𝒶 𝓁𝒾𝒃𝓇𝒶𝒾𝓇𝒾ℯ/𝓈𝒶𝓁ℴ𝓃 𝒹ℯ 𝓉𝒽ℯ́ « ℒℯ 𝒱ℴ𝓁 𝒟𝓮𝓈 ℳℴ𝓉𝓈 » !\n\n🤎 La librairie/salon de thé Le Vol des Mots a le plaisir d’accueillir Claire Dust, à l’occasion de la sortie de son dernier roman « Pink Demon », publié chez Éditions LL.\n\n📚 Avec Pink Démon, Claire Dust nous plonge dans un univers envoûtant mêlant touches d’humour, mystère sombre et émotions intenses. Véritable coup de cœur de nombreuses lectrices de la librairie.\n\n🖋️ Authentique, passionnée et toujours ravie d’échanger avec ses lecteurs, Claire Dust sera présente tout l’après-midi pour partager les coulisses de son écriture, discuter de ses univers et dédicacer sa dernière sortie.\n\n🫖 Thés parfumés, douceurs maison et ambiance chaleureuse : tout est réuni pour une belle journée littéraire placée sous le signe de l’émotion, de la créativité et des belles rencontres.\n\n📍 Rendez-vous le samedi 13 juin, de 14h00 à 18h00\n54 rue Paul Machy, 59240 Dunkerque\n\nENTRÉE LIBRE\n\n#dedicace #hautsdefrance #romancebooks #romantasy #dunkerque",
+      "end": "2026-06-13",
+      "id": "f8790660-fcc5-465a-b202-b7b6998c60cd",
+      "point": [
+        51.0183,
+        2.3431
+      ],
+      "registration": false,
+      "title": "Dédicace Claire Dust",
+      "town": "Dunkerque",
+      "type": "Dédicace"
+    },
+    "f8a314eb-c572-4fa5-81a1-04cfbcd1ed64": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-10-13",
+      "description": "Johana Gustawson autrice de romans policiers sera présente de 16h à 19h à la librairie.\nIl y a un débat à 17h30 venez !\nLe parking aussi.\nLe salon sera au sein même de l'espace culturel. \nVenez ! 😀",
+      "end": "2026-10-13",
+      "id": "f8a314eb-c572-4fa5-81a1-04cfbcd1ed64",
+      "point": [
+        49.3833,
+        1.0909
+      ],
+      "registration": false,
+      "title": "Johana Gustawson en dédicace",
+      "town": "Saint-Étienne-du-Rouvray",
+      "type": "Dédicace"
+    },
+    "f8a6dd0e-bc46-4984-905b-490504077a43": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2027-02-06",
+      "end": "2027-02-07",
+      "id": "f8a6dd0e-bc46-4984-905b-490504077a43",
+      "point": [
+        50.5773,
+        2.6969
+      ],
+      "registration": false,
+      "title": "Salon du Livre et de la BD de La Couture",
+      "town": "La Couture",
+      "type": "Salon"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

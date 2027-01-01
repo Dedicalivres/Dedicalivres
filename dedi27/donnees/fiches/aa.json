@@ -1,0 +1,239 @@
+{
+  "events": {
+    "aa03ebb9-8756-442f-b619-9373be72756a": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2027-03-24",
+      "description": "Rencontre avec Julien Jeusette autour de Claustropolis (La Fabrique), essai examinant les espaces clos modernes, l’isolement vis-à-vis du dehors et leurs liens avec la crise écologique. Le rendez-vous est annoncé par l’éditeur ; conditions d’accès à confirmer auprès de la librairie.\n\nLieu : Librairie La Confiserie, 12 rue du Pont del Pa, 81800 Rabastens\n\nHoraire annoncé : 18 h 30",
+      "end": "2027-03-24",
+      "id": "aa03ebb9-8756-442f-b619-9373be72756a",
+      "point": [
+        43.820859,
+        1.724676
+      ],
+      "registration": false,
+      "time": "18 h 30",
+      "title": "Rencontre avec Julien Jeusette – Claustropolis",
+      "town": "Rabastens",
+      "type": "Autre",
+      "venue": "Librairie La Confiserie, 12 rue du Pont del Pa, 81800 Rabastens"
+    },
+    "aa254494-8b3a-438c-b837-5ddb374f4e49": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-11-28",
+      "description": "Lieu : Festival du livre de la mer et des océans. Adresse : Salle Agora<br/>Salle Agora - Allée Robert Badinter<br>30240 Le Grau-du-Roi",
+      "end": "2026-11-29",
+      "id": "aa254494-8b3a-438c-b837-5ddb374f4e49",
+      "point": [
+        43.5149,
+        4.1704
+      ],
+      "registration": false,
+      "title": "Festival du livre de la mer et des océans",
+      "town": "Le Grau-du-Roi",
+      "type": "Festival"
+    },
+    "aa31ddb0-cdc3-4f76-ad0b-9e52d05d53be": {
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "date": "2027-02-17",
+      "description": "Présentation du premier roman avec l'éditrice Sophie Bogaert, puis lecture et dédicaces. Entrée libre.\n\nLieu : Maison CFC, 14 place des Martyrs, 1000 Bruxelles\n\nHoraire annoncé : 19:00",
+      "end": "2027-02-17",
+      "id": "aa31ddb0-cdc3-4f76-ad0b-9e52d05d53be",
+      "point": [
+        50.8514679170815,
+        4.35662341144954
+      ],
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre et dédicace avec Sarah Pialeprat – Sabines",
+      "town": "Bruxelles",
+      "type": "Dédicace",
+      "venue": "Maison CFC, 14 place des Martyrs, 1000 Bruxelles"
+    },
+    "aa3246eb-9868-44d3-9cc0-03af21040810": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-11-13",
+      "description": "Séance de dédicaces avec Serena Giuliano autour de son roman « Volare », vendredi 13 novembre 2026 de 16 h 30 à 18 h, à la médiathèque Les Halles, 1 rue de la République, 57380 Faulquemont. Vente de livres sur place par la librairie Hisler ; paiement par carte bancaire uniquement.\n\nCrédit visuel : Zdrii — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Source : https://commons.wikimedia.org/wiki/File:Serena_Giuliano.jpg. Serena Giuliano en dédicace en 2020 ; photographie d'archive, différente de la séance de 2026. Aucun recadrage ni modification du fichier source.",
+      "end": "2026-11-13",
+      "id": "aa3246eb-9868-44d3-9cc0-03af21040810",
+      "point": [
+        49.046,
+        6.597
+      ],
+      "registration": false,
+      "title": "Dédicace et rencontre de Serena Giuliano – Faulquemont",
+      "town": "Faulquemont",
+      "type": "Dédicace"
+    },
+    "aa42e6a6-e9fd-42ca-93c6-3b5500cb9607": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-10-24",
+      "description": "Secrets d’Ovalie (Passiflore)\n\nQu’est-ce qu’une ville de rugby ? Un clocher au-dessus d’un stade, un bistrot à côté d’un vestiaire, un prénom pour un fleuve, un surnom pour une mascotte, un pastis pour une mêlée.\nDans ce recueil tendre et vachard, mordant et poétique, chaque ville est croquée à pleines dents comme un sandwich de troisième mi-temps : Agen, Béziers, Bayonne, Castres, Toulouse, Montauban ou Vannes — autant de territoires de combat et d’amitié.\nIci, les auteurs revisitent avec humour, affection et irrévérence le folklore ovale : les supporters deviennent des philosophes du PMU, les mascottes des figures mythologiques. C’est tout un pays qui est évoqué, un Sud qui déborde du Sud, où l’on parle rugby.",
+      "end": "2026-10-24",
+      "id": "aa42e6a6-e9fd-42ca-93c6-3b5500cb9607",
+      "point": [
+        43.3219,
+        -0.3435
+      ],
+      "registration": false,
+      "title": "Les dédicaces du Parvis - Jean-Michel Cormary et Jean-Michel Lafon",
+      "town": "Pau",
+      "type": "Dédicace"
+    },
+    "aa503615-808c-44e0-86cf-e7f704e2ffcf": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-31",
+      "description": "Le Festival Livre & Mer est une manifestation qui permet au public de rencontrer des auteurs d'ouvrages consacrés à l’univers maritime : romanciers, scientifiques, historiens, artistes, auteurs de livres jeunesse, de bandes dessinées, marins... \nOutre cette grande librairie, le Festival propose :\n    Des rencontres littéraires\n    Des expositions artistiques\n    Des conférences illustrées\n    Des animations très variées : concours, quiz...\n    Des animations pour les enfants et les scolaires\nEntièrement conçu par un équipage de bénévoles, l'entrée au Festival Livre et Mer est gratuit.\nCet évènement a obtenu le label 400 ans de la Marine.",
+      "end": "2026-11-01",
+      "id": "aa503615-808c-44e0-86cf-e7f704e2ffcf",
+      "point": [
+        47.8977,
+        -3.8993
+      ],
+      "registration": false,
+      "title": "FESTIVAL LIVR ET MER",
+      "town": "Concarneau",
+      "type": "Festival"
+    },
+    "aa6549a1-ac91-4529-b5be-7f5974a30805": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-07-18",
+      "description": "Salon du livre et des arts à La Rochelle invite les amoureux des mots et des formes à un rendez-vous enchanteur au bord de l’océan Atlantique. Cet événement hybride, alliant littérature et expressions artistiques, transforme la vibrante cité rochelais en un écrin dédié à la création.\n\nAu cœur de La Rochelle, le salon déploie ses stands regorgeant d’ouvrages neufs et rares, de romans captivants aux essais profonds, en passant par la poésie et la jeunesse. Les visiteurs croisent des auteurs locaux et nationaux, participent à des échanges intimes, des ateliers d’écriture ou des démonstrations artistiques où la plume dialogue avec le pinceau. L’atmosphère marine et lumineuse de La Rochelle infuse chaque moment, rendant l’expérience unique.\n\nPlus qu’une simple foire, ce salon du livre et des arts valorise les talents émergents et les maisons d’édition indépendantes, tout en tissant des liens entre disciplines. Peintures, sculptures et illustrations côtoient les livres, offrant une vision plurielle de la culture. Gratuit et familial, il s’adresse aux lecteurs voraces comme aux curieux flânant dans les ruelles historiques.\n\nSalon du livre et des arts La Rochelle incarne l’esprit rochelais : ouverture, créativité et partage. Un rendez-vous annuel qui brille par sa qualité et sa proximité, renforçant le rayonnement littéraire de la Charente-Maritime.",
+      "end": "2026-07-19",
+      "id": "aa6549a1-ac91-4529-b5be-7f5974a30805",
+      "point": [
+        46.159732,
+        -1.1515951
+      ],
+      "registration": false,
+      "title": "Salon du livre et des arts à La Rochelle",
+      "town": "La Rochelle",
+      "type": "Salon"
+    },
+    "aa813c42-5223-4271-8cc5-43c7752bbbe5": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-08-30",
+      "description": "Bonjour Chères autrices et Chers auteurs, \nPour information, le salon du livre créé par Annick et Simon en 2007 se tiendra à Allevard les Bains (38580) le 30 août 2026, à La Pléiade.\nVenez nombreux.",
+      "end": "2026-08-30",
+      "id": "aa813c42-5223-4271-8cc5-43c7752bbbe5",
+      "point": [
+        45.3776,
+        6.1189
+      ],
+      "registration": false,
+      "title": "Salon du livre d’Allevard",
+      "town": "Allevard",
+      "type": "Salon"
+    },
+    "aa83f7e6-a165-4bbf-b7b3-f51e55b9e4e0": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-03-05",
+      "description": "Festival de poésie et de musique consacré au rock. Vendredi 5 mars à 20 h 30, rencontre avec Denez Prigent, poésie et Lou Reed ; samedi 6 mars à 20 h 30, hommage à David Bowie ; dimanche 7 mars à 17 h 30, lectures et créations autour d’Hubert-Félix Thiéfaine. Prévente via HelloAsso.\n\nLieu : Salle de spectacle L’Ellipse, 9 rue de Kerdiaoulig, 29350 Moëlan-sur-Mer\n\nHoraire annoncé : 20:30",
+      "end": "2027-03-07",
+      "id": "aa83f7e6-a165-4bbf-b7b3-f51e55b9e4e0",
+      "point": [
+        47.810459,
+        -3.62939
+      ],
+      "practical": "Prévente HelloAsso proposée",
+      "registration": false,
+      "time": "20:30",
+      "title": "Festival de la Parole Poétique Sémaphore – 22e édition",
+      "town": "Moëlan-sur-Mer",
+      "type": "Festival",
+      "venue": "Salle de spectacle L’Ellipse, 9 rue de Kerdiaoulig, 29350 Moëlan-sur-Mer"
+    },
+    "aab86c9a-870f-4784-9f74-6f3286677343": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-08-30",
+      "description": "Dimanche 30 août 2026 à Chanceaux-près-Loches. La 30e édition de « La Forêt des Livres ». Entrée gratuite. Venez nombreux rencontrer vos auteurs préférés !",
+      "end": "2026-08-30",
+      "id": "aab86c9a-870f-4784-9f74-6f3286677343",
+      "point": [
+        47.1392,
+        0.947
+      ],
+      "registration": false,
+      "title": "La Forêt des Livres chez Gonzague Saint Bris - 30 août 2026",
+      "town": "Chanceaux-près-Loches",
+      "type": "Salon"
+    },
+    "aabfdea9-f804-4b78-9de0-a4d05a8b1c11": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2027-04-03",
+      "description": "Salon BD du 3 avril 2027, avec rencontres et dédicaces, expositions et animations. Horaires et gratuité indiqués par la fiche mise à jour par l’organisation sur OpaleBD ; Raoul Douglas y annonce sa présence.\n\nLieu : Centre culturel Mine 2 Culture, 66 rue Émile Zola, 62590 Oignies\n\nHoraire annoncé : 10 h–12 h et 14 h–18 h",
+      "end": "2027-04-03",
+      "id": "aabfdea9-f804-4b78-9de0-a4d05a8b1c11",
+      "point": [
+        50.47231,
+        3.000805
+      ],
+      "practical": "Gratuit",
+      "registration": false,
+      "time": "10 h–12 h et 14 h–18 h",
+      "title": "Bulles2 Oignies",
+      "town": "Oignies",
+      "type": "Festival",
+      "venue": "Centre culturel Mine 2 Culture, 66 rue Émile Zola, 62590 Oignies"
+    },
+    "aac705d7-7f40-4e9d-ae41-69a32aa3a063": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-08-12",
+      "description": "Ancienne professeure de lettres devenue autrice, Mireille Grosjean entretient un lien profond avec la Normandie et l'histoire de Trouville-sur-Mer. Ses recueils de nouvelles, inspirés de faits réels, du patrimoine normand et des personnages qui ont marqué la région, constituent une invitation à redécouvrir ces terres sous un regard littéraire et intime. Le mercredi 12 août, de 11 h à 13 h, elle sera présente à la boutique de l'Office de Tourisme pour dédicacer ses ouvrages, disponibles à la vente sur place.\n\nInfos pratiques\n\n- Date : mercredi 12 août\n- Horaires : 11 h – 13 h\n- Lieu : boutique de l'Office de Tourisme, 32 boulevard Fernand-Moureaux, Trouville-sur-Mer",
+      "end": "2026-08-12",
+      "id": "aac705d7-7f40-4e9d-ae41-69a32aa3a063",
+      "point": [
+        49.3726,
+        0.1034
+      ],
+      "registration": false,
+      "title": "Dédicace — Mireille Grosjean",
+      "town": "Trouville-sur-Mer",
+      "type": "Dédicace"
+    },
+    "aad22ca8-1b42-440e-b2a4-6aadb938be49": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-05",
+      "description": "Venez rencontrer Clara Hérault en dédicace au Jardin de la plage à Biarritz le mercredi 5 août de 11h à 13h puis de 15h à 18h à l'occasion de la 13e édition de l'événement, Le Camion qui livre.",
+      "end": "2026-08-05",
+      "id": "aad22ca8-1b42-440e-b2a4-6aadb938be49",
+      "point": [
+        43.4709,
+        -1.5557
+      ],
+      "registration": false,
+      "title": "Clara HÃ©raut en dÃ©dicace - Biarritz",
+      "town": "Biarritz",
+      "type": "Dédicace"
+    },
+    "aadd7245-d51c-42a1-b266-4c2806f43380": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-20",
+      "description": "Salon littéraire avec conférences, tables rondes d'auteurs, concert, spectacle, visite théâtralisée, exposition. Pour la découverte des auteurs locaux et nationaux en relation avec le thème du Voyage et les oeuvres de Marcelle Tinayre. Sur 3 jours, le Festival Femmes en Livres se propose de rendre hommage à Marcelle Tinayre, une autrice de la Belle Epoque, de renommée internationale et qui est rattachée à Saint-Trojan et à Oléron. Autrice à succès, elle fût à l'origine du Prix Femina. Certains de ses romans parlent d'Oléron en détail.",
+      "end": "2026-09-20",
+      "id": "aadd7245-d51c-42a1-b266-4c2806f43380",
+      "point": [
+        45.832,
+        -1.2226
+      ],
+      "registration": false,
+      "title": "Festival du Livre \"Femmes en Livres\"",
+      "town": "Saint-Trojan-les-Bains",
+      "type": "Festival"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

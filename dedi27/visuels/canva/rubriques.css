@@ -1,0 +1,44 @@
+:is(main[data-rubrique]:not([data-rubrique="partenaires"]) > .page-head,main[data-rubrique="partenaires"] > .partner-rencontres,.dpw-partner-hero.d27-rubrique) {
+ --rub-bg:#f0e2ed;--rub-text:#341c39;--rub-sub:#5b3a5a;--rub-link:#5b316d;--rub-line:#d8c0d8;
+ --rub-accent:#a65432;--rub-wash:.29;--rub-grain:.18;
+ background:var(--rub-bg);color:var(--rub-text);position:relative;isolation:isolate;
+ border:1px solid var(--rub-line);border-radius:16px;padding:clamp(18px,3vw,34px);
+ margin:12px 0 20px;overflow:hidden;
+}
+html[data-tone="night"] :is(main[data-rubrique]:not([data-rubrique="partenaires"]) > .page-head,main[data-rubrique="partenaires"] > .partner-rencontres,.dpw-partner-hero.d27-rubrique) {
+ --rub-bg:#31203e;--rub-text:#fbf0fb;--rub-sub:#efdee9;--rub-link:#eed1ff;--rub-line:#61486a;
+ --rub-accent:#dc9a75;--rub-wash:.29;--rub-grain:.18;
+}
+:is(main[data-rubrique]:not([data-rubrique="partenaires"]) > .page-head,main[data-rubrique="partenaires"] > .partner-rencontres,.dpw-partner-hero.d27-rubrique)::before,:is(main[data-rubrique]:not([data-rubrique="partenaires"]) > .page-head,main[data-rubrique="partenaires"] > .partner-rencontres,.dpw-partner-hero.d27-rubrique)::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1}
+:is(main[data-rubrique]:not([data-rubrique="partenaires"]) > .page-head,main[data-rubrique="partenaires"] > .partner-rencontres,.dpw-partner-hero.d27-rubrique)::before{
+ background:url(/dedi27/visuels/canva/texture-d13123d5243e.png) right 47% / clamp(195px,48vw,560px) auto no-repeat;opacity:var(--rub-wash);
+ -webkit-mask-image:radial-gradient(ellipse 52% 106% at 100% 48%,#000 0%,#000a 38%,#0004 61%,transparent 87%);
+ mask-image:radial-gradient(ellipse 52% 106% at 100% 48%,#000 0%,#000a 38%,#0004 61%,transparent 87%);
+}
+:is(main[data-rubrique]:not([data-rubrique="partenaires"]) > .page-head,main[data-rubrique="partenaires"] > .partner-rencontres,.dpw-partner-hero.d27-rubrique)::after{background:url(/dedi27/visuels/canva/texture-5ec22ca853e1.svg) 0 0 / 160px 160px repeat;mix-blend-mode:soft-light;opacity:var(--rub-grain)}
+:is(main[data-rubrique]:not([data-rubrique="partenaires"]) > .page-head,main[data-rubrique="partenaires"] > .partner-rencontres,.dpw-partner-hero.d27-rubrique) h1{color:var(--rub-text);text-wrap:balance;overflow-wrap:break-word}
+:is(main[data-rubrique]:not([data-rubrique="partenaires"]) > .page-head,main[data-rubrique="partenaires"] > .partner-rencontres,.dpw-partner-hero.d27-rubrique) :is(p,.lead,.kicker){color:var(--rub-sub)}
+:is(main[data-rubrique]:not([data-rubrique="partenaires"]) > .page-head,main[data-rubrique="partenaires"] > .partner-rencontres,.dpw-partner-hero.d27-rubrique) .back{color:var(--rub-link);text-decoration-color:var(--rub-accent);margin-bottom:.55rem}
+:is(main[data-rubrique]:not([data-rubrique="partenaires"]) > .page-head,main[data-rubrique="partenaires"] > .partner-rencontres,.dpw-partner-hero.d27-rubrique) .back:focus-visible{outline:2px solid var(--rub-link);outline-offset:3px}
+main[data-rubrique="partenaires"]>.partner-rencontres:has(.canva-table){
+ display:grid;grid-template-columns:minmax(0,1fr) clamp(106px,21vw,184px);align-items:center;
+ gap:clamp(12px,3vw,28px);
+}
+/* Le passe-partout crème fait partie de l’export Canva. Ne montrer qu’une carte. */
+main[data-rubrique="partenaires"] .partner-rencontres>.canva-table{
+ width:100%;margin:0;justify-self:end;clip-path:inset(5.2% round 11.5%);
+}
+main[data-rubrique="partenaires"] .partner-rencontres>.page-head{margin:0;min-width:0}
+main[data-rubrique="autrices-auteurs"] .author-search{color:var(--ink);font-weight:750}
+@media(max-width:600px){
+ :is(main[data-rubrique]:not([data-rubrique="partenaires"]) > .page-head,main[data-rubrique="partenaires"] > .partner-rencontres,.dpw-partner-hero.d27-rubrique){margin:9px 0 16px;padding:15px}
+ :is(main[data-rubrique]:not([data-rubrique="partenaires"]) > .page-head,main[data-rubrique="partenaires"] > .partner-rencontres,.dpw-partner-hero.d27-rubrique)::before{background-size:clamp(150px,58vw,340px) auto;background-position:right 19%;opacity:calc(var(--rub-wash)*.8)}
+ main[data-rubrique="partenaires"]>.partner-rencontres:has(.canva-table){grid-template-columns:minmax(0,1fr)}
+ main[data-rubrique="partenaires"] .partner-rencontres>.canva-table{width:min(120px,100%);justify-self:start}
+}
+html[data-contrast="1"] :is(main[data-rubrique]:not([data-rubrique="partenaires"]) > .page-head,main[data-rubrique="partenaires"] > .partner-rencontres,.dpw-partner-hero.d27-rubrique) {
+ --rub-bg:var(--white);--rub-text:var(--ink);--rub-sub:var(--ink);--rub-link:var(--wine);--rub-line:var(--accent-border);--rub-accent:var(--focus);
+}
+html[data-contrast="1"] :is(main[data-rubrique]:not([data-rubrique="partenaires"]) > .page-head,main[data-rubrique="partenaires"] > .partner-rencontres,.dpw-partner-hero.d27-rubrique)::before,html[data-contrast="1"] :is(main[data-rubrique]:not([data-rubrique="partenaires"]) > .page-head,main[data-rubrique="partenaires"] > .partner-rencontres,.dpw-partner-hero.d27-rubrique)::after{display:none}
+html[data-contrast="1"] main[data-rubrique="partenaires"]>.partner-rencontres:has(.canva-table){grid-template-columns:minmax(0,1fr)}
+@media(forced-colors:active){:is(main[data-rubrique]:not([data-rubrique="partenaires"]) > .page-head,main[data-rubrique="partenaires"] > .partner-rencontres,.dpw-partner-hero.d27-rubrique)::before,:is(main[data-rubrique]:not([data-rubrique="partenaires"]) > .page-head,main[data-rubrique="partenaires"] > .partner-rencontres,.dpw-partner-hero.d27-rubrique)::after{display:none}}

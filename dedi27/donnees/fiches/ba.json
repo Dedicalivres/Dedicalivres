@@ -1,0 +1,200 @@
+{
+  "events": {
+    "ba013873-311c-4f5d-8edd-1a12dbd2d577": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-06-06",
+      "description": "Retrouvez des maisons d’édition, des auteurs et des ouvrages variés liés au fantastique, à la fantasy, à la science-fiction, au merveilleux, au polar et à bien d’autres genres de littérature populaire (historique, steampunk, thriller, gothique, aventures…), prouvant le dynamisme et la diversité éditoriale de ces univers littéraires.\nMojenn Editions vous y attend avec plaisir, représenté par les auteurs Léon Samoth et Nicolas Skinner.",
+      "end": "2026-06-07",
+      "id": "ba013873-311c-4f5d-8edd-1a12dbd2d577",
+      "point": [
+        47.655967,
+        -2.073255
+      ],
+      "registration": false,
+      "title": "Les Mystériales de Redon",
+      "town": "Redon",
+      "type": "Festival"
+    },
+    "ba03a197-c6d7-424a-a486-221149fac501": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-09",
+      "description": "Rencontre autour des parutions Money ! / Études !, Points de rupture et Poser problème, avec Françoise Bloch, Adeline Rosenstein, Olivier Neveux et Olivier Saccomano (éditions Théâtrales). Date et heure affichées : 09/11/2026 à 19 h 30. Lieu annoncé : Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris. Horaire de fin et modalités d'inscription non confirmés sauf indication contraire.",
+      "end": "2026-11-09",
+      "id": "ba03a197-c6d7-424a-a486-221149fac501",
+      "point": [
+        48.8742788,
+        2.3896709
+      ],
+      "registration": false,
+      "title": "Rencontre autour des éditions Théâtrales — Françoise Bloch, Adeline Rosenstein, Olivier Neveux et Olivier Saccomano",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "ba11a032-8480-4d9d-8768-9a44883e822f": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-03-06",
+      "description": "Salon consacré au livre, à l’illustration et à la BD. Les annonces concordent sur les 6 et 7 mars et le lieu ; samedi 11 h–20 h, dimanche 10 h–18 h, entrée gratuite selon l’annonce de Loumina. Programme et confirmation organisateur à suivre.\n\nLieu : Salle L’Escapade, rue de la République, 22640 Plénée-Jugon\n\nHoraire annoncé : 11:00",
+      "end": "2027-03-07",
+      "id": "ba11a032-8480-4d9d-8768-9a44883e822f",
+      "practical": "Entrée gratuite selon Loumina",
+      "registration": false,
+      "time": "11:00",
+      "title": "Historia – Salon du livre, de l’illustration et de la BD",
+      "town": "Plénée-Jugon",
+      "type": "Salon",
+      "venue": "Salle L’Escapade, rue de la République, 22640 Plénée-Jugon"
+    },
+    "ba240c50-ccb4-45d2-8181-b55802a4ba59": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "La Librairie Chifoumi vous donne rendez-vous le samedi 3 octobre 2026, de 10h à 17h, à la Ruche Économique de Courtenay pour la 2ᵉ édition de son Salon du livre, parrainée par Bernard Lecomte. Venez rencontrer les auteurs présents, échanger autour de leurs ouvrages et partager une journée conviviale placée sous le signe de la lecture, de la culture et des talents de notre territoire. Entrée libre.",
+      "end": "2026-10-03",
+      "id": "ba240c50-ccb4-45d2-8181-b55802a4ba59",
+      "point": [
+        48.0285,
+        3.0646
+      ],
+      "registration": false,
+      "title": "Salon du livre",
+      "town": "Courtenay",
+      "type": "Salon"
+    },
+    "ba52419c-897c-458c-9278-6a10a5eb7353": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-11-20",
+      "description": "40e édition du Salon du livre et de la bande dessinée de Creil du vendredi 20 au dimanche 22 novembre 2026, de 10 h à 19 h, espace culturel La Faïencerie, allée Nelson, 60100 Creil. Plus de 100 auteurs, illustrateurs et dessinateurs invités ; dédicaces, tables rondes, spectacles, ciné-rencontres, concerts et expositions. Vendredi avec accueil de publics scolaires. Présidence d'honneur : Danièle Sallenave. Entrée libre et gratuite. Organisateur : association La Ville Aux Livres avec Ville de Creil. Source : agenda officiel creil.fr et Office de tourisme Creil Sud Oise. Point carte indicatif à la commune.",
+      "end": "2026-11-22",
+      "id": "ba52419c-897c-458c-9278-6a10a5eb7353",
+      "point": [
+        49.259,
+        2.473
+      ],
+      "registration": false,
+      "title": "40e Salon du livre et de la BD de Creil",
+      "town": "Creil",
+      "type": "Salon"
+    },
+    "ba59d825-e3fc-46ef-8026-691cf23dafac": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-05-30",
+      "description": "Samedi, votre rayon livre se transforme pour accueillir 5 autrices de talent prêtes à faire chavirer vos cœurs de lecteurs. 🥰\n\nAu programme : des sourires, des moments d'échange exclusifs, des dédicaces uniques et quelques surprises bien gardées... ✨\n\nBref, le rendez-vous incontournable de ce week-end pour tous les bookstgrammers et amoureux des belles histoires de la région. 🌊📖",
+      "end": "2026-05-30",
+      "id": "ba59d825-e3fc-46ef-8026-691cf23dafac",
+      "point": [
+        43.093325,
+        5.879651
+      ],
+      "registration": false,
+      "title": "Salon de la romance Cœur à l'encre",
+      "town": "La Seyne-sur-Mer",
+      "type": "Salon"
+    },
+    "ba6eb4e9-ff96-484c-9967-661eab203b6b": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-09-30",
+      "description": "Événement gratuit sur inscription via notre site internet, billetterie ci-dessus  Franck Courtès sera présent à la librairie Kléber pour nous présenter son nouveau roman, Le petit cosmonau ...",
+      "end": "2026-09-30",
+      "id": "ba6eb4e9-ff96-484c-9967-661eab203b6b",
+      "point": [
+        48.5691,
+        7.7621
+      ],
+      "registration": false,
+      "title": "Rencontre avec Franck Courtès",
+      "town": "Strasbourg",
+      "type": "Dédicace"
+    },
+    "ba7e9239-d4af-4f9b-9afb-c1dd3835768a": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-24",
+      "description": "La librairie Le Matoulu et le cinéma Le Méliès vous proposer jeudi 24 septembre à 19h une rencontre avec Catherine Meurisse pour son nouveau livre \"Le Clan de Walden\", puis à 21h la projection du film \"Fini de rire  ! l'humour politique au garde-à-vous ?\" documentaire de M.Larroque, C. Menais et M. Branco.\n\nCatherine Meurisse nous fait voyager dans le Massachussets pour suivre le destin de Henry David Thoreau, philosophe et poète américain. Cette oeuvre mêlée d'humour et de gravité vous emportera vers le vivant. La rencontre avec l'autrice sera suivie d'une dédicace. Gratuit.\n\n Il y a des films qui posent des questions. Avec \"Fini de rire  ! l'humour politique au garde-à-vous ?\", vous découvrirez pourquoi il n'est plus bon de tout dire... ou plutôt de tout rire, en politique. Faut-il censu",
+      "end": "2026-09-24",
+      "id": "ba7e9239-d4af-4f9b-9afb-c1dd3835768a",
+      "point": [
+        46.2082,
+        -0.144
+      ],
+      "registration": false,
+      "title": "La librairie Le Matoulu et le cinéma Le Méliès s'associent pour un évènement",
+      "town": "Melle",
+      "type": "Dédicace"
+    },
+    "ba958d33-3501-486d-aa95-69d92781bee5": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "ba958d33-3501-486d-aa95-69d92781bee5",
+      "point": [
+        49.2831,
+        -0.5634
+      ],
+      "registration": false,
+      "title": "Salon du Livre « Policier & co »",
+      "town": "Creully sur Seulles",
+      "type": "Salon"
+    },
+    "baa17ca8-309f-4f4a-883c-48b3380a660b": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-01-15",
+      "description": "Dédicace de David Prudhomme autour de Les oliviers du Négus, sur inscription selon l’agenda BD Fugue. Horaire non annoncé.\n\nLieu : BD Fugue, 1 rue Jean-François Hache, 38000 Grenoble",
+      "end": "2027-01-15",
+      "id": "baa17ca8-309f-4f4a-883c-48b3380a660b",
+      "point": [
+        45.191737,
+        5.731208
+      ],
+      "practical": "Sur inscription",
+      "registration": false,
+      "title": "Dédicace de David Prudhomme",
+      "town": "Grenoble",
+      "type": "Dédicace",
+      "venue": "BD Fugue, 1 rue Jean-François Hache, 38000 Grenoble"
+    },
+    "bae4c57d-d266-460c-bdd8-248db010710f": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-10-08",
+      "description": "Photographie © Francesca Mantovani",
+      "end": "2026-10-08",
+      "id": "bae4c57d-d266-460c-bdd8-248db010710f",
+      "point": [
+        48.8589,
+        2.347
+      ],
+      "registration": false,
+      "title": "Amina Damerdji - présentation par l'éditeur Jean-Marie Laclavetine",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "baf432ce-ba0b-4813-a96e-3355c581da1d": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2027-01-19",
+      "description": "Rencontre autour du premier roman noir de Bertrand Legendre.\n\nLieu : Librairie L’Armitière, 66 rue Jeanne d’Arc, 76000 Rouen\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-19",
+      "id": "baf432ce-ba0b-4813-a96e-3355c581da1d",
+      "point": [
+        49.443187,
+        1.091363
+      ],
+      "registration": false,
+      "time": "18:00",
+      "title": "Rencontre avec Bertrand Legendre – Havre d’enfer",
+      "town": "Rouen",
+      "type": "Autre",
+      "venue": "Librairie L’Armitière, 66 rue Jeanne d’Arc, 76000 Rouen"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

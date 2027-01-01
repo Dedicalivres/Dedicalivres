@@ -1,0 +1,124 @@
+{
+  "events": {
+    "66033dba-468c-4ea8-9186-f7be14e3e6da": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-05-16",
+      "description": "Déjà deux éditions réalisées dans la commune de Gréasque pour le salon La cigale lit aussi. La troisième édition se déroulera à Rousset, un commune à quelques encablures qui nous propose une salle pouvant accueillir davantage d’auteurs dans un espace superbe.\n\nIsa, notre Gringott, est à l’origine de ce salon depuis sa création. Elle a su mobiliser les acteurs locaux, la presse, les auteurs et les maisons d’édition qui se bousculent désormais pour participer.\n\nCe salon est bien plus qu’un salon. C’est un moment de partage, de rire, d’émotions en tous genres… c’est un moment de belles rencontres, de liens qui se créent et se renforcent au fil du temps. C’est un moment assez inoubliable, comme une bulle de vie qui s’arrête, hors du temps, une parenthèse dans notre quotidien qui nous permet de flotter pendant quelques jours ou quelques mois après.\n\nChaque édition a été un succès pour les auteurs présents, tant dans l’humanité et la bienveillance qui se dégagent de ce salon, que dans les résultats des ventes.",
+      "end": "2026-05-17",
+      "id": "66033dba-468c-4ea8-9186-f7be14e3e6da",
+      "point": [
+        43.481809,
+        5.620074
+      ],
+      "registration": false,
+      "title": "SALON DU LIVRE ET DES CREATEURS",
+      "town": "Rousset",
+      "type": "Salon"
+    },
+    "6628cf0e-2789-4249-871a-b9146c1fd25f": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2027-01-31",
+      "description": "Quatrième salon du livre Des livres… et vous, organisé par l’autrice Pascaline Andréaz et le comité des fêtes. Rencontres avec des auteurs et exposants, de 10 h à 18 h. Entrée gratuite.\n\nLieu : Salle des fêtes, 4 rue Roger-Salengro, 59400 Fontaine-Notre-Dame\n\nHoraire annoncé : 10:00",
+      "end": "2027-01-31",
+      "id": "6628cf0e-2789-4249-871a-b9146c1fd25f",
+      "point": [
+        50.166987,
+        3.158626
+      ],
+      "practical": "Gratuit",
+      "registration": false,
+      "time": "10:00",
+      "title": "Des livres… et vous – 4e salon du livre",
+      "town": "Fontaine-Notre-Dame",
+      "type": "Salon",
+      "venue": "Salle des fêtes, 4 rue Roger-Salengro, 59400 Fontaine-Notre-Dame"
+    },
+    "662fbfa1-1051-4d35-90a7-0ee9ba77a4fc": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Rencontre avec Élise Lespade autour de son premier roman « Paradisi Gloria », lauréat du prix Stanislas 2026, consacré à une famille alsacienne. Seule l'heure de début est communiquée par la librairie.\n\nDate : 14/11/2026 ; horaire : à 16 h 30 (fin non communiquée).\nLieu : La Terrasse de Gutenberg, 9 rue Émilio-Castelar, 75012 Paris.\nVisuel : photographie d'ambiance NON officielle, sous licence Unsplash.",
+      "end": "2026-11-14",
+      "id": "662fbfa1-1051-4d35-90a7-0ee9ba77a4fc",
+      "point": [
+        48.849081,
+        2.376266
+      ],
+      "registration": false,
+      "title": "Rencontre avec Élise Lespade — Paradisi Gloria",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "66342b77-5dd7-4137-b3c1-7f172ec71b43": {
+      "area": "Wallonie",
+      "country": "BE",
+      "date": "2027-02-07",
+      "description": "Mini-salon célébrant la première année de l’association BookClub Corner Namur : rencontres et signatures d’autrices, clubs de lecture, stands de créatrices et illustratrices, échange de livres et restauration.\n\nLieu : Quai 22, Espace culturel de l’UNamur, 22 rue du Séminaire, 5000 Namur, Belgique\n\nHoraire annoncé : 10 h–17 h",
+      "end": "2027-02-07",
+      "id": "66342b77-5dd7-4137-b3c1-7f172ec71b43",
+      "point": [
+        50.4633814202,
+        4.8586271035
+      ],
+      "practical": "Billetterie disponible (conditions à vérifier)",
+      "registration": false,
+      "time": "10:00",
+      "title": "Le Coin Littéraire – mini salon du livre",
+      "town": "Namur",
+      "type": "Salon",
+      "venue": "Quai 22, Espace culturel de l’UNamur, 22 rue du Séminaire, 5000 Namur, Belgique"
+    },
+    "6667e009-5d4a-4dd5-8233-1ca4ef7d31ef": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-09-19",
+      "description": "Conférence \"Ma vie en Vian\"",
+      "end": "2026-09-19",
+      "id": "6667e009-5d4a-4dd5-8233-1ca4ef7d31ef",
+      "point": [
+        48.8215,
+        2.1759
+      ],
+      "registration": false,
+      "title": "Ma vie en Vian : rencontre-dédicace avec Nicole Bertolt",
+      "town": "Ville-d'Avray",
+      "type": "Dédicace"
+    },
+    "66ac8b5b-9c37-4258-96bf-ee8594b0e91f": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2027-01-30",
+      "description": "Rencontre avec David Djaïz à l’occasion de la parution de La Méthode (Stock). Horaire à confirmer.\n\nLieu : Librairie Athenaeum, 5 rue de l’Hôtel-Dieu, 21200 Beaune",
+      "end": "2027-01-30",
+      "id": "66ac8b5b-9c37-4258-96bf-ee8594b0e91f",
+      "point": [
+        47.02195,
+        4.837149
+      ],
+      "registration": false,
+      "title": "Rencontre avec David Djaïz",
+      "town": "Beaune",
+      "type": "Autre",
+      "venue": "Librairie Athenaeum, 5 rue de l’Hôtel-Dieu, 21200 Beaune"
+    },
+    "66b10023-5278-4455-abf9-020d5cf36618": {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-02",
+      "description": "Rencontre-dédicace avec Colombe Schneck autour de son livre Écrire le roman de sa famille (Denoël). Librairie Gallimard, 15 boulevard Raspail, Paris. Début à 19 h, fin non précisée. Réservation : https://www.eventbrite.fr/e/billets-colombe-schneck-presente-ecrire-le-roman-de-sa-famille-2005370781992. Photographie : © Jean-François Paga.",
+      "end": "2026-12-02",
+      "id": "66b10023-5278-4455-abf9-020d5cf36618",
+      "point": [
+        48.854434,
+        2.326215
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Colombe Schneck — Écrire le roman de sa famille",
+      "town": "Paris",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

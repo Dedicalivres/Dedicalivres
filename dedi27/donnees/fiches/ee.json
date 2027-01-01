@@ -1,0 +1,83 @@
+{
+  "events": {
+    "ee0d8cc2-f6a9-49ea-87e2-2af06b81c6a1": {
+      "area": "Fribourg",
+      "country": "CH",
+      "date": "2026-06-20",
+      "description": "Après Montreux en 2022, Prilly en 2024, les Estivales du Livre, le festival romand du livre prend ses quartiers à Bulle, à Espace Gruyère, avec comme thèmes littérature, terroir et patrimoine, le rendez-vous culturel de l’été, parrainé par Anne Philipona et Pierre Philippe Bugnard.\nLes organisateurs vous attendent les 20 et 21 juin 2026",
+      "end": "2026-06-21",
+      "id": "ee0d8cc2-f6a9-49ea-87e2-2af06b81c6a1",
+      "point": [
+        46.6190969,
+        7.0581152
+      ],
+      "registration": false,
+      "title": "Estivales du Livre",
+      "town": "Bulle",
+      "type": "Festival"
+    },
+    "ee1f1be2-87b2-48ee-8617-66c633ee3d0b": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-10-28",
+      "description": "La jeune autrice armésienne Wendy Lecanu sera présente à la librairie le Millefeuille pour vous présenter et dédicacer son premier roman ! - Entrée libre",
+      "end": "2026-10-28",
+      "id": "ee1f1be2-87b2-48ee-8617-66c633ee3d0b",
+      "point": [
+        47.4588,
+        3.5188
+      ],
+      "registration": false,
+      "title": "Séance de dédicace avec Wendy Lecanu",
+      "town": "Clamecy",
+      "type": "Dédicace"
+    },
+    "ee707f7a-68f9-4878-9505-4db9a483b33e": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-09-19",
+      "description": "Retrouvez Olivier Le Gal en dédicace de 10h à 18h. Prenons le temps de discuter et d'échanger autour de la littérature de l'imaginaire.",
+      "end": "2026-09-19",
+      "id": "ee707f7a-68f9-4878-9505-4db9a483b33e",
+      "point": [
+        47.8053,
+        -3.2694
+      ],
+      "registration": false,
+      "title": "Dédicace à l'espace culturel de Hennebont ",
+      "town": "Hennebont",
+      "type": "Dédicace"
+    },
+    "eeabf883-992f-45b7-a8f2-dc5e5dab460f": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-06-05",
+      "description": "Festival d'Hécate – Convention de la littérature indépendante\n\nLes 5 et 6 juin 2027, le Palais de la Bourse de Lyon accueillera la première édition du Festival d'Hécate, une convention entièrement dédiée à la littérature indépendante.\n\nPendant deux jours, plus de 100 auteurs autoédités et hybrides, des invités d'honneur, des conférences, tables rondes, ateliers, séances de dédicaces et animations immersives se réuniront dans un lieu d'exception au cœur de Lyon.\n\nPensé comme une véritable expérience littéraire, le Festival d'Hécate proposera bien plus qu'un salon du livre : espaces thématiques, coin lecture, expositions, rencontres professionnelles, univers immersifs, restauration et salon de thé permettront aux visiteurs de découvrir la richesse de l'édition indépendante sous toutes ses formes.\n\nQue vous soyez lecteur passionné, auteur, professionnel du livre ou simple curieux, venez rencontrer celles et ceux qui font vivre la littérature indépendante d'aujourd'hui et de demain.\n\n📍 Palais de la Bourse – Lyon 2e\n📅 5 et 6 juin 2027\n📚 Plus de 100 auteurs présents\n🎤 Conférences, ateliers et rencontres\n✍️ Dédicaces tout au long du week-end\n\nUne célébration de l'imaginaire, de la création et de la liberté d'écrire.",
+      "end": "2027-06-06",
+      "id": "eeabf883-992f-45b7-a8f2-dc5e5dab460f",
+      "point": [
+        45.758,
+        4.835
+      ],
+      "registration": false,
+      "title": "Festival d’Hécate",
+      "town": "Lyon",
+      "type": "Festival"
+    },
+    "eef82883-5cdf-4529-a84b-0cfdc859a82e": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2027-04-09",
+      "description": "Festival de littérature et de journalisme, organisé du vendredi 9 au dimanche 11 avril 2027. Rencontres, débats et prix littéraires ; programme annoncé à partir de mars. Entrée gratuite.\n\nTarif : Entrée gratuite\n\nLieu : Place de la République, Metz (festival et autres lieux)",
+      "end": "2027-04-11",
+      "id": "eef82883-5cdf-4529-a84b-0cfdc859a82e",
+      "practical": "Entrée gratuite",
+      "registration": false,
+      "title": "Le Livre à Metz – Littérature et Journalisme",
+      "town": "Metz",
+      "type": "Festival",
+      "venue": "Place de la République, Metz (festival et autres lieux)"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

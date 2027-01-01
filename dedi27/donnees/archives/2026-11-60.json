@@ -1,0 +1,965 @@
+{
+  "events": [
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-21",
+      "description": "Rencontre-dédicace avec Nora Edis le samedi 21 novembre 2026 de 15h à 17h à la librairie Nilmë, 47 boulevard de la Liberté, 35000 Rennes. Présentation de son roman « Le Séminaire de Noël » (MVO Éditions) et de son jeu de cartes autour des tropes annoncé par la librairie.",
+      "end": "2026-11-21",
+      "id": "5939951f-4fb9-4eae-81a4-3e375fc1ad1c",
+      "point": [
+        48.1159,
+        -1.6884
+      ],
+      "registration": false,
+      "title": "Dédicace de Nora Edis à la librairie Nilmë",
+      "town": "Rennes",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-21",
+      "description": "Nous avons le plaisir d’accueillir Anne Le Garrec et Florian Le Priol, à l’occasion de la sortie de leur nouvel ouvrage, La Mare aux têtards. Ils sont également les auteurs de Un petit crabe.\nUne belle occasion de venir à leur rencontre, d’échanger avec eux et de découvrir leur univers !\n\n📍Rɑyon Ԁᥱ soleil – Librɑirie, Jeᴜx & Pɑpᥱtᥱriᥱ 3 rᴜᥱ mɑrc moᴜᥱllo, 56520 ᧁᴜiԀᥱl",
+      "end": "2026-11-21",
+      "id": "53db7c4f-8577-4575-9f4c-474d3ef4c3bb",
+      "point": [
+        47.790921,
+        -3.488034
+      ],
+      "registration": false,
+      "title": "Dédicace Anne Le Garrec & Florian Le Priol",
+      "town": "Guidel",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-11-21",
+      "description": "3e édition du Salon du livre organisée par la médiathèque municipale. Salle polyvalente, 2 rue Antoine de Saint-Exupéry, 89340 Villeneuve-la-Guyard. Samedi 21 novembre : 10h-18h ; dimanche 22 novembre : 10h-17h. Auteurs, conférences, rencontres, dédicaces, nouveautés et animations enfants et adultes. Ateliers créatifs, calligraphie chinoise, découverte du manga avec Owen Drillaud, coin lecture. Restauration sur place. Source : affiche transmise à Dédicalivres le 30 octobre 2026.",
+      "end": "2026-11-22",
+      "id": "46532d72-dbd9-47d4-a012-ce6e12069451",
+      "point": [
+        48.34059,
+        3.07124
+      ],
+      "registration": false,
+      "title": "Salon du livre de Villeneuve-la-Guyard (3e édition)",
+      "town": "Villeneuve-la-Guyard",
+      "type": "Salon"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-11-21",
+      "description": "Nouvelle séance de dédicace en approche. Samedi 21 à partir de 14h, venez rencontrer François Picca, qui se fera une joie de vous présenter ces ouvrages. Ce qui est cool: il y a en pour tous les âges. De la jeunesse (parfait pour donner envie de lire à vos enfants), de l'adulte, du métal. Ici, on apprécie beaucoup!\nEt comme d'hab, petite présentation du bonhomme, piquée sur le site de Terres D'Emizane \n\"Passionné de frissons et d'histoires qui dérangent, Franz Bergen explore les zones d'ombres de l'imaginaire fantastique et horrifique. Nourri par des auteurs comme Stephen King ou Graham Masterton, il publie son premier roman en 2016 : \"Le Coffre\".\nIl enchaine avec \"Chroniques Macabres\" : un recueil de récits sombres et oppressants confirmant son goût pour les atmosphères sinistres.\nEn 2024, il publie \"Dans l'ombre des terrils\" : point de départ de sa chaine Youtube \"les entretiens du terril\" consacré au métal extrême des Hauts de France : là où le charbon à peut-être laissé des gaillettes de noirceur...\nEn 2026, il revient avec \"les disparus de Molière\", un clin d'oeil appuyé à la série \"Chair de poule\" inspiré par son fils Evan.\"\nEt ça, ça vaut tous les Black Fridays du monde!!!!",
+      "end": "2026-11-21",
+      "id": "35b1b01c-a461-4142-832a-4326a01e5b01",
+      "point": [
+        50.379896,
+        3.094897
+      ],
+      "registration": false,
+      "title": "Rencontre/dédicace Franz Bergen",
+      "town": "Douai",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-11-21",
+      "description": "Rencontre dédicaces pour découvrir ses ouvrages \"Rugby en chœurs\" et \"Parce que Toulon\"\nGratuit.\nInscriptions au 05 58 89 47 56 ou mediatheque@castets.fr",
+      "end": "2026-11-21",
+      "id": "34397628-f91a-40ce-bf7a-49d71ae46fd1",
+      "point": [
+        43.8806,
+        -1.1487
+      ],
+      "registration": false,
+      "title": "Rencontres dédicaces avec Guilhem Herbert",
+      "town": "Castets",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-11-21",
+      "description": "Dédica'Metz, premier salon du livre chrétien en Moselle, propose sa troisième édition en novembre 2026, avec une grande diversité d'albums illustrés, de romans jeunesse et de bandes dessinées pour les enfants et les jeunes. \n\nLe festival veut permettre la rencontre entre les auteurs et les illustrateurs dans un climat convivial avec le public familial.Durant deux jours, plus de trente auteurs, dessinateurs et scénaristes BD vous attendent pour les rencontrer, pour faire dédicacer vos ouvrages et en faire des cadeaux personnalisés pour les fêtes de Noël ou de la Saint-Nicolas.\n\nLe public pourra aussi découvrir des expositions, participer à des émissions d'interviews des auteurs en public sur le stand RCF Jerico Moselle, venir écouter le spectacle musical de la Maîtrise de la cathédrale auto",
+      "end": "2026-11-22",
+      "id": "1b953c31-6681-4182-9ce6-ed7db29b722a",
+      "point": [
+        49.1048,
+        6.1962
+      ],
+      "registration": false,
+      "title": "Dédica'Metz - Salon du livre pour toute la famille",
+      "town": "Metz",
+      "type": "Salon"
+    },
+    {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-11-21",
+      "description": "2e Salon du livre de Villepail « Des livres et vous », samedi 21 et dimanche 22 novembre 2026, de 10 h à 18 h, à la salle des fêtes, 53250 Villepail (Mayenne). Dédicaces et rencontres avec les auteurs, lecture de conte le samedi à 15 h et dictée le dimanche à 15 h. Organisé par l'association Les Ri-Pail de la Corniche. Entrée gratuite. Source : affiche transmise le 30 octobre 2026 et site de l'organisateur. Coordonnées du village.",
+      "end": "2026-11-22",
+      "id": "0fd4a4da-3e58-4415-bbb5-909b990d4429",
+      "point": [
+        48.39641,
+        -0.26695
+      ],
+      "registration": false,
+      "title": "2e Salon du livre de Villepail – Des livres et vous",
+      "town": "Villepail",
+      "type": "Salon"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-11-20",
+      "description": "40e édition du Salon du livre et de la bande dessinée de Creil du vendredi 20 au dimanche 22 novembre 2026, de 10 h à 19 h, espace culturel La Faïencerie, allée Nelson, 60100 Creil. Plus de 100 auteurs, illustrateurs et dessinateurs invités ; dédicaces, tables rondes, spectacles, ciné-rencontres, concerts et expositions. Vendredi avec accueil de publics scolaires. Présidence d'honneur : Danièle Sallenave. Entrée libre et gratuite. Organisateur : association La Ville Aux Livres avec Ville de Creil. Source : agenda officiel creil.fr et Office de tourisme Creil Sud Oise. Point carte indicatif à la commune.",
+      "end": "2026-11-22",
+      "id": "ba52419c-897c-458c-9278-6a10a5eb7353",
+      "point": [
+        49.259,
+        2.473
+      ],
+      "registration": false,
+      "title": "40e Salon du livre et de la BD de Creil",
+      "town": "Creil",
+      "type": "Salon"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-11-20",
+      "description": "Festival BD de Colomiers, du vendredi 20 au dimanche 22 novembre 2026. Lieu principal : Hall Comminges, 6 place des Fêtes, 31770 Colomiers ; événements également au Pavillon blanc Henri-Molina et dans d’autres lieux. Plus de 150 auteurs et autrices et environ 60 maisons d’édition, rencontres, dédicaces, ateliers, expositions, spectacles et animations. Au Hall Comminges : vendredi 14 h–19 h, samedi 10 h–20 h, dimanche 10 h–19 h. Entrée 3 €, pass week-end 5 € ; gratuit pour les moins de 18 ans, les étudiants et les titulaires de la carte Pastel-Tisséo. Expositions gratuites, spectacles à 2 €.",
+      "end": "2026-11-22",
+      "id": "ae2724f2-7bcb-4146-804e-88394bbd2f30",
+      "point": [
+        43.612189,
+        1.336579
+      ],
+      "registration": false,
+      "title": "Festival BD Colomiers 2026",
+      "town": "Colomiers",
+      "type": "Festival"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-20",
+      "description": "Quatrième Salon du Livre d'Amour, vendredi 20 et samedi 21 novembre 2026 à la médiathèque Aragon à Choisy-le-Roi (94600). Vendredi : inauguration avec concert dessiné par le Paname Symphony Orchestra et Matthieu Méron ; samedi : rencontres, débats et dédicaces avec 16 auteurs autour de l'amour, de ses représentations et des relations. Organisé par la Ville de Choisy-le-Roi. Horaire précis et conditions d'entrée à vérifier dans le programme municipal. Source officielle : choisyleroi.fr, annonce publiée le 22/10/2026. Point carte indicatif à la commune.",
+      "end": "2026-11-21",
+      "id": "7b7d0c33-bfd7-44c9-bcf8-f0ce15ab98a5",
+      "point": [
+        48.764,
+        2.406
+      ],
+      "registration": false,
+      "title": "4e Salon du Livre d'Amour — Choisy-le-Roi",
+      "town": "Choisy-le-Roi",
+      "type": "Salon"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-20",
+      "description": "Rencontre avec Marie Goupy qui coordonne le recueil politique de Jacques Derrida Force de loi, Voyous, Fichus (Seuil). Date et heure affichées : 20/11/2026 à 19 h 30. Lieu annoncé : Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris. Horaire de fin et modalités d'inscription non confirmés sauf indication contraire.",
+      "end": "2026-11-20",
+      "id": "73e52226-d36a-42ee-b5a8-42bf286d755e",
+      "point": [
+        48.8742788,
+        2.3896709
+      ],
+      "registration": false,
+      "title": "Rencontre avec Marie Goupy — Derrida : Force de loi, Voyous, Fichus",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-20",
+      "description": "Rencontre/dédicace avec Johana Gustawsson - autrice de polars reconnue sur la scène internationale, dans le cadre du festival « Les Boréales ».\nRendez-vous à 18h à la librairie L’OCEP à Coutances.",
+      "end": "2026-11-20",
+      "id": "2d8f1a1f-6a67-4418-ad5e-fba954780d78",
+      "point": [
+        49.0552,
+        -1.4451
+      ],
+      "registration": false,
+      "title": "Rencontre / dédicace avec Johana Gustawsson",
+      "town": "Coutances",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-11-20",
+      "description": "43e édition de bd BOUM, festival de bande dessinée de Blois, du vendredi 20 au dimanche 22 novembre 2026. Lieu principal : Halle aux Grains et chapiteau, 2 place Jean Jaurès, 41000 Blois ; animations également à la Maison de la BD, à la bibliothèque Abbé-Grégoire et au cinéma Les Lobis. Horaires de la partie salon : vendredi 9 h-19 h, samedi 10 h-19 h, dimanche 10 h-18 h. Rencontres, dédicaces, expositions, conférences et ateliers. Gallimard BD annonce notamment Lisa Chetteau et Sylvain Bordesoules. Entrée gratuite au festival (certaines activités annexes peuvent être payantes).",
+      "end": "2026-11-22",
+      "id": "049f36db-fe5e-4c89-8fd7-103aaf54cf2d",
+      "point": [
+        47.59028,
+        1.33556
+      ],
+      "registration": false,
+      "title": "43e festival BD BOUM 2026 – Blois",
+      "town": "Blois",
+      "type": "Festival"
+    },
+    {
+      "area": "Provence-Alpes-Côte d'Azur",
+      "country": "FR",
+      "date": "2026-11-20",
+      "description": "29e Fête du Livre du Var, vendredi 20, samedi 21 et dimanche 22 novembre 2026, 10h-19h, Palais Neptune, place Besagne, 83000 Toulon. Environ 350 auteurs, débats, conférences, rencontres, dédicaces, ateliers et Prix des lecteurs du Var. Président d'honneur Sylvain Tesson ; invités notamment Christophe Ono-dit-Biot, Richard Malka, Annick Cojean et Norbert Tafzi. Gulf Stream éditeur annonce Ariel Holzl. Entrée libre. Sources : Département du Var (programme officiel 2026), fetedulivreduvar.fr et visuel éditeur. Point carte approximatif (centre de Toulon).",
+      "end": "2026-11-22",
+      "id": "03f49d91-b9bf-4afd-9c6d-2267599091b7",
+      "point": [
+        43.125,
+        5.934
+      ],
+      "registration": false,
+      "title": "29e Fête du Livre du Var — Toulon",
+      "town": "Toulon",
+      "type": "Salon"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-11-19",
+      "description": "Débats passionnants et passionnés, moments privilégiés avec des auteurs venus de toute l’Europe, rencontres pour tous les âges, esprit convivial et chaleureux, voilà qui résume bien Littératures Européennes Cognac Festival. Cognac, une capitale de l’Europe littéraire. Créée en 1988, LEC Festival a fêté ses 30 ans. L’association, Littératures Européennes Cognac s’est toujours donnée comme mission...",
+      "end": "2026-11-22",
+      "id": "f6e0a2a3-6dfa-4ec9-a4b8-e7a026bf278b",
+      "point": [
+        45.696,
+        -0.3376
+      ],
+      "registration": false,
+      "title": "LEC Festival",
+      "town": "Cognac",
+      "type": "Festival"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-19",
+      "description": "Jeudi 19 novembre 2026 à 18 h. Dans le cadre du festival Les Boréales, rencontre et dédicace avec l'écrivain islandais Hallgrímur Helgason autour de son roman « Soixante kilos de coups durs » (Gallimard, janvier 2026 ; traduit de l'islandais par Éric Boury ; ISBN 9782072998737). Dans l'Islande de 1906, le jeune Gestur traverse une société transformée par la pêche au hareng.\n\nBibliothèque Jacques Prévert, Le Quasar, esplanade de la Laïcité, Cherbourg-en-Cotentin (Manche).\nRencontre annoncée dans le programme de la librairie Ryst.",
+      "end": "2026-11-19",
+      "id": "d25ca8c5-ce9f-4eed-b905-face716d1ee3",
+      "point": [
+        49.63713,
+        -1.62306
+      ],
+      "registration": false,
+      "title": "Festival Les Boréales : rencontre et dédicace avec Hallgrímur Helgason",
+      "town": "Cherbourg-en-Cotentin",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-11-19",
+      "description": "Jeudi 19 novembre 2026 de 18 h 45 à 19 h 45, rencontre avec l'écrivain colombien Juan Gabriel Vásquez autour de « Les noms de Feliza », dans le cadre du festival Lettres du monde. Médiathèque La Source, place Gambetta, 33110 Le Bouscat. Entrée libre, organisé par la médiathèque en partenariat avec Lettres du monde.",
+      "end": "2026-11-19",
+      "id": "c995ea23-528f-4c13-a795-d30f029dea27",
+      "point": [
+        44.86582,
+        -0.6007
+      ],
+      "registration": false,
+      "title": "Rencontre avec Juan Gabriel Vásquez — Les noms de Feliza",
+      "town": "Le Bouscat",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-19",
+      "description": "Venez remplir votre carnet d'enquêtes à l'aide d'indices disséminés au sein de la.librairie.\n",
+      "end": "2026-11-21",
+      "id": "ab8ab4e8-c688-4f21-a4ae-5fbffe44a92a",
+      "point": [
+        49.3833,
+        1.0909
+      ],
+      "registration": false,
+      "title": "Escape game horror",
+      "town": "Saint-Étienne-du-Rouvray",
+      "type": "Autre"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-11-19",
+      "description": "Dans le cadre du partenariat avec Lettres du monde,  autour de son livre \"Finalement tout s'est bien passé\" éditions Liana Levi.\nEn quittant la Guadeloupe, Henri découvre le quartier animé de Belleville des années 1960, où il tombe dans le monde de la nuit grâce à Steve, le compagnon béninois de sa soeur Edna.\n\nPublic adulte\nAccès gratuit sur inscription au 05 56 03 93 93",
+      "end": "2026-11-19",
+      "id": "96183c81-ed0b-489e-8e00-fa83df47bca1",
+      "point": [
+        44.7529,
+        -1.082
+      ],
+      "registration": false,
+      "title": "Rencontre littéraire avec Estelle-Sarah Bulle",
+      "town": "Andernos-les-Bains",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-19",
+      "end": "2026-11-22",
+      "id": "84f8e08a-0ee9-481e-8474-37a5221120ef",
+      "point": [
+        48.3512,
+        -1.1953
+      ],
+      "registration": false,
+      "title": "Jeunesse Salon du livre de Fougères 19 novembre 2026 au 22 novembre 2026 Fougères (35)",
+      "town": "Fougères",
+      "type": "Salon"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-19",
+      "description": "Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris. Rencontre consacrée au monde du travail, à l’occasion des 30 ans des éditions Raisons d’agir, avec Cyrine Gardes, Clément Le Ludec, Anne Lambert et Paul Martel. Le 19/11/2026 à 19 h 30. Informations d'inscription, de gratuité et horaires de fin non renseignées.",
+      "end": "2026-11-19",
+      "id": "83c7b029-0290-4174-809d-9ee2323bb1a4",
+      "point": [
+        48.8742788,
+        2.3896709
+      ],
+      "registration": false,
+      "title": "Cycle Raisons d’agir — Oh, travail !",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-19",
+      "description": "Jeudi 19 novembre 2026 à 19 h, rencontre et dédicace avec Joann Sfar à la librairie Le Divan, 203 rue de la Convention, 75015 Paris. L’ouvrage « Cohen contre l’intelligence : Ou comment survivre à l’I.A. ? », de Joann Sfar (Seuil, septembre 2026), est identifié par la notice de l’éditeur déposée à la BnF (ISBN 9782021560190). La rencontre est annoncée par OpaleBD avec mention « source : librairie » ; le livre précisément présenté lors de la séance reste à confirmer auprès du Divan. Entrée libre annoncée par l’agenda de la librairie.",
+      "end": "2026-11-19",
+      "id": "381742b6-ec5f-496d-87f7-3e3b30d34657",
+      "point": [
+        48.836589,
+        2.298742
+      ],
+      "registration": false,
+      "title": "Rencontre avec Joann Sfar — Cohen contre l’intelligence",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-18",
+      "description": "Mercredi 18 novembre 2026 à 19 h, rencontre-dédicace avec Jérôme Fourquet à la librairie Compagnie, 58 rue des Écoles, 75005 Paris. Le titre de l’ouvrage présenté n’est pas précisé par la librairie dans son annonce officielle ; une capture d’éditeur mentionne « Homo Occidentalis — Que sommes-nous devenus ? » sans confirmation indépendante. Réservation via la billetterie Eventbrite liée à la source. 23 h 59 affiché par l'agenda correspond à un horaire technique, pas à une heure de fin garantie.",
+      "end": "2026-11-18",
+      "id": "f4083f1f-cddf-4648-90aa-a7f144992890",
+      "point": [
+        48.8501,
+        2.34357
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Jérôme Fourquet — Librairie Compagnie",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-18",
+      "description": "Rencontre avec Colin Niel autour de son roman « Le Septième Siffleur », mercredi 18 novembre 2026 de 18 h à 19 h, à la librairie La Galerne, 148 rue Victor-Hugo, 76600 Le Havre. Séance publiée directement par La Galerne sur sa billetterie Eventbrite. Modalités de réservation disponibles sur cette page ; tarif non communiqué dans les éléments contrôlés.",
+      "end": "2026-11-18",
+      "id": "b2f22fc3-3d2c-40c6-a665-725b9ea17a90",
+      "point": [
+        49.4915782,
+        0.1087628
+      ],
+      "registration": false,
+      "title": "Rencontre avec Colin Niel — Le Septième Siffleur",
+      "town": "Le Havre",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-18",
+      "description": "16e édition flash du festival littéraire et artistique Transversales, intitulée « Amour·s », mercredi 18 novembre 2026 à Rennes, organisée avec les étudiants et enseignants de l’Université Rennes 2. Plusieurs propositions sont annoncées dans différents lieux et en ligne : rencontres littéraires, lectures, écriture et projections, selon les mises à jour du programme officiel. À NOTER : le spectacle/lecture musicale « À vos amours » initialement prévu le matin au Tambour a été ANNULÉ par Rennes 2 le 5 novembre en raison de l’inaccessibilité du campus ; il ne faut plus annoncer sa tenue ni son horaire. En revanche, l’organisateur annonce notamment l’atelier d’écriture « Amours vivantes » avec Juliette Thomas, mercredi 18 novembre de 15h à 17h à la Maison de la poésie de Rennes, 47 rue Armand Rébillon : gratuit, sur inscription par courriel à festivaltransversales@gmail.com. Vérifier le maintien des autres activités directement auprès de l’organisateur : https://transversales.hypotheses.org/ . La carte indique le campus Villejean à titre indicatif : le festival comporte plusieurs lieux, dont la Maison de la poésie hors campus. Horaires généraux et tarification des autres propositions non confirmés.",
+      "end": "2026-11-18",
+      "id": "a2ad8a1f-6638-4d83-8b2d-428aedce6f1c",
+      "point": [
+        48.120899,
+        -1.704046
+      ],
+      "registration": false,
+      "title": "Festival Transversales 2026 — Amour·s (Rennes)",
+      "town": "Rennes",
+      "type": "Festival"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-11-18",
+      "description": "Festival « Livres à vous ! » du mercredi 18 au dimanche 22 novembre 2026 à Voiron et dans le Pays voironnais, lieu principal Le Grand Angle, 6 rue du Moulinet, 38500 Voiron. Rencontres d'auteurs, dédicaces, littérature adulte et jeunesse, ateliers, spectacles, projections, lectures et expositions. Invités d'honneur annoncés pour 2026 par l'organisateur : Jérémie Fischer, Anaïs Sautier et Laurine Roux. Activités annoncées gratuites sur les agendas municipaux ; vérifier les éventuelles réservations pour les temps forts. Source : Ville de Voiron et Office de tourisme Pays Voironnais. Point carte indicatif sur Voiron.",
+      "end": "2026-11-22",
+      "id": "91ac6b1c-68e9-40c6-a56e-12b06b9441fb",
+      "point": [
+        45.364,
+        5.591
+      ],
+      "registration": false,
+      "title": "Festival Livres à vous ! — Voiron 2026",
+      "town": "Voiron",
+      "type": "Festival"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-11-18",
+      "description": "EXplorations",
+      "end": "2026-11-18",
+      "id": "8dbeec83-ed09-42c5-90bf-7b18d00062d5",
+      "point": [
+        43.6007,
+        1.4328
+      ],
+      "registration": false,
+      "title": "Rencontre avec l’auteur et illustrateur Laurent Moreau",
+      "town": "Toulouse",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-11-18",
+      "description": "Venez rencontrer Romain Huet à l’occasion d’un moment privilégié autour de son travail et de ses ouvrages.",
+      "end": "2026-11-18",
+      "id": "6ef46e3b-6bd8-46f0-ac77-52234a92810e",
+      "point": [
+        46.9852,
+        3.1598
+      ],
+      "registration": false,
+      "title": "Rencontre - dédicace avec Romain Huet",
+      "town": "Nevers",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-18",
+      "description": "Rencontre avec Barbara Métais-Chastanier, chercheuse et essayiste, autour de Elles ne mouraient pas toutes (La Découverte). Date et heure affichées : 18/11/2026 à 19 h 30. Lieu annoncé : Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris. Horaire de fin et modalités d'inscription non confirmés sauf indication contraire.",
+      "end": "2026-11-18",
+      "id": "6992952d-af0d-452d-a93c-71f58302ed66",
+      "point": [
+        48.8742788,
+        2.3896709
+      ],
+      "registration": false,
+      "title": "Rencontre avec Barbara Métais-Chastanier — Elles ne mouraient pas toutes",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-17",
+      "description": "Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris. Présentation du volume 1 de Pèlerinage de Dorothy Richardson (éditions du Chemin de fer), avec la traductrice Marie-Odile Probst et une lecture par Anne Alvaro. Le 17/11/2026 à 19 h 30. Informations d'inscription, de gratuité et horaires de fin non renseignées.",
+      "end": "2026-11-17",
+      "id": "99146dd5-03df-4e42-bb2a-9a2274c4e6ed",
+      "point": [
+        48.8742788,
+        2.3896709
+      ],
+      "registration": false,
+      "title": "Rencontre autour de Pèlerinage de Dorothy Richardson — Marie-Odile Probst et Anne Alvaro",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-17",
+      "description": "Rencontre avec Estelle Ferrarese, présentée par Youness Bousenna, à propos de Les Incandescences bourgeoises (Rivages). Annoncée de 19 h à 21 h. Date et heure affichées : 17/11/2026 à 19 h 00. Lieu annoncé : Librairie Les Nouveautés, 45 bis rue du Faubourg-du-Temple, 75010 Paris. Horaire de fin et modalités d'inscription non confirmés sauf indication contraire.",
+      "end": "2026-11-17",
+      "id": "26514d4f-6b3e-4dff-84a3-aff893f1cfc1",
+      "point": [
+        48.869458,
+        2.369158
+      ],
+      "registration": false,
+      "title": "Rencontre avec Estelle Ferrarese — Les Incandescences bourgeoises",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-16",
+      "description": "Rencontre avec l'historien Laurent Joly à la Librairie Compagnie, confirmée par l'agenda de son éditeur Tallandier. Réservation proposée par l'organisateur : https://www.eventbrite.fr/e/billets-laurent-joly-2003658674031.\n\nDate : 16/11/2026, début à 19 h ; heure de fin non communiquée.\nLieu : Librairie Compagnie, 58 rue des Écoles, 75005 Paris.\nIllustration d'ambiance sous licence Unsplash, non officielle et non représentative de l'événement.",
+      "end": "2026-11-16",
+      "id": "b3be8319-13cb-4975-a062-c6423b4f8bcf",
+      "point": [
+        48.8501,
+        2.34357
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Laurent Joly — Librairie Compagnie",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-16",
+      "description": "Rencontre autour des livres Les Trois Sœurs ne sont plus à l'abri de Milena Csergo et Ophélie, j'étais un récit de Milène Tournier (éditions Théâtrales). Date et heure affichées : 16/11/2026 à 19 h 30. Lieu annoncé : Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris. Horaire de fin et modalités d'inscription non confirmés sauf indication contraire.",
+      "end": "2026-11-16",
+      "id": "8c66fc26-c927-4a2e-be3e-5fb5e5489d34",
+      "point": [
+        48.8742788,
+        2.3896709
+      ],
+      "registration": false,
+      "title": "Rencontre avec Milena Csergo et Milène Tournier — Écritures théâtrales",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-16",
+      "description": "Conférence de Philippe Hoffmann, membre de l'Académie des inscriptions et belles-lettres, dans le cycle proposé par Jean-Pierre Mahé : de Pythagore à Proclus. Inscription proposée par l'organisateur sur Eventbrite.\n\nDate : 16/11/2026 ; horaire : 18 h à 19 h 15.\nLieu : Auditorium André et Liliane Bettencourt — Librairie de l'Institut, 3 rue Mazarine, 75006 Paris.\nVisuel : photographie d'ambiance sous licence Unsplash, NON officielle et sans lien avec l'affiche de l'événement.",
+      "end": "2026-11-16",
+      "id": "6b6389a0-78de-48b4-944e-054b4e7d5f96",
+      "point": [
+        48.856052,
+        2.337517
+      ],
+      "registration": false,
+      "title": "Conférence avec Philippe Hoffmann — L'harmonie des sphères selon les Anciens",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-15",
+      "description": "Rencontre avec Catherine Zittoun autour de son recueil « Les coulisses de l'ombre », qui aborde les trajectoires migratoires et la mémoire familiale. Seule l'heure de début est communiquée par la librairie.\n\nDate : 15/11/2026 ; horaire : à 16 h (fin non communiquée).\nLieu : La Terrasse de Gutenberg, 9 rue Émilio-Castelar, 75012 Paris.\nVisuel : photographie d'ambiance NON officielle, sous licence Unsplash.",
+      "end": "2026-11-15",
+      "id": "c631a198-73bb-410d-b6a8-b24f62217c9c",
+      "point": [
+        48.849081,
+        2.376266
+      ],
+      "registration": false,
+      "title": "Rencontre avec Catherine Zittoun — Les coulisses de l'ombre",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-15",
+      "description": "Rencontre et dédicace avec Lilia Hassaine autour de son roman Je (Gallimard), qui revisite le personnage de la première épouse de Rochester dans Jane Eyre. Billetterie proposée par la librairie sur Eventbrite.\n\nDate : 15/11/2026 ; horaire : à partir de 11 h 30.\nLieu : Librairie Le Divan, 203 rue de la Convention, 75015 Paris.\nVisuel : photographie d'ambiance NON officielle, sans lien avec les participants ou l'affiche de l'événement.",
+      "end": "2026-11-15",
+      "id": "b5506733-a0ef-4c3c-9777-debe6d5f471d",
+      "point": [
+        48.836589,
+        2.298742
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Lilia Hassaine — Je",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-11-15",
+      "description": "Troisième édition du salon Le Dimanche du Livre, dimanche 15 novembre 2026, de 10h à 18h, salle Jacques-Brel, 31380 Montastruc-la-Conseillère. Environ 30 auteurs, rencontres et animations pour enfants proposées par la bibliothèque municipale et la MJC. Présence de Dana B. Chalys annoncée sur son agenda officiel et le visuel Gulf Stream éditeur. Entrée libre. Sources : La Dépêche du 27/10/2026, agenda de Dana B. Chalys et affichage éditeur. Point carte approximatif (commune).",
+      "end": "2026-11-15",
+      "id": "9ee7b669-e9a3-46a4-956f-b1801ea402e7",
+      "point": [
+        43.716,
+        1.593
+      ],
+      "registration": false,
+      "title": "Le Dimanche du Livre — 3e Salon du livre de Montastruc-la-Conseillère",
+      "town": "Montastruc-la-Conseillère",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-15",
+      "description": "La 38ème édition du salon du livre de Riantec se tiendra dimanche de 10h30 à 18h, à la salle Henri Queffelec, mais aussi à la salle audiovisuelle l'Odyssée. 77 auteurs ou éditeurs partageront leur passion de la littérature. Des animations sont également proposées avec le palmarès du concours de nouvelles dès 11h, et l'après midi 2 conférences sont proposées à la salle audiovisuelle: à 14h15 : du profilage au thriller par Anne de la Rochefordière et à 15h35 l'histoire du lac de Guerledan par Gilles Du Pontavice. A 17h15 seront annoncés les résultats du concours de poésie des écoles.",
+      "end": "2026-11-15",
+      "id": "9dcce65a-6674-45df-bbe9-bf73f976da47",
+      "point": [
+        47.7208,
+        -3.3029
+      ],
+      "registration": false,
+      "title": "Salon du livre de Riantec",
+      "town": "Riantec",
+      "type": "Salon"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-15",
+      "description": "Séance de dédicace jeunesse avec Bruno Wennagel, annoncée pour les enfants dès 7 ans. Réservation proposée par l'organisateur : https://www.eventbrite.fr/e/billets-jeunesse-bruno-wennagel-2001363260387.\n\nDate : 15/11/2026, 11 h à 13 h.\nLieu : Librairie Le Divan Perché, 226 rue de la Convention, 75015 Paris.\nIllustration d'ambiance sous licence Unsplash, non officielle et non représentative de l'événement.",
+      "end": "2026-11-15",
+      "id": "8936bfb2-b7c0-44bb-b486-b70e5cf0b547",
+      "point": [
+        48.836265,
+        2.2991872
+      ],
+      "registration": false,
+      "title": "Dédicace jeunesse avec Bruno Wennagel",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-15",
+      "description": "Rencontre et dédicace romance fantastique avec Marie Reppelin autour de « Manhattan Rivals », le 15/11/2026 de 14 h à 18 h. Librairie indépendante Le Grand Cercle, centre commercial Art de Vivre, 1 rue du Bas Noyer, 95610 Éragny. Source : programme visuel « Événements du mois — Novembre » de la librairie transmis par l'utilisateur le 30/10/2026. Horaires et présence annoncés sur l'affiche ; pas de confirmation individuelle indépendante ni de prix précisé. Localisation GPS indicative de la librairie.\n\nCrédit visuel : Librairie Mollat — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source : https://commons.wikimedia.org/wiki/File:Marie_Reppelin_(born_1994)_in_the_video_%27Marie_Reppelin_-_Affronter_la_nuit%27.png. Capture extraite d'une vidéo de la librairie Mollat présentant Marie Reppelin ; document d'archive, non réalisé lors de cette séance. Aucun recadrage ni modification du fichier source.",
+      "end": "2026-11-15",
+      "id": "808a8d4e-9b85-4dae-8e40-86e19b0ed585",
+      "point": [
+        49.0322632,
+        2.1015867
+      ],
+      "registration": false,
+      "title": "Dédicace de Marie Reppelin — Le Grand Cercle",
+      "town": "Éragny-sur-Oise",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-15",
+      "description": "17e Salon du livre des Essarts-le-Roi le dimanche 15 novembre 2026, de 9 h 30 à 12 h 30 et de 14 h à 18 h, à la salle polyvalente de la mairie, 18 rue du 11-Novembre, 78690 Les Essarts-le-Roi. Salon généraliste réunissant 47 auteurs ; invitée d'honneur Dominique de Saint-Mars (Max et Lili). Rencontres, dédicaces et animations. Entrée gratuite. Le programme et la présentation sont publiés sur le site de l'association organisatrice, malgré un chemin d'URL mentionnant « 2025 ».",
+      "end": "2026-11-15",
+      "id": "7dd4f6ba-9999-4b27-8222-962fa1f34d3a",
+      "point": [
+        48.7172012329,
+        1.89388000965
+      ],
+      "registration": false,
+      "title": "Salon du livre 2026 des Essarts-le-Roi",
+      "town": "Les Essarts-le-Roi",
+      "type": "Salon"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-15",
+      "description": "Deuxième édition de la Fête du livre d’Échauffour, organisée par l’association Calech’, le dimanche 15 novembre 2026, de 9 h 30 à 18 h, à la salle des fêtes Amazone, 1 avenue des Marronniers, 61370 Échauffour (Orne). Entrée libre.\n\nRencontres et dédicaces d'auteurs de romans, polar, thriller, science-fiction, bande dessinée et littérature jeunesse. L'agenda JDS annonce 17 participants : Fred Coconut, Laurent Kiefer, Edwige Louvet, Annick Talard, Anne de Guerville, Jean-Michel Adde, Jacques Finidori, Thierry Leplat, Marie-Anne Thomas, Yvan Michotte, Nathalie Sauvage, Pascal Croci, Pascal Lelièvre, Alice Le Quiniat, Nathalie Faulliot-Hauchard, Jean-Paul Paris, Popiz. Marie-Anne Thomas sera présente pour dédicacer son roman de science-fiction « Nixium », selon le visuel partagé. Animations, atelier d'écriture pour adolescents et adultes animé par Anne de Guerville, caricature avec Fred Coconut, livres d'occasion, buvette et restauration sur place.\n\nLe nombre de participants varie selon les affiches et annonces ; se référer aux dernières communications de l'organisateur.",
+      "end": "2026-11-15",
+      "id": "456552f0-e472-442f-b7e2-48476af91a9c",
+      "point": [
+        48.740002,
+        0.387199
+      ],
+      "registration": false,
+      "title": "2e Fête du livre d’Échauffour — 2026",
+      "town": "Échauffour",
+      "type": "Salon"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-11-15",
+      "description": "90 auteur(e)s présents à la Salle Polyvalente , rue des laveuses, 63800 Cournon d'Auvergne le Dimanche 15 Novembre 2026, de 10h à 13h et de 14h à 17h, entrée libre",
+      "end": "2026-11-15",
+      "id": "2c9767fd-6994-43c5-8ae1-6e26adf1e265",
+      "point": [
+        45.739285,
+        3.18543
+      ],
+      "registration": false,
+      "title": "Salon du Livre de Cournon d'Auvergne (63800)",
+      "town": "Cournon-d'Auvergne",
+      "type": "Salon"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-11-15",
+      "description": "6e Salon du livre de Saint-Clair-de-la-Tour, dimanche 15 novembre 2026 de 10h à 18h à la salle polyvalente, avenue du Stade, 38110 Saint-Clair-de-la-Tour. Entrée gratuite. Plus de 50 auteurs sont annoncés pour des rencontres et dédicaces ; concours de dictée à 11h, conte pour adultes avec la troupe Les Rats Conteurs à 15h, remise des prix à 16h. Le samedi 14 novembre, des animations préparatoires distinctes sont organisées à la Salle du Canal : atelier créatif pour enfants dès 6 ans le matin (15 places, inscription en mairie) et rencontre avec les auteurs en soirée. Programme municipal : https://www.stclairdelatour.com/agenda/evenement/salon-du-livre-2/",
+      "end": "2026-11-15",
+      "id": "1a22d79c-b451-40e2-a5fd-239bad34631e",
+      "point": [
+        45.572419,
+        5.481596
+      ],
+      "registration": false,
+      "title": "6e Salon du livre de Saint-Clair-de-la-Tour",
+      "town": "Saint-Clair-de-la-Tour",
+      "type": "Salon"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-15",
+      "description": "Première édition du Salon du Livre du Havre, dimanche 15 novembre 2026 de 10 h à 18 h, Salle François 1er, 175 boulevard François 1er, 76600 Le Havre. Environ 30 auteurs et autrices havrais et normands, maisons d'édition indépendantes, rencontres et dédicaces. Coorganisateurs : Compagnie du Suroît et Bernard Lavigne éditions. Entrée libre. Sources : affiche transmise le 30 octobre 2026, Office de tourisme Le Havre Étretat et Normandie Livre & Lecture. Localisation : coordonnées géographiques de l'événement signalées par Quoi qu'on fait.",
+      "end": "2026-11-15",
+      "id": "18417bb1-f3df-4dc2-a0ae-ac67b454b1d9",
+      "point": [
+        49.491982,
+        0.099186
+      ],
+      "registration": false,
+      "title": "Salon du Livre du Havre — 1re édition",
+      "town": "Le Havre",
+      "type": "Salon"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-11-15",
+      "description": "Deuxième salon du livre de l’association Les Petites Graines Lauragaises, dimanche 15 novembre 2026 de 10 h à 18 h. La Casita, 27 cours Alsace-Lorraine, 31460 Caraman (adresse confirmée sur le site de l’organisateur ; une fiche touristique mentionne aussi Lotissement Lasserre). Auteurs et autrices en dédicace, lectures, ateliers créatifs, club de lecture, table ronde consacrée à la fantasy, brunch et tombola. Entrée gratuite. Sources : affiche du 30 octobre 2026 et site de l’association. Coordonnées du centre de la commune.",
+      "end": "2026-11-15",
+      "id": "13c72a2c-1e5c-47ee-88b6-0e185136e5de",
+      "point": [
+        43.52966,
+        1.76164
+      ],
+      "registration": false,
+      "title": "2e Salon du livre de Caraman — La Casita",
+      "town": "Caraman",
+      "type": "Salon"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-15",
+      "description": "Cinquième édition du Salon du livre du Manoir du Thil-en-Vexin, dimanche 15 novembre 2026 de 10 h à 12 h 30 et de 14 h à 18 h. Manoir du Thil-en-Vexin, 25 rue Pierre-Langlois, 27150 Le Thil (Eure). 45 auteur(e)s attendus pour des rencontres littéraires et des dédicaces. Entrée libre. Organisé par l’association Délivrez des mots. Sources : affiche transmise le 30 octobre 2026 et Normandie Livre & Lecture. Coordonnées du centre de la commune.",
+      "end": "2026-11-15",
+      "id": "02624d11-504d-482a-b0b0-037e532acfa3",
+      "point": [
+        49.311417,
+        1.556321
+      ],
+      "registration": false,
+      "title": "5e Salon du livre au Manoir du Thil-en-Vexin",
+      "town": "Le Thil",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Martin Robic sera en dédicace pour « Une fête sans fin » (label 619 / Rue de Sèvres), le samedi 14 novembre 2026 de 14 h 30 à 17 h 30, à la librairie M’Enfin ?!, 13 rue Victor Hugo, 35000 Rennes. Les places étant limitées, la librairie demande de la contacter impérativement par téléphone pour réserver sa place. Annonce confirmée sur la page de l’événement de la librairie et dans l’agenda des éditions Rue de Sèvres.",
+      "end": "2026-11-14",
+      "id": "fe67db4a-689d-439f-b891-6be4a4be09f2",
+      "point": [
+        48.11244,
+        -1.675964
+      ],
+      "registration": false,
+      "title": "Dédicace de Martin Robic à la librairie M’Enfin ?! — Rennes",
+      "town": "Rennes",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Seconde séance parisienne de dédicaces avec Agnès Desarthe et Juanjo Guarnido, distincte de celle de 11 h à la Librairie de Paris. Réservation proposée par la librairie : https://www.eventbrite.fr/e/billets-jeunesse-agnes-desarthe-et-juanjo-guarnido-2003655516587. Les photographies de l'affiche originale sont protégées et ne sont pas réutilisées.\n\nDate : 14/11/2026 ; horaire : 16 h à 18 h.\nLieu : Librairie Le Divan Perché, 226 rue de la Convention, 75015 Paris.\n\nCrédit visuel : Librairie Mollat — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Source : https://commons.wikimedia.org/wiki/File:Agn%C3%A8s_Desarthe_(2018)_mollat.jpg. Portrait d’Agnès Desarthe uniquement ; Juanjo Guarnido n’est pas représenté. Image extraite d’une rencontre de 2018. Portrait documentaire d’archive, ne représentant pas la séance annoncée. Miniature de 500 pixels fournie par Wikimedia ; aucun recadrage ni retouche par Dédicalivres.",
+      "end": "2026-11-14",
+      "id": "fcaece29-8a33-49e7-b0b5-dae5a98ee765",
+      "point": [
+        48.836265,
+        2.2991872
+      ],
+      "registration": false,
+      "title": "Dédicace jeunesse avec Agnès Desarthe et Juanjo Guarnido — Le Divan Perché",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-11-14",
+      "end": "2026-11-15",
+      "id": "fa669296-6dfc-42f6-b015-388c3a900019",
+      "point": [
+        51.0747,
+        2.5267
+      ],
+      "registration": false,
+      "title": "Fête du livre",
+      "town": "Bray-Dunes",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "19e édition du Festival du livre jeunesse Marmouzien, samedi 14 novembre 2026 de 14h à 18h et dimanche 15 novembre de 10h à 17h, salle du Sillon, 22610 Pleubian. Thème « À l'abordage » ; rencontres et dédicaces d'auteurs, ateliers, animations et spectacles. Aurélie Moulin annoncée par Gulf Stream éditeur ; participation de Renaud Marhic signalée par les Éditions P'tit Louis. Entrée gratuite. Sources : agenda de la Presqu'île de Lézardrieux, Éditions P'tit Louis et affiche éditeur transmise le 30/10/2026. Point carte approximatif (commune).",
+      "end": "2026-11-15",
+      "id": "f358ce49-1a74-45a7-be99-dadbc49d4f95",
+      "point": [
+        48.843,
+        -3.14
+      ],
+      "registration": false,
+      "title": "19e Festival du livre jeunesse Marmouzien — Pleubian",
+      "town": "Pleubian",
+      "type": "Festival"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "6e édition du Salon du polar Noir sur Ormesson, samedi 14 novembre 2026 de 10 h à 19 h et dimanche 15 novembre de 10 h à 18 h. Centre culturel Wladimir-d’Ormesson, 14 avenue Wladimir-d’Ormesson, 94490 Ormesson-sur-Marne. Plus de 60 auteurs annoncés, dédicaces, tables rondes, projections, spectacles, polar jeunesse et BD. Calmann-Lévy annonce Philippe Balland, Jacques Expert et Niko Tackian. Entrée et parking gratuits.",
+      "end": "2026-11-15",
+      "id": "e3f1d24b-3a37-42e0-b905-7d5ad06d0b0a",
+      "point": [
+        48.785742,
+        2.540624
+      ],
+      "registration": false,
+      "title": "6e Salon du polar Noir sur Ormesson",
+      "town": "Ormesson-sur-Marne",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Première édition du salon généraliste du livre de Plésidy, les 14 et 15 novembre 2026, organisée par les Éditions Alep et L’Atelier du Cerf. Lieu : salle Amzer Zo, rue de Bel Air, 22720 Plésidy. Horaires et conditions d’accès non précisés dans l’annonce de Livre et lecture en Bretagne.",
+      "end": "2026-11-15",
+      "id": "dc155d97-0c40-412b-87ea-033f51958976",
+      "point": [
+        48.4444,
+        -3.1292
+      ],
+      "registration": false,
+      "title": "Généraliste Salon du livre à Plesidy 14 novembre 2026 au 15 novembre 2026 Plésidy (22)",
+      "town": "Plésidy",
+      "type": "Salon"
+    },
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "À l’occasion de cette rencontre exceptionnelle qui aura lieu le samedi 14 novembre 2026 à 15 h, l’écrivain évoquera son parcours, son œuvre et son rapport à Marcel Proust, avant d’échanger avec le public.\n\nA 16 h, Pierre Lemaitre participera à une séance de dédicaces dans l’orangerie du jardin, en accès libre.",
+      "end": "2026-11-14",
+      "id": "d6644218-1307-40d7-bc34-eced6c51a6c7",
+      "point": [
+        48.3018,
+        1.2132
+      ],
+      "registration": false,
+      "title": "Rencontre avec Pierre Lemaitre",
+      "town": "Illiers-Combray",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "3e édition de Festi'Livre, samedi 14 novembre 2026, de 10 h à 18 h, Raimbeaucourt (59283). Affiche annonçant des animations, dédicaces et ateliers autour de la lecture et du livre, au 247 rue Joliot-Curie. Entrée gratuite. La date et la 3e édition sont également annoncées par la Ville de Raimbeaucourt le 25 septembre 2026. Sources : affiche transmise le 30 octobre 2026 et communication de la mairie. Coordonnées du centre de la commune.",
+      "end": "2026-11-14",
+      "id": "d615eba6-abf5-4231-97d4-66c99dcc4815",
+      "point": [
+        50.43466,
+        3.09333
+      ],
+      "registration": false,
+      "title": "Festi'Livre Raimbeaucourt — 3e édition",
+      "town": "Raimbeaucourt",
+      "type": "Salon"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Les romans ont leurs secrets… Venez les découvrir avec Camille Lemaire !\n\nC'est avec un plaisir tout particulier que l'auteur nordiste Camille Lemaire vous donne rendez-vous à la médiathèque de Fretin, le samedi 14 novembre 2026, de 14 h 30 à 17 h, pour une rencontre littéraire suivie d'une séance de dédicaces.\n\nOriginaire de Fretin, commune à laquelle il reste profondément attaché, l'auteur viendra partager sa passion pour l'histoire, les mystères et les intrigues qui donnent naissance à ses romans.\n\nIl présentera notamment son cinquième ouvrage, Montségur : le testament secret, un thriller historique et ésotérique où se croisent enquête policière, secrets anciens et personnages énigmatiques.\n\nLes lecteurs pourront également retrouver les aventures médiévales de Philibert de Wissocq, dont le dernier volet, La Guerre des Sorcières, plonge au cœur de la Pévèle et du Mélantois au XIIIe siècle.\n\nUne belle occasion de se retrouver, d'échanger autour de l'écriture, de l'histoire de notre région et, bien entendu, de repartir avec un roman dédicacé.\n\nLieu : Médiathèque de Fretin – 59273 Fretin.\n\nDate : Samedi 14 novembre 2026.\n\nHoraires : De 14 h 30 à 17 h.",
+      "end": "2026-11-14",
+      "id": "cc7fe75a-2dd7-4fbd-a121-8d798ef514f6",
+      "point": [
+        50.5676,
+        3.1306
+      ],
+      "registration": false,
+      "title": "Rencontre littéraire et dédicaces avec Camille Lemaire",
+      "town": "Fretin",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Dédicace avec Fanny Ducassé à l'occasion de la sortie de son nouvel album Un hiver avec M. Henri, publié au Seuil Jeunesse. Présentation de l'éditeur : https://www.seuiljeunesse.com/ouvrage/un-hiver-avec-m-henri-fanny-ducasse/9791023522624\n\nDate : 14/11/2026 ; horaire annoncé : 16 h à 18 h.\nLieu : Librairie Jonas, 14 rue de la Maison-Blanche, 75013 Paris.\nIllustration d'ambiance générique (pas une affiche officielle), photographie Caleb Woods, licence Unsplash.",
+      "end": "2026-11-14",
+      "id": "cbb6600c-c6f9-4ada-b05d-49c16a46b41e",
+      "point": [
+        48.826012,
+        2.358739
+      ],
+      "registration": false,
+      "title": "Dédicace avec Fanny Ducassé — Un hiver avec M. Henri",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Séance de dédicace jeunesse avec Sanoé, annoncée pour les enfants dès 3 ans. Réservation proposée par l'organisateur : https://www.eventbrite.fr/e/billets-jeunesse-sanoe-2003655224714.\n\nDate : 14/11/2026, 11 h à 13 h.\nLieu : Librairie Le Divan Perché, 226 rue de la Convention, 75015 Paris.\nIllustration d'ambiance sous licence Unsplash, non officielle et non représentative de l'événement.",
+      "end": "2026-11-14",
+      "id": "ca052f7d-c89a-47bf-a3d6-63290a6593f9",
+      "point": [
+        48.836265,
+        2.2991872
+      ],
+      "registration": false,
+      "title": "Dédicace jeunesse avec Sanoé",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "L'illustratrice Floriane Abello dédicace à Millepages Jeunesse BD à l'occasion de la parution de son imagier Neige.\n\nDate : 14/11/2026 ; horaire annoncé : 10 h 30 à 12 h 30.\nLieu : Millepages Jeunesse BD, 174 rue de Fontenay, 94300 Vincennes.\nIllustration d'ambiance générique (pas une affiche officielle), photographie Elin Melaas, licence Unsplash.",
+      "end": "2026-11-14",
+      "id": "c9434ee5-e6f0-448f-89c0-21b723f9c537",
+      "point": [
+        48.848586,
+        2.434251
+      ],
+      "registration": false,
+      "title": "Dédicace jeunesse avec Floriane Abello — Neige",
+      "town": "Vincennes",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Troisième Salon du livre d’automne organisé par l’ASCL, samedi 14 novembre 2026 de 10 h à 18 h à la Salle des Granges, Saint-Jean-de-Védas (34430). Rencontres avec écrivains régionaux, littérature jeunesse, BD, fantasy, thrillers et romans ; conférences, débats, animations musicales et petite restauration. Entrée libre. Sources : affiche du 30 octobre 2026 et agenda officiel de la mairie. Coordonnées de la commune.",
+      "end": "2026-11-14",
+      "id": "c9433940-01ce-4057-bde3-babc9b762874",
+      "point": [
+        43.5756988525,
+        3.82667994499
+      ],
+      "registration": false,
+      "title": "3e Salon du livre de Saint-Jean-de-Védas",
+      "town": "Saint-Jean-de-Védas",
+      "type": "Salon"
+    }
+  ],
+  "next": 120,
+  "period": "2026-11",
+  "schema": "dedi27.archives/1"
+}

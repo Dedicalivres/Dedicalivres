@@ -1,0 +1,82 @@
+{
+  "events": {
+    "8a11c2ba-9f86-48bd-92e0-136cc4d59403": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-09-20",
+      "description": "À l’occasion des Journées du Patrimoine, Camille Lemaire vous donne rendez-vous au Temple de Saint-André-lez-Lille pour une rencontre et séance de dédicaces autour de son nouveau roman, Montségur, le testament secret. Un moment convivial pour échanger avec l’auteur, découvrir les coulisses du roman et faire dédicacer votre exemplaire. Rendez-vous le dimanche 20 septembre 2026, de 10 h à 12 h et de 14 h à 17 h, au 62 bis rue de Lambersart à Saint-André-lez-Lille. Entrée gratuite.",
+      "end": "2026-09-20",
+      "id": "8a11c2ba-9f86-48bd-92e0-136cc4d59403",
+      "point": [
+        50.6599,
+        3.0415
+      ],
+      "registration": false,
+      "title": "Journées Européennes du Patrimoine, dédicaces de l'auteur Camille Lemaire",
+      "town": "Saint-André-lez-Lille",
+      "type": "Dédicace"
+    },
+    "8a30262a-3e2b-4fa8-829c-7c8fb3bd7ea0": {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-19",
+      "description": "À La Poissonne Rit Nantaise, l’autrice jeunesse Anne Rivière partage ses contes de Noël avec les familles. Après la lecture, place au goûter et aux échanges. Il sera possible de repartir avec un livre dédicacé.\n\nSamedi 19 décembre, de 16 h à 17 h 30, au 23 rue Voltaire à Nantes. Dès 4 ans, avec un adulte. 10 € par duo adulte-enfant, 5 € par personne supplémentaire. Inscription : lesmarinsdelapoissonne@gmail.com.\n\nCrédits : La Poissonne Rit (visuel) ; Nantes Centre-ville (données, Licence Ouverte 2.0).",
+      "end": "2026-12-19",
+      "id": "8a30262a-3e2b-4fa8-829c-7c8fb3bd7ea0",
+      "point": [
+        47.211557,
+        -1.566793
+      ],
+      "registration": false,
+      "title": "Lecture-goûter et dédicace avec Anne Rivière — Contes de Noël",
+      "town": "Nantes",
+      "type": "Dédicace"
+    },
+    "8a721714-e98b-4e3d-bbf6-0efba679bff8": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-02",
+      "end": "2026-10-03",
+      "id": "8a721714-e98b-4e3d-bbf6-0efba679bff8",
+      "point": [
+        47.9448,
+        -1.2396
+      ],
+      "registration": false,
+      "title": "Bande dessinée Bulles des Près La Guerche de Bretagne 2 octobre 2026 au 3 octobre 2026 La Guerche-de-Bretagne (35)",
+      "town": "La Guerche-de-Bretagne",
+      "type": "Dédicace"
+    },
+    "8ad0b590-d5c2-4e1c-a341-c2c516f1933d": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-07-18",
+      "description": "Catherine Cesp, autrice et thérapeute, fera une séance de dédicaces à la librairie Plumes et Bulles à Bagnères de Bigorre samedi 10 juillet entre 10h et 13h.\n\nAuteurs annoncés : Catherine Cesp-",
+      "end": "2026-07-18",
+      "id": "8ad0b590-d5c2-4e1c-a341-c2c516f1933d",
+      "point": [
+        42.9686,
+        0.1298
+      ],
+      "registration": false,
+      "title": "Dédicace de Catherine Cesp- librairie Plumes et Bulles",
+      "town": "Bagnères-de-Bigorre",
+      "type": "Dédicace"
+    },
+    "8a05d761-7ea9-4576-9d6d-6068002f04bc": {
+      "id": "8a05d761-7ea9-4576-9d6d-6068002f04bc",
+      "title": "Rencontre Jérôme Leroy — L’Étrangère",
+      "type": "Autre",
+      "area": "Île-de-France",
+      "country": "FR",
+      "town": "Paris",
+      "date": "2027-01-27",
+      "end": "2027-01-27",
+      "description": "Rencontre de Jérôme Leroy autour de la parution de son roman L’Étrangère, dès 18 h 30. Fin, conditions d’accès et éventuelle dédicace non annoncées.\n\nLieu : Librairie La Montée du Soir, 6 rue de Lourmel, 75015 Paris\n\nHoraire annoncé : 18:30",
+      "registration": false,
+      "venue": "Librairie La Montée du Soir, 6 rue de Lourmel, 75015 Paris",
+      "time": "18:30"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

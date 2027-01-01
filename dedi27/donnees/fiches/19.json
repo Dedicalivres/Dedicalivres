@@ -1,0 +1,51 @@
+{
+  "events": {
+    "199d64dc-81ee-45c9-9b87-80b5738b2b77": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2027-06-11",
+      "description": "Première manifestation généraliste autour du roman, du polar, de la BD et de la jeunesse, avec environ 25 auteurs. Selon les organisatrices interrogées en juillet, le vendredi est destiné au public scolaire à partir de 13 h 30 ; ouverture du samedi annoncée de 9 h 30 à 18 h.\n\nTarif : Entrée gratuite\n\nLieu : Orangerie du château de Thouars",
+      "end": "2027-06-12",
+      "id": "199d64dc-81ee-45c9-9b87-80b5738b2b77",
+      "practical": "Entrée gratuite",
+      "registration": false,
+      "title": "Thouars se Livre – première édition",
+      "town": "Thouars",
+      "type": "Salon",
+      "venue": "Orangerie du château de Thouars"
+    },
+    "19f1563b-f088-4898-9943-2e5a0de25fef": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-02-10",
+      "description": "Séance de signatures de la romancière Sarah Séguigne à la librairie La Boussole, de 15 h 30 à 18 h 30. Le titre présenté n’est pas spécifié dans l’annonce.\n\nLieu : Librairie La Boussole, 1 rue du Docteur Burdet, 69620 Le Bois d’Oingt, Val d’Oingt\n\nHoraire annoncé : 15 h 30–18 h 30",
+      "end": "2027-02-10",
+      "id": "19f1563b-f088-4898-9943-2e5a0de25fef",
+      "point": [
+        45.920278,
+        4.585384
+      ],
+      "registration": false,
+      "time": "15:30",
+      "title": "Dédicace de Sarah Séguigne",
+      "town": "Val d’Oingt",
+      "type": "Dédicace",
+      "venue": "Librairie La Boussole, 1 rue du Docteur Burdet, 69620 Le Bois d’Oingt, Val d’Oingt"
+    },
+    "19b651cf-745c-4b7a-9125-29553f992247": {
+      "id": "19b651cf-745c-4b7a-9125-29553f992247",
+      "title": "Rencontre Elsa Marcel — « État de droit », ordre bourgeois",
+      "type": "Autre",
+      "area": "Occitanie",
+      "country": "FR",
+      "town": "Rabastens",
+      "date": "2027-01-26",
+      "end": "2027-01-26",
+      "description": "Rencontre autour de l’ouvrage « État de droit », ordre bourgeois (La Fabrique). Début 18h30. Fin, conditions d’accès et séance de signature non précisées.\n\nLieu : Librairie La Confiserie, 12 rue du Pont del Pa, 81800 Rabastens\n\nHoraire annoncé : 18:30",
+      "registration": false,
+      "venue": "Librairie La Confiserie, 12 rue du Pont del Pa, 81800 Rabastens",
+      "time": "18:30"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

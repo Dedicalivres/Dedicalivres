@@ -1,0 +1,227 @@
+{
+  "events": [
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-12",
+      "description": "📚 Katell Poquet en dédicace à la Fnac de Pontivy\n\nCe samedi 12 décembre, de 10 h à 18 h 30, venez rencontrer Katell Poquet à la Fnac de Pontivy. Elle vous fera découvrir ses romans et vous parlera des légendes qui nourrissent son imaginaire. L’occasion de repartir avec un livre dédicacé, pour vous ou à glisser sous le sapin. 🎄",
+      "end": "2026-12-12",
+      "id": "f1e90683-27c6-4637-8f42-7b6717b9e19c",
+      "point": [
+        48.0663,
+        -2.9697
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Dédicaces FNAC Pontivy",
+      "town": "Pontivy",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Le Finistellaire #5, festival des littératures de l’imaginaire à Quimper (Finistère, Bretagne), se tient les samedi 14 et dimanche 15 novembre 2026 à l’Espace Dan Ar Braz. Organisée par l’association La 29e Dimension, cette 5e édition a pour thème « Merveilleux » et met à l’honneur la science-fiction, la fantasy et le fantastique. Au programme : rencontres et séances de dédicaces avec les auteurs et autrices, conférences, tables rondes, ateliers d’écriture, arts visuels, jeux et animations autour des mondes imaginaires.\n\nAuteurs, autrices et participants annoncés par l’organisateur : Nicolas Asdaris, Henri Bleunven, Myriam Caillonneau, Julie Courtel Miossec, André David, Jeanne-A Debats, Richard Deckard, Esmée Dubois, Paul Feinte, Grégory Foucher, JC Gapdy, Paul A. Garance, Kévin Guivarch, Delfyne Gwenn, Dylan Heskin, Yann Jacob, Violaine Janeau, Christophe Lambert, Julien Laoche, Olivier Le Gal, Sophie Lefloch, Jean-Marc Ligny, Gilles Milliner, Frédéric Nerveur, Georgie Ozvan, Nicolas Skinner, Katell Poquet, Didier Reboussin, E.D. Rochard, Samuel Sadaune, Ludovic Salmon et Frank Scaldeyr.\n\nPlusieurs temps forts sont annoncés, notamment des rencontres sur le merveilleux scientifique et la création d’univers, ainsi que des interventions de Jeanne-A Debats, Jean-Marc Ligny, Dylan Heskin, Esmée Dubois, Didier Reboussin et Nicolas Skinner. La liste des participants provient de la publication Instagram de l’organisateur @finistellaire5 du 8 novembre 2026 ; elle n’indique pas le jour ni le créneau individuel de chaque personne. Pour les horaires, les conditions d’accès et le programme actualisé, consultez le site officiel de La 29e Dimension.",
+      "end": "2026-11-15",
+      "id": "316861b7-0dd1-4ea7-b458-9fd8da849881",
+      "point": [
+        47.9982,
+        -4.0972
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Festival Finistellaire 2026",
+      "town": "Quimper",
+      "type": "Festival"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-10-17",
+      "description": "Festival Les Dragons de l’Imaginaire \n\nEt si vous franchissiez les portes d’un monde où la romance et la magie sont réelles, où les dragons se réveillent dans l’ombre et où chaque livre est une aventure…\n\nLe festival Les Dragons de l’Imaginaire vous invite à plonger au cœur des univers de la fantasy, du fantastique, la romance et tout monde de l'imaginaire. Pendant quelques jours, auteurs, créateurs et passionnés se réunissent pour célébrer des mondes où tout devient possible.\n\n~Rencontrez vos auteurs préférés\n~Faites dédicacer vos prochaines lectures ou coup de cœur\n~Laissez-vous emporter par une ambiance immersive et envoûtante\n~Découvrez des créations uniques inspirées de la magie et des légendes\n\nQue vous soyez lecteur passionné, rêveur invétéré ou simplement curieux, ce festival est une porte ouverte vers l’ailleurs… entouré d'une équipe de folie !\n\nQuand la lecture devient une aventure secrète.",
+      "end": "2026-10-18",
+      "id": "01e6fa91-6956-4775-bf49-4ad2f0e88761",
+      "point": [
+        44.823136,
+        0.450668
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "les dragons de l'imaginaire",
+      "town": "Saint-Laurent-des-Vignes",
+      "type": "Festival"
+    },
+    {
+      "area": "Wallonie",
+      "country": "BE",
+      "date": "2026-09-26",
+      "description": "Le plus grand rendez-vous littéraire de Wallonie. Un week-end exceptionnel avec 100 maisons d'édition, près de 1 000 auteurs en dédicace et de nombreux invités d'honneur.",
+      "end": "2026-09-27",
+      "id": "0627ab62-44b8-4e12-baa7-c29b158ed664",
+      "point": [
+        50.4549568,
+        3.951958
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Salon littéraire à Mons | Salon du Livre de Wallonie",
+      "town": "Mons",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-09-12",
+      "description": "Dédicace espace culturel e Leclerc hennebont de 10h à 18h ",
+      "end": "2026-09-12",
+      "id": "ac979b42-1b9f-4871-8ed3-bd46ea1f9d60",
+      "point": [
+        47.8053,
+        -3.2694
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Dédicace katell poquet ",
+      "town": "Hennebont",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-22",
+      "description": "Retrouvez-moi en dédicace le 22 août à l'espace culturel E Leclerc de quimperlé, de 10h à 18h ! ",
+      "end": "2026-08-22",
+      "id": "dae977f2-e656-4cf7-b7e0-b79d0d88629b",
+      "point": [
+        47.861737,
+        -3.559902
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "dédicace Katell POQUET",
+      "town": "Quimperlé",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-07-11",
+      "description": "✨ Salon 100% Romance – 2e Édition ✨\nRejoins-nous pour un week-end inoubliable dédié à la romance ! 📚💖\nPlus de 15 maisons d’édition et 150 auteurs réunis pour célébrer l’amour sous toutes ses formes.\n📅 Samedi : 10h - 18h\n📅 Dimanche : 10h - 16h\n🌟 Before Pass (sur réservation) :\nPetit-déjeuner VIP dès 9h avec les auteurs + accès privatisé au salon 🥐☕\n🎉 After Pass (sur réservation) :\nSoirée exceptionnelle à la salle des fêtes des Andelys à partir de 20h jusqu’à 1h du matin :\n🖤 New’s Aly Romance Awards\n📚 Présentation d’auteurs\n🎶 Blind test musical\n🕺 Soirée dansante avec DJ",
+      "end": "2026-07-12",
+      "id": "2611bfb9-bf56-46e3-b621-f70bb34a5300",
+      "point": [
+        49.245779,
+        1.42127
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "New's Aly romance",
+      "town": "Les Andelys",
+      "type": "Salon"
+    },
+    {
+      "area": "Wallonie",
+      "country": "BE",
+      "date": "2026-06-27",
+      "description": "Entrez dans le monde de Dragonia !\nLe festival médiéval fantastique où vous pourrez voyager dans le temps et l’espace pour vous plonger dans un monde rempli de magie, de chevaliers, de dragons et de créatures fantastiques.\nSamedi 27/06 10h-19h\nDimanche 28/06 10h-18h\nChâteau de Spontin (Belgique)",
+      "end": "2026-06-28",
+      "id": "9f3b5d30-d3d8-4481-a69f-98b6d9820190",
+      "point": [
+        50.3232161,
+        5.007496
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Festival Dragonia",
+      "town": "Spontin",
+      "type": "Festival"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-06-14",
+      "description": "📚✨ Le Salon du Livre de Kervignac revient ! ✨📚\nL’association 56 Boulevard du Livre a le plaisir de vous inviter au Salon du Livre de Kervignac, le dimanche 14 juin.\nAu programme :\n✍️ 35 auteurs présents (c'est complet) pour échanger, dédicacer et partager leur passion des livres\n🎨 Une exposition des créations des élèves de Kervignac autour du thème de la biodiversité\n🌿 Un moment culturel et convivial à partager en famille ou entre amis\nNous vous attendons nombreux pour célébrer la lecture, la créativité et la nature !",
+      "end": "2026-06-14",
+      "id": "f646f365-dc45-4ca5-ba69-00a22e7e3c7b",
+      "point": [
+        47.774982,
+        -3.25472
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Salon du livre de Kervignac",
+      "town": "Kervignac",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-06-06",
+      "description": "Ce salon se déroulera sur deux jours au Palais des Congrès de Pontivy 56. Une cinquantaine d'auteur(e)s y seront présents ainsi qu'une demi douzaine d'éditeurs, d'associations littéraires. Il y aura plusieurs expositions d'arts avec un invité d'honneur Jean-Marc Vernus. L'association SAMSAD y proposera une grande exposition sur l'histoire du livre.",
+      "end": "2026-06-07",
+      "id": "79c64c5b-18b1-48ad-8552-a2e0893ad4fc",
+      "point": [
+        48.065625,
+        -2.975174
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Salon Livre et Art",
+      "town": "Pontivy",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-05-30",
+      "description": "Venez découvrir ou redécouvrir Katell Poquet et sa saga Il fut un temps, l’Atlantide.\nPrésente de 10h à 18h à la FNAC de PONTIVY !",
+      "end": "2026-05-30",
+      "id": "fb8356c3-fe1d-43ee-9c5b-6fa1a34756b9",
+      "point": [
+        48.065625,
+        -2.975174
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Katell POQUET",
+      "town": "Pontivy",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-05-16",
+      "description": "Venez découvrir ou redécouvrir Katell Poquet et sa saga Il fut un temps, l’Atlantide.\nPrésente de 14h à 18h !\nTome 1 et 2 disponibles !",
+      "end": "2026-05-16",
+      "id": "54f89147-8cd4-4abc-b883-cca26c5e31a2",
+      "point": [
+        47.998695,
+        -4.093228
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Katell POQUET",
+      "town": "Quimper",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-03-07",
+      "description": "Première édition du festival consacré à l’auto-édition, au Pôle culturel du Roudour, de 10 h à 18 h. Rencontres avec les auteurs indépendants, dédicaces, ateliers et échanges avec les professionnels du livre.",
+      "end": "2026-03-07",
+      "id": "7f6d4b92-ee7c-46aa-b4dd-e576cab3dfbd",
+      "point": [
+        48.574,
+        -3.844
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Festival À la page ! – Rendez-vous des artisans de l’auto-édition",
+      "town": "Saint-Martin-des-Champs",
+      "type": "Festival"
+    }
+  ],
+  "period": "passes",
+  "schema": "dedi27.profil/1"
+}

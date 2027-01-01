@@ -39,6 +39,7 @@ fi
 # Seal public source and the read-only queue before generating any output.
 export PUBLICATION_SOURCE_ISOLATION="$(mktemp -d "${RUNNER_TEMP:-/tmp}/publication-isolation.XXXXXX")/proof.json"
 node scripts/targeted-source-isolation.mjs prepare "$PUBLICATION_SOURCE_ISOLATION"
+node scripts/dedi27-publication.mjs capture
 if [[ -n "${GITHUB_ENV:-}" ]]; then
   echo "PUBLICATION_SOURCE_ISOLATION=$PUBLICATION_SOURCE_ISOLATION" >> "$GITHUB_ENV"
 fi

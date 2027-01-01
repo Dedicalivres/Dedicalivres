@@ -1,0 +1,88 @@
+{
+  "events": {
+    "6c2b8a95-1d9a-477e-af6c-5d445a379f80": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-10-10",
+      "description": "Un salon des littératures et de l'imaginaire",
+      "end": "2026-10-11",
+      "id": "6c2b8a95-1d9a-477e-af6c-5d445a379f80",
+      "point": [
+        47.268681,
+        0.462293
+      ],
+      "registration": false,
+      "title": "Grim'Loire",
+      "town": "Azay-le-Rideau",
+      "type": "Salon"
+    },
+    "6c40945c-59a8-41c2-85e2-9e24f6dd5f8d": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-10-20",
+      "description": "Autour de son roman \"La solitude des professeurs est infinie\", Ed. Gallimard",
+      "end": "2026-10-20",
+      "id": "6c40945c-59a8-41c2-85e2-9e24f6dd5f8d",
+      "point": [
+        42.9701,
+        1.609
+      ],
+      "registration": false,
+      "title": "Rendez-vous littéraire avec Yannick Haenel - Les Passagers du livre",
+      "town": "Foix",
+      "type": "Dédicace"
+    },
+    "6c692c48-3aff-4dad-b9df-da7720f98bf6": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2027-06-19",
+      "description": "Salon réunissant littérature et arts. Axel Rivage confirme sa présence les deux journées de 10 h à 19 h pour présenter son livre et rencontrer les lecteurs. Programme des autres auteurs à préciser.\n\nLieu : Salle de l’Oratoire, 6 bis rue Albert-Ier, La Rochelle",
+      "end": "2027-06-20",
+      "id": "6c692c48-3aff-4dad-b9df-da7720f98bf6",
+      "point": [
+        46.163524,
+        -1.151974
+      ],
+      "registration": false,
+      "title": "Salon du Livre et des Arts de La Rochelle – 4e édition",
+      "town": "La Rochelle",
+      "type": "Salon",
+      "venue": "Salle de l’Oratoire, 6 bis rue Albert-Ier, La Rochelle"
+    },
+    "6c6b14aa-30a7-4b46-ac43-3e28999fa486": {
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "date": "2027-01-11",
+      "description": "Soirée philosophique autour du livre, modération Anne-Lise Remacle. Portes à 18h30 ; tarifs 6/12/18 € selon moyens.\n\nLieu : Maison poème, 30 rue d’Écosse, 1060 Saint-Gilles\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-11",
+      "id": "6c6b14aa-30a7-4b46-ac43-3e28999fa486",
+      "point": [
+        50.8325026858292,
+        4.35244346711946
+      ],
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre avec Aïda N’Diaye – La honte. Quand le regard de l’autre nous façonne",
+      "town": "Saint-Gilles",
+      "type": "Autre",
+      "venue": "Maison poème, 30 rue d’Écosse, 1060 Saint-Gilles"
+    },
+    "6cf4584c-43d4-4228-847a-e12dc38aef21": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Il réunira :\n📚 des auteurs de romance et tous ses sous-genres, d’imaginaire, de littérature contemporaine et de jeunesse\n🏷️ des maisons d’édition\n📖 une librairie partenaire\n🎨 des créateurs autour du livre\n🍰 une buvette & des food trucks",
+      "end": "2026-09-27",
+      "id": "6cf4584c-43d4-4228-847a-e12dc38aef21",
+      "point": [
+        43.244074,
+        6.144363
+      ],
+      "registration": false,
+      "title": "Salon Entre Plumes et Pages",
+      "town": "Pierrefeu-du-Var",
+      "type": "Salon"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

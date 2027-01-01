@@ -1,0 +1,85 @@
+{
+  "events": {
+    "8e42e285-28ae-4525-becd-a6109d2c1882": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-20",
+      "description": "Conférence avec Éric Lombard et François Villeroy, suivie de dédicaces, autour de « Dis pas ça, tu vas finir par te faire virer… ». Conditions d’accès à vérifier auprès de Sciences Po. Horaire : 18 h 30–21 h.\n\nLieu : Sciences Po, 27 rue Saint-Guillaume, 75007 Paris\n\nHoraire annoncé : 18:30",
+      "end": "2027-01-20",
+      "id": "8e42e285-28ae-4525-becd-a6109d2c1882",
+      "point": [
+        48.854134,
+        2.328396
+      ],
+      "registration": false,
+      "time": "18:30",
+      "title": "Conférence et dédicace avec Éric Lombard",
+      "town": "Paris",
+      "type": "Dédicace",
+      "venue": "Sciences Po, 27 rue Saint-Guillaume, 75007 Paris"
+    },
+    "8e4b4403-d3f2-4324-9cbf-76761c73bc34": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-09-19",
+      "description": "Visite libre",
+      "end": "2026-09-20",
+      "id": "8e4b4403-d3f2-4324-9cbf-76761c73bc34",
+      "point": [
+        48.837,
+        2.4811
+      ],
+      "registration": false,
+      "title": "Visite libre de la bibliothèque Smith-Lesouëf",
+      "town": "Nogent-sur-Marne",
+      "type": "Autre"
+    },
+    "8e57c12a-48c1-4110-bed7-8497419f2cc9": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-10-09",
+      "description": "Pour la troisième fois à Limoges, un grand coup de projecteur sur l'édition au féminin : un Salon du Livre original, unique en France.",
+      "end": "2026-10-11",
+      "id": "8e57c12a-48c1-4110-bed7-8497419f2cc9",
+      "point": [
+        45.8567,
+        1.226
+      ],
+      "registration": false,
+      "title": "3ème Salon international des éditrices indépendantes",
+      "town": "Limoges",
+      "type": "Salon"
+    },
+    "8ed7e855-a67d-4f7a-aa34-d134cc395530": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-09-19",
+      "description": "Séance de dédicace",
+      "end": "2026-09-19",
+      "id": "8ed7e855-a67d-4f7a-aa34-d134cc395530",
+      "point": [
+        48.7443,
+        -4.0051
+      ],
+      "registration": false,
+      "title": "Séance de dédicace avec Samuel Buquet",
+      "town": "Île-de-Batz",
+      "type": "Dédicace"
+    },
+    "8edb6386-5ce9-4126-90fb-d665c8b22e44": {
+      "id": "8edb6386-5ce9-4126-90fb-d665c8b22e44",
+      "title": "Rencontre Rima Hassan — Palestine errante",
+      "type": "Autre",
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "town": "Bordeaux",
+      "date": "2027-01-30",
+      "end": "2027-01-30",
+      "description": "Rencontre autour de l’ouvrage Palestine errante (La Fabrique). Début 19h00. Fin, conditions d’accès et séance de signature non précisées.\n\nLieu : Librairie Les 400 coups, 36 rue du Maréchal Joffre, 33000 Bordeaux\n\nHoraire annoncé : 19:00",
+      "registration": false,
+      "venue": "Librairie Les 400 coups, 36 rue du Maréchal Joffre, 33000 Bordeaux",
+      "time": "19:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

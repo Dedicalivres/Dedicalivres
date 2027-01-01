@@ -1,0 +1,73 @@
+{
+  "events": {
+    "2465cd69-2cec-492e-844a-f2011b3e8387": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2027-03-27",
+      "description": "Salon de l’imaginaire, thème « Mystères Légendaires ». Plus de 70 exposants annoncés dont environ 60 auteurs ; romans fantasy, science-fiction, fantastique et horreur, tables rondes et conférences. Entrée libre, tous publics.\n\nLieu : Salle du Confluent, 6 rue de l’Hôtel de Ville, 31120 Portet-sur-Garonne\n\nHoraire annoncé : Samedi 10 h–19 h ; dimanche 10 h–18 h",
+      "end": "2027-03-28",
+      "id": "2465cd69-2cec-492e-844a-f2011b3e8387",
+      "point": [
+        43.520544,
+        1.400233
+      ],
+      "practical": "Entrée gratuite ; Le registre Acceslibre indique des places de parking adaptées ; modalités du salon à confirmer.",
+      "registration": false,
+      "time": "Samedi 10 h–19 h ; dimanche 10 h–18 h",
+      "title": "Imagina’Livres – 12e édition",
+      "town": "Portet-sur-Garonne",
+      "type": "Salon",
+      "venue": "Salle du Confluent, 6 rue de l’Hôtel de Ville, 31120 Portet-sur-Garonne"
+    },
+    "24699be5-79a3-4250-a24d-95df3011e547": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-02-04",
+      "description": "Conférence et rencontre autour de L’École des illettrés avec Madeleine de Jessey, suivie d’une dédicace annoncée par l’éditeur. De 19 h 30 à 21 h. Plein tarif 10 €, réduit 5 € (étudiants/RSA), gratuit pour les pass éligibles ; réservation via la billetterie. Accès PMR indiqué dans l’annonce de l’organisateur.\n\nLieu : Le Collège Supérieur, 17 rue Mazagran, 69007 Lyon\n\nHoraire annoncé : 19:30",
+      "end": "2027-02-04",
+      "id": "24699be5-79a3-4250-a24d-95df3011e547",
+      "point": [
+        45.751229,
+        4.842356
+      ],
+      "practical": "10 € / 5 € réduit / gratuit pass éligibles · Réservation proposée via Mapado.",
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre et dédicace avec Madeleine de Jessey – L’École des illettrés",
+      "town": "Lyon",
+      "type": "Dédicace",
+      "venue": "Le Collège Supérieur, 17 rue Mazagran, 69007 Lyon"
+    },
+    "24a1b3f8-9258-40c1-a7a7-2cac783252a5": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Discussion sur les arts de gouverner, de la raison d'État aux algorithmes contemporains. Date : 04/11/2026, début annoncé à 19 h 30. Lieu : Librairie Le Delta, 1 rue Cassette, 75006 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "24a1b3f8-9258-40c1-a7a7-2cac783252a5",
+      "point": [
+        48.8509255,
+        2.3308125
+      ],
+      "registration": false,
+      "title": "Rencontre avec Luc Foisneau — Gouverner : pour dominer autrui ?",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "24a9a7b1-5e99-4ead-a184-875e000546d5": {
+      "area": "Wallonie",
+      "country": "BE",
+      "date": "2027-09-25",
+      "description": "Salon généraliste de la rentrée littéraire wallonne, réunissant maisons d’édition, auteurs et animations autour de genres variés. Les invités et le programme de 2027 seront précisés par l’organisation.\n\nLieu : Lotto Mons Expo, 2 avenue Thomas Edison, 7000 Mons\n\nEntrée gratuite sur réservation.\n\nRéservation visiteurs selon l’annonce de l’organisateur. Ouverture candidatures exposants à confirmer en janvier 2027.\n\nLe site organisateur annonce un accès PMR.",
+      "end": "2027-09-26",
+      "id": "24a9a7b1-5e99-4ead-a184-875e000546d5",
+      "practical": "Entrée gratuite sur réservation. · Réservation visiteurs selon l’annonce de l’organisateur. Ouverture candidatures exposants à confirmer en janvier 2027. · Le site organisateur annonce un accès PMR.",
+      "registration": false,
+      "title": "Salon du Livre de Wallonie – 15e édition",
+      "town": "Mons",
+      "type": "Salon",
+      "venue": "Lotto Mons Expo, 2 avenue Thomas Edison, 7000 Mons"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

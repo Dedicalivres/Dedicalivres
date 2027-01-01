@@ -1,0 +1,85 @@
+{
+  "events": {
+    "13808409-097e-4dff-a2d8-b13703fd8ef9": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-01-13",
+      "description": "Rencontre et dédicace avec Anne Godard autour de Nous aussi. Début 18:00 ; fin annoncée 20:00.\n\nLieu : Librairie À la Page\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-13",
+      "id": "13808409-097e-4dff-a2d8-b13703fd8ef9",
+      "registration": false,
+      "time": "18:00",
+      "title": "Rencontre et dédicace avec Anne Godard – Nous aussi",
+      "town": "Vichy",
+      "type": "Autre",
+      "venue": "Librairie À la Page"
+    },
+    "13c72a2c-1e5c-47ee-88b6-0e185136e5de": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-11-15",
+      "description": "Deuxième salon du livre de l’association Les Petites Graines Lauragaises, dimanche 15 novembre 2026 de 10 h à 18 h. La Casita, 27 cours Alsace-Lorraine, 31460 Caraman (adresse confirmée sur le site de l’organisateur ; une fiche touristique mentionne aussi Lotissement Lasserre). Auteurs et autrices en dédicace, lectures, ateliers créatifs, club de lecture, table ronde consacrée à la fantasy, brunch et tombola. Entrée gratuite. Sources : affiche du 30 octobre 2026 et site de l’association. Coordonnées du centre de la commune.",
+      "end": "2026-11-15",
+      "id": "13c72a2c-1e5c-47ee-88b6-0e185136e5de",
+      "point": [
+        43.52966,
+        1.76164
+      ],
+      "registration": false,
+      "title": "2e Salon du livre de Caraman — La Casita",
+      "town": "Caraman",
+      "type": "Salon"
+    },
+    "13df09ca-8a75-4d85-bd4a-7fb07697c013": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-01-20",
+      "description": "Rencontre autour de Joseph dans la nuit (L’Iconoclaste), annoncée par la librairie de 18 h à 19 h. Tout public, gratuit sur inscription. Attention : l’agenda de l’éditeur mentionne le 22 janvier à Brest ; vérifier la date auprès de la librairie avant de se déplacer.\n\nLieu : Librairie Dialogues, square Monseigneur Roull, 29200 Brest\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-20",
+      "id": "13df09ca-8a75-4d85-bd4a-7fb07697c013",
+      "point": [
+        48.38753,
+        -4.49038
+      ],
+      "practical": "Gratuit ; Sur inscription",
+      "registration": false,
+      "time": "18:00",
+      "title": "Rencontre avec Olivier Grondeau – Joseph dans la nuit – éd. L’Iconoclaste",
+      "town": "Brest",
+      "type": "Autre",
+      "venue": "Librairie Dialogues, square Monseigneur Roull, 29200 Brest"
+    },
+    "13e2fbaa-84b7-4ba2-bf37-b199aa94092f": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2027-01-23",
+      "description": "Salon consacré aux auteurs autoédités et aux éditeurs locaux, organisé par Vitalité rurale. Entrée gratuite, de 10 h à 17 h les deux jours.\n\nLieu : Espace Florian, 11 avenue Albert Viger, 45110 Châteauneuf-sur-Loire\n\nHoraire annoncé : 10:00",
+      "end": "2027-01-24",
+      "id": "13e2fbaa-84b7-4ba2-bf37-b199aa94092f",
+      "practical": "Gratuit",
+      "registration": false,
+      "time": "10:00",
+      "title": "Salon du livre de Châteauneuf-sur-Loire",
+      "town": "Châteauneuf-sur-Loire",
+      "type": "Salon",
+      "venue": "Espace Florian, 11 avenue Albert Viger, 45110 Châteauneuf-sur-Loire"
+    },
+    "13f86114-0ce8-484f-8108-0c2b6d80cd0b": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-10-04",
+      "description": "Le salon du livre de Palluau-sur-Indre reçoit, pour sa 16e édition, l’invité d’honneur Paul Saint-Bris ainsi qu’une cinquantaine d’auteurs.\nSalon du livre\nRencontres et dédicaces sont au programme. Bar et salon de thé. Possibilité de repas sur place.",
+      "end": "2026-10-04",
+      "id": "13f86114-0ce8-484f-8108-0c2b6d80cd0b",
+      "point": [
+        46.9512,
+        1.3115
+      ],
+      "registration": false,
+      "title": "Salon du livre",
+      "town": "Palluau-sur-Indre",
+      "type": "Salon"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

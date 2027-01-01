@@ -1,0 +1,71 @@
+{
+  "events": {
+    "1b3dc375-13ae-4194-9db0-62c80077611e": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-10-02",
+      "description": "Rencontre-dédicaces avec Pierre-Olivier Capéran, écrivain, à l'occasion de la sortie de son premier roman \"Les Hallucinés\".",
+      "end": "2026-10-02",
+      "id": "1b3dc375-13ae-4194-9db0-62c80077611e",
+      "point": [
+        47.4588,
+        3.5188
+      ],
+      "registration": false,
+      "title": "Rencontre avec Pierre-Olivier Capéran, écrivain",
+      "town": "Clamecy",
+      "type": "Dédicace"
+    },
+    "1b953c31-6681-4182-9ce6-ed7db29b722a": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-11-21",
+      "description": "Dédica'Metz, premier salon du livre chrétien en Moselle, propose sa troisième édition en novembre 2026, avec une grande diversité d'albums illustrés, de romans jeunesse et de bandes dessinées pour les enfants et les jeunes. \n\nLe festival veut permettre la rencontre entre les auteurs et les illustrateurs dans un climat convivial avec le public familial.Durant deux jours, plus de trente auteurs, dessinateurs et scénaristes BD vous attendent pour les rencontrer, pour faire dédicacer vos ouvrages et en faire des cadeaux personnalisés pour les fêtes de Noël ou de la Saint-Nicolas.\n\nLe public pourra aussi découvrir des expositions, participer à des émissions d'interviews des auteurs en public sur le stand RCF Jerico Moselle, venir écouter le spectacle musical de la Maîtrise de la cathédrale auto",
+      "end": "2026-11-22",
+      "id": "1b953c31-6681-4182-9ce6-ed7db29b722a",
+      "point": [
+        49.1048,
+        6.1962
+      ],
+      "registration": false,
+      "title": "Dédica'Metz - Salon du livre pour toute la famille",
+      "town": "Metz",
+      "type": "Salon"
+    },
+    "1b9fbee3-4f3f-4f2c-9665-9e8c54353736": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-12",
+      "description": "Soirée de lancement de Mes Majestées, premier roman de Léa de La Bouralière (Stock), qui explore les origines, le désir et la recherche d’un équilibre familial.\n\nLieu : Librairie Le Genre urbain, 60 rue de Belleville, 75020 Paris\n\nHoraire annoncé : 20:00–22:00",
+      "end": "2027-01-12",
+      "id": "1b9fbee3-4f3f-4f2c-9665-9e8c54353736",
+      "point": [
+        48.873305,
+        2.382452
+      ],
+      "registration": false,
+      "time": "20:00",
+      "title": "Soirée de lancement avec Léa de La Bouralière – Mes Majestées",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Le Genre urbain, 60 rue de Belleville, 75020 Paris"
+    },
+    "1bc20d22-2961-4503-ab79-838cda471707": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-08-07",
+      "description": "Le temps d’une matinée, plongez dans la vie d’Isabelle Krief lors d’une conférence et séance de dédicace autour de son livre \"Le fil de soi\".\n\nRendez vous dans la salle 401 du Centre Anne de Beaujeu\n\nPartez à la découverte de ces pages qui livrent les confidences d’une vie ayant su, au fil des épreuves, retisser seule son lien au sacré. Un témoignage vibrant sur la force de la reconstruction et la beauté de la reconnexion à soi.",
+      "end": "2026-08-07",
+      "id": "1bc20d22-2961-4503-ab79-838cda471707",
+      "point": [
+        47.7175,
+        2.6687
+      ],
+      "registration": false,
+      "title": "Conférence et Dédicace avec Isabelle Krief",
+      "town": "Gien",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

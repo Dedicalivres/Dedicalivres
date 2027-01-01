@@ -1,0 +1,121 @@
+{
+  "events": {
+    "284297b3-8855-4105-b95c-5779fa545ce9": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Cette année 2026 aura lieu la dix-huitième édition du Festival de Littérature…",
+      "end": "2026-10-04",
+      "id": "284297b3-8855-4105-b95c-5779fa545ce9",
+      "point": [
+        43.3219,
+        -0.3435
+      ],
+      "registration": false,
+      "title": "Un aller-retour dans le noir",
+      "town": "PAU",
+      "type": "Festival"
+    },
+    "28454948-1994-4e51-9aaa-2c1c95aba129": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2027-01-16",
+      "description": "Rencontre-conférence puis dédicace, de 10 h 30 à 12 h 30, autour de ses deux romans historiques Un homme entre deux rives et Ils venaient d’Aragon.\n\nLieu : Librairie Coulier, 4 rue de la Libération, 81100 Castres\n\nHoraire annoncé : 10:30",
+      "end": "2027-01-16",
+      "id": "28454948-1994-4e51-9aaa-2c1c95aba129",
+      "point": [
+        43.604588,
+        2.242273
+      ],
+      "registration": false,
+      "time": "10:30",
+      "title": "Rencontre et dédicace avec Michel Manade Roig",
+      "town": "Castres",
+      "type": "Dédicace",
+      "venue": "Librairie Coulier, 4 rue de la Libération, 81100 Castres"
+    },
+    "2852d610-f007-4fd2-99b4-918976bb0770": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "30e salon du polar et roman noir « Noir sur la Ville » à Lamballe-Armor les 14 et 15 novembre 2026, salle Pierre-Lanoë, 6 rue Mouëxigné, 22400 Lamballe-Armor. Samedi 14 h–18 h, dimanche 14 h–17 h 30. Organisé par Fureur du Noir, avec des rencontres, tables rondes, dédicaces, expositions et auteurs de littérature noire, BD et jeunesse. Parmi les invités annoncés (sous réserve) : Mathilde Beaussault, Caryl Férey, Marion Brunet, Frédéric Paulin et Pierre Pouchairet. Gratuit.",
+      "end": "2026-11-15",
+      "id": "2852d610-f007-4fd2-99b4-918976bb0770",
+      "point": [
+        48.46541,
+        -2.51442
+      ],
+      "registration": false,
+      "title": "30e festival du polar « Noir sur la Ville » — Lamballe",
+      "town": "Lamballe-Armor",
+      "type": "Festival"
+    },
+    "286707b2-900e-42cd-aebc-bb97184a485a": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Alexandre Chenet et Loïc Sécheresse présentent Billy the Kid – L'histoire est toujours écrite par les vainqueurs, une relecture en bande dessinée de la légende de Billy the Kid, suivie de dédicaces.\n\nDate : 14/11/2026 ; horaire : 15 h à 17 h.\nLieu : Librairie SMD Books, 1 rue Nicolas-Roret, 75013 Paris.\n\nCrédit visuel : Stéphane Mahot (Selbymay) — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Source : https://commons.wikimedia.org/wiki/File:FIBD_2015_Loic_Secheresse.jpg. Portrait de Loïc Sécheresse uniquement ; Alexandre Chenet n’est pas représenté. Photographie du Festival d’Angoulême, 29 janvier 2015. Portrait documentaire d’archive, ne représentant pas la séance annoncée. Miniature de 500 pixels fournie par Wikimedia ; aucun recadrage ni retouche par Dédicalivres.",
+      "end": "2026-11-14",
+      "id": "286707b2-900e-42cd-aebc-bb97184a485a",
+      "point": [
+        48.83617,
+        2.353453
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace BD avec Alexandre Chenet et Loïc Sécheresse — Billy the Kid",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "28c751f5-f192-4b16-8c85-3b1867dff8dd": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "28c751f5-f192-4b16-8c85-3b1867dff8dd",
+      "point": [
+        48.8589,
+        2.347
+      ],
+      "registration": false,
+      "title": "Participation au Festival du livre et de la presse d'écologie",
+      "town": "Paris",
+      "type": "Festival"
+    },
+    "28ceb412-2cc6-4e0c-bad4-46edad3ead11": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-14",
+      "description": "Présentation du nouveau livre de Rémi Carayol pour sa parution. Fin annoncée à 22 h.\n\nLieu : Librairie Le Genre Urbain, 60 rue de Belleville, 75020 Paris\n\nHoraire annoncé : 20:00",
+      "end": "2027-01-14",
+      "id": "28ceb412-2cc6-4e0c-bad4-46edad3ead11",
+      "point": [
+        48.873305,
+        2.382452
+      ],
+      "registration": false,
+      "time": "20:00",
+      "title": "Rencontre avec Rémi Carayol – L’archipel des morts-vivants",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Le Genre Urbain, 60 rue de Belleville, 75020 Paris"
+    },
+    "28d9f5cf-3eb9-47c1-acdf-a191d3eb7186": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-06-27",
+      "description": "Rendez-vous au Leclerc de Sainte-Eulalie le samedi 27 juin de 10h30 à 13h et de 14h à 17h pour une séance dédicace du roman L'Oiseau de la Fenêtre",
+      "end": "2026-06-27",
+      "id": "28d9f5cf-3eb9-47c1-acdf-a191d3eb7186",
+      "point": [
+        44.9027,
+        -0.48
+      ],
+      "registration": false,
+      "title": "Dédicace du roman L'Oiseau de la Fenêtre - Anaïs BOISSAY",
+      "town": "Sainte-Eulalie",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

@@ -1,0 +1,102 @@
+{
+  "events": {
+    "9815c1f9-04b6-417a-af29-91fa6ad06870": {
+      "area": "Neuchâtel",
+      "country": "CH",
+      "date": "2027-01-16",
+      "description": "Signature du roman Prendre forme par Odile Cornuz, de 11 h à 13 h.\n\nLieu : Librairie Payot, avenue Léopold-Robert 25, 2300 La Chaux-de-Fonds\n\nHoraire annoncé : 11:00",
+      "end": "2027-01-16",
+      "id": "9815c1f9-04b6-417a-af29-91fa6ad06870",
+      "point": [
+        47.1019706726074,
+        6.82945346832275
+      ],
+      "registration": false,
+      "time": "11:00",
+      "title": "Dédicace d’Odile Cornuz – Prendre forme",
+      "town": "La Chaux-de-Fonds",
+      "type": "Dédicace",
+      "venue": "Payot, avenue Léopold-Robert 25, 2300 La Chaux-de-Fonds"
+    },
+    "98419b21-1d1b-405b-af8b-73f18f1b4dd9": {
+      "area": "Wallonie",
+      "country": "BE",
+      "date": "2027-01-16",
+      "description": "Séance de dédicaces de l’album jeunesse avec Caroline Lamarche et Anne Crahay. Horaire et espace de la librairie à préciser.\n\nLieu : Librairie La Traversée, Verviers",
+      "end": "2027-01-16",
+      "id": "98419b21-1d1b-405b-af8b-73f18f1b4dd9",
+      "registration": false,
+      "title": "Dédicace de Caroline Lamarche et Anne Crahay – L’ours de la rivière Urse",
+      "town": "Verviers",
+      "type": "Dédicace",
+      "venue": "Librairie La Traversée, Verviers"
+    },
+    "9855d2c1-74ea-4d13-832e-e0a6aa2810e2": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-09-18",
+      "description": "Un rendez-vous consacré à la romance, avec rencontres et dédicaces. La programmation détaillée reste à confirmer.\n\nLieu : Campus Sud des Métiers, 13 avenue Simone Veil, 06200 Nice\n\nEntrée payante annoncée ; prix exacts à confirmer sur la billetterie officielle.\n\nCandidatures auteurs annoncées jusqu’au 31 décembre 2026 par Dealbooks ; formulaire non accessible au contrôle.",
+      "end": "2027-09-19",
+      "id": "9855d2c1-74ea-4d13-832e-e0a6aa2810e2",
+      "point": [
+        43.679056,
+        7.20437
+      ],
+      "practical": "Entrée payante annoncée ; prix exacts à confirmer sur la billetterie officielle. · Candidatures auteurs annoncées jusqu’au 31 décembre 2026 par Dealbooks ; formulaire non accessible au contrôle.",
+      "registration": false,
+      "title": "Salon Azur Romance",
+      "town": "Nice",
+      "type": "Salon",
+      "venue": "Campus Sud des Métiers, 13 avenue Simone Veil, 06200 Nice"
+    },
+    "98c17618-da81-426a-8e28-62b4465c53fb": {
+      "area": "Vaud",
+      "country": "CH",
+      "date": "2027-02-10",
+      "description": "Soirée littéraire avec Elisa Shua Dusapin autour de Sauf la frontière, récit né de son séjour au Proche-Orient. Rencontre suivie d’une dédicace, organisée par La Bouquinerie dans la salle Léman.\n\nLieu : Salle Léman, 1 chemin du Montoly, 1196 Gland, Suisse\n\nHoraire annoncé : 20 h–22 h",
+      "end": "2027-02-10",
+      "id": "98c17618-da81-426a-8e28-62b4465c53fb",
+      "point": [
+        46.4231376648,
+        6.2749195099
+      ],
+      "registration": false,
+      "time": "20:00",
+      "title": "Soirée littéraire et dédicace avec Elisa Shua Dusapin",
+      "town": "Gland",
+      "type": "Dédicace",
+      "venue": "Salle Léman, 1 chemin du Montoly, 1196 Gland, Suisse"
+    },
+    "98cb069e-a6e7-4de7-84d8-c2ce6af660ae": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-08-07",
+      "description": "Le vendredi 7 et le samedi 8 août, venez célébrer la littérature sous toute ses formes avec la présence de plus de 40 auteurs et éditeurs à découvr...",
+      "end": "2026-08-08",
+      "id": "98cb069e-a6e7-4de7-84d8-c2ce6af660ae",
+      "registration": false,
+      "title": "Festival du livre de la Haute-Tinée",
+      "town": "Saint-Étienne-de-Tinée",
+      "type": "Festival"
+    },
+    "98d600e4-f6bc-4729-8424-58654a2fa5bf": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2027-02-06",
+      "description": "Dédicace de 14h à 17h autour d’Astrafuria.\n\nLieu : Cultura, 65 rue de l’Île Bouffau, ZAC du Clos aux Antes, 76410 Tourville-la-Rivière\n\nHoraire annoncé : 14:00",
+      "end": "2027-02-06",
+      "id": "98d600e4-f6bc-4729-8424-58654a2fa5bf",
+      "point": [
+        49.328123,
+        1.100624
+      ],
+      "registration": false,
+      "time": "14:00",
+      "title": "Dédicace de Romane Clessie – Astrafuria",
+      "town": "Tourville-la-Rivière",
+      "type": "Dédicace",
+      "venue": "Cultura, 65 rue de l’Île Bouffau, ZAC du Clos aux Antes, 76410 Tourville-la-Rivière"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

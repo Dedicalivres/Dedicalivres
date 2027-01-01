@@ -47,5 +47,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     assertWithdrawalEvidence(a,evidence,process.cwd(),'claimed');assertFrozenSnapshot(a,territorial);
   } else assertTerritorialSame(territorial,
     process.env.PUBLICATION_TARGETED === 'true' ? publishedEventRows(current) : current);
+  const {enabled,publication}=await import('./dedi27-publication.mjs');
+  if(enabled())await publication(process.env.PUBLICATION_SHA?'committed':'verify');
   console.log(`PASS source publique inchangée : ${current.length} événements`);
 }

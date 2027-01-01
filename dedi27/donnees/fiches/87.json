@@ -1,0 +1,82 @@
+{
+  "events": {
+    "87117694-8ee9-40fc-a660-7e6f1b8a39c4": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2027-06-05",
+      "description": "Rencontre annoncée par Actes Sud ; horaire non communiqué.\n\nLieu : Musée Alexandre Dumas · 24 rue Démoustier",
+      "end": "2027-06-05",
+      "id": "87117694-8ee9-40fc-a660-7e6f1b8a39c4",
+      "registration": false,
+      "title": "Rencontre avec Fiamma Luzzati",
+      "town": "Villers-Cotterêts",
+      "type": "Autre",
+      "venue": "Musée Alexandre Dumas · 24 rue Démoustier"
+    },
+    "8768b218-6593-42ac-9211-49b68dd239da": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-10-02",
+      "description": "L’association Mangakon organise son premier événement en Haute-Loire : la Soirée Manga à la Médiathèque. A l’occasion des @Biblis en Folie, venez découvrir une sélection de mangakas et bédéistes venus spécialement pour présenter et dédicacer leurs tomes !",
+      "end": "2026-10-02",
+      "id": "8768b218-6593-42ac-9211-49b68dd239da",
+      "point": [
+        45.2528,
+        4.0953
+      ],
+      "registration": false,
+      "title": "Soirée du Manga à la Médiathèque de Beauzac",
+      "town": "Beauzac",
+      "type": "Salon"
+    },
+    "87aa3e9d-08fa-479f-b3cc-d0acb59dac52": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-10-04",
+      "description": "Découvrez le Salon du Livre de Saint-Martin-en-Haut : présentation, auteurs invités, programme et informations pratiques pour préparer votre visite.",
+      "end": "2026-10-04",
+      "id": "87aa3e9d-08fa-479f-b3cc-d0acb59dac52",
+      "point": [
+        45.6583,
+        4.5561
+      ],
+      "registration": false,
+      "title": "Salon du Livre de Saint-Martin-en-Haut",
+      "town": "Saint-Martin-en-Haut",
+      "type": "Salon"
+    },
+    "87b4fb55-67c5-43f6-840d-fc92715cc3e8": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-08-09",
+      "description": "Journée dédicace avec Joséphine, l'enfant de Peyrusse-le-Roc par Myriam GUIBERT. Rendez-vous à partir de 11 h à la Maison Petrucia. Renseignements 07 66 69 96 95.",
+      "end": "2026-08-09",
+      "id": "87b4fb55-67c5-43f6-840d-fc92715cc3e8",
+      "point": [
+        44.48,
+        2.214
+      ],
+      "registration": false,
+      "title": "Journée dédicace",
+      "town": "Montbazens",
+      "type": "Dédicace"
+    },
+    "87ba796c-41ba-48a5-a1f7-b867535adc3f": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-06-20",
+      "description": "Bibliothèque de Coulommiers",
+      "end": "2026-06-20",
+      "id": "87ba796c-41ba-48a5-a1f7-b867535adc3f",
+      "point": [
+        48.813927,
+        3.091115
+      ],
+      "registration": false,
+      "title": "Salon du livre de Coulommiers",
+      "town": "Coulommiers",
+      "type": "Salon"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

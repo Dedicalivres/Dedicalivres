@@ -1,0 +1,114 @@
+{
+  "events": {
+    "830eaba0-e1a5-42aa-a8a2-9df8db687fc0": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-05-28",
+      "description": "Salon littéraire avec librairies et éditeurs, dédicaces, débats et lectures ; office de tourisme annonce plus de 200 auteurs. Le programme nominatif 2027 et les horaires détaillés restent à confirmer.\n\nTarif : Entrée libre\n\nLieu : Jardin Albert Ier, Nice",
+      "end": "2027-05-30",
+      "id": "830eaba0-e1a5-42aa-a8a2-9df8db687fc0",
+      "practical": "Entrée libre",
+      "registration": false,
+      "title": "Festival du livre de Nice – 31e édition",
+      "town": "Nice",
+      "type": "Festival",
+      "venue": "Jardin Albert Ier, Nice"
+    },
+    "83270534-e551-4562-8805-f10240a6007c": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-11-06",
+      "description": "La 44e Foire du livre de Brive se tiendra du 6 au 8 novembre 2026 sous la présidence de l’autrice et Académicienne française Dominique Bona.\n\nLa littérature sera à l’honneur dans une halle Brassens reconfigurée. Elle sera augmentée de 1 000 m2, gage de confort et plaisir retrouvés des visiteurs. La BD et la littérature jeunesse/ado seront déployées comme l’an dernier à proximité de l’espace des 3 Provinces.\n\nGrand rendez-vous de la vie littéraire en France, la Foire du livre de Brive se déroule à quelques jours de la proclamation des grands Prix d’automne. Chaque année, la manifestation reçoit 500 auteurs et autrices, illustrateurs et illustratrices et propose des dédicaces ainsi qu’un programme riche de rencontres, conférences et lectures.\n\nLa Foire du livre de Brive est organisée par la Ville de Brive avec le concours de libraires partenaires, l’accompagnement de fidèles partenaires privés, le soutien du Centre national du livre (Ministère de la Culture et de la Communication), de la Région Nouvelle Aquitaine, du Département de la Corrèze et de nombreux médias.",
+      "end": "2026-11-08",
+      "id": "83270534-e551-4562-8805-f10240a6007c",
+      "point": [
+        45.1627097,
+        1.5343164
+      ],
+      "registration": false,
+      "title": "44 eme foire du livre de Brive",
+      "town": "Brive-la-Gaillarde",
+      "type": "Salon"
+    },
+    "83677b96-0fb8-4166-9905-b7b451ee2396": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Présentation de Gaëtan Picon, une pensée de la création, parcours du critique et penseur de la culture. Date : 05/11/2026, début annoncé à 19 h 00. Lieu : Librairie Gallimard, 15 boulevard Raspail, 75007 Paris. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "83677b96-0fb8-4166-9905-b7b451ee2396",
+      "point": [
+        48.85437,
+        2.32628
+      ],
+      "registration": false,
+      "title": "Rencontre avec Bernard Vouilloux — Gaëtan Picon, une pensée de la création",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "83c7b029-0290-4174-809d-9ee2323bb1a4": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-19",
+      "description": "Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris. Rencontre consacrée au monde du travail, à l’occasion des 30 ans des éditions Raisons d’agir, avec Cyrine Gardes, Clément Le Ludec, Anne Lambert et Paul Martel. Le 19/11/2026 à 19 h 30. Informations d'inscription, de gratuité et horaires de fin non renseignées.",
+      "end": "2026-11-19",
+      "id": "83c7b029-0290-4174-809d-9ee2323bb1a4",
+      "point": [
+        48.8742788,
+        2.3896709
+      ],
+      "registration": false,
+      "title": "Cycle Raisons d’agir — Oh, travail !",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "83d133c8-80b0-4e0d-a496-75209e14d13c": {
+      "area": "Wallonie",
+      "country": "BE",
+      "date": "2027-01-22",
+      "description": "Rencontre avec Michelle Fourez autour de Nous n’irons plus au bois (Asmodée Edern), de 18 h 30 à 20 h. Inscription proposée sur l’annonce de l’éditeur.\n\nLieu : Bibliothèque de Frasnes-lez-Buissenal, rue de la Fauvette 11, 7911 Frasnes-lez-Buissenal (commune de Frasnes-lez-Anvaing)\n\nHoraire annoncé : 18:30",
+      "end": "2027-01-22",
+      "id": "83d133c8-80b0-4e0d-a496-75209e14d13c",
+      "practical": "Inscription proposée (RSVP) sur la page éditeur",
+      "registration": false,
+      "time": "18:30",
+      "title": "Rencontre avec Michelle Fourez – bibliothèque",
+      "town": "Frasnes-lez-Buissenal",
+      "type": "Autre",
+      "venue": "Bibliothèque de Frasnes-lez-Buissenal, rue de la Fauvette 11, 7911 Frasnes-lez-Buissenal (Frasnes-lez-Anvaing)"
+    },
+    "83e61244-12ff-4135-9b54-0e4bbe02d610": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-09-24",
+      "description": "Rencontre croisée autour des Éditions Calype avec La Renaissance et le peintre Tintoret. Au cours de cette période d'accélération de l’histoire, les Européens modifient leur rapport au sa ...",
+      "end": "2026-09-24",
+      "id": "83e61244-12ff-4135-9b54-0e4bbe02d610",
+      "point": [
+        48.8589,
+        2.347
+      ],
+      "registration": false,
+      "title": "Rencontre croisée : Cedric Michon et Neville Rowley",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "83edf99e-dfab-4bce-ae9e-716ed136c4a9": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-18",
+      "description": "RDV à la Maison pour Tous de Penmarc'h pour rencontrer nos auteurs !",
+      "end": "2026-07-19",
+      "id": "83edf99e-dfab-4bce-ae9e-716ed136c4a9",
+      "point": [
+        47.8122,
+        -4.3406
+      ],
+      "registration": false,
+      "title": "Salon du Livre Policier",
+      "town": "Penmarch",
+      "type": "Salon"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

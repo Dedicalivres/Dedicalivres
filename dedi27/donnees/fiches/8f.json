@@ -1,0 +1,48 @@
+{
+  "events": {
+    "8f41b2dd-80f1-4261-9847-48b85aabc18b": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2027-03-10",
+      "description": "Treizième festival du polar, consacré aux vols et autres appropriations. Quatre jours de rencontres, dédicaces, lectures et cinéma, au Moulin du Roc et à la médiathèque Pierre-Moinot notamment. Parmi les premières annonces : Caryl Férey, Lucie Rico, Alexandra Schwartzbrod et Doug Headline ; l’apéro polar est prévu le 11 mars au Moulin du Roc. Programme complet à suivre.\n\nLieu : Le Moulin du Roc, médiathèque Pierre-Moinot et autres lieux à Niort",
+      "end": "2027-03-13",
+      "id": "8f41b2dd-80f1-4261-9847-48b85aabc18b",
+      "registration": false,
+      "title": "Regards Noirs – 13e Festival du polar",
+      "town": "Niort",
+      "type": "Festival",
+      "venue": "Le Moulin du Roc, médiathèque Pierre-Moinot et autres lieux à Niort"
+    },
+    "8f6561f4-c734-4942-a64d-96c7094106c7": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-03-25",
+      "description": "Festival des littératures insulaires autour des îles du Finistère et de la mer d’Iroise, du 25 au 30 mars, avec un temps fort le 29 mars. Rencontres, ateliers et découverte du patrimoine et des écritures insulaires. L’organisateur prévoit des stands éditeurs du 26 au 29 mars. Manifestation gratuite, certaines activités pouvant être payantes.\n\nLieu : Ouessant : salle polyvalente, chapelles, pied du phare et chez l’habitant ; lieux détaillés selon programmation.",
+      "end": "2027-03-30",
+      "id": "8f6561f4-c734-4942-a64d-96c7094106c7",
+      "practical": "Manifestation gratuite ; participation possible à certains spectacles et ateliers ; Stands éditeurs 26–29 mars sur demande auprès de CALI.",
+      "registration": false,
+      "title": "Festival de littérature insulaire – 29e édition",
+      "town": "Ouessant",
+      "type": "Festival",
+      "venue": "Ouessant : salle polyvalente, chapelles, pied du phare et chez l’habitant ; lieux détaillés selon programmation."
+    },
+    "8fd93f9a-b7d7-49ce-a379-c3b0aa58a8a1": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-09-17",
+      "description": "Rencontre littéraire proposée dans le cadre de \"Décryptages - Enfance(s), grandir quelque part\" à Cosmopolis du 09/09 au 11/10/2026",
+      "end": "2026-09-17",
+      "id": "8fd93f9a-b7d7-49ce-a379-c3b0aa58a8a1",
+      "point": [
+        47.2382,
+        -1.5603
+      ],
+      "registration": false,
+      "title": "La Nuit de David : rencontre littéraire avec Abigail Assor",
+      "town": "Nantes",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

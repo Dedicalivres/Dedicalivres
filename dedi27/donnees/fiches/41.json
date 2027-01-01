@@ -1,0 +1,81 @@
+{
+  "events": {
+    "41240e20-1d18-46a6-bf5d-60165c9dbb20": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-09-19",
+      "description": "Rencontre et dédicace avec l'auteur Camille Brunel",
+      "end": "2026-09-19",
+      "id": "41240e20-1d18-46a6-bf5d-60165c9dbb20",
+      "point": [
+        48.8589,
+        2.347
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec l'auteur Camille Brunel",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "413369c8-b091-4186-a968-7040ac1c4ae2": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Rencontre avec cinq des six lauréats 2026 animée par Audrey Tribot, suivie de dédicaces ; gratuit sans inscription. Date : 04/11/2026, début annoncé à 15 h 30. Lieu : Librairie Chantelivre, 13 rue de Sèvres, 75006 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "413369c8-b091-4186-a968-7040ac1c4ae2",
+      "point": [
+        48.85166,
+        2.3283
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec les lauréats du Prix Clara 2026",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "41e9a960-afdb-40f3-9104-ac3d4de47dc8": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-10-31",
+      "description": "Samedi 31 octobre 2026 à partir de 14 h, séance de dédicaces avec les autrices Violaine Tailliar et Sarah West à la librairie Le Vol des Mots, 54 rue Paul Machy, 59240 Dunkerque. Source : affiche fournie le 30 octobre 2026.",
+      "end": "2026-10-31",
+      "id": "41e9a960-afdb-40f3-9104-ac3d4de47dc8",
+      "point": [
+        51.04149,
+        2.40725
+      ],
+      "registration": false,
+      "title": "Double séance de dédicaces – Violaine Tailliar et Sarah West",
+      "town": "Dunkerque",
+      "type": "Dédicace"
+    },
+    "41110bbc-743f-48db-8729-631a7fc6ac02": {
+      "id": "41110bbc-743f-48db-8729-631a7fc6ac02",
+      "title": "Rencontre Vanessa de Senarclens — La bibliothèque retrouvée",
+      "type": "Autre",
+      "area": "Genève",
+      "country": "CH",
+      "town": "Genève",
+      "date": "2027-02-08",
+      "end": "2027-02-08",
+      "description": "L’auteure présente son enquête littéraire et historique sur une bibliothèque dispersée. Rencontre en français. Date modifiée par l’organisateur : lundi 8 février, et non jeudi 11 février. 19h–20h30 ; apéritif dès 18h30. Réservation : membres dès maintenant ; non-membres à partir du 4 janvier 2027, 8 h. Tarifs : 30 CHF membre, 45 CHF non-membre, 10 CHF étudiant. Dédicace non annoncée.\n\nLieu : Société de Lecture, 11 Grand’Rue, 1204 Genève\n\nHoraire annoncé : 19:00",
+      "registration": false,
+      "venue": "Société de Lecture, 11 Grand’Rue, 1204 Genève",
+      "time": "19:00"
+    },
+    "41fdd657-1ea1-48e3-b8b4-f73a4eae2e76": {
+      "id": "41fdd657-1ea1-48e3-b8b4-f73a4eae2e76",
+      "title": "Dédicace Victoria NK — Sans filtre ou la quête de la jeunesse éternelle",
+      "type": "Dédicace",
+      "area": "Île-de-France",
+      "country": "FR",
+      "town": "Noisy-le-Grand",
+      "date": "2027-01-16",
+      "end": "2027-01-16",
+      "description": "Dédicace du thriller dès 10 h, accès gratuit selon places disponibles. Fin non annoncée.\n\nLieu : Fnac Noisy-le-Grand, centre commercial Arcades, 270 Clos du Mont d’Est, 93160 Noisy-le-Grand\n\nHoraire annoncé : 10:00",
+      "registration": false,
+      "venue": "Fnac Noisy-le-Grand, centre commercial Arcades, 270 Clos du Mont d’Est, 93160 Noisy-le-Grand",
+      "time": "10:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

@@ -1,0 +1,117 @@
+{
+  "events": {
+    "6439f67c-3f83-4cff-bbe6-0d1222fe54df": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "L'illustratrice Junko Shibuya dédicace son album jeunesse Marron, le petit hérisson qui aime coudre (Actes Sud Jeunesse), illustré à partir de textiles cousus à la main. Entrée libre annoncée.\n\nDate : 14/11/2026 ; horaire : 11 h à 13 h.\nLieu : Librairie La Vie immédiate, 16 avenue Jean-Jaurès, 94220 Charenton-le-Pont.\nIllustration : photographie d'ambiance (Elin Melaas, Unsplash), non fournie par l'organisateur.",
+      "end": "2026-11-14",
+      "id": "6439f67c-3f83-4cff-bbe6-0d1222fe54df",
+      "point": [
+        48.822748,
+        2.4138482
+      ],
+      "registration": false,
+      "title": "Dédicace jeunesse avec Junko Shibuya — Marron, le petit hérisson qui aime coudre",
+      "town": "Charenton-le-Pont",
+      "type": "Dédicace"
+    },
+    "64464d8e-2359-42fe-92fb-f9b39c3d6fb0": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "64464d8e-2359-42fe-92fb-f9b39c3d6fb0",
+      "point": [
+        47.5578,
+        -1.8831
+      ],
+      "registration": false,
+      "title": "Rencontre / dédicace avec René Seiller",
+      "town": "Plesse",
+      "type": "Dédicace"
+    },
+    "645805ef-e564-4a92-a71d-5b15c3e4ff6f": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-03-14",
+      "description": "Salon organisé par Les Amoureux du livre. L’annonce régionale du 14 mars 2027 prévoit plus de 80 auteurs, des ateliers et des jeux pour enfants. Entrée gratuite.\n\nLieu : Salle des fêtes, montée de la Bernade, 69126 Brindas",
+      "end": "2027-03-14",
+      "id": "645805ef-e564-4a92-a71d-5b15c3e4ff6f",
+      "registration": false,
+      "title": "Salon du livre Karine Bouvard",
+      "town": "Brindas",
+      "type": "Salon",
+      "venue": "Salle des fêtes, montée de la Bernade, 69126 Brindas"
+    },
+    "64718de8-29d4-45ca-8170-aeda05774a9d": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-10-24",
+      "description": "Écrivain médium et  enseignant de la spiritualité et sur les annales akashiques\nJe ne vais pas présenter un seul livre mais 3 en même temps",
+      "end": "2026-10-24",
+      "id": "64718de8-29d4-45ca-8170-aeda05774a9d",
+      "point": [
+        47.4739884,
+        -0.5515588
+      ],
+      "registration": false,
+      "title": "Séance dédicace chez Cultura",
+      "town": "Angers",
+      "type": "Dédicace"
+    },
+    "64c2ea92-232a-4dc5-9cb0-105827e24253": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-06-05",
+      "description": "Première édition dédiée aux romances et aux imaginaires. Rencontres, signatures et créations, ateliers sur réservation. Les deux jours de 10 h à 17 h ; soirée thématique samedi 19 h 30–minuit sur réservation, distincte de l’accès de journée.\n\nTarif : Entrée libre et gratuite ; ateliers et soirée selon réservation\n\nInscription : Accès prioritaire gratuit possible sur HelloAsso ; pas de réservation obligatoire pour le festival\n\nAccessibilité : Salle et sanitaires accessibles PMR, chiens guides et d’assistance admis\n\nLieu : Espace Renaissance, Orgon (chemin du Stade, accès près de l’avenue de la Victoire)\n\nHoraire annoncé : 10:00",
+      "end": "2027-06-06",
+      "id": "64c2ea92-232a-4dc5-9cb0-105827e24253",
+      "point": [
+        43.79241,
+        5.028923
+      ],
+      "practical": "Entrée libre et gratuite ; ateliers et soirée selon réservation · Accès prioritaire gratuit possible sur HelloAsso ; pas de réservation obligatoire pour le festival · Salle et sanitaires accessibles PMR, chiens guides et d’assistance admis",
+      "registration": false,
+      "time": "10:00",
+      "title": "IMAGINARYS - Festival Arts & Livres",
+      "town": "Orgon",
+      "type": "Salon",
+      "venue": "Espace Renaissance, Orgon (chemin du Stade, accès près de l’avenue de la Victoire)"
+    },
+    "64f87590-fde2-4782-b012-ebb19f477e21": {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-03",
+      "description": "Dédicace d’Olivia Ruiz autour de ¡ Vamos ! (JC Lattès), à la librairie Delamain, 155 rue Saint-Honoré, Paris. Début à 19 h, fin non précisée. Réservation : https://www.eventbrite.fr/e/billets-dedicace-de-noel-avec-olivia-ruiz-2005506336439. Photographie : © Marie Rouge.",
+      "end": "2026-12-03",
+      "id": "64f87590-fde2-4782-b012-ebb19f477e21",
+      "point": [
+        48.862935,
+        2.336038
+      ],
+      "registration": false,
+      "title": "Dédicace de Noël avec Olivia Ruiz — ¡ Vamos !",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "64fc61e8-ea0c-4d3a-988f-b55d50cbc13b": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-11",
+      "description": "Venez découvrir l'univers foisonnant des éditions Mojenn !\n\nLa librairie Récréation aura le plaisir d'accueillir leur créateur, l'auteur Olivier Le Gal, avec qui vous pourrez échanger autour d'une sélection d'ouvrages pour les adolescents et les adultes, y compris des éditions adaptées aux lecteurs dyslexiques.\n\nPartez à l'aventure au cœur d'histoires emplies de magie, de tension ou d'humour, dans des mondes aussi riches que diversifiés !",
+      "end": "2026-07-11",
+      "id": "64fc61e8-ea0c-4d3a-988f-b55d50cbc13b",
+      "point": [
+        47.9548,
+        -2.5517
+      ],
+      "registration": false,
+      "title": "Rencontre-Dédicaces Mojenn éditions - Librairie Récréation, Josselin",
+      "town": "Josselin",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

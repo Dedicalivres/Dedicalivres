@@ -1,0 +1,40 @@
+{
+  "events": [
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-11-21",
+      "description": "Salon du livre \nGenres littéraires : romance, feel-good,  polar, jeunesse,  thriller, fantaisie...",
+      "end": "2026-11-21",
+      "id": "5d3fdbb8-708e-4d79-bf5b-eec80b132d0b",
+      "point": [
+        46.677475,
+        0.090854
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Salon du livre de Maillé (86)",
+      "town": "Maillé",
+      "type": "Salon"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-10-17",
+      "description": "Festival Les Dragons de l’Imaginaire \n\nEt si vous franchissiez les portes d’un monde où la romance et la magie sont réelles, où les dragons se réveillent dans l’ombre et où chaque livre est une aventure…\n\nLe festival Les Dragons de l’Imaginaire vous invite à plonger au cœur des univers de la fantasy, du fantastique, la romance et tout monde de l'imaginaire. Pendant quelques jours, auteurs, créateurs et passionnés se réunissent pour célébrer des mondes où tout devient possible.\n\n~Rencontrez vos auteurs préférés\n~Faites dédicacer vos prochaines lectures ou coup de cœur\n~Laissez-vous emporter par une ambiance immersive et envoûtante\n~Découvrez des créations uniques inspirées de la magie et des légendes\n\nQue vous soyez lecteur passionné, rêveur invétéré ou simplement curieux, ce festival est une porte ouverte vers l’ailleurs… entouré d'une équipe de folie !\n\nQuand la lecture devient une aventure secrète.",
+      "end": "2026-10-18",
+      "id": "01e6fa91-6956-4775-bf49-4ad2f0e88761",
+      "point": [
+        44.823136,
+        0.450668
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "les dragons de l'imaginaire",
+      "town": "Saint-Laurent-des-Vignes",
+      "type": "Festival"
+    }
+  ],
+  "period": "passes",
+  "schema": "dedi27.profil/1"
+}

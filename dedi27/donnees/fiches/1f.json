@@ -1,0 +1,111 @@
+{
+  "events": {
+    "1f0589c6-b1d5-44f5-b0b7-4f80e2684731": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-06-20",
+      "description": "Pour sa troisième édition le salon du noir et de l'imaginaire de Quimperlé confirme sa place parmi les rendez vous incontournables de la littératures de  genre en Bretagne . \nOrganisé a l'espace culturel de Quimperlé, cet évènement réunit chaque année  lecteurs passionnés et auteurs talentueux autour des genres qui font battre les cœurs plus vite ; SF, Policier, Fantasy…\nLe samedi 20 juin 14 auteurs seront présents pour dédicacer et échanger avec leur public .\nUne journée gratuite , ouverte a tous et toutes !\nAuteur présent : \n* Pierre Martin — Policier historique\n* Dylan Heskin — Dystopie\n* Ghislain Fernandez — Imaginaire pour petit et grand\n* Charlotte Bruno — Cosy crime\n* Laurent Reynart — Polar\n* Louise Roullier — Fantasy\n* Benjamin Lupu — Dark fantasy\n* Alexandre Desoutter — Saga viking\n* André David — Science-fiction\n* Eva Martin — Fantasy\n* Richard Canal — Science-fiction\n* Sébastien Vidal — Policier — Prix Landerneau 2024\n* Gwénael Bulteau — Policier — Prix Landerneau 2021\n* Jérémie Claes — Thriller",
+      "end": "2026-06-20",
+      "id": "1f0589c6-b1d5-44f5-b0b7-4f80e2684731",
+      "point": [
+        47.861737,
+        -3.559902
+      ],
+      "registration": false,
+      "title": "3 eme édition du Salon du noir et de l'imaginaire Quimperlé",
+      "town": "Quimperlé",
+      "type": "Festival"
+    },
+    "1f4ca818-233e-4110-b519-c3a6f5efaa06": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-06",
+      "description": "Rencontre avec l'historien David Colon, livre à confirmer auprès de la librairie. Date : 06/11/2026, début annoncé à 19 h 00. Lieu : Librairie Le Divan, 203 rue de la Convention, 75015 Paris. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-06",
+      "id": "1f4ca818-233e-4110-b519-c3a6f5efaa06",
+      "point": [
+        48.836589,
+        2.298742
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec David Colon",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "1f5b7f73-c9f1-4648-8f4f-0ed1c564c8c4": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-03-27",
+      "description": "Douzième édition du festival littéraire porté par le Lions Club de Sainte-Maxime avec la Ville, autour de l’accès à la lecture et de la lutte contre l’illettrisme. Programme détaillé annoncé ultérieurement.\n\nLieu : Chapiteau du Théâtre de la Mer, promenade Aymeric Simon Lorière, 83120 Sainte-Maxime",
+      "end": "2027-03-28",
+      "id": "1f5b7f73-c9f1-4648-8f4f-0ed1c564c8c4",
+      "registration": false,
+      "title": "Des livres et des mots",
+      "town": "Sainte-Maxime",
+      "type": "Salon",
+      "venue": "Chapiteau du Théâtre de la Mer, promenade Aymeric Simon Lorière, 83120 Sainte-Maxime"
+    },
+    "1fa8a5f6-229e-4607-b748-a5f3260c1561": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-01-14",
+      "description": "Rencontre et dédicace avec Anne Godard autour de Nous aussi. Début 18:00 ; fin annoncée 20:00.\n\nLieu : Librairie Un monde à soi · 12 rue Charles de Gaulle\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-14",
+      "id": "1fa8a5f6-229e-4607-b748-a5f3260c1561",
+      "registration": false,
+      "time": "18:00",
+      "title": "Rencontre et dédicace avec Anne Godard – Nous aussi",
+      "town": "Roanne",
+      "type": "Autre",
+      "venue": "Librairie Un monde à soi · 12 rue Charles de Gaulle"
+    },
+    "1faee0a4-a1b2-4827-bd7d-5699bed6ec25": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-01-31",
+      "description": "Salon de littérature jeunesse organisé par Valhorizon, qui clôture une semaine du livre consacrée au corps et au sport. Animations autour du livre, littérature jeunesse et livres anciens. Horaires de la programmation jeunesse à confirmer.\n\nLieu : Salle des fêtes, 6 boulevard des Combattants, 01600 Trévoux",
+      "end": "2027-01-31",
+      "id": "1faee0a4-a1b2-4827-bd7d-5699bed6ec25",
+      "point": [
+        45.939878,
+        4.781246
+      ],
+      "registration": false,
+      "title": "Salon de littérature jeunesse – Le corps et le sport",
+      "town": "Trévoux",
+      "type": "Salon",
+      "venue": "Salle des fêtes, 6 boulevard des Combattants, 01600 Trévoux"
+    },
+    "1fb9347c-7fb1-4734-8cea-a37c178a1dbe": {
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "date": "2026-08-17",
+      "description": "« Quand j’écris le mot famille, allez savoir pourquoi, je mange le m – on lit faille.\nC’est depuis cette fêlure que j’ai écrit ce livre. D’aussi loin que je me  souvienne, sortir de chez moi allait avec un immense soulagement et, plus secrète, une profonde joie. L’extérieur était une promesse. Là où certains voient un refuge, d’autres voient une prison. Ceux-là préfèrent la fuite à l’ancrage, et s’inquiètent d’une vie trop normée. C’est à ces personnes que je m’intéresse ici : celles qui, par instinct, se méfient du familier. Celles qui se sentent fauves, désaxées, intimement exilées. Celles que le groupe a expulsé, ou qui le rejettent, pour des raisons intimes, politiques ou métaphysiques - tout à la fois. Celles qui, tout en aimant leur foyer, s’y sentent parfois piégées. Celles qui refusent, ne parviennent pas, ou n’aspirent pas, à s’établir.Toutes celles qui doivent couper pour rester vivantes. » B.R",
+      "end": "2026-08-17",
+      "id": "1fb9347c-7fb1-4734-8cea-a37c178a1dbe",
+      "point": [
+        50.8467372,
+        4.352493
+      ],
+      "registration": false,
+      "title": "Rencontre avec Blandine Rinkel",
+      "town": "Bruxelles",
+      "type": "Dédicace"
+    },
+    "1fb82ad0-c0aa-4372-9938-02752c5e70b1": {
+      "id": "1fb82ad0-c0aa-4372-9938-02752c5e70b1",
+      "title": "Dédicace Violette Babocsay — Le Grand Guide de la nutrition et de la perte de poids",
+      "type": "Dédicace",
+      "area": "Provence-Alpes-Côte d'Azur",
+      "country": "FR",
+      "town": "Aix-en-Provence",
+      "date": "2027-01-23",
+      "end": "2027-01-23",
+      "description": "Séance de signature de 14 h à 16 h. Tarif et réservation non annoncés.\n\nLieu : Fnac Aix-en-Provence, 160 avenue Giuseppe Verdi, 13100 Aix-en-Provence\n\nHoraire annoncé : 14:00",
+      "registration": false,
+      "venue": "Fnac Aix-en-Provence, 160 avenue Giuseppe Verdi, 13100 Aix-en-Provence",
+      "time": "14:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

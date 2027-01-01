@@ -1,0 +1,85 @@
+{
+  "events": {
+    "ae2724f2-7bcb-4146-804e-88394bbd2f30": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-11-20",
+      "description": "Festival BD de Colomiers, du vendredi 20 au dimanche 22 novembre 2026. Lieu principal : Hall Comminges, 6 place des Fêtes, 31770 Colomiers ; événements également au Pavillon blanc Henri-Molina et dans d’autres lieux. Plus de 150 auteurs et autrices et environ 60 maisons d’édition, rencontres, dédicaces, ateliers, expositions, spectacles et animations. Au Hall Comminges : vendredi 14 h–19 h, samedi 10 h–20 h, dimanche 10 h–19 h. Entrée 3 €, pass week-end 5 € ; gratuit pour les moins de 18 ans, les étudiants et les titulaires de la carte Pastel-Tisséo. Expositions gratuites, spectacles à 2 €.",
+      "end": "2026-11-22",
+      "id": "ae2724f2-7bcb-4146-804e-88394bbd2f30",
+      "point": [
+        43.612189,
+        1.336579
+      ],
+      "registration": false,
+      "title": "Festival BD Colomiers 2026",
+      "town": "Colomiers",
+      "type": "Festival"
+    },
+    "ae50c535-922b-4022-b798-7d0fe1c1fa62": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2027-01-09",
+      "description": "Stars Books, 2e édition. Les 9 et 10 janvier 2027, Feline et Aurore donnent rendez-vous au public pour deux jours de rencontres littéraires. La billetterie officielle indique une ouverture le samedi à 9 h et une fin le dimanche à 17 h. Réserver son entrée : https://www.billetweb.fr/salon-stars-books-2eme-edition.\n\nLieu : CO’Met, 1 rue du Président Robert Schuman, 45100 Orléans (hall exact à confirmer).",
+      "end": "2027-01-10",
+      "id": "ae50c535-922b-4022-b798-7d0fe1c1fa62",
+      "practical": "Hall exact à confirmer auprès de l’organisateur.",
+      "registration": false,
+      "title": "Stars Books — 2e édition",
+      "town": "Orléans",
+      "type": "Salon",
+      "point": [
+        47.871842,
+        1.913896
+      ],
+      "venue": "CO’Met, 1 rue du Président Robert Schuman, 45100 Orléans (hall exact à confirmer)."
+    },
+    "aee100c8-e5b3-4241-b75d-6bb1775485b5": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-12-05",
+      "description": "Le 5 décembre, Nora Edis dédicacera sa romance de Noël \"Le Séminaire de Noël\" de 15h à 17. ❤️",
+      "end": "2026-12-05",
+      "id": "aee100c8-e5b3-4241-b75d-6bb1775485b5",
+      "point": [
+        47.4819,
+        -0.5629
+      ],
+      "registration": false,
+      "title": "Dédicace de Nora Edis à Les Grimoires de Lorphé",
+      "town": "Angers",
+      "type": "Dédicace"
+    },
+    "aef8412e-2300-4ae6-8536-21eb2ba83d65": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-12-01",
+      "description": "Autour de son roman \"La maison vide\", Ed. de Minuit\n\nCrédit visuel : Pymouss — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Source : https://commons.wikimedia.org/wiki/File:FIG_2014_-_Laurent_Mauvignier_02.jpg. Laurent Mauvignier au Festival international de géographie à Saint-Dié-des-Vosges, le 5 octobre 2014. Portrait documentaire d’archive, ne représentant pas la rencontre annoncée. Miniature de 500 pixels fournie par Wikimedia ; aucun recadrage ni retouche par Dédicalivres.",
+      "end": "2026-12-01",
+      "id": "aef8412e-2300-4ae6-8536-21eb2ba83d65",
+      "point": [
+        42.9701,
+        1.609
+      ],
+      "registration": false,
+      "title": "Rencontre littéraire avec Laurent Mauvignier - Les Passagers du livre",
+      "town": "Foix",
+      "type": "Dédicace"
+    },
+    "ae35cfeb-c5fb-433c-91ac-b0ef8d474d4d": {
+      "id": "ae35cfeb-c5fb-433c-91ac-b0ef8d474d4d",
+      "title": "Dédicace Benoit Crou — La couleur du vide",
+      "type": "Dédicace",
+      "area": "Île-de-France",
+      "country": "FR",
+      "town": "Paris",
+      "date": "2027-01-20",
+      "end": "2027-01-20",
+      "description": "Entrée libre et gratuite ; discussion suivie d’une dédicace, au rez-de-chaussée. Horaire de fin non annoncé.\n\nLieu : Les Mots à la Bouche, 37 rue Saint-Ambroise, 75011 Paris\n\nHoraire annoncé : 19:00",
+      "registration": false,
+      "venue": "Les Mots à la Bouche, 37 rue Saint-Ambroise, 75011 Paris",
+      "time": "19:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

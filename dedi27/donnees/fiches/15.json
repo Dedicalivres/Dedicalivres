@@ -1,0 +1,113 @@
+{
+  "events": {
+    "15324d55-a1c0-448d-a382-594943ed0df4": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-18",
+      "description": "Cet été encore la librairie Récréation vous propose de belles rencontres autour du livre et de la lecture.\n\nDu roman noir à l'album jeunesse, en passant par les littératures de l'imaginaire, il y en aura pour tous les goûts et tous les âges !\n\nRendez-vous tous les samedis matins à partir de 10h, du 4 juillet au 29 août inclus.\n\nRetrouvez plus d'informations sur les réseaux de la librairie (Facebook et Instagram).",
+      "end": "2026-07-18",
+      "id": "15324d55-a1c0-448d-a382-594943ed0df4",
+      "point": [
+        47.9548,
+        -2.5517
+      ],
+      "registration": false,
+      "title": "Rencontre-Dédicaces estivales",
+      "town": "Josselin",
+      "type": "Dédicace"
+    },
+    "1538413f-1219-4497-84a8-448d558f07fa": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-15",
+      "description": "Ce salon est une occasion de découvrir des auteurs locaux ou résidents du Finistère, avec une diversité de styles et de genres liés au polar. \nOrganisé par L’association « L’Assassin Habite Dans Le 29 »\nL’entrée est gratuite.",
+      "end": "2026-08-16",
+      "id": "1538413f-1219-4497-84a8-448d558f07fa",
+      "point": [
+        48.1868,
+        -3.8244
+      ],
+      "registration": false,
+      "title": "Salon du livre Policier",
+      "town": "Châteauneuf-du-Faou",
+      "type": "Salon"
+    },
+    "1560d698-6a60-4673-bd73-344ae33dfc54": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-08-16",
+      "description": "Le dimanche 16 août à 11 h, la librairie L'Usage du Papier accueille le dessinateur Pascal Lemaître pour une séance de dédicace.\n\nAuteur-illustrateur installé à Bruxelles, où il enseigne à l'école nationale supérieure des arts visuels de La Cambre, Pascal Lemaître partage son travail entre la presse jeunesse et adulte en Belgique, en France, où il livre chaque semaine un dessin d'humeur dans le journal « La Croix », et aux États-Unis, où ses illustrations paraissent notamment dans le « New Yorker », le « New York Times » et le « Wall Street Journal ». Son œuvre, traduite en Chine, en Corée, au Japon, en Italie, en Russie, en Espagne et aux États-Unis, témoigne d'un rayonnement international rare pour un illustrateur.\n\nCe rendez-vous est l'occasion de rencontrer un artiste au parcours singu",
+      "end": "2026-08-16",
+      "id": "1560d698-6a60-4673-bd73-344ae33dfc54",
+      "point": [
+        49.3726,
+        0.1034
+      ],
+      "registration": false,
+      "title": "Dédicace du dessinateur Pascal Lemaître – Librairie L'Usage du Papier",
+      "town": "Trouville-sur-Mer",
+      "type": "Dédicace"
+    },
+    "157df0d2-a9c0-48cd-8efe-92c3f753bab7": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-22",
+      "description": "Quatrième Salon du livre policier de Brest « Brest en Noir », dimanche 22 novembre 2026 de 10 h à 18 h, aux Jardins d'Arcadie Siam, 5 rue Algésiras, 29200 Brest. Organisé par le collectif d'auteurs L'Assassin Habite Dans Le 29 avec Les Jardins d'Arcadie. Vingt-cinq auteurs de polar, thriller, BD et littératures noires dont Pierre Pouchairet et Sébastien Monteil. Entrée libre et gratuite.",
+      "end": "2026-11-22",
+      "id": "157df0d2-a9c0-48cd-8efe-92c3f753bab7",
+      "point": [
+        48.38978,
+        -4.48789
+      ],
+      "registration": false,
+      "title": "4e Salon du livre policier de Brest « Brest en Noir »",
+      "town": "Brest",
+      "type": "Salon"
+    },
+    "15d0cd55-567c-485d-9edd-4a0b269de984": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-11-13",
+      "description": "L'équipe de CastiFestival vous attend nombreux pour la 2ème édition du festival Crimes et Intrigues au cœur de la bastide de Castillonnès !\nFilms, conférences, salon du livre, parcours ludiques pour les familles ... \n!! Le programme est en cours de finalisation, restez connectés !!",
+      "end": "2026-11-15",
+      "id": "15d0cd55-567c-485d-9edd-4a0b269de984",
+      "point": [
+        44.6349,
+        0.6049
+      ],
+      "registration": false,
+      "title": "Festival Crimes et Intrigues - 2ème édition",
+      "town": "Castillonnès",
+      "type": "Festival"
+    },
+    "15d78213-a7c0-41a3-8f08-d895c658e6d7": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-01-25",
+      "description": "Rencontre et dédicaces organisées par la librairie Le Failler. Sur inscription selon les modalités indiquées par la librairie. Fin annoncée à 20h30.\n\nLieu : Espace Ouest-France, 38 rue du Pré Botté\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-25",
+      "id": "15d78213-a7c0-41a3-8f08-d895c658e6d7",
+      "registration": false,
+      "time": "18:00",
+      "title": "Rencontre et dédicace avec Pascal Brice – Les nouveaux chemins de la solidarité",
+      "town": "Rennes",
+      "type": "Dédicace",
+      "venue": "Espace Ouest-France, 38 rue du Pré Botté"
+    },
+    "15b12113-bc25-4513-a65d-4893c9e3eec7": {
+      "id": "15b12113-bc25-4513-a65d-4893c9e3eec7",
+      "title": "Lecture musicale et dédicace Franck Bouysse — Né d’aucune femme",
+      "type": "Dédicace",
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "town": "Tarnos",
+      "date": "2027-01-23",
+      "end": "2027-01-23",
+      "description": "Lecture musicale de la compagnie 7EME SOL suivie d’une rencontre avec l’auteur et d’une séance de signature avec la librairie des Colettes. De 18 h à 20 h ; adultes, entrée libre, réservation conseillée.\n\nLieu : Médiathèque Les Temps Modernes, 1 allée du Fils, 40220 Tarnos\n\nHoraire annoncé : 18:00",
+      "registration": false,
+      "venue": "Médiathèque Les Temps Modernes, 1 allée du Fils, 40220 Tarnos",
+      "time": "18:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

@@ -96,7 +96,7 @@ function countryName(code) {
   return { FR: "France", BE: "Belgique", CH: "Suisse", LU: "Luxembourg", MC: "Monaco" }[clean(code).toUpperCase()] || clean(code);
 }
 
-function renderEvent(event) {
+export function renderEvent(event, href = eventCanonicalHref(event)) {
   const place = [event.city, event.region, countryName(event.country_code)].map(clean).filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).join(" · ");
   return `<article class="event-card" data-event-id="${escapeHtml(event.id)}">
     ${event.image_url ? `<img class="card-image" src="${escapeHtml(event.image_url)}" alt="${escapeHtml(event.title || "Événement")}" />` : `<div class="card-image"></div>`}
@@ -104,7 +104,7 @@ function renderEvent(event) {
       ${event.type ? `<div class="card-tags"><span class="badge">${escapeHtml(event.type)}</span></div>` : ""}
       <h3 class="card-title">${escapeHtml(event.title || "Sans titre")}</h3>
       <div class="card-meta"><span>📅 ${escapeHtml(formatDateRange(event))}</span><span>📍 ${escapeHtml(place || "Lieu non précisé")}</span></div>
-      <div class="card-footer"><a class="card-link" href="${eventCanonicalHref(event)}">Voir le détail</a></div>
+      <div class="card-footer"><a class="card-link" href="${href}">Voir le détail</a></div>
     </div>
   </article>`;
 }
@@ -113,7 +113,7 @@ function renderEventSection(id, heading, label, events) {
   return `<section id="author-${id}-section" class="section">
     <h2>${heading}</h2>
     <p class="author-history-label">${label}</p>
-    <div id="author-events-${id}" class="events-grid">${events.length ? events.map(renderEvent).join("\n") : `<article class="empty-state"><p>Aucun événement ${id === "ongoing" ? "en cours" : id === "upcoming" ? "à venir" : "passé"} indiqué.</p></article>`}</div>
+    <div id="author-events-${id}" class="events-grid">${events.length ? events.map(event => renderEvent(event)).join("\n") : `<article class="empty-state"><p>Aucun événement ${id === "ongoing" ? "en cours" : id === "upcoming" ? "à venir" : "passé"} indiqué.</p></article>`}</div>
   </section>`;
 }
 

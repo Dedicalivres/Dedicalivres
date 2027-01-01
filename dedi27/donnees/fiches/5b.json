@@ -1,0 +1,96 @@
+{
+  "events": {
+    "5b10e590-04b4-4fd7-8702-b194f181db8f": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-01-13",
+      "description": "Rencontre et dédicaces organisées par la librairie Le Failler. Sur inscription selon les modalités indiquées par la librairie. Fin annoncée à 20h30.\n\nLieu : Espace Ouest-France, 38 rue du Pré Botté\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-13",
+      "id": "5b10e590-04b4-4fd7-8702-b194f181db8f",
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre et dédicace avec Jean-Baptiste Andréa – Le Grand Impérial",
+      "town": "Rennes",
+      "type": "Dédicace",
+      "venue": "Espace Ouest-France, 38 rue du Pré Botté"
+    },
+    "5b4020e1-69ab-4752-bf70-6b68305a6be5": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2027-10-16",
+      "description": "Salon consacré aux romans de romance et à leurs sous-genres. Les Éditions Sharon Kena annoncent la présence d’Adéli Mays.\n\nLieu : Bourges, salle encore à confirmer\n\nTarif à confirmer auprès de l’organisateur.",
+      "end": "2027-10-17",
+      "id": "5b4020e1-69ab-4752-bf70-6b68305a6be5",
+      "point": [
+        47.082882,
+        2.402294
+      ],
+      "practical": "Tarif à confirmer auprès de l’organisateur.",
+      "registration": false,
+      "title": "Salon littéraire Berry Romance",
+      "town": "Bourges",
+      "type": "Salon",
+      "venue": "Bourges, salle encore à confirmer"
+    },
+    "5b6523bc-19b0-4a02-821c-d5111faf4ad7": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-01-23",
+      "description": "Atelier et dédicace avec Victoria Roussel autour de La Nuit des Ribambelles. Début 14:00.\n\nLieu : Les Modernes · 6 rue Lakanal\n\nHoraire annoncé : 14:00",
+      "end": "2027-01-23",
+      "id": "5b6523bc-19b0-4a02-821c-d5111faf4ad7",
+      "registration": false,
+      "time": "14:00",
+      "title": "Atelier et dédicace avec Victoria Roussel – La Nuit des Ribambelles",
+      "town": "Grenoble",
+      "type": "Autre",
+      "venue": "Les Modernes · 6 rue Lakanal"
+    },
+    "5be47f8f-62a0-4d44-be12-cdce05b4d156": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-10-13",
+      "description": "Événement gratuit sur inscription via notre site internet, billetterie ci-dessus  François-Henri Désérable vient présenter son nouveau livre publié aux éditions Gallimard, Le Palais.   Ar ...",
+      "end": "2026-10-13",
+      "id": "5be47f8f-62a0-4d44-be12-cdce05b4d156",
+      "point": [
+        48.5691,
+        7.7621
+      ],
+      "registration": false,
+      "title": "Rencontre avec François-Henri Désérable",
+      "town": "Strasbourg",
+      "type": "Dédicace"
+    },
+    "5be7a8cf-cd7c-4b42-a254-f5800133c6d6": {
+      "area": "Luxembourg",
+      "country": "LU",
+      "date": "2027-01-26",
+      "description": "Conférence avec Roger Fajnzylberg à l’occasion de la Journée internationale dédiée à la mémoire des victimes de l’Holocauste, organisée par MemoShoah Luxembourg et neimënster. Vente-dédicace du livre et de son adaptation en bande dessinée après la conférence. À 19 h (durée 90 min), en français, dès 15 ans. Entrée libre, inscription auprès de la billetterie. Salles accessibles PMR.\n\nLieu : neimënster, salle José Ensch, 28 rue Münster, L-2160 Luxembourg\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-26",
+      "id": "5be7a8cf-cd7c-4b42-a254-f5800133c6d6",
+      "practical": "Gratuit",
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre et dédicace avec Roger Fajnzylberg – Ce que j’ai vu à Auschwitz : Les Cahiers d’Alter",
+      "town": "Luxembourg",
+      "type": "Dédicace",
+      "venue": "neimënster, salle José Ensch, 28 rue Münster, L-2160 Luxembourg"
+    },
+    "5b57f209-10f6-48a3-a483-0e196fff2058": {
+      "id": "5b57f209-10f6-48a3-a483-0e196fff2058",
+      "title": "Rencontre Françoise Vergès — L’économie de la mort",
+      "type": "Autre",
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "town": "Grenoble",
+      "date": "2027-01-21",
+      "end": "2027-01-21",
+      "description": "Rencontre autour de l’ouvrage L’économie de la mort (La Fabrique). Début 19h00. Fin, conditions d’accès et séance de signature non précisées.\n\nLieu : Librairie Les Modernes, 6 rue Lakanal, 38000 Grenoble\n\nHoraire annoncé : 19:00",
+      "registration": false,
+      "venue": "Librairie Les Modernes, 6 rue Lakanal, 38000 Grenoble",
+      "time": "19:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

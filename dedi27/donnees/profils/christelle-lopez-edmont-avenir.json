@@ -1,0 +1,23 @@
+{
+  "events": [
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-03-13",
+      "description": "Séance de dédicace à la librairie Gwalarn de 10h30 à 12h30.",
+      "end": "2027-03-13",
+      "id": "50e1c06c-0fb5-4561-b83e-31290d1ecd51",
+      "point": [
+        48.7454,
+        -3.4697
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Dédicace",
+      "town": "Lannion",
+      "type": "Dédicace"
+    }
+  ],
+  "period": "avenir",
+  "schema": "dedi27.profil/1"
+}

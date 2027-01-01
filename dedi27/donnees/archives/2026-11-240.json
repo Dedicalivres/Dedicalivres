@@ -1,0 +1,955 @@
+{
+  "events": [
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Présentation du premier roman Habeas Corpus du neurologue Lionel Naccache. Date : 05/11/2026, début annoncé à 19 h 00. Lieu : Librairie Les Caractères, 72 avenue des Gobelins, 75013 Paris. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "fda7569f-ed6a-4d5c-a14f-f82706efdb07",
+      "point": [
+        48.8324463,
+        2.3545452
+      ],
+      "registration": false,
+      "title": "Rencontre avec Lionel Naccache — Habeas Corpus",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Présentation de la BD Devenir falaise (Atrabile) suivie d'une séance de dédicaces. Date : 05/11/2026, début annoncé à 19 h 00. Lieu : Librairie Nordest, 34 bis rue de Dunkerque, 75010 Paris. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "ef596387-3c0c-4ebc-a699-67c8172a4b00",
+      "point": [
+        48.8809767,
+        2.3504989
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace BD avec Juliette Mancini — Devenir falaise",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Rencontre autour du livre Technofascisme, animée par Thamy Ayouch. Date : 05/11/2026, début annoncé à 20 h 00. Lieu : Librairie Le Nouvel Équipage, 104 rue Alexandre-Dumas, 75020 Paris. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "edde7d68-9dfb-4546-adf9-512263325079",
+      "point": [
+        48.855284,
+        2.39962
+      ],
+      "registration": false,
+      "title": "Rencontre avec Norman Ajari — Technofascisme",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Rencontre avec l'essayiste Georges Didi-Huberman ; ouvrage à préciser. Date : 05/11/2026, début annoncé à 19 h 00. Lieu : Librairie Compagnie, 58 rue des Écoles, 75005 Paris. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "df14bb87-24c3-4e83-ac50-9b37d160c161",
+      "point": [
+        48.8501,
+        2.34357
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Georges Didi-Huberman",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Jeudi 5 novembre 2026, rencontre croisée avec Marion Brunet et Marion Fritsch dans le cadre du cycle After Pages. Les annonces disponibles ne concordent pas sur le lieu ni sur l’horaire : la fiche Paris Librairies indique la Librairie La Terrasse de Gutenberg, 9 rue Emilio-Castelar, Paris 12e, à 19 h ; les fiches de l’éditeur Albin Michel annoncent la Librairie Le Delta, 1 rue Cassette, Paris 6e, avec un début affiché à 18 h pour Marion Fritsch et 19 h pour Marion Brunet. Le lieu et l’horaire doivent être confirmés auprès des organisateurs avant tout déplacement.",
+      "end": "2026-11-05",
+      "id": "d46981f9-d1ef-4080-89d9-854c6a6953f1",
+      "registration": false,
+      "title": "After Pages — rencontre avec Marion Brunet et Marion Fritsch",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Lancement de Dictionnaire amoureux du désert (Plon), échange animé par Léo Fourrier puis signature. Date : 05/11/2026, début annoncé à 19 h 00. Lieu : Librairie L'Écume des Pages, 174 boulevard Saint-Germain, 75006 Paris. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "cf0d1827-384d-42a1-a8ca-7eebffbb081d",
+      "point": [
+        48.85419,
+        2.33234
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Blanche de Richemont — Dictionnaire amoureux du désert",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Présentation du roman C'était notre terre, publié aux éditions du Tripode. Date : 05/11/2026, début annoncé à 19 h 00. Lieu : Librairie Les Mots et les Choses, 30 rue de Meudon, 92100 Boulogne-Billancourt. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "c4d23988-cc07-4178-bc26-4aba41373693",
+      "point": [
+        48.8266083,
+        2.2420639
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Mathieu Belezi — C'était notre terre",
+      "town": "Boulogne-Billancourt",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Le jeudi 5 novembre à la mairie de Foix (Ariège), je donnerai une conférence à 20h30, autour du livre Florilangues. Cet ouvrage collectif regroupe 35 textes littéraires issus de 16 langues dites \"régionales\", avec leurs traductions en français ainsi qu'une mise en contexte. Il est préfacé par l'académicienne Barbara Cassin et le linguiste Bernard Cerquiglini, et a été conçu par le collectif Pour les littératures en langues régionales à l'école, dont je suis le coordonnateur. Une séance de dédicaces suivra la conférence et les échanges avec le public. Organisé par l'Université Populaire du Pays de Foix.",
+      "end": "2026-11-05",
+      "id": "ad560044-5620-4f38-b8e4-d595c3730f69",
+      "point": [
+        42.9701,
+        1.609
+      ],
+      "registration": false,
+      "title": "Conférence sur Florilangues",
+      "town": "Foix",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Jeudi 5 novembre 2026 à 18 h, rencontre avec Marc Endeweld autour de « L’Argent magique. Enquête sur les illusions du capitalisme français » (Seuil), animée par Jérôme Lamy à la Librairie des Halles, 1 bis rue de l’Hôtel-de-Ville, 79000 Niort. Rencontre gratuite. Informations confirmées dans l’agenda Sortir à Niort.",
+      "end": "2026-11-05",
+      "id": "a974cd7e-698f-43e8-9c46-ea4817a1ef16",
+      "point": [
+        46.325062,
+        -0.463448
+      ],
+      "registration": false,
+      "title": "Rencontre avec Marc Endeweld — L’Argent magique",
+      "town": "Niort",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Jeudi 5 novembre 2026 à 19 h 15. Le rendez-vous des livres à la librairie Ryst, autour de « L'invincible été de Liliana » de Cristina Rivera Garza (éditions du Sous-Sol). Le récit revient sur la vie de Liliana, la sœur de l'autrice, et interroge les violences faites aux femmes, la mémoire et la justice.\n\nLibrairie Ryst, 16–22 rue Grande Rue, 50100 Cherbourg-en-Cotentin (Manche).\nOrganisateur : librairie Ryst. Tél. 02 33 53 48 57.",
+      "end": "2026-11-05",
+      "id": "a1857373-da07-4805-a167-2bda276e7b79",
+      "point": [
+        49.639823,
+        -1.623566
+      ],
+      "registration": false,
+      "title": "Le rendez-vous des livres : L’invincible été de Liliana",
+      "town": "Cherbourg-en-Cotentin",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Rencontre-dédicace annoncée ; ouvrage non détaillé dans le PDF. Date : 05/11/2026, début annoncé à 19 h 00. Lieu : Librairie Delamain, 155 rue Saint-Honoré, 75001 Paris. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "96551b66-53db-49a2-b10c-a0ce9ea10fdc",
+      "point": [
+        48.862935,
+        2.336038
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Philippe Nicolas",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Rencontre autour du roman Chronique d'un royaume perdu (Grasset). Réservation obligatoire, places assises non garanties. Date : 05/11/2026, début annoncé à 19 h 30. Lieu : Librairie Millepages, 91 rue de Fontenay, 94300 Vincennes. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "854237da-c11b-4d0e-aa95-df38ec115e3b",
+      "point": [
+        48.848029,
+        2.4362261
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Ananda Devi — Chronique d'un royaume perdu",
+      "town": "Vincennes",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Présentation de Gaëtan Picon, une pensée de la création, parcours du critique et penseur de la culture. Date : 05/11/2026, début annoncé à 19 h 00. Lieu : Librairie Gallimard, 15 boulevard Raspail, 75007 Paris. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "83677b96-0fb8-4166-9905-b7b451ee2396",
+      "point": [
+        48.85437,
+        2.32628
+      ],
+      "registration": false,
+      "title": "Rencontre avec Bernard Vouilloux — Gaëtan Picon, une pensée de la création",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Présentation du nouveau roman De l'autre côté du lac (Minuit). Réservation gratuite et obligatoire, places limitées. Date : 05/11/2026, début annoncé à 19 h 30. Lieu : Librairie La Vie immédiate, 16 avenue Jean-Jaurès, 94220 Charenton-le-Pont. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "71f484f2-b078-4e80-8216-3526e6c53e70",
+      "point": [
+        48.822748,
+        2.4138482
+      ],
+      "registration": false,
+      "title": "Rencontre avec Sylvain Prudhomme — De l'autre côté du lac (Charenton)",
+      "town": "Charenton-le-Pont",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Jeudi 5 novembre 2026 à 19 h, rencontre et signature avec Blanche Leridon autour de « Nos inachèvements » (Seuil) : « Comment mieux vivre avec l'incertitude ? ». Rendez-vous cinéma au MK2 Odéon côté Saint-Michel, 7 rue Hautefeuille, 75006 Paris, proposé par la Librairie Compagnie. Inscription ou réservation par la billetterie de l'organisateur ; tarif non précisé dans l'annonce. Livre en vente sur place.",
+      "end": "2026-11-05",
+      "id": "6bc89da1-9b3c-46e6-863c-1ed763041220",
+      "point": [
+        48.85219,
+        2.34288
+      ],
+      "registration": false,
+      "title": "Rencontre avec Blanche Leridon — Nos inachèvements",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Rencontre avec l'écrivaine et cinéaste Natacha Samuel à l'occasion de son premier livre Désastrée, poétique du nom juif (L'Extrême contemporain). Date et heure affichées : 05/11/2026 à 19 h 30. Lieu annoncé : Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris. Horaire de fin et modalités d'inscription non confirmés sauf indication contraire.",
+      "end": "2026-11-05",
+      "id": "55484325-dd93-407a-9492-82d9997871c8",
+      "point": [
+        48.8742788,
+        2.3896709
+      ],
+      "registration": false,
+      "title": "Rencontre avec Natacha Samuel — Désastrée, poétique du nom juif",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Soirée littéraire autour de J. D. Salinger et de la nouvelle traduction de L'Attrape-cœurs, en présence des traducteurs Alice Déon et Jean Esch. Date et heure affichées : 05/11/2026 à 20 h 00. Lieu annoncé : Librairie Le Comptoir des Mots, 239 rue des Pyrénées, 75020 Paris. Horaire de fin et modalités d'inscription non confirmés sauf indication contraire.",
+      "end": "2026-11-05",
+      "id": "4ec78155-fb7a-4f5b-b343-7ca8b9194cd8",
+      "point": [
+        48.8643,
+        2.398777
+      ],
+      "registration": false,
+      "title": "Rencontre avec Alice Déon et Jean Esch — Nouvelle traduction de L'Attrape-cœurs",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Séance de dédicace avec Marie Vareille autour de Nous qui avons connu Solange, jusqu'à 20 h. Date : 05/11/2026, début annoncé à 17 h 30. Lieu : Librairie L'Antre de Pages, 27-29 rue de Paris, 94340 Joinville-le-Pont. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "4cac582e-69ab-4f27-b26b-9d7ccd2571f4",
+      "point": [
+        48.81782,
+        2.466805
+      ],
+      "registration": false,
+      "title": "Dédicace avec Marie Vareille — Nous qui avons connu Solange",
+      "town": "Joinville-le-Pont",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Lancement du livre Bellevilles de Samih Amar Tran, publié aux éditions Le Dilettante. Date et heure affichées : 05/11/2026 à 20 h 00. Lieu annoncé : Librairie Le Genre Urbain, 60 rue de Belleville, 75020 Paris. Horaire de fin et modalités d'inscription non confirmés sauf indication contraire.",
+      "end": "2026-11-05",
+      "id": "47664e70-7a13-46bd-b125-79813b1e3b0e",
+      "point": [
+        48.873305,
+        2.382452
+      ],
+      "registration": false,
+      "title": "Lancement avec Samih Amar Tran — Bellevilles",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Présentation de Guidance, comment la technologie promet le meilleur des mondes, autour de l'IA agentique. Date : 05/11/2026, début annoncé à 18 h 30. Lieu : Librairie Maruani, 171 boulevard Vincent-Auriol, 75013 Paris. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "39b271cc-ec21-4416-b691-2d6e2524d46a",
+      "point": [
+        48.831955,
+        2.360385
+      ],
+      "registration": false,
+      "title": "Rencontre avec Antoine Buéno — Guidance",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Présentation de la maison Super Loto : Les Aventures fictives de Léa MKL et Parchís : Rojo de Lucas Gicquel, avec l'éditeur Camille Escoubet. Inscription gratuite et obligatoire. Date : 05/11/2026, début annoncé à 18 h 00. Lieu : Librairie Millepages Jeunesse BD, 174 rue de Fontenay, 94300 Vincennes. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "3293c945-12e1-4c7e-b2ee-62847dc3fcb1",
+      "point": [
+        48.848586,
+        2.434251
+      ],
+      "registration": false,
+      "title": "Rencontre éditions Super Loto — Léa MKL, Lucas Gicquel et Camille Escoubet",
+      "town": "Vincennes",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Présentation du livre Le Bureau des audacieuses, sur l'émancipation des femmes dans le Paris de la fin du XIXe siècle. Date : 05/11/2026, début annoncé à 19 h 00. Lieu : Librairie SMD Books, 1 rue Nicolas-Roret, 75013 Paris. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "1a4aa85f-153d-42b3-8644-04dda92d468d",
+      "point": [
+        48.83617,
+        2.353453
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Mélanie Sadler — Le Bureau des audacieuses",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Provence-Alpes-Côte d'Azur",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Jeudi 5 novembre 2026 de 19 h 30 à 21 h, dédicace de Laetitia Faure autour de son premier roman « Possédés » (Seuil), à la Librairie Masséna, 55 rue Gioffredo, 06000 Nice. L’autrice présente un récit sur l’emprise familiale et les carcans religieux. La presse locale annonce la séance ; gratuité et inscription non précisées.",
+      "end": "2026-11-05",
+      "id": "0a6ab14f-9b0b-4973-8792-61a9693c1fe4",
+      "point": [
+        43.698283,
+        7.270549
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Laetitia Faure — Possédés",
+      "town": "Nice",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Rencontre avec la poétesse et traductrice Sabine Macher à propos de sa traduction d'Immeuble berlinois d'Irina Liebmann (éditions Trente-trois morceaux). Date et heure affichées : 04/11/2026 à 19 h 30. Lieu annoncé : Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris. Horaire de fin et modalités d'inscription non confirmés sauf indication contraire.",
+      "end": "2026-11-04",
+      "id": "f041b0f7-8b23-47c6-be33-91646c352b57",
+      "point": [
+        48.8742788,
+        2.3896709
+      ],
+      "registration": false,
+      "title": "Rencontre avec Sabine Macher — Immeuble berlinois",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Lancement de la traduction du Grand commentaire au traité De l'âme d'Aristote (Verdier), échange animé par Thomas Ogier. Date : 04/11/2026, début annoncé à 19 h 00. Lieu : Librairie L'Écume des Pages, 174 boulevard Saint-Germain, 75006 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "db5f089a-ac62-4ada-978b-94c21fa6b7f3",
+      "point": [
+        48.85419,
+        2.33234
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Jean-Baptiste Brenet — Averroès",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Imprimeur de métier, ancien soldat en Algérie, alpiniste passionné et grand voyageur, Jean-Paul Kirsch retrace les moments marquants de son existence dans un livre publié à l’âge de 90 ans.\n\nOriginaire de Sarreguemines, cet amoureux de l’écriture a rassemblé dans un ouvrage de 200 pages ses souvenirs de jeunesse, ses voyages, ainsi que ses aventures en mer et en montagne. À travers ces récits, il partage une vie riche en expériences et en découvertes.\n\nJean-Paul Kirsch sera présent à la Médiathèque pour présenter son livre Textes choisis par le papy de la Kirschlerie, paru le 23 avril dernier. Il évoquera son parcours, échangera avec le public et se fera un plaisir de dédicacer son ouvrage.",
+      "end": "2026-11-04",
+      "id": "d3803915-f368-4cba-9cb2-6a0432d2e467",
+      "point": [
+        49.106,
+        7.0709
+      ],
+      "registration": false,
+      "title": "Rencontre avec Jean-Paul Kirsch",
+      "town": "Sarreguemines",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Rencontre avec Jean-Marc Talpin, ouvrage précis à confirmer. Date : 04/11/2026, début annoncé à 20 h 00. Lieu : Librairie Compagnie, 58 rue des Écoles, 75005 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "d26ed82a-4d0e-459e-8e33-d92998c8e02d",
+      "point": [
+        48.8501,
+        2.34357
+      ],
+      "registration": false,
+      "title": "Rencontre avec Jean-Marc Talpin",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Wallonie",
+      "country": "BE",
+      "date": "2026-11-04",
+      "description": "Rencontre au B3 de Liège avec Philippe Claudel, écrivain, cinéaste, dramaturge et président du Prix Goncourt. À travers une étonnante fable dystopique, à savoir son dernier roman « Wanted » paru aux éditions Stock, l’auteur nous présente un Trump et un Musk qui, bien que travestis par la dystopie, ne sont pas très éloignés de notre réalité actuelle. Ce sera aussi l’occasion pour le public de découvrir ou redécouvrir la richesse et le foisonnement de l’œuvre de l’auteur. …Séance de questions et dédicaces à la fin de la rencontre. À découvrir à La Scène du B3 le 4 novembre 2026 dès 18h30. En collaboration avec la librairie L'oiseau lire de Visée",
+      "end": "2026-11-04",
+      "id": "cff46670-e2a3-4962-8d9b-0255d68b352f",
+      "point": [
+        50.6452074,
+        5.5898336
+      ],
+      "registration": false,
+      "title": "Rencontre littéraire avec Philippe Claudel",
+      "town": "Liège",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Rencontre avec l'autrice Tiffany Tavernier. Date : 04/11/2026, début annoncé à 19 h 00. Lieu : Librairie Les Traversées, 2 rue Édouard-Quénu, 75005 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "b4ca9600-a755-45f7-96b0-0c4f2be2eea0",
+      "point": [
+        48.8393586,
+        2.3496781
+      ],
+      "registration": false,
+      "title": "Rencontre avec Tiffany Tavernier",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Mercredi 4 novembre 2026 de 19 h à 21 h, rencontre autour de « Demeure » avec Diglee à la librairie Les Nouveautés, 45 bis rue du Faubourg-du-Temple, 75010 Paris. La fiche événement individuelle Librest indique 19 h–21 h, tandis que le résumé mensuel mentionne 18 h–21 h dans sa description : retenir l’horaire de la fiche individuelle et recontrôler auprès de la librairie en cas de doute.",
+      "end": "2026-11-04",
+      "id": "b08b76d9-f8db-4f1b-b2e5-018747b31043",
+      "point": [
+        48.869458,
+        2.369158
+      ],
+      "registration": false,
+      "title": "Rencontre avec Diglee — Demeure",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Présentation et signatures de Saint Lucky Luke jusqu'à 20 h ; inscription recommandée. Date : 04/11/2026, début annoncé à 17 h 30. Lieu : Librairie La Procure, 3 rue de Mézières, 75006 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "a080efe4-632d-4782-972a-e30e1c33850d",
+      "point": [
+        48.8502,
+        2.33187
+      ],
+      "registration": false,
+      "title": "Dédicace avec Jul et Achdé — Saint Lucky Luke",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Signature autour du premier tome de la série Post mortem. Date : 04/11/2026, début annoncé à 11 h 00. Lieu : Librairie Paroles, 74 avenue du Général-de-Gaulle, 94160 Saint-Mandé. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "9d989c8c-a4f1-41bc-a5cc-0df16ed759d7",
+      "point": [
+        48.84066,
+        2.41746
+      ],
+      "registration": false,
+      "title": "Dédicace avec Bruno Wennagel — Post mortem",
+      "town": "Saint-Mandé",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Rencontre-dédicace avec Patrice et Dominique Blanc-Francard. Date : 04/11/2026, début annoncé à 19 h 00. Lieu : Librairie de Paris, 7-11 place de Clichy, 75017 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "9c79d2f2-cfe7-4cb0-8f84-b41abc9284a6",
+      "point": [
+        48.883799,
+        2.326878
+      ],
+      "registration": false,
+      "title": "Rencontre avec Patrice et Dominique Blanc-Francard",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Présentation d'un roman de la rentrée littéraire mettant en scène Fanny. Date : 04/11/2026, début annoncé à 19 h 30. Lieu : Librairie Paroles, 74 avenue du Général-de-Gaulle, 94160 Saint-Mandé. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "753092b0-3df5-4632-8dff-cad0477743fa",
+      "point": [
+        48.84066,
+        2.41746
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Émilie de Turckheim",
+      "town": "Saint-Mandé",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Mercredi 4 novembre 2026, anniversaire des dix ans du Loup en slip à la librairie Les Merveilles, 35 rue de Ménilmontant, 75020 Paris, avec une séance de dédicace de Mayana Itoïz, illustratrice de la série. Les horaires annoncés ne concordent pas : l’éditeur Dargaud indique de 15 h à 18 h ; une annonce de Paris Librairies mentionnait de 16 h à 19 h. Il est recommandé de confirmer les horaires directement auprès de la librairie avant le déplacement.",
+      "end": "2026-11-04",
+      "id": "6399dca3-ec37-4939-83e2-e685b0edd3e1",
+      "point": [
+        48.8677227,
+        2.385519
+      ],
+      "registration": false,
+      "title": "Le grand anniversaire du Loup en slip — dédicace avec Maïana Itoïz",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Rencontre autour de son engagement et de ses découvertes dans la recherche biomédicale. Date : 04/11/2026, début annoncé à 18 h 30. Lieu : Librairie Albin Michel, 137 boulevard Raspail, 75006 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "587f64fa-cd1b-4de8-9f1a-f9f485b42462",
+      "point": [
+        48.8433835,
+        2.3293856
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Thierry Lhermitte",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Mercredi 4 novembre 2026 à 19 h, rencontre et dédicace avec l’écrivain Colin Niel autour de son roman « Le Septième Siffleur » (Seuil) à la librairie Le Failler, 8–14 rue Saint-Georges, 35000 Rennes. La date et l’horaire sont repris dans l’agenda culturel rennais Oazis, en complément de la capture d’agenda de l’éditeur. Accès, gratuité et inscription à confirmer auprès de la librairie.",
+      "end": "2026-11-04",
+      "id": "54f026f6-8ffa-4100-9243-5ec30b4b7c93",
+      "point": [
+        48.11173,
+        -1.67685
+      ],
+      "registration": false,
+      "title": "Rencontre avec Colin Niel — Le Septième Siffleur",
+      "town": "Rennes",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Rencontre et dédicace BD avec Alcante et Djié. Date : 04/11/2026, début annoncé à 19 h 00. Lieu : Librairie Le Divan, 203 rue de la Convention, 75015 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "51d80e0b-f07a-48d7-9221-2d5ae546e0a4",
+      "point": [
+        48.836589,
+        2.298742
+      ],
+      "registration": false,
+      "title": "Rencontre BD avec Alcante et Djié",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Soirée de lancement du livre Schnock chez soi en présence d'Alister. Date : 04/11/2026, début annoncé à 19 h 00. Lieu : Librairie Delamain, 155 rue Saint-Honoré, 75001 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "4c826d25-f035-45db-b0a2-ca64e1babbb8",
+      "point": [
+        48.862935,
+        2.336038
+      ],
+      "registration": false,
+      "title": "Lancement de Schnock chez soi avec Alister",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Mercredi 4 novembre 2026 à 19 h, rencontre-dédicace avec Marijosé Alie autour de son roman « Pont Gueydon » (Mémoire d’Encrier) à la librairie Calypso, 32 rue Gassendi, 75014 Paris. L’organisateur annonce des échanges autour d’un roman consacré aux réalités et à l’espoir au sein de la société martiniquaise. Tarif et conditions de réservation non précisés.",
+      "end": "2026-11-04",
+      "id": "45f8b737-88ca-4b90-83a1-d671c3d50e7c",
+      "point": [
+        48.8343202466303,
+        2.32626631074056
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Marijosé Alie — Pont Gueydon",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Mercredi 4 novembre 2026 à 20 h, rencontre avec les auteurs, autrices et la rédaction de « Savoirs et clinique », revue de psychanalyse, pour la sortie du numéro 34 « De l’association libre. Censure et vérité en psychanalyse et dans la société » (Érès), à la Librairie Le Nouvel Équipage, 104 rue Alexandre-Dumas, 75020 Paris. Cette rencontre est distincte de celle d’Isabelle Zyserman programmée le 3 novembre. Tarif, réservation et heure de fin non précisés.",
+      "end": "2026-11-04",
+      "id": "450301db-766e-4577-9bfd-e14de801a8fa",
+      "point": [
+        48.855284,
+        2.39962
+      ],
+      "registration": false,
+      "title": "Rencontre autour de la revue Savoirs et clinique — De l’association libre",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Rencontre avec cinq des six lauréats 2026 animée par Audrey Tribot, suivie de dédicaces ; gratuit sans inscription. Date : 04/11/2026, début annoncé à 15 h 30. Lieu : Librairie Chantelivre, 13 rue de Sèvres, 75006 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "413369c8-b091-4186-a968-7040ac1c4ae2",
+      "point": [
+        48.85166,
+        2.3283
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec les lauréats du Prix Clara 2026",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Provence-Alpes-Côte d'Azur",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Mercredi 4 novembre 2026 à 19 h, rencontre avec Michel Jean autour de son roman « Nishim » (Seuil), à la Librairie Expression, 10 place des Pins, 06740 Châteauneuf-Grasse. Rencontre gratuite sur inscription. Les modalités et places restantes sont à vérifier auprès de la librairie (04 93 42 52 64).",
+      "end": "2026-11-04",
+      "id": "36ecca18-7ccf-4dfc-af82-87cb5d7dea43",
+      "point": [
+        43.6803,
+        6.97318
+      ],
+      "registration": false,
+      "title": "Rencontre avec Michel Jean — Nishim",
+      "town": "Châteauneuf-Grasse",
+      "type": "Autre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Rencontre autour de la traduction de The Power Broker (Le Cherche Midi), avec les éditeurs et les traductrices. Date : 04/11/2026, début annoncé à 18 h 30. Lieu : Librairie Galignani, 224 rue de Rivoli, 75001 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "334ab5f7-2200-4b45-aead-3999e92c7d2a",
+      "point": [
+        48.86502,
+        2.32855
+      ],
+      "registration": false,
+      "title": "Lancement de The Power Broker — Jean Le Gall, Jean-Pierre Montal, Peggy Sastre et Bérengère Viennot",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Mercredi 4 novembre 2026 à 18 h, rencontre et dédicace annoncées avec le photographe Guillaume Herbaut autour de l’Ukraine, suivies d’échanges avec Ariane Chemin, à la Librairie de l’Institut de France, quai de Conti à Paris 6e. Attention : la fiche événement mentionne le Pavillon Comtesse-de-Caen, 23 quai de Conti, tandis que les informations officielles de l’Institut situent la librairie au 25 bis quai de Conti et le Pavillon Comtesse-de-Caen au 27 quai de Conti. Le point précis de rendez-vous reste à confirmer auprès de la librairie.",
+      "end": "2026-11-04",
+      "id": "2703bc71-dde5-4551-b984-398bd2ab568e",
+      "registration": false,
+      "title": "Rencontre-dédicace avec Guillaume Herbaut — Ukraine, le mal qui reste",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Discussion sur les arts de gouverner, de la raison d'État aux algorithmes contemporains. Date : 04/11/2026, début annoncé à 19 h 30. Lieu : Librairie Le Delta, 1 rue Cassette, 75006 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "24a1b3f8-9258-40c1-a7a7-2cac783252a5",
+      "point": [
+        48.8509255,
+        2.3308125
+      ],
+      "registration": false,
+      "title": "Rencontre avec Luc Foisneau — Gouverner : pour dominer autrui ?",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Rencontre croisée littéraire et philosophique, thème détaillé à confirmer. Date : 04/11/2026, début annoncé à 20 h 00. Lieu : Librairie Jonas, 14 rue de la Maison-Blanche, 75013 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "0ef729e4-215f-4feb-a4b6-1fa1ebee707b",
+      "point": [
+        48.826012,
+        2.358739
+      ],
+      "registration": false,
+      "title": "Rencontre croisée avec Sandra Laugier et Gatsu Sensei",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Rencontre autour du livre Retrouver Damas. Date : 04/11/2026, début annoncé à 19 h 00. Lieu : Librairie Petite Égypte, 35 rue des Petits-Carreaux, 75002 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "0de80688-83e1-4434-a8a4-f19d4a024f20",
+      "point": [
+        48.867638,
+        2.347264
+      ],
+      "registration": false,
+      "title": "Retrouver Damas — rencontre avec Cécile Boëx",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Présentation du roman Le Fabuleux Piano, annoncé en sélection pour le Prix Goncourt. Date : 04/11/2026, début annoncé à 19 h 30. Lieu : Librairie Nouvelle, 57 Grande-Rue-Charles-de-Gaulle, 92600 Asnières-sur-Seine. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "0d135373-aa6e-4df7-8027-45a2c0ec9b53",
+      "point": [
+        48.908484,
+        2.28649
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Sonia Devillers — Le Fabuleux Piano",
+      "town": "Asnières-sur-Seine",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Présentation du roman Midgar paru chez Gallimard. Date : 04/11/2026, début annoncé à 19 h 30. Lieu : Librairie La Ruche, 47 avenue du Général-de-Gaulle, 94700 Maisons-Alfort. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "04c9fd08-dee1-492c-a907-5b55d572f4ef",
+      "point": [
+        48.803488,
+        2.428715
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Noham Selcer — Midgar",
+      "town": "Maisons-Alfort",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-11-03",
+      "description": "Mardi 3 novembre 2026 à 19 h, rencontre-dédicace avec Colin Niel autour du roman « Le Septième Siffleur » (Seuil), animée par Cécile Charonnat à la librairie Coiffard, magasin Tome 1, 7 rue de la Fosse, 44000 Nantes. Inscription conseillée par courriel auprès de la librairie. L’agenda Outgoing reprend cette annonce, mais une confirmation de l’organisateur reste souhaitable avant validation.",
+      "end": "2026-11-03",
+      "id": "fceaee92-ad0a-4b63-b7ea-fa97b8a76d8e",
+      "point": [
+        47.213799,
+        -1.558744
+      ],
+      "registration": false,
+      "title": "Rencontre avec Colin Niel — Le Septième Siffleur",
+      "town": "Nantes",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-03",
+      "description": "Rencontre poétique avec Rachel Adalbald autour de son recueil publié aux éditions JOU. Date et heure affichées : 03/11/2026 à 19 h 30. Lieu annoncé : Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris. Horaire de fin et modalités d'inscription non confirmés sauf indication contraire.",
+      "end": "2026-11-03",
+      "id": "fb2d8279-2215-4300-90de-469911699d1d",
+      "point": [
+        48.8742788,
+        2.3896709
+      ],
+      "registration": false,
+      "title": "Rencontre avec Rachel Adalbald — Car du vide de ma bouche est née une épée",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-03",
+      "description": "Mardi 3 novembre 2026 de 19 h à 21 h, rencontre et dédicace avec Flora Ghebali autour de « Tempête émotionnelle : la démocratie en crise de nerfs » (Stock), chez Ici Librairie, 25 boulevard Poissonnière, 75002 Paris. Présentation et dédicaces annoncées sur le site de la librairie, inscription proposée.",
+      "end": "2026-11-03",
+      "id": "f79c3440-9702-4c2c-9b26-334cbd9cd237",
+      "point": [
+        48.8711917,
+        2.3438479
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Flora Ghebali — Tempête émotionnelle",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-11-03",
+      "description": "Mardi 3 novembre 2026 de 19 h à 21 h, rencontre avec Chloé Delaume autour de « Lilith & Cie », illustré par Pénélope Bagieu (Seuil), à la librairie Adrienne, 255 rue de Créqui, 69003 Lyon. Organisée par l'association Balafre. Billet gratuit proposé avec tarifs de soutien volontaire de 5 et 10 €. La présence de Pénélope Bagieu n'est PAS annoncée pour ce rendez-vous. Réservation sur HelloAsso.",
+      "end": "2026-11-03",
+      "id": "f4e9a1c8-0e85-4a8f-b62e-bedd38cced38",
+      "registration": false,
+      "title": "Rencontre avec Chloé Delaume — Lilith & Cie",
+      "town": "Lyon",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-03",
+      "description": "Rencontre littéraire annoncée avec Noémie Merleau-Ponty. Date : 03/11/2026, début annoncé à 19 h 00. Lieu : Librairie Le Delta, 1 rue Cassette, 75006 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-03",
+      "id": "f14a66a4-c171-4b46-adc9-9963658fe08b",
+      "point": [
+        48.8509255,
+        2.3308125
+      ],
+      "registration": false,
+      "title": "Rencontre avec Noémie Merleau-Ponty",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-11-03",
+      "description": "Mardi 3 novembre 2026 de 18 h 15 à 20 h 15, rencontre avec Claire Hédon autour de son ouvrage « La République des droits » (Seuil), dans le cadre de Citéphilo 2026, à Sciences Po Lille, amphithéâtre A / Hannah Arendt, 9 rue Angellier, 59000 Lille. Modération : Jacques Lemière, chercheur associé CLERSE-CNRS. Entrée gratuite, sur inscription obligatoire via https://sciencespo-lille.eu/evenements/la-republique-des-droits/ .",
+      "end": "2026-11-03",
+      "id": "ed9aefda-9a3a-4a48-8fb1-a85a83d4a330",
+      "point": [
+        50.62816,
+        3.06594
+      ],
+      "registration": false,
+      "title": "Rencontre avec Claire Hédon — La République des droits",
+      "town": "Lille",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-03",
+      "description": "Rencontre avec l'écrivain et essayiste Pierre Bayard, ouvrage non précisé dans la capture. Date : 03/11/2026, début annoncé à 19 h 00. Lieu : Librairie Compagnie, 58 rue des Écoles, 75005 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-03",
+      "id": "eb15d872-2f26-4d89-bc33-7547dd7a11f4",
+      "point": [
+        48.8501,
+        2.34357
+      ],
+      "registration": false,
+      "title": "Rencontre avec Pierre Bayard",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-11-03",
+      "description": "Mardi 3 novembre 2026 de 18 h 30 à 19 h 30, rencontre littéraire avec Adeline Dieudonné autour de son roman « Dans la jungle » (L’Iconoclaste), à la médiathèque de Varilhes (Ariège), dans le cadre des Passagers du livre. Rencontre présentée par L’Estive, scène nationale de Foix et de l’Ariège, avec le réseau des médiathèques de l’Agglo Foix-Varilhes. Entrée gratuite, réservation conseillée.",
+      "end": "2026-11-03",
+      "id": "ea4ae167-f76e-4cbd-8824-6a81cf31e262",
+      "point": [
+        43.0553,
+        1.6344
+      ],
+      "registration": false,
+      "title": "Rendez-vous littéraire avec Adeline Dieudonné - Les Passagers du livre",
+      "town": "Varilhes",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-03",
+      "description": "Rencontre autour de Jargon libre : Hellyette Bess, une vie anarchiste. Date : 03/11/2026, début annoncé à 19 h 30. Lieu : Librairie Le Nouvel Équipage, 104 rue Alexandre-Dumas, 75020 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-03",
+      "id": "d3bd870e-ab4f-4170-b708-fb6c48b2ef4b",
+      "point": [
+        48.855284,
+        2.39962
+      ],
+      "registration": false,
+      "title": "Rencontre avec Isabelle Zyserman — Jargon libre",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-03",
+      "description": "Soirée de lancement de la bande dessinée Aktion T4 – Même les ombres ont une histoire (Dandelion). Date : 03/11/2026, début annoncé à 18 h 30. Lieu : Librairie K, Kilema Le Lieu, 24 avenue de la Porte-de-Clichy, 75017 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-03",
+      "id": "b8260b7a-0469-43b4-a158-40a6502d4d93",
+      "point": [
+        48.895076,
+        2.312644
+      ],
+      "registration": false,
+      "title": "Lancement et dédicaces BD — Aktion T4 : Même les ombres ont une histoire",
+      "town": "Paris",
+      "type": "Dédicace"
+    }
+  ],
+  "next": 300,
+  "period": "2026-11",
+  "schema": "dedi27.archives/1"
+}

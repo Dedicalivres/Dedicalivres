@@ -1,0 +1,162 @@
+{
+  "events": {
+    "0802c7fc-b8b7-4a10-a039-4677bfd2790b": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-05",
+      "description": "Lecture musicale par Louise Chevillotte avec Léonie Pernet, autour de Dernier été premier hiver (Gallimard, 2027), un texte qui traverse le deuil et le retour à la vie. Tarif 12 €, adhérents 7 € ; réservation proposée.\n\nLieu : Maison de la Poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris\n\nHoraire annoncé : 20:30",
+      "end": "2027-02-05",
+      "id": "0802c7fc-b8b7-4a10-a039-4677bfd2790b",
+      "point": [
+        48.86218,
+        2.351844
+      ],
+      "practical": "12 € / 7 € adhérents ; Réservation proposée sur la page du lieu.",
+      "registration": false,
+      "time": "20:30",
+      "title": "Lecture musicale avec Louise Chevillotte – Dernier été premier hiver",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Maison de la Poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris"
+    },
+    "083e12e0-55fc-48a2-9ebc-be2e3c63a383": {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-11",
+      "description": "Bérénice Pichat présente « Un marché noir » à la librairie De fil en page, 2 avenue Jean-Moulin, à Château-Arnoux-Saint-Auban. De 19 h à 21 h, gratuit.\n\nIllustration : couverture du livre, Catalogue général de la BnF.",
+      "end": "2026-12-11",
+      "id": "083e12e0-55fc-48a2-9ebc-be2e3c63a383",
+      "point": [
+        44.092846,
+        6.008813
+      ],
+      "registration": false,
+      "title": "Rencontre avec Bérénice Pichat — Un marché noir",
+      "town": "Château-Arnoux-Saint-Auban",
+      "type": "Autre"
+    },
+    "084efe3a-245c-4322-b135-1a1023f646c1": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-05-15",
+      "description": "Festival de bande dessinée : 25 auteurs, dessinateurs et scénaristes annoncés, expositions, marché de BD et animations. Horaires et programme détaillé à confirmer.\n\nLieu : Salle des fêtes, Eurre",
+      "end": "2027-05-16",
+      "id": "084efe3a-245c-4322-b135-1a1023f646c1",
+      "registration": false,
+      "title": "Festival de la bande dessinée Bulles-en-Drôme",
+      "town": "Eurre",
+      "type": "Festival",
+      "venue": "Salle des fêtes, Eurre"
+    },
+    "08561662-c2cd-49cd-81e4-fa1ec178cf8e": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-19",
+      "description": "Soirée de lancement du livre Le stress minoritaire de Léa Waterhouse, de 20 h à 22 h. Inscription possible sur Librest avec compte et adresse e-mail vérifiée.\n\nLieu : Librairie Le Genre urbain, 60 rue de Belleville, 75020 Paris\n\nHoraire annoncé : 20:00",
+      "end": "2027-01-19",
+      "id": "08561662-c2cd-49cd-81e4-fa1ec178cf8e",
+      "point": [
+        48.873305,
+        2.382452
+      ],
+      "practical": "Inscription proposée via Librest",
+      "registration": false,
+      "time": "20:00",
+      "title": "Soirée de lancement avec Léa Waterhouse – Le stress minoritaire",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Le Genre urbain, 60 rue de Belleville, 75020 Paris"
+    },
+    "089b1db5-2cd3-4af8-9cc8-40b3acb605a0": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-05",
+      "description": "27e édition du Salon du livre jeunesse « En faim de contes » le samedi 5 décembre 2026, de 9 h 30 à 12 h et de 14 h à 18 h, à l'école Louis-Guilloux, allée des Écoliers, 22440 Ploufragan. 24 auteurs et illustrateurs jeunesse annoncés, dont Thomas Scotto et Andrée Prigent ; dédicaces, lectures, exposition des écoles et ateliers de fabrication de marque-pages. Entrée gratuite. Sources : Saint-Brieuc Armor Agglomération et Côtes d'Armor Tourisme. Point carte indicatif de Ploufragan.",
+      "end": "2026-12-05",
+      "id": "089b1db5-2cd3-4af8-9cc8-40b3acb605a0",
+      "point": [
+        48.489,
+        -2.796
+      ],
+      "registration": false,
+      "title": "27e Salon du livre jeunesse de Ploufragan — En faim de contes",
+      "town": "Ploufragan",
+      "type": "Salon"
+    },
+    "08da0ff1-afc7-4546-a508-4723afcad744": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-06-12",
+      "description": "Salon généraliste réunissant environ 70 écrivains et créateurs de BD, jeunesse et poésie. Dédicaces, conférences, rencontres et jeux littéraires, avec une matinée de poésie le dimanche.\n\nLieu : Place du Grand Jardin, 06140 Vence",
+      "end": "2027-06-13",
+      "id": "08da0ff1-afc7-4546-a508-4723afcad744",
+      "registration": false,
+      "title": "Lire à Vence – 15e édition",
+      "town": "Vence",
+      "type": "Salon",
+      "venue": "Place du Grand Jardin, 06140 Vence"
+    },
+    "08db0636-25b2-4d90-88a8-f0cfad457a41": {
+      "area": "Jura",
+      "country": "CH",
+      "date": "2027-02-18",
+      "description": "Échange avec Elisa Shua Dusapin à propos de Sauf la frontière, selon le calendrier de son éditeur.\n\nLieu : Bibliothèque cantonale jurassienne, Hôtel des Halles, rue Pierre-Péquignat 9, 2900 Porrentruy\n\nHoraire annoncé : 18:00",
+      "end": "2027-02-18",
+      "id": "08db0636-25b2-4d90-88a8-f0cfad457a41",
+      "point": [
+        47.417308807373,
+        7.07427358627319
+      ],
+      "registration": false,
+      "time": "18:00",
+      "title": "Rencontre avec Elisa Shua Dusapin – Sauf la frontière",
+      "town": "Porrentruy",
+      "type": "Autre",
+      "venue": "Bibliothèque cantonale jurassienne, Hôtel des Halles, rue Pierre-Péquignat 9, 2900 Porrentruy"
+    },
+    "08ee50b4-6fac-4e18-94f2-ffb500615b49": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2027-04-03",
+      "description": "Le Berry books Love and Tales est LE rendez-vous annuel des passionnés de lecture. Que vous aimiez la romance sous toutes ces formes, le fantastique ou le fantasy, ce salon est fait pour vous !",
+      "end": "2027-04-04",
+      "id": "08ee50b4-6fac-4e18-94f2-ffb500615b49",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "Berry Books Love and Tales",
+      "town": "Saint-Germain-du-Puy",
+      "type": "Salon"
+    },
+    "08f7d028-61f0-4c20-bb93-8a0db548e269": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-09-16",
+      "description": "Rencontre et dédicace avec Gilles LAPORTE",
+      "end": "2026-09-16",
+      "id": "08f7d028-61f0-4c20-bb93-8a0db548e269",
+      "point": [
+        48.3457,
+        6.6312
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace",
+      "town": "Rambervillers",
+      "type": "Dédicace"
+    },
+    "08f9c0ec-6913-48c7-951a-6fa79b29a318": {
+      "id": "08f9c0ec-6913-48c7-951a-6fa79b29a318",
+      "title": "Dédicace Max contre-attaque — Mémoires d’une personne en relation exclusive avec le placard",
+      "type": "Dédicace",
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "town": "Lille",
+      "date": "2027-04-10",
+      "end": "2027-04-10",
+      "description": "Séance de dédicace annoncée. De 13 h 00 à 16 h 00. Entrée libre.\n\nLieu : Librairie CROÂfunding, 90 rue Pierre Mauroy, 59000 Lille\n\nHoraire annoncé : 13:00",
+      "registration": false,
+      "venue": "Librairie CROÂfunding, 90 rue Pierre Mauroy, 59000 Lille",
+      "time": "13:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

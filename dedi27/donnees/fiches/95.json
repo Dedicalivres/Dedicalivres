@@ -1,0 +1,119 @@
+{
+  "events": {
+    "952bb2ef-eba6-4060-a8fc-148e4e597dae": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-10-24",
+      "description": "La troisième édition du salon littéraire Pyrélivres se tiendra à Montgaillard les 24 et 25 octobre. Retrouvez une trentaine d'auteurs, des créateurs et des animations tout au long du weekend. Food truck et brasseur sur place. Entrée libre et gratuite.",
+      "end": "2026-10-25",
+      "id": "952bb2ef-eba6-4060-a8fc-148e4e597dae",
+      "point": [
+        43.1214,
+        0.1155
+      ],
+      "registration": false,
+      "title": "Salon Littéraire Pyrélivres",
+      "town": "Montgaillard",
+      "type": "Salon"
+    },
+    "95be23fe-e403-4a16-8a23-7136a0968199": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-01-28",
+      "description": "Rencontre avec Alexandre Jardin autour de La Nuit des héros.\n\nLieu : Librairie Jean Jaurès, 2 rue Centrale, 06300 Nice",
+      "end": "2027-01-28",
+      "id": "95be23fe-e403-4a16-8a23-7136a0968199",
+      "point": [
+        43.698602,
+        7.277087
+      ],
+      "registration": false,
+      "title": "Rencontre avec Alexandre Jardin – La Nuit des héros",
+      "town": "Nice",
+      "type": "Autre",
+      "venue": "Librairie Jean Jaurès, 2 rue Centrale, 06300 Nice"
+    },
+    "95c1e34b-5ad6-45b2-b08c-4866459e94b6": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-03-12",
+      "description": "Festival de bande dessinée du 12 au 14 mars. La médiathèque annonce l’exposition des planches du concours les 13 et 14 mars au Centre des congrès, puis la remise des prix le dimanche 14 en milieu d’après-midi à l’Espace des Carmes. Détail des plages publiques et scolaires à confirmer.\n\nLieu : Centre des congrès, 1 bis place des Carmes, 15000 Aurillac ; Espace des Carmes pour la remise des prix",
+      "end": "2027-03-14",
+      "id": "95c1e34b-5ad6-45b2-b08c-4866459e94b6",
+      "point": [
+        44.924942,
+        2.442456
+      ],
+      "registration": false,
+      "title": "Festival BD Aurillac Agglo",
+      "town": "Aurillac",
+      "type": "Festival",
+      "venue": "Centre des congrès, 1 bis place des Carmes, 15000 Aurillac ; Espace des Carmes pour la remise des prix"
+    },
+    "95cd2763-b912-4ddf-a294-9d05b3ba6797": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-10-04",
+      "description": "Le Salon du Livre revient pour une nouvelle édition ! \n\nAu programme : de nombreuses rencontres et dédicaces avec des auteurs, illustrateurs et éditeurs, une exposition, des ateliers créatifs, un espace Troc’Livres pour échanger vos ouvrages et une tombola livresque.\n\nRetrouvez également plusieurs temps forts : inauguration, spectacle, discussions et rencontres autour de la littérature.\n\nUn moment convivial pour découvrir des livres, rencontrer des passionnés et partager le plaisir de la lecture !",
+      "end": "2026-10-04",
+      "id": "95cd2763-b912-4ddf-a294-9d05b3ba6797",
+      "point": [
+        47.6776,
+        7.2711
+      ],
+      "registration": false,
+      "title": "Salon du livre régional",
+      "town": "Illfurth",
+      "type": "Salon"
+    },
+    "95cfe6d1-6010-484e-9637-4462605f14d2": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-09-30",
+      "description": "Ce que Weber, Keynes, Marx et Simmel avaient théorisé, eux l’ont pratiqué. Alain Minc et Guillaume Erner ont cherché à comprendre comment les Arnault, Pinault, Niel et quelques autres éta ...",
+      "end": "2026-09-30",
+      "id": "95cfe6d1-6010-484e-9637-4462605f14d2",
+      "point": [
+        48.8589,
+        2.347
+      ],
+      "registration": false,
+      "title": "Rencontre croisée : Alain Minc et Guillaume Erner présentent « Un capitalisme devenu fou »",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "95e8cbb0-3f8e-4bc5-b632-25b666670dc9": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-07-29",
+      "description": "Un cycle de salons littéraires répartis sur six communes du territoire, chacun dédié à une thématique spécifique pour valoriser le livre et les auteurs.",
+      "end": "2026-07-29",
+      "id": "95e8cbb0-3f8e-4bc5-b632-25b666670dc9",
+      "point": [
+        44.53,
+        1.8149
+      ],
+      "registration": false,
+      "title": "Salon du Livre à Saint-Chels",
+      "town": "Saint-Chels",
+      "type": "Salon"
+    },
+    "95f357d3-5877-4ebd-860a-6346ac67ae14": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-05-27",
+      "description": "L’album jeunesse « La maison de mes émotions » vous attend le mercredi 27/05 à l’Espace Culturel Leclerc Paridis de Nantes de 10h à 12h30 et de 14h30 à 18h pour une journée rencontre et dédicaces.\n\nUn véritable livre-expérience où vos enfants apprennent bien plus qu'à identifier ce qu'ils ressentent ! Ils découvrent aussi comment transformer leurs émotions en précieuses alliées – au lieu de se laisser emporter par elles – main dans la main avec l'adorable Lucas, un petit garçon qui leur ressemble.\n\n*Une métaphore simple, un enseignement profond* :\n\nPage après page, ce livre ludique, didactique et coloré invite les enfants – avec l'aide attentive de Lucas – à imaginer leur corps comme une grande maison où ils habitent.\n\nGrâce à la clarté de cette métaphore et à l'identification au personnage principal (Lucas), les enfants de 5 à 12 ans s’approprient naturellement le message du livre. Ils ne font pas que comprendre des mots et des idées abstraites, ils intègrent petit à petit et profondément ce message en eux et dans leur vie de tous les jours.\n\n*Des outils concrets pour toute la famille* :\n\nL’une des clés principales de La maison de mes émotions – une respiration simple, amusante et efficace – permet aux enfants de ne plus réagir de manière disproportionnée lorsqu’une émotion envahit leur maison sans prévenir. Peu à peu, la colère, la tristesse, etc. deviennent même de fidèles amies qui les aident à vivre et grandir avec plus de confiance et de sérénité au quotidien.\n\n*Bien plus qu’un livre : un véritable accompagnement émotionnel ! – Inclut également* :\n\nDes ressources complémentaires à télécharger ou à écouter en ligne (audio guidé de respiration abdominale, etc.)\n\nUn guide exclusif pour les parents, grands-parents, enseignants et autres professionnels de l’enfance : La grande maison de mes émotions\n\nIdéal pour une utilisation à la maison, en classe ou lors de séances d’accompagnement émotionnel (sophrologie, psychologie, coaching parental, etc.)\n\nLa maison de mes émotions n’est pas un conte ou une histoire que l’on lit une fois et qu'on oublie sur ses étagères. C’est un véritable livre à expérimenter et à savourer au quotidien, qui laisse une empreinte sereine dans le coeur des adultes de demain.\n",
+      "end": "2026-05-27",
+      "id": "95f357d3-5877-4ebd-860a-6346ac67ae14",
+      "point": [
+        47.239367,
+        -1.555335
+      ],
+      "registration": false,
+      "title": "Journée Dédicaces « La maison de mes émotions »",
+      "town": "Nantes",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

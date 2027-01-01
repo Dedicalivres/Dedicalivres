@@ -1,0 +1,117 @@
+{
+  "events": {
+    "ab3df9ff-0be3-444f-98ba-c9e08937b4f4": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2027-01-30",
+      "description": "Salon organisé par L’Amitié Beauce Perche Thymerais, avec la Maison de la Presse et les partenaires locaux, dans la saison Chapitre28. Une quarantaine d’auteurs annoncés, dédicaces et animations le samedi 30 janvier, de 10 h à 18 h. Entrée gratuite, tout public.\n\nLieu : Salle Pannard, 3 rue Pannard, 28190 Courville-sur-Eure\n\nHoraire annoncé : 10:00",
+      "end": "2027-01-30",
+      "id": "ab3df9ff-0be3-444f-98ba-c9e08937b4f4",
+      "point": [
+        48.4483912224727,
+        1.2387568854086
+      ],
+      "practical": "Gratuit",
+      "registration": false,
+      "time": "10:00",
+      "title": "Salon du livre de Courville-sur-Eure",
+      "town": "Courville-sur-Eure",
+      "type": "Salon",
+      "venue": "Salle Pannard, 3 rue Pannard, 28190 Courville-sur-Eure"
+    },
+    "ab567839-702f-4c9a-87c6-74618bc8cf87": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2027-11-06",
+      "description": "Festival de bande dessinée organisé par Plum’Arts. En 2027, Dana Dimat et Marc Hardy sont les invités d’honneur. Dédicaces, expositions et stands sont prévus ; 16 auteurs sont déjà annoncés.\n\nLieu : Salle des sports, 17 rue Albert Lebrun, 54720 Lexy\n\nHoraires annoncés : Samedi 14 h–19 h ; dimanche 10 h–18 h 30\n\nTarif : 3 €, gratuit pour les moins de 12 ans ; pass 2 jours 4 €",
+      "end": "2027-11-07",
+      "id": "ab567839-702f-4c9a-87c6-74618bc8cf87",
+      "point": [
+        49.497672,
+        5.732481
+      ],
+      "practical": "3 €, gratuit pour les moins de 12 ans ; pass 2 jours 4 €",
+      "registration": false,
+      "time": "Samedi 14 h–19 h ; dimanche 10 h–18 h 30",
+      "title": "Euro B.D. de Lexy – 24e édition",
+      "town": "Lexy",
+      "type": "Festival",
+      "venue": "Salle des sports, 17 rue Albert Lebrun, 54720 Lexy"
+    },
+    "ab681898-afcd-44ca-9f51-9b8addae7c75": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-07-22",
+      "description": "Rencontrez Anne-Laure Bondoux, écrivaine du livre \"Nous traverserons les orages\". Dans ce livre, Anne-Laure racconte l'histoire d'une famille, d'une maison et d'un pays. Cette histoire commence la veille d'une guerre planétaire, dans une ferme qu'on appelle Les Chaumes. Elle s'achèvera un siècle plus tard au même endroit. Durant cette période, tu verras y vivre quatre générations hantées par des secrets et des fantômes.",
+      "end": "2026-07-22",
+      "id": "ab681898-afcd-44ca-9f51-9b8addae7c75",
+      "point": [
+        47.2102,
+        4.1674
+      ],
+      "registration": false,
+      "title": "Rencontre littéraire autour du livre \"Nous traverserons les orages\"",
+      "town": "Alligny-en-Morvan",
+      "type": "Dédicace"
+    },
+    "ab8ab4e8-c688-4f21-a4ae-5fbffe44a92a": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-19",
+      "description": "Venez remplir votre carnet d'enquêtes à l'aide d'indices disséminés au sein de la.librairie.\n",
+      "end": "2026-11-21",
+      "id": "ab8ab4e8-c688-4f21-a4ae-5fbffe44a92a",
+      "point": [
+        49.3833,
+        1.0909
+      ],
+      "registration": false,
+      "title": "Escape game horror",
+      "town": "Saint-Étienne-du-Rouvray",
+      "type": "Autre"
+    },
+    "aba2a341-af8c-4e04-a80d-c72cbe6a27a4": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-05-22",
+      "description": "Treizième Fête du livre, avec rencontres, signatures, lectures, conférences, ateliers et expositions. Plus de cent auteurs annoncés, littérature, sciences humaines, jeunesse et BD, avec les librairies Charlemagne, Olbia et La Soupe de l’espace. Entrée gratuite selon l'annonce 2027.\n\nLieu : Forum du Casino, 18 rue Crivelli (adresse annoncée par l’ARL), 83400 Hyères",
+      "end": "2027-05-23",
+      "id": "aba2a341-af8c-4e04-a80d-c72cbe6a27a4",
+      "registration": false,
+      "title": "13e Fête du livre d’Hyères",
+      "town": "Hyères",
+      "type": "Salon",
+      "venue": "Forum du Casino, 18 rue Crivelli (adresse annoncée par l’ARL), 83400 Hyères"
+    },
+    "abfb5793-4365-436c-a45f-e5e60ea585f1": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-11-28",
+      "end": "2026-11-29",
+      "id": "abfb5793-4365-436c-a45f-e5e60ea585f1",
+      "point": [
+        45.3458,
+        2.4521
+      ],
+      "registration": false,
+      "title": "Une mine de livre",
+      "town": "Ydes",
+      "type": "Salon"
+    },
+    "ab68cb91-128c-4b3f-a7de-f8960f20d943": {
+      "id": "ab68cb91-128c-4b3f-a7de-f8960f20d943",
+      "title": "Bistrot littéraire et signatures — Aïko Solovkine et Alexis Alvarez",
+      "type": "Dédicace",
+      "area": "Île-de-France",
+      "country": "FR",
+      "town": "Paris",
+      "date": "2027-02-26",
+      "end": "2027-02-26",
+      "description": "Séance de dédicace annoncée. Début annoncé à 12 h 30. Bistrot littéraire suivi de signatures dans la librairie. Entrée libre dans la limite des places disponibles, réservation recommandée.\n\nLieu : Centre Wallonie-Bruxelles, théâtre, 46 rue Quincampoix, 75004 Paris ; signatures Librairie Wallonie-Bruxelles\n\nHoraire annoncé : 12:30",
+      "registration": false,
+      "venue": "Centre Wallonie-Bruxelles, théâtre, 46 rue Quincampoix, 75004 Paris ; signatures Librairie Wallonie-Bruxelles",
+      "time": "12:30"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

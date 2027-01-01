@@ -1,0 +1,150 @@
+{
+  "events": {
+    "ce0791b1-b041-402d-9f6f-cc3fe5cd6ad5": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-09-19",
+      "description": "A l'occasion de la sortie de l'ouvrage biographique que lui consacre Valérie Thyot : \"Louis Douard le graveur - Garlaban\", cette rencontre-exposition sera l'occasion d'évoquer d'autres facettes de du…",
+      "end": "2026-09-19",
+      "id": "ce0791b1-b041-402d-9f6f-cc3fe5cd6ad5",
+      "point": [
+        43.2904,
+        5.5643
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Louis Douard, le graveur de Garlaban",
+      "town": "Aubagne",
+      "type": "Dédicace"
+    },
+    "ce1c45ea-848d-44b8-b0b5-5cc5ae7ec1cc": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-23",
+      "description": "Lundi 23 novembre 2026 à 19 h, rencontre-dédicace avec Michel Pastoureau à la Librairie Compagnie, 58 rue des Écoles, 75005 Paris. L’annonce officielle confirme Michel Pastoureau, le lieu et 19 h, mais ne précise pas l’ouvrage ; une capture d’éditeur mentionne « La Couleur dans la peinture » sans recoupement indépendant. Réservation via la billetterie liée à l'annonce ; ne pas interpréter 23 h 59 comme une fin réelle de rencontre.",
+      "end": "2026-11-23",
+      "id": "ce1c45ea-848d-44b8-b0b5-5cc5ae7ec1cc",
+      "point": [
+        48.8501,
+        2.34357
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Michel Pastoureau — Librairie Compagnie",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "ce23d0c3-c1ec-48b8-a2ee-868c0fcad6cd": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-09-19",
+      "description": "Le festival se tiendra traditionnellement le deuxième  week-end de septembre, en parallèle des Journées Européennes du Patrimoine. Durant le week-end du festival, le public pourra profiter des auteurs présents grâce aux rencontres-dédicaces, participer à des animations, assister à des spectacles, aller à des projections et voir de nombreuses expositions.",
+      "end": "2026-09-20",
+      "id": "ce23d0c3-c1ec-48b8-a2ee-868c0fcad6cd",
+      "point": [
+        47.3943,
+        0.6949
+      ],
+      "registration": false,
+      "title": "A Tours de Bulles - Festival BD de Tours",
+      "town": "Tours",
+      "type": "Festival"
+    },
+    "ce3d7956-76a3-407c-b037-bf74e45965c9": {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-11",
+      "description": "Lucie Baratte échange avec le public autour de ses livres, puis dédicace ses ouvrages à la médiathèque André-Malraux, place de la République. De 18 h 15 à 19 h 30, gratuit. Accessibilité visuelle et motrice annoncée.\n\nSource : Pôle lecture publique du CALN (Licence Ouverte 2.0). Visuel : Eric Le Brun.",
+      "end": "2026-12-11",
+      "id": "ce3d7956-76a3-407c-b037-bf74e45965c9",
+      "registration": false,
+      "title": "Rencontre et dédicace avec Lucie Baratte",
+      "town": "Lisieux",
+      "type": "Dédicace"
+    },
+    "ce68251d-cac3-4cef-bbc5-9a13c30daa6f": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2027-04-10",
+      "description": "Salon autour de la romance de l’imaginaire, annoncé les 10 et 11 avril 2027, avec auteurs, maisons d’édition, créateurs et dédicaces. Horaires de fermeture à confirmer : les annonces consultées divergent ; détails à confirmer par l’organisateur.\n\nTarif : Entrée gratuite selon relais Estrade\n\nLieu : Salle des fêtes, 28 avenue du Général de Gaulle, Les Andelys",
+      "end": "2027-04-11",
+      "id": "ce68251d-cac3-4cef-bbc5-9a13c30daa6f",
+      "point": [
+        49.246863,
+        1.419818
+      ],
+      "practical": "Entrée gratuite selon relais Estrade",
+      "registration": false,
+      "title": "Salon New’s Aly Romantasy",
+      "town": "Les Andelys",
+      "type": "Salon",
+      "venue": "Salle des fêtes, 28 avenue du Général de Gaulle, Les Andelys"
+    },
+    "ceae2c33-b409-4899-90a2-44c368820890": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-03-13",
+      "description": "Week-end public du festival consacré aux livres, à la bande dessinée et aux jeux. L’organisateur annonce l’ensemble de la manifestation du 12 au 14 mars ; le week-end ouvert au public est annoncé les 13 et 14. Programme et invités en cours de confirmation.\n\nLieu : Espace culturel Jean-Monnet, 11 rue de Gex, 01630 Saint-Genis-Pouilly",
+      "end": "2027-03-14",
+      "id": "ceae2c33-b409-4899-90a2-44c368820890",
+      "point": [
+        46.244618,
+        6.022336
+      ],
+      "registration": false,
+      "title": "Les Bulles s’éclatent – week-end public",
+      "town": "Saint-Genis-Pouilly",
+      "type": "Festival",
+      "venue": "Espace culturel Jean-Monnet, 11 rue de Gex, 01630 Saint-Genis-Pouilly"
+    },
+    "cec9cca2-77f5-4786-ab74-5c1997e86729": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-09-06",
+      "description": "Dans le cadre du Comice Agricole !",
+      "end": "2026-09-06",
+      "id": "cec9cca2-77f5-4786-ab74-5c1997e86729",
+      "point": [
+        48.3457,
+        6.6312
+      ],
+      "registration": false,
+      "title": "Salon du livre rural agricole",
+      "town": "Rambervillers",
+      "type": "Salon"
+    },
+    "ceedb710-7b25-463b-a920-6d183d7f3ab7": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-07-19",
+      "description": "Carole Séguier dédicacera ses romans \"Petit meurtre tiré par les cheveux\" et \"Petit meurtre à feu doux\" ainsi que sa nouveauté.",
+      "end": "2026-07-19",
+      "id": "ceedb710-7b25-463b-a920-6d183d7f3ab7",
+      "point": [
+        43.6027,
+        2.6915
+      ],
+      "registration": false,
+      "title": "DÉDICACE DE CAROLE SÉGUIER",
+      "town": "La Salvetat-sur-Agout",
+      "type": "Dédicace"
+    },
+    "cef8d8d5-afc6-452a-8277-c1d563157d1c": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2027-03-19",
+      "description": "Le salon jeunesse a pour thème « Destination Espace ». Rencontres scolaires et dédicaces le week-end ; la mairie annonce notamment Stéphane Frattini, David Marchand, Guillaume Prévôt, Louise Vercors et Aurélie Wellenstein. Entrée libre. Renseignements et réservations des activités auprès de la médiathèque.\n\nLieu : Espace Bayles, 141 avenue du Château, 87170 Isle",
+      "end": "2027-03-21",
+      "id": "cef8d8d5-afc6-452a-8277-c1d563157d1c",
+      "point": [
+        45.808125,
+        1.216134
+      ],
+      "practical": "Entrée libre ; Selon activité, renseignements et réservations auprès de la médiathèque ; Fiche Acceslibre du lieu : stationnement adapté recensé ; modalités de l’événement à confirmer.",
+      "registration": false,
+      "title": "Salon du livre jeunesse d’Isle – Destination Espace",
+      "town": "Isle",
+      "type": "Salon",
+      "venue": "Espace Bayles, 141 avenue du Château, 87170 Isle"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

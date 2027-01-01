@@ -1,0 +1,130 @@
+{
+  "events": {
+    "b50e50b6-64ab-45c1-b849-1c724ea2fd83": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-10-17",
+      "description": "&lt;p&gt;L\\'association Lire et loisirs au Plessis organise son 4ème Salon du livre à le Plessis Grimoult (14770 les Monts d\\'Aunay) dans la salle Henri Lenvoisé, une trentaine d\\'auteurs présents sur 2 jours . Tous les genres littéraires seront représentés avec&lt;/p&gt;\\n",
+      "end": "2026-10-18",
+      "id": "b50e50b6-64ab-45c1-b849-1c724ea2fd83",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "4ème salon du livre « Livres au plessis »",
+      "town": "le plessis grimoult",
+      "type": "Salon"
+    },
+    "b514f19d-ca28-4201-9c72-194563cac703": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-06-06",
+      "description": "Gabriel Gachen, auteur de Saône et Loire, dédicacera son dernier roman:\" Le dernier voyage de Pat Martigan\"",
+      "end": "2026-06-06",
+      "id": "b514f19d-ca28-4201-9c72-194563cac703",
+      "point": [
+        46.120759,
+        4.732028
+      ],
+      "registration": false,
+      "title": "Dédicace Gabriel Gachen",
+      "town": "Belleville-en-Beaujolais",
+      "type": "Dédicace"
+    },
+    "b51d4359-900f-4006-bc06-cad887df1095": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-05-21",
+      "description": "Salon jeunesse autour du thème Nos cabanes, avec rencontres et animations littéraires. L’agenda régional annonce les 21 et 22 mai 2027 ; la programmation et les horaires publics restent à préciser.\n\nLieu : Place du Champ de Mars, Jaujac",
+      "end": "2027-05-22",
+      "id": "b51d4359-900f-4006-bc06-cad887df1095",
+      "registration": false,
+      "title": "Salon du livre de jeunesse de Jaujac",
+      "town": "Jaujac",
+      "type": "Salon",
+      "venue": "Place du Champ de Mars, Jaujac"
+    },
+    "b5506733-a0ef-4c3c-9777-debe6d5f471d": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-15",
+      "description": "Rencontre et dédicace avec Lilia Hassaine autour de son roman Je (Gallimard), qui revisite le personnage de la première épouse de Rochester dans Jane Eyre. Billetterie proposée par la librairie sur Eventbrite.\n\nDate : 15/11/2026 ; horaire : à partir de 11 h 30.\nLieu : Librairie Le Divan, 203 rue de la Convention, 75015 Paris.\nVisuel : photographie d'ambiance NON officielle, sans lien avec les participants ou l'affiche de l'événement.",
+      "end": "2026-11-15",
+      "id": "b5506733-a0ef-4c3c-9777-debe6d5f471d",
+      "point": [
+        48.836589,
+        2.298742
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Lilia Hassaine — Je",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "b559457b-e307-4ee2-b620-3ad3e183c0f9": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-11-21",
+      "description": "Le jeune auteur écrivain et essayiste de l'Yonne, Cédric Leroux, sera en séance de dédicace ce samedi 21 novembre à la l'Espace culturel E.Leclerc d'Amilly (45).\n\nIl vous y présentera son roman saga de science-fiction-fantasy : Les Portes Cristallines au-delà des Monts. Trois tomes sont publiés sur cinq, donc le dernier tome 3 en février 2026. Il présentera également un essai qui développe plusieurs sciences autour des mécaniques de notre vie et de nos sentiments en tant qu'essayiste.\n\nIl sera ravi de vous rencontrer et de partager avec vous lors de cette séance.\n\nBien à vous !",
+      "end": "2026-11-21",
+      "id": "b559457b-e307-4ee2-b620-3ad3e183c0f9",
+      "point": [
+        47.9911,
+        2.7813
+      ],
+      "registration": false,
+      "title": "Séance de dédicace - Espace culture E.Leclerc d'Amilly (45)",
+      "town": "Amilly",
+      "type": "Dédicace"
+    },
+    "b597c400-63c7-4664-8e2a-b78fb7b58e89": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-10-10",
+      "description": "Découvrez le Salon du Livre de Lagny-sur-Marne : présentation, auteurs invités, dédicaces, animations, programme et informations pratiques pour préparer votre visite.",
+      "end": "2026-10-10",
+      "id": "b597c400-63c7-4664-8e2a-b78fb7b58e89",
+      "point": [
+        48.8716,
+        2.7045
+      ],
+      "registration": false,
+      "title": "Salon du Livre de Lagny-sur-Marne",
+      "town": "Lagny-sur-Marne",
+      "type": "Salon"
+    },
+    "b5e8ab96-7225-46dc-ad28-a4c82888c8a6": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-13",
+      "description": "La librairie Millepages accueille Yannick Haenel pour une rencontre autour de son roman « La solitude des professeurs est infinie », publié aux éditions Gallimard.\\n\\nVendredi 13 novembre 2026, de 19 h 30 à 21 h 30. Librairie Millepages, 91 rue de Fontenay, 94300 Vincennes. Réservation obligatoire selon l’organisateur ; la page officielle indique que les réservations sont closes au 09/11/2026. Places assises non garanties.\\n\\nVisuel documentaire : photographie de Yannick Haenel en Toscane en 2013, sans rapport photographique avec la rencontre du 13/11/2026. Auteur de la photo : Krul2 ; licence Creative Commons CC BY-SA 3.0 : https://creativecommons.org/licenses/by-sa/3.0/ ; source : https://commons.wikimedia.org/wiki/File:Yannick_Haenel_-2013_en_Toscane..jpg. Photographie non modifiée.",
+      "end": "2026-11-13",
+      "id": "b5e8ab96-7225-46dc-ad28-a4c82888c8a6",
+      "point": [
+        48.848237,
+        2.436274
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Yannick Haenel — La solitude des professeurs est infinie",
+      "town": "Vincennes",
+      "type": "Rencontre"
+    },
+    "b5f97789-c6bb-4c64-a413-fb73efbd2170": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-04-03",
+      "description": "Festival de BD et d’illustration les 3 et 4 avril 2027, avec dédicaces, expositions et animations. Stan Manoukian est annoncé invité d’honneur. Nouvel emplacement confirmé par l’organisateur aux Halles Décinoises ; entrée libre, pas de BD personnelles pour les dédicaces. Horaires annoncés sur la fiche OpaleBD actualisée par l’organisation.\n\nLieu : Halles Décinoises, 35 rue Marat, 69150 Décines-Charpieu\n\nHoraire annoncé : 10 h–18 h les deux jours",
+      "end": "2027-04-04",
+      "id": "b5f97789-c6bb-4c64-a413-fb73efbd2170",
+      "point": [
+        45.76759,
+        4.957815
+      ],
+      "practical": "Entrée libre",
+      "registration": false,
+      "time": "10 h–18 h les deux jours",
+      "title": "Festival BDécines",
+      "town": "Décines-Charpieu",
+      "type": "Festival",
+      "venue": "Halles Décinoises, 35 rue Marat, 69150 Décines-Charpieu"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

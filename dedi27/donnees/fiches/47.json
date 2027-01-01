@@ -1,0 +1,143 @@
+{
+  "events": {
+    "47317057-bde0-496c-b20e-f5079ee72558": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "47317057-bde0-496c-b20e-f5079ee72558",
+      "point": [
+        48.67,
+        5.89
+      ],
+      "registration": false,
+      "title": "Rencontre avec Nadège Érika",
+      "town": "Toul",
+      "type": "Dédicace"
+    },
+    "47492c13-0fe4-4257-88a8-eae4ee17a6ae": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-06-12",
+      "description": "Festival culturel et littéraire au Barroux, consacré à la lecture et au partage. L’édition 2027 est annoncée les 12 et 13 juin ; le programme est en construction. Le festival est présenté comme gratuit et ouvert à tous les publics.\n\nLieu : Le Barroux, différents lieux du village (programme 2027 en préparation)",
+      "end": "2027-06-13",
+      "id": "47492c13-0fe4-4257-88a8-eae4ee17a6ae",
+      "registration": false,
+      "title": "Festival Écoute et Goûte",
+      "town": "Le Barroux",
+      "type": "Festival",
+      "venue": "Le Barroux, différents lieux du village (programme 2027 en préparation)"
+    },
+    "4761e574-4cd8-4f13-b49d-d4d45623a9b8": {
+      "area": "Genève",
+      "country": "CH",
+      "date": "2027-01-27",
+      "description": "Présentation de Témoin de Gaza par Philippe Lazzarini, avec Sylvain Thévoz à la modération. Places limitées : réservation par courriel auprès de la librairie.\n\nLieu : Librairie du Boulevard, 34 rue de Carouge, 1205 Genève\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-27",
+      "id": "4761e574-4cd8-4f13-b49d-d4d45623a9b8",
+      "point": [
+        46.1954574584961,
+        6.143141746521
+      ],
+      "practical": "Places limitées, réservation par courriel auprès de la librairie",
+      "registration": false,
+      "time": "18:00",
+      "title": "Rencontre avec Philippe Lazzarini – Témoin de Gaza",
+      "town": "Genève",
+      "type": "Autre",
+      "venue": "Librairie du Boulevard, 34 rue de Carouge, 1205 Genève"
+    },
+    "47664e70-7a13-46bd-b125-79813b1e3b0e": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Lancement du livre Bellevilles de Samih Amar Tran, publié aux éditions Le Dilettante. Date et heure affichées : 05/11/2026 à 20 h 00. Lieu annoncé : Librairie Le Genre Urbain, 60 rue de Belleville, 75020 Paris. Horaire de fin et modalités d'inscription non confirmés sauf indication contraire.",
+      "end": "2026-11-05",
+      "id": "47664e70-7a13-46bd-b125-79813b1e3b0e",
+      "point": [
+        48.873305,
+        2.382452
+      ],
+      "registration": false,
+      "title": "Lancement avec Samih Amar Tran — Bellevilles",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "47d85977-1142-4bba-bb6e-2e43eb259480": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-10-23",
+      "description": "Menacé par l’Inquisition, le jeune Donato doit fuir le Portugal et ses bûchers. En cet an 1540, il embarque sur un vaisseau à destination de l’Afrique puis des Indes. Lorsqu’il accoste le lointain archipel décrit par Marco Polo sous le nom de Cipango, il s’immerge dans ce Japon médiéval, en apprend la langue, tombe éperdument amoureux et s’offre une nouvelle vie.",
+      "end": "2026-10-23",
+      "id": "47d85977-1142-4bba-bb6e-2e43eb259480",
+      "point": [
+        48.4481,
+        1.5046
+      ],
+      "registration": false,
+      "title": "Rencontre litteraire : Jean-Marie Blas de Roblès",
+      "town": "Chartres",
+      "type": "Dédicace"
+    },
+    "47dec02a-720f-4c18-b99f-307234dbb643": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-07-30",
+      "description": "Patricia Olive qui nous proposera une rencontre interactive à l’occasion de la sortie de son livre « Corps libre, cœur sauvage » aux Éditions Jouvence. Cette rencontre sera suive d'une séance dédicaces.",
+      "end": "2026-07-30",
+      "id": "47dec02a-720f-4c18-b99f-307234dbb643",
+      "point": [
+        44.9669,
+        5.4254
+      ],
+      "registration": false,
+      "title": "Rencontre-Dédicace avec Patricia OLIVE",
+      "town": "La Chapelle-en-Vercors",
+      "type": "Dédicace"
+    },
+    "475784b0-1aab-49bd-87ca-3c47c7e36faa": {
+      "id": "475784b0-1aab-49bd-87ca-3c47c7e36faa",
+      "title": "Reading Party et dédicace Joël Dicker — Crash",
+      "type": "Dédicace",
+      "area": "Île-de-France",
+      "country": "FR",
+      "town": "Paris",
+      "date": "2027-01-22",
+      "end": "2027-01-22",
+      "description": "Lecture, rencontre et dédicace de 20 h 30 à 22 h 30. Ouverture des inscriptions le 7 janvier à 18 h. Accès gratuit selon places disponibles.\n\nLieu : Fnac Ternes, entrée 13-17 rue Bayen, 75017 Paris\n\nHoraire annoncé : 20:30",
+      "registration": false,
+      "venue": "Fnac Ternes, entrée 13-17 rue Bayen, 75017 Paris",
+      "time": "20:30"
+    },
+    "47bf7729-4278-4eb5-9c18-3c4f3492ee40": {
+      "id": "47bf7729-4278-4eb5-9c18-3c4f3492ee40",
+      "title": "Rencontre Emma Cambier — Notre-Dame-des-Laves",
+      "type": "Autre",
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "town": "Bruxelles",
+      "date": "2027-01-15",
+      "end": "2027-01-15",
+      "description": "Rencontre à 19 h autour de son premier roman. Réservation proposée ; fin et tarif non annoncés.\n\nLieu : Tropismes, 11 galerie des Princes, 1000 Bruxelles\n\nHoraire annoncé : 19:00",
+      "registration": false,
+      "venue": "Tropismes, 11 galerie des Princes, 1000 Bruxelles",
+      "time": "19:00"
+    },
+    "47819c02-ba4b-4930-8e5f-f7cf41b80e57": {
+      "id": "47819c02-ba4b-4930-8e5f-f7cf41b80e57",
+      "title": "Dédicace Myah Elan — Clause interdite",
+      "type": "Dédicace",
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "town": "Bellerive-sur-Allier",
+      "date": "2027-01-16",
+      "end": "2027-01-16",
+      "description": "Rencontre et dédicace autour du roman Clause interdite, à 15h. Gratuit ; fin non annoncée.\n\nLieu : Médiathèque Ferme-modèle, 52 rue Jean Zay, 03700 Bellerive-sur-Allier\n\nHoraire annoncé : 15:00",
+      "registration": false,
+      "venue": "Médiathèque Ferme-modèle, 52 rue Jean Zay, 03700 Bellerive-sur-Allier",
+      "time": "15:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

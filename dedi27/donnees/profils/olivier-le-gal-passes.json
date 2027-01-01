@@ -1,0 +1,57 @@
+{
+  "events": [
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Le Finistellaire #5, festival des littératures de l’imaginaire à Quimper (Finistère, Bretagne), se tient les samedi 14 et dimanche 15 novembre 2026 à l’Espace Dan Ar Braz. Organisée par l’association La 29e Dimension, cette 5e édition a pour thème « Merveilleux » et met à l’honneur la science-fiction, la fantasy et le fantastique. Au programme : rencontres et séances de dédicaces avec les auteurs et autrices, conférences, tables rondes, ateliers d’écriture, arts visuels, jeux et animations autour des mondes imaginaires.\n\nAuteurs, autrices et participants annoncés par l’organisateur : Nicolas Asdaris, Henri Bleunven, Myriam Caillonneau, Julie Courtel Miossec, André David, Jeanne-A Debats, Richard Deckard, Esmée Dubois, Paul Feinte, Grégory Foucher, JC Gapdy, Paul A. Garance, Kévin Guivarch, Delfyne Gwenn, Dylan Heskin, Yann Jacob, Violaine Janeau, Christophe Lambert, Julien Laoche, Olivier Le Gal, Sophie Lefloch, Jean-Marc Ligny, Gilles Milliner, Frédéric Nerveur, Georgie Ozvan, Nicolas Skinner, Katell Poquet, Didier Reboussin, E.D. Rochard, Samuel Sadaune, Ludovic Salmon et Frank Scaldeyr.\n\nPlusieurs temps forts sont annoncés, notamment des rencontres sur le merveilleux scientifique et la création d’univers, ainsi que des interventions de Jeanne-A Debats, Jean-Marc Ligny, Dylan Heskin, Esmée Dubois, Didier Reboussin et Nicolas Skinner. La liste des participants provient de la publication Instagram de l’organisateur @finistellaire5 du 8 novembre 2026 ; elle n’indique pas le jour ni le créneau individuel de chaque personne. Pour les horaires, les conditions d’accès et le programme actualisé, consultez le site officiel de La 29e Dimension.",
+      "end": "2026-11-15",
+      "id": "316861b7-0dd1-4ea7-b458-9fd8da849881",
+      "point": [
+        47.9982,
+        -4.0972
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Festival Finistellaire 2026",
+      "town": "Quimper",
+      "type": "Festival"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-24",
+      "description": "L’association 56 boulevard du livre vous donne rendez-vous pour un café littéraire au Kafé Iodé à Guidel, en compagnie de deux auteurs aux univers singuliers !\n🌟 Isabelle Bruffaert vous entraînera dans son imaginaire, entre fantasy et récits contemporains, portée par sa passion des mots et des histoires.\n🐉 Olivier Le Gal, écrivain breton passionné de contes, de légendes et de fantasy, vous fera découvrir des récits où se croisent mythologie, aventure et imaginaire.\nAu programme : leurs inspirations, leurs secrets d’écriture, leurs ouvrages… et surtout, un moment chaleureux pour échanger, poser vos questions et peut-être trouver votre prochaine lecture coup de cœur ! ❤️\n📅 Samedi 24 octobre 2026 à 15 h\n📍 Kafé Iodé – Guidel\n🎟️ Entrée libre\nQue vous soyez grand lecteur, curieux ou simplement amateur de belles rencontres, vous êtes les bienvenus !",
+      "end": "2026-10-24",
+      "id": "a385558b-52b9-4186-ab45-25d2d8e8d95c",
+      "point": [
+        47.7938,
+        -3.4906
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Café littéraire Guidel (56)",
+      "town": "Guidel",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-11",
+      "description": "Venez découvrir l'univers foisonnant des éditions Mojenn !\n\nLa librairie Récréation aura le plaisir d'accueillir leur créateur, l'auteur Olivier Le Gal, avec qui vous pourrez échanger autour d'une sélection d'ouvrages pour les adolescents et les adultes, y compris des éditions adaptées aux lecteurs dyslexiques.\n\nPartez à l'aventure au cœur d'histoires emplies de magie, de tension ou d'humour, dans des mondes aussi riches que diversifiés !",
+      "end": "2026-07-11",
+      "id": "64fc61e8-ea0c-4d3a-988f-b55d50cbc13b",
+      "point": [
+        47.9548,
+        -2.5517
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Rencontre-Dédicaces Mojenn éditions - Librairie Récréation, Josselin",
+      "town": "Josselin",
+      "type": "Dédicace"
+    }
+  ],
+  "period": "passes",
+  "schema": "dedi27.profil/1"
+}

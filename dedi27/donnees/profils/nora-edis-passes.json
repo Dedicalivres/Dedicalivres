@@ -1,0 +1,57 @@
+{
+  "events": [
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-06",
+      "description": "La librairie Caf&Book réunit à Morlaix des autrices et auteurs de romance, des artisans et des producteurs locaux pour son marché de Noël. Des ateliers créatifs sont aussi proposés.",
+      "end": "2026-12-06",
+      "id": "1166aecf-7945-49de-9cc0-d320be7097af",
+      "point": [
+        48.5971,
+        -3.8215
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Marché de Noël Romance",
+      "town": "Morlaix",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-12-05",
+      "description": "Le 5 décembre, Nora Edis dédicacera sa romance de Noël \"Le Séminaire de Noël\" de 15h à 17. ❤️",
+      "end": "2026-12-05",
+      "id": "aee100c8-e5b3-4241-b75d-6bb1775485b5",
+      "point": [
+        47.4819,
+        -0.5629
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Dédicace de Nora Edis à Les Grimoires de Lorphé",
+      "town": "Angers",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-21",
+      "description": "Rencontre-dédicace avec Nora Edis le samedi 21 novembre 2026 de 15h à 17h à la librairie Nilmë, 47 boulevard de la Liberté, 35000 Rennes. Présentation de son roman « Le Séminaire de Noël » (MVO Éditions) et de son jeu de cartes autour des tropes annoncé par la librairie.",
+      "end": "2026-11-21",
+      "id": "5939951f-4fb9-4eae-81a4-3e375fc1ad1c",
+      "point": [
+        48.1159,
+        -1.6884
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Dédicace de Nora Edis à la librairie Nilmë",
+      "town": "Rennes",
+      "type": "Dédicace"
+    }
+  ],
+  "period": "passes",
+  "schema": "dedi27.profil/1"
+}

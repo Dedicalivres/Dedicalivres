@@ -1,0 +1,115 @@
+{
+  "events": {
+    "862deeb0-273e-49d2-805b-b38533464a2c": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-07-23",
+      "description": "La 33e édition rassemble les lecteurs de romans policiers, noirs et thrillers autour de rencontres, dédicaces et animations familiales.\n\nLieu : Quai Carnot, Concarneau\n\nHoraire annoncé : 10:00–18:00\n\nEntrée libre, tout public.",
+      "end": "2027-07-25",
+      "id": "862deeb0-273e-49d2-805b-b38533464a2c",
+      "practical": "Entrée libre, tout public.",
+      "registration": false,
+      "time": "10:00–18:00",
+      "title": "Festival du polar Le Chien Jaune",
+      "town": "Concarneau",
+      "type": "Festival",
+      "venue": "Quai Carnot, Concarneau"
+    },
+    "864f3945-085a-4eb1-a074-32103775afd0": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-04-02",
+      "description": "Festival des films et des livres voyageurs, avec projections, rencontres, tables rondes, ateliers et librairie autour des récits de voyage. La 15e édition est annoncée du 2 au 4 avril 2027. Les candidatures auteurs, éditeurs et réalisateurs sont désormais closes selon l’organisation. Le programme et les tarifs de cette édition restent à confirmer.\n\nLieu : Le Briscope, parc de l’Hôtel de Ville, 5 rue Mère Élise Rivet, 69530 Brignais",
+      "end": "2027-04-04",
+      "id": "864f3945-085a-4eb1-a074-32103775afd0",
+      "point": [
+        45.675885,
+        4.76063
+      ],
+      "practical": "Candidatures 2027 closes selon organisateur",
+      "registration": false,
+      "title": "Quais du Départ – 15e festival des films et des livres voyageurs",
+      "town": "Brignais",
+      "type": "Festival",
+      "venue": "Le Briscope, parc de l’Hôtel de Ville, 5 rue Mère Élise Rivet, 69530 Brignais"
+    },
+    "868ffb2c-d18e-4072-aff6-bf77c0a76422": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-29",
+      "description": "Dimanche 29 novembre 2026 de 10 h à 12 h 30 et de 14 h à 17 h 30, au lycée Fénelon, 2 rue d’Alsace, 76500 Elbeuf. Septième édition du salon du livre organisé par l’association Plumes en Seine. Entrée gratuite. Invités d’honneur annoncés : Mayada Boulos, Sioux Berger et Karam Hassan. Rencontres avec les auteurs et dédicaces.",
+      "end": "2026-11-29",
+      "id": "868ffb2c-d18e-4072-aff6-bf77c0a76422",
+      "point": [
+        49.289932,
+        1.014961
+      ],
+      "registration": false,
+      "title": "7e Salon du livre Plumes en Seine — Elbeuf",
+      "town": "Elbeuf",
+      "type": "Salon"
+    },
+    "86a5ba78-7976-4d90-865b-f299334e8434": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Céline Denjean, marraine de la 12ème édition\n\nSAMEDI : 10H00-19H00 & DIMANCHE : 10H00-18H00\n25 auteurs présents dont Roger Jon Ellory pour des rencontres et des séances de dédicaces. L’événement sera marqué par la remise du prix des lecteurs. Stands des librairies présentes sur le site : Librairie Générale, Librairie Dans le Sillage de Sindbad et Cultura.",
+      "end": "2026-09-27",
+      "id": "86a5ba78-7976-4d90-865b-f299334e8434",
+      "point": [
+        44.5758,
+        -1.0813
+      ],
+      "registration": false,
+      "title": "Gujan Thrillers Festival",
+      "town": "Gujan-Mestras",
+      "type": "Festival"
+    },
+    "86c07fee-8499-4356-846b-dc76b84a8c5a": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-03-13",
+      "description": "Le festival célèbre quatre décennies de poésie contemporaine avec des rendez-vous autour des poètes invités, en établissements scolaires, librairies et bibliothèques notamment. Parmi les invités annoncés figurent Hervé Le Tellier, Valérie Rouzeau et Jean-Pierre Siméon. Programme par lieu et horaires à venir.\n\nLieu : Salle Georges-Conchon et bibliothèques de Clermont Auvergne Métropole ; plusieurs lieux",
+      "end": "2027-03-20",
+      "id": "86c07fee-8499-4356-846b-dc76b84a8c5a",
+      "registration": false,
+      "title": "La Semaine de la poésie – 40 ans",
+      "town": "Clermont-Ferrand",
+      "type": "Festival",
+      "venue": "Salle Georges-Conchon et bibliothèques de Clermont Auvergne Métropole ; plusieurs lieux"
+    },
+    "86cbf2b1-bd4f-41ad-900d-e6354b9330d8": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-02-17",
+      "description": "Séance de signatures avec Sarah Séguigne, dont le site annonce le début à 16 h. Le programme touristique des rencontres de la bibliothèque indique un créneau général de 16 h 15 à 18 h 30 ce jour-là ; vérifier l’heure exacte auprès de la bibliothèque. Accès gratuit et fauteuil roulant avec aide annoncés pour le cycle.\n\nLieu : Bibliothèque-ludothèque Le Millefeuille, Maison des Sœurs, 10 route des Frasses, 74360 La Chapelle-d’Abondance\n\nHoraire annoncé : 16:00",
+      "end": "2027-02-17",
+      "id": "86cbf2b1-bd4f-41ad-900d-e6354b9330d8",
+      "point": [
+        46.295344,
+        6.788488
+      ],
+      "registration": false,
+      "time": "16:00",
+      "title": "Dédicace de Sarah Séguigne",
+      "town": "La Chapelle-d’Abondance",
+      "type": "Dédicace",
+      "venue": "Bibliothèque-ludothèque Le Millefeuille, Maison des Sœurs, 10 route des Frasses, 74360 La Chapelle-d’Abondance"
+    },
+    "8641b4f8-3c7d-414d-8892-6bf5eea2ba83": {
+      "id": "8641b4f8-3c7d-414d-8892-6bf5eea2ba83",
+      "title": "Conférence et dédicace — Ceci n’est pas une Histoire de Bretagne. Un cabinet de curiosités — Daniel Le Couédic et Yvon Tranvouez",
+      "type": "Dédicace",
+      "area": "Bretagne",
+      "country": "FR",
+      "town": "Brest",
+      "date": "2027-01-21",
+      "end": "2027-01-21",
+      "description": "Séance de dédicace annoncée. De 18 h 00 à 19 h 15. Conférence suivie de dédicaces, entrée gratuite.\n\nLieu : Faculté Victor-Segalen, salle Yves-Moraud B001, 20 rue Duquesne, 29200 Brest\n\nHoraire annoncé : 18:00",
+      "registration": false,
+      "venue": "Faculté Victor-Segalen, salle Yves-Moraud B001, 20 rue Duquesne, 29200 Brest",
+      "time": "18:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

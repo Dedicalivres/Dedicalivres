@@ -1,0 +1,115 @@
+{
+  "events": {
+    "dd2c7459-f010-4666-80bb-920580960026": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-09-12",
+      "description": "Lieu : Salon du Livre à Saint-Rémy-de-Provence. Adresse : Rue Cyprien Gautier",
+      "end": "2026-09-12",
+      "id": "dd2c7459-f010-4666-80bb-920580960026",
+      "point": [
+        43.7815,
+        4.8455
+      ],
+      "registration": false,
+      "title": "Salon du Livre à Saint-Rémy-de-Provence",
+      "town": "Saint-Rémy-de-Provence",
+      "type": "Salon"
+    },
+    "dd60d177-e639-4fa9-be46-e6342b5336cb": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-12-05",
+      "description": "Coucou!! Les fêtes approchent, vous êtes à la recherche d'un cadeau sympa et inédit pour vous ou vos petits monstres?\nVotre P'tite Boutique vous propose de rencontrer Emilie Malaquin-Lapawa ce samedi 5 décembre dès 14h.\nComme d'hab, rapide présentation piquée sur Babelio:\n\"Née à Lille en 1982, Émilie Malaquin-Lapawa s'intéresse très tôt à l’écriture, et occupe une grande partie de ses loisirs à écrire.\nAprès un bac littéraire, elle s'oriente vers des études de droit, puis s'engage dans le secteur bancaire.\nElle n’abandonne pas cependant l’écriture et écrit des nouvelles fantastiques et deux polars, sans toutefois oser les faire lire.\nEn 2016, elle est à l'origine de EML-Écriture, un cabinet d’écrivain public, dans la commune de Masny.\nCette nouvelle orientation professionnelle lui permet de reprendre ses manuscrits, écrits entre 2009 et 2014.\nLe sorcier vaudou voit ainsi le jour le 31 octobre 2017.\nQue ce soir au travers de nouvelles fantastiques, de récits de vie ou de témoignages et polars, Émilie Malaquin-Lapawa fait la part belle à l'humain, et tente d'interroger les différentes émotions ressenties par ses personnages, pour les restituer au mieux aux lecteurs.\"\nUne excellente occasion de soutenir une autrice locale et découvrir de la littérature jeunesse de qualité (la littérature adulte est pas mal aussi. Jamais mis les pieds en Pologne mais le \"Dragon de Cracovie\" m'a donné envie d'aller y passer des vacances!!😊)",
+      "end": "2026-12-05",
+      "id": "dd60d177-e639-4fa9-be46-e6342b5336cb",
+      "point": [
+        50.379896,
+        3.094897
+      ],
+      "registration": false,
+      "title": "Rencontre/dédicace Emilie Malaquin-Lapawa",
+      "town": "Douai",
+      "type": "Dédicace"
+    },
+    "dd8d6627-f236-4091-98ac-c72f9b1dddb5": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2027-02-23",
+      "description": "Dans le cadre des Passagers du livre, Sarah Biasini évoque son roman Jouer l'amant (Stock), qui lie l'expérience d'une comédienne au personnage qu'elle interprète. Mardi 18 h 30, durée une heure. Gratuit, réservation proposée sur le site de L'Estive.\n\nLieu : L'Estive, 20 avenue du Général de Gaulle, 09000 Foix\n\nHoraire annoncé : 18:30",
+      "end": "2027-02-23",
+      "id": "dd8d6627-f236-4091-98ac-c72f9b1dddb5",
+      "point": [
+        42.961049,
+        1.609929
+      ],
+      "registration": false,
+      "time": "18:30",
+      "title": "Rendez-vous littéraire avec Sarah Biasini - Les Passagers du livre",
+      "town": "Foix",
+      "type": "Dédicace",
+      "venue": "L'Estive, 20 avenue du Général de Gaulle, 09000 Foix"
+    },
+    "dde3b83f-589b-4759-9a16-91f1b5d9c0e9": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-03-14",
+      "description": "Salon littéraire avec auteurs, entretiens et ateliers créatifs. De 9 h 30 à 17 h.\n\nLieu : Salle des fêtes, route de Salon\n\nHoraire annoncé : 09:30",
+      "end": "2027-03-14",
+      "id": "dde3b83f-589b-4759-9a16-91f1b5d9c0e9",
+      "registration": false,
+      "time": "09:30",
+      "title": "Le Sud se livre à Vernègues – 3e édition",
+      "town": "Vernègues",
+      "type": "Salon",
+      "venue": "Salle des fêtes, route de Salon"
+    },
+    "ddebdff7-4c56-40e8-9a3d-bbd860135419": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-07-13",
+      "description": "Au cœur de l’hiver de Jean-Marc Rochette :  passer 3 mois d’hiver coupé du monde en plein Oisans, un récit particulièrement rafraîchissant ! par Marc et Isabelle Gaucherand",
+      "end": "2026-07-13",
+      "id": "ddebdff7-4c56-40e8-9a3d-bbd860135419",
+      "point": [
+        44.0244,
+        5.6496
+      ],
+      "registration": false,
+      "title": "Sieste littéraire du Bleuet",
+      "town": "Banon",
+      "type": "Autre"
+    },
+    "dded9362-8fcc-4de1-9195-c67681daa812": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-09-19",
+      "description": "Livres dans la Boucle, le festival littéraire tant attendu par les amoureux des livres et les acteurs locaux, revient du 18 au 20 septembre 2026 à Besançon. Que vous soyez un lecteur assidu, curieux des nouveautés de la rentrée, passionné de BD ou à la recherche de l’album idéal pour vos enfants, vous trouverez votre bonheur !\n\nLa force de Livres dans la Boucle réside dans la diversité de ses rencontres, spectacles, lectures et ateliers.  La littérature y est mise à l’honneur, croisée avec la musique, le cinéma, le théâtre, la peinture et même la gastronomie.  Chaque événement devient une occasion de découvrir un auteur, un livre, une histoire…\n\nRencontrez des écrivains confirmés, mais aussi des auteurs de premiers romans prometteurs, des scénaristes et illustrateurs talentueux.  Le festival a le flair pour dénicher les talents !\n\nPour découvrir la programmation de cette 11e édition, explorez ce site.\n\nL’équipe du festival vous souhaite de passer de merveilleux moments à Livres dans la Boucle et de belles semaines de lecture à venir !",
+      "end": "2026-09-20",
+      "id": "dded9362-8fcc-4de1-9195-c67681daa812",
+      "point": [
+        47.251938,
+        6.001699
+      ],
+      "registration": false,
+      "title": "Livres dans la Boucle",
+      "town": "Besançon",
+      "type": "Festival"
+    },
+    "dd9c3103-a991-4418-8deb-46401be227de": {
+      "id": "dd9c3103-a991-4418-8deb-46401be227de",
+      "title": "Dédicace Audrey Arnod — De l’écran à la page, tome 3",
+      "type": "Dédicace",
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "town": "Lyon",
+      "date": "2027-01-16",
+      "end": "2027-01-16",
+      "description": "Dédicace à partir de 14 h autour du troisième livre de recettes de l’auteure, gratuit dans la limite des places disponibles. Fin non annoncée.\n\nLieu : Fnac Lyon Bellecour, 85 rue de la République, 69002 Lyon\n\nHoraire annoncé : 14:00",
+      "registration": false,
+      "venue": "Fnac Lyon Bellecour, 85 rue de la République, 69002 Lyon",
+      "time": "14:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

@@ -1,0 +1,102 @@
+{
+  "events": {
+    "bf128b45-c3f0-4212-9fd7-46d6a25bbef7": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-09-19",
+      "description": "Dédicace du livre du propriétaire",
+      "end": "2026-09-20",
+      "id": "bf128b45-c3f0-4212-9fd7-46d6a25bbef7",
+      "point": [
+        48.5115,
+        2.2968
+      ],
+      "registration": false,
+      "title": "Dédicace du livre du propriétaire du château de Mesnil-Voysin à Bouray sur Juine",
+      "town": "Bouray-sur-Juine",
+      "type": "Dédicace"
+    },
+    "bf42ccc3-8f48-4243-9bf1-7da9c83a3eaa": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-08-25",
+      "description": "Séance de dédicace de 9h à 12h de Nadia Creyssels pour ses ouvrages de recettes à la maison de la presse de Laissac.",
+      "end": "2026-08-25",
+      "id": "bf42ccc3-8f48-4243-9bf1-7da9c83a3eaa",
+      "point": [
+        44.3692,
+        2.8352
+      ],
+      "registration": false,
+      "title": "Séance de dédicaces avec Nadia Creyssels à Laissac",
+      "town": "Laissac-Sévérac l'Église",
+      "type": "Dédicace"
+    },
+    "bf532bf8-bd57-43b9-b2e6-458c53e85f49": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2027-02-27",
+      "description": "Dédicace de La grande ménagerie de Paris, de 14h à 16h.\n\nLieu : Sestra’s Books, Love & Coffee, 4 rue Saint-Gengoulf, 57000 Metz\n\nHoraire annoncé : 14:00",
+      "end": "2027-02-27",
+      "id": "bf532bf8-bd57-43b9-b2e6-458c53e85f49",
+      "point": [
+        49.114503,
+        6.17561
+      ],
+      "registration": false,
+      "time": "14:00",
+      "title": "Dédicace d’Aurore Kopec – La grande ménagerie de Paris",
+      "town": "Metz",
+      "type": "Dédicace",
+      "venue": "Sestra’s Books, Love & Coffee, 4 rue Saint-Gengoulf, 57000 Metz"
+    },
+    "bf5e7562-4d53-4fa9-bbe7-c1bc79c75343": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-07-25",
+      "description": "Rencontre & dédicace avec Mélodie MILLER  Office de Tourisme à Tonnerre 61 rue de l'hôpital  Tonnerre Yonne",
+      "end": "2026-07-25",
+      "id": "bf5e7562-4d53-4fa9-bbe7-c1bc79c75343",
+      "point": [
+        47.8403,
+        3.9771
+      ],
+      "registration": false,
+      "title": "Rencontre &#038; dédicace avec Mélodie MILLER Office de Tourisme à Tonnerre Tonnerre",
+      "town": "Tonnerre",
+      "type": "Dédicace"
+    },
+    "bfd24302-34a8-412a-b4ba-dc9120a48c59": {
+      "area": "Wallonie",
+      "country": "BE",
+      "date": "2027-01-15",
+      "description": "Échange sur les livres jeunesse, la lecture et l’écriture. Gratuit, pour adultes et adolescents, réservation auprès de la librairie par e-mail, téléphone ou en magasin. Rencontre de 18h30 à 20h.\n\nLieu : Librairie Papyrus, 16 rue Bas de la Place\n\nHoraire annoncé : 18:30",
+      "end": "2027-01-15",
+      "id": "bfd24302-34a8-412a-b4ba-dc9120a48c59",
+      "practical": "Gratuit · Réservation par mail, téléphone ou sur place",
+      "registration": false,
+      "time": "18:30",
+      "title": "Rencontre avec Clémentine Beauvais",
+      "town": "Namur",
+      "type": "Autre",
+      "venue": "Librairie Papyrus, 16 rue Bas de la Place, Namur"
+    },
+    "bfe75f54-6489-4e54-afac-81471c2cd69d": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-07",
+      "description": "Rencontre animée par Nelly Razik. Olivier Bal présente Le Piège, son 7e roman chez XO. Rencontre suivie d’une dédicace avec la librairie Le Silence de la mer. Tout public, entrée libre.",
+      "end": "2026-10-07",
+      "id": "bfe75f54-6489-4e54-afac-81471c2cd69d",
+      "point": [
+        47.6585,
+        -2.8394
+      ],
+      "registration": false,
+      "title": "Rencontre d'auteur avec Olivier Bal",
+      "town": "Ploeren",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

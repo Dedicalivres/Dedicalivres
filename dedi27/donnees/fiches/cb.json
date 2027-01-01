@@ -1,0 +1,101 @@
+{
+  "events": {
+    "cb01df44-1560-4473-abf4-1a7537a13b42": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-06-13",
+      "description": "Bonjour,\nJe vous transmets un petit résumé de notre événement :\nFesti’Livres d’Ollioules est la première édition d’une fête du livre familiale, culturelle et conviviale, organisée à Ollioules.\nCette journée mettra à l’honneur les auteurs, la lecture sous toutes ses formes, les rencontres, les dédicaces, les animations pour enfants, les spectacles, ainsi que des actions autour du thème « Mille et une façons de lire ».\nL’événement s’adresse aux familles, aux enfants, aux passionnés de lecture, mais aussi à toutes les personnes curieuses de découvrir des auteurs locaux, jeunesse et adultes, dans une ambiance chaleureuse et accessible à tous.\nEn amont de la fête, un mois littéraire sera également proposé avec des actions dans les écoles et plusieurs rendez-vous autour du livre :\n📚 Samedi 30 mai, au restaurant Le Cyrano à Ollioules, rencontre avec l’autrice Delphine Blavy.\n📚 Vendredi 5 juin, table ronde autour du thème « Mille et une façons de lire », avec la marraine de l’événement Virginie Peyré, la future directrice de la médiathèque, ainsi que Laetitia Durbec, sophrologue et autrice jeunesse.\n📚 Mercredi 10 juin, rencontre et dédicace avec l’autrice Christine Borde, chez Les Petits Débrouillards, ouverte aux enfants à partir de 8 ans.\nUne belle aventure autour du livre, du partage et de la culture, au cœur d’Ollioules.",
+      "end": "2026-06-13",
+      "id": "cb01df44-1560-4473-abf4-1a7537a13b42",
+      "point": [
+        43.134973,
+        5.853916
+      ],
+      "registration": false,
+      "title": "Festi’Livres d’Ollioules ",
+      "town": "Ollioules",
+      "type": "Salon"
+    },
+    "cba54b50-9cc0-46d8-b4d5-6890e843651e": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-13",
+      "description": "A l’occasion de la parution du livre \"Le Prince des toilettes\", Mojenn Éditions et l’Espace Satori vous invitent un moment de rencontre et d'échange le 13 décembre prochain.\n\nAu programme : \n\nRencontre : Discussions Échanges avec les auteurs de la maison d'édition.\n\nMoment d'accueil : Un café partagé dans une atmosphère chaleureuse et ouverte tous.\n\nDécouverte culturelle : Présentation du livre Le Prince des toilettes et des univers littéraires de Mojenn Éditions.\n\nUn rendez-vous convivial et humain pour promouvoir l'accès la lecture et faire vivre le tissu culturel local.\n\nLes artistes présents : Léon Samoth, Nicolas Skinner, Léia Selyne, Clémence Le Goff, Claire-Chantal Charvet, Karen Orman & Olivier Le Gal",
+      "end": "2026-12-13",
+      "id": "cba54b50-9cc0-46d8-b4d5-6890e843651e",
+      "point": [
+        47.9847,
+        -3.3694
+      ],
+      "registration": false,
+      "title": "Café - Dédicaces à l'espace Satori (berné 56)",
+      "town": "Berné",
+      "type": "Dédicace"
+    },
+    "cbb6600c-c6f9-4ada-b05d-49c16a46b41e": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Dédicace avec Fanny Ducassé à l'occasion de la sortie de son nouvel album Un hiver avec M. Henri, publié au Seuil Jeunesse. Présentation de l'éditeur : https://www.seuiljeunesse.com/ouvrage/un-hiver-avec-m-henri-fanny-ducasse/9791023522624\n\nDate : 14/11/2026 ; horaire annoncé : 16 h à 18 h.\nLieu : Librairie Jonas, 14 rue de la Maison-Blanche, 75013 Paris.\nIllustration d'ambiance générique (pas une affiche officielle), photographie Caleb Woods, licence Unsplash.",
+      "end": "2026-11-14",
+      "id": "cbb6600c-c6f9-4ada-b05d-49c16a46b41e",
+      "point": [
+        48.826012,
+        2.358739
+      ],
+      "registration": false,
+      "title": "Dédicace avec Fanny Ducassé — Un hiver avec M. Henri",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "cbbc551f-e070-47cd-b476-5005b53c6a72": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2027-01-28",
+      "description": "Festival de bande dessinée du 28 au 31 janvier, journée du 27 réservée aux professionnels. Expositions, rencontres, masterclasses, performances et dédicaces. Pass journée : 25 € jeudi ou vendredi, 30 € samedi, 23 € dimanche ; réduit 15 €, gratuit pour les moins de 12 ans et un accompagnant de personne à mobilité réduite. Consulter le programme et la billetterie officiels.\n\nLieu : Plusieurs lieux à Angoulême (Vaisseau Mœbius, Espace Franquin, médiathèque de l’Alpha, Chais Magelis et autres lieux)",
+      "end": "2027-01-31",
+      "id": "cbbc551f-e070-47cd-b476-5005b53c6a72",
+      "practical": "Billetterie officielle, voir programme",
+      "registration": false,
+      "title": "Angoulême • Bande Dessinée",
+      "town": "Angoulême",
+      "type": "Festival",
+      "venue": "Plusieurs lieux à Angoulême (Vaisseau Mœbius, Espace Franquin, médiathèque de l’Alpha, Chais Magelis et autres lieux)"
+    },
+    "cbce0e40-d743-44b2-9e5a-0858bdf9dc3a": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-09-29",
+      "description": "En partenariat avec le Salon du polar de Templemars, venez échanger avec Eric Dupuis, ancien flic devenu auteur de romans policiers.",
+      "end": "2026-09-29",
+      "id": "cbce0e40-d743-44b2-9e5a-0858bdf9dc3a",
+      "point": [
+        50.6101,
+        3.1174
+      ],
+      "registration": false,
+      "title": "Dans les coulisses du polar",
+      "town": "Lezennes",
+      "type": "Dédicace"
+    },
+    "cbff0c89-3554-4e50-b2d4-e1bebe777394": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-05-21",
+      "description": "Lectures de dramaturgies contemporaines et échanges avec des auteurs et autrices, autour du thème Avis de tempête. Le détail du programme sera annoncé en avril 2027.\n\nTarif : Entrée libre et gratuite\n\nAccessibilité : La ville signale un spectacle accessible aux personnes aveugles ou malvoyantes ; vérifier séance par séance.\n\nLieu : Théâtre 145, 145 cours Berriat, 38000 Grenoble",
+      "end": "2027-05-25",
+      "id": "cbff0c89-3554-4e50-b2d4-e1bebe777394",
+      "point": [
+        45.18871,
+        5.706737
+      ],
+      "practical": "Entrée libre et gratuite · La ville signale un spectacle accessible aux personnes aveugles ou malvoyantes ; vérifier séance par séance.",
+      "registration": false,
+      "title": "Regards croisés",
+      "town": "Grenoble",
+      "type": "Festival",
+      "venue": "Théâtre 145, 145 cours Berriat, 38000 Grenoble"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

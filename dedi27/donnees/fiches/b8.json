@@ -1,0 +1,68 @@
+{
+  "events": {
+    "b81ee247-030d-40fb-8f84-df43ac3ee3e6": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-07-25",
+      "description": "Au Repaire de l'Imaginaire participera au Marché Artisanal de Moyenmoutier, le samedi 25 juillet, de 17 h à 23 h, dans le magnifique parc de l'Abbaye.\n\nUne belle occasion de venir découvrir la librairie autrement et de partager un moment convivial.\n\n📚 Au programme sur le stand :\n- des romans fantastiques, policiers, jeunesse, poésie...\n- des guides pratiques pour les auteurs et les entrepreneurs\n- des auteurs indépendants à découvrir\n- des échanges autour des livres, de l'autoédition et de l'imaginaire\n\nSi vous aimez sortir des sentiers battus et découvrir des ouvrages que vous ne trouverez pas forcément partout, venez faire un tour !\nEt puis... entre nous... discuter livres est toujours une excellente excuse pour passer un bon moment. 😉\n\n📍 Marché Artisanal de Moyenmoutier\n🗓️ Samedi 25 juillet\n🕔 De 17 h à 23 h\n📍 Parc de l'Abbaye",
+      "end": "2026-07-25",
+      "id": "b81ee247-030d-40fb-8f84-df43ac3ee3e6",
+      "point": [
+        48.3893,
+        6.9146
+      ],
+      "registration": false,
+      "title": "Marché Artisanal",
+      "town": "Moyenmoutier",
+      "type": "Autre"
+    },
+    "b8260b7a-0469-43b4-a158-40a6502d4d93": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-03",
+      "description": "Soirée de lancement de la bande dessinée Aktion T4 – Même les ombres ont une histoire (Dandelion). Date : 03/11/2026, début annoncé à 18 h 30. Lieu : Librairie K, Kilema Le Lieu, 24 avenue de la Porte-de-Clichy, 75017 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-03",
+      "id": "b8260b7a-0469-43b4-a158-40a6502d4d93",
+      "point": [
+        48.895076,
+        2.312644
+      ],
+      "registration": false,
+      "title": "Lancement et dédicaces BD — Aktion T4 : Même les ombres ont une histoire",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "b89d40dd-781b-401a-8142-b2e31b51dc99": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2027-01-26",
+      "description": "Rencontre avec le romancier écossais Tom Newlands autour de son premier roman Ici, maintenant. Date confirmée par les éditions Métailié ; horaire non communiqué.\n\nLieu : Librairie Calligrammes, 24 rue Chaudrier, 17000 La Rochelle",
+      "end": "2027-01-26",
+      "id": "b89d40dd-781b-401a-8142-b2e31b51dc99",
+      "point": [
+        46.161476,
+        -1.152808
+      ],
+      "registration": false,
+      "title": "Rencontre avec Tom Newlands – Ici, maintenant",
+      "town": "La Rochelle",
+      "type": "Autre",
+      "venue": "Librairie Calligrammes, 24 rue Chaudrier, 17000 La Rochelle"
+    },
+    "b8c623e1-87c0-48c6-a283-dcf6883eb6a8": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2027-03-19",
+      "description": "Édition consacrée au Japon, avec ateliers, expositions, spectacles et dédicaces. Le salon se déroule du 13 au 20 mars ; les deux journées ouvertes au grand public sont les 19 et 20 mars. Isabelle Bonameau Lemordan annonce sa présence le vendredi soir et le samedi.\n\nLieu : Médiathèque La Source, place Gambetta, et L’Ermitage-Compostelle, Le Bouscat ; vérifier les salles dans le programme.\n\nHoraire annoncé : Vendredi à partir de 17 h ; samedi, horaires détaillés à confirmer",
+      "end": "2027-03-20",
+      "id": "b8c623e1-87c0-48c6-a283-dcf6883eb6a8",
+      "registration": false,
+      "time": "Vendredi à partir de 17 h ; samedi, horaires détaillés à confirmer",
+      "title": "Salon du livre jeunesse du Bouscat – journées publiques",
+      "town": "Le Bouscat",
+      "type": "Salon",
+      "venue": "Médiathèque La Source, place Gambetta, et L’Ermitage-Compostelle, Le Bouscat ; vérifier les salles dans le programme."
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

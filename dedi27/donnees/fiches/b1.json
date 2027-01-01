@@ -1,0 +1,42 @@
+{
+  "events": {
+    "b1751415-1d14-4c34-8d67-b15607675acc": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-01-09",
+      "description": "Rencontre autour du roman Du côté des fantômes, échange animé par une journaliste puis séance de dédicace. 20 personnes maximum ; inscription auprès des libraires.\n\nLieu : Espace culturel E.Leclerc, 201 rue de Pont-Aven, 29300 Quimperlé\n\nHoraire annoncé : 15:00",
+      "end": "2027-01-09",
+      "id": "b1751415-1d14-4c34-8d67-b15607675acc",
+      "point": [
+        47.870595,
+        -3.566791
+      ],
+      "practical": "Sur inscription auprès des libraires, dans la limite de 20 personnes. La rencontre est suivie d’une dédicace.",
+      "registration": false,
+      "time": "15:00",
+      "title": "Rencontre et dédicace avec Anne-Fleur Multon",
+      "town": "Quimperlé",
+      "type": "Dédicace",
+      "venue": "Espace culturel E.Leclerc, 201 rue de Pont-Aven, 29300 Quimperlé"
+    },
+    "b1b65afb-b17d-45e9-8fa2-aa280471920c": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-01-22",
+      "description": "Rencontre avec Boualem Sansal autour de son roman La possibilité d’un miracle (Grasset), à partir de 17 h.\n\nLieu : Librairie Jean Jaurès, 2 rue Centrale, 06300 Nice\n\nHoraire annoncé : 17:00",
+      "end": "2027-01-22",
+      "id": "b1b65afb-b17d-45e9-8fa2-aa280471920c",
+      "point": [
+        43.698602,
+        7.277087
+      ],
+      "registration": false,
+      "time": "17:00",
+      "title": "Rencontre avec Boualem Sansal – La possibilité d’un miracle",
+      "town": "Nice",
+      "type": "Autre",
+      "venue": "Librairie Jean Jaurès, 2 rue Centrale, 06300 Nice"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

@@ -1,0 +1,120 @@
+{
+  "events": {
+    "161f08bb-738f-49fc-bbb9-164645d07448": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-11-22",
+      "description": "📚 Vous aimez lire ?\n😋 Vous aimez les bonnes choses ?\n🤝 Vous avez envie de rencontrer des auteurs, des autrices et des producteurs locaux ?\n🌿 Vous aimez découvrir et soutenir les talents de votre région ?\n\nAlors, cet événement est fait pour vous ! 🥰\n\n📖🍯 La 2ᵉ édition du Salon du Livre et de la Gourmandise vous attend pour un moment de découvertes, de rencontres et de plaisirs gourmands !\n\n📅 Rendez-vous le dimanche 22 novembre 2026\n📍 À Saint-Lumine-de-Clisson\n\n✨ De belles rencontres, de belles lectures et de savoureuses découvertes vous attendent !\n\n👉 On vous y retrouve ? 😊",
+      "end": "2026-11-22",
+      "id": "161f08bb-738f-49fc-bbb9-164645d07448",
+      "point": [
+        47.077172,
+        -1.364268
+      ],
+      "registration": false,
+      "title": "Salon du livre et de la gourmandise",
+      "town": "Saint-Lumine-de-Clisson",
+      "type": "Salon"
+    },
+    "16313bea-510e-4a31-ac65-2a89e7678bb4": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-15",
+      "description": "Dédicace de Christine Adamo \"Je suis un monstre\" - 15 août 2026 - Espace Culturel Leclerc Saint Pierre d'Oléron - 10h30-13h00 14h00-18h00",
+      "end": "2026-08-15",
+      "id": "16313bea-510e-4a31-ac65-2a89e7678bb4",
+      "point": [
+        45.9354,
+        -1.3008
+      ],
+      "registration": false,
+      "title": "Dédicace de Christine Adamo \"Je suis un monstre\" 15 août 2026 Espace Culturel Leclerc Saint Pierre d'Oléron",
+      "town": "Saint-Pierre-d'Oléron",
+      "type": "Dédicace"
+    },
+    "163b7715-c4f9-46f3-803c-06e6277a21bb": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "“J'ai appris à lire à 50 ans\" : un témoignage fort sur le parcours de vie d'illettrée d'Aline Le Guluche et sur la façon dont elle s'en est sortie. Rencontre littéraire animée par la bibliothèque départementale d’Indre-et-Loire.",
+      "end": "2026-09-26",
+      "id": "163b7715-c4f9-46f3-803c-06e6277a21bb",
+      "point": [
+        47.1223,
+        0.9745
+      ],
+      "registration": false,
+      "title": "Rencontre littéraire avec Aline Le Guluche",
+      "town": "Loches",
+      "type": "Dédicace"
+    },
+    "16514148-e2fc-4955-a7dd-44086ba73d14": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-10-02",
+      "description": "Atelier BD jeune public",
+      "end": "2026-10-02",
+      "id": "16514148-e2fc-4955-a7dd-44086ba73d14",
+      "point": [
+        50.6115,
+        2.8546
+      ],
+      "registration": false,
+      "title": "Rencontre et atelier avec l'écrivain et scénariste Frédéric Maupomé",
+      "town": "Fromelles",
+      "type": "Dédicace"
+    },
+    "1677dbfe-6616-408c-9190-df6085024a27": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-06-26",
+      "description": "ℰ́𝓋ℯ́𝓃ℯ𝓂ℯ𝓃𝓉 𝒹ℯ́𝒹𝒾𝒸𝒶𝒸ℯ 𝒶̀ 𝓁𝒶 𝓁𝒾𝒃𝓇𝒶𝒾𝓇𝒾ℯ/𝓈𝒶𝓁ℴ𝓃 𝒹ℯ 𝓉𝒽ℯ́ « ℒℯ 𝒱ℴ𝓁 𝒟𝓮𝓈 ℳℴ𝓉𝓈 » !\n\n🤎 La librairie/salon de thé « Le Vol des Mots » a le plaisir d’accueillir Manon Tettart, à l’occasion de la sortie de son roman « Soirs d’Été », publié chez Hachette Romans.\n\n📚 Avec Soirs d’Été, Manon Tettart nous invite dans une romance estivale douce et lumineuse, pleine de charme, d’émotions et de beaux moments. Coup de cœur de nombreuses lectrices, ce roman séduit par son atmosphère chaleureuse, ses personnages attachants et sa touche de douceur irrésistible.\n\n🖋️ Authentique, passionnée et toujours ravie d’échanger avec ses lecteurs, Manon Tettart sera présente pour partager les coulisses de son écriture, discuter de son univers et dédicacer ses exemplaires.\n\n🫖 Thés parfumés, douceurs maison et ambiance chaleureuse : tout est réuni pour une bel après-midi littéraire placée sous le signe de l’émotion, de la littérature et des belles rencontres.\n\n📍 Rendez-vous le vendredi 26 juin, de 15h00 à 18h00\n54 rue Paul Machy, 59240 Dunkerque\nENTRÉE LIBRE\n\n#dedicace #hautsdefrance #romancebooks #romancecontemporaine #dunkerque",
+      "end": "2026-06-26",
+      "id": "1677dbfe-6616-408c-9190-df6085024a27",
+      "point": [
+        51.0183,
+        2.3431
+      ],
+      "registration": false,
+      "title": "Dédicace avec Manon Tettart",
+      "town": "Dunkerque",
+      "type": "Dédicace"
+    },
+    "1689e337-d01f-42d8-8c0f-92aef18ce381": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-27",
+      "description": "Dans le cadre de La Voix des Indés, Joep Polderman et Lola Arrouasse proposent des lectures de leurs poèmes, accueillent d’autres voix et présentent leur projet éditorial Les Routes. De 15 h à 16 h 15 en accès libre. Le programme municipal indique un lieu accessible aux personnes à mobilité réduite.\n\nLieu : Médiathèque Hélène Berr, 70 rue de Picpus, 75012 Paris\n\nHoraire annoncé : 15:00",
+      "end": "2027-02-27",
+      "id": "1689e337-d01f-42d8-8c0f-92aef18ce381",
+      "point": [
+        48.842541,
+        2.397477
+      ],
+      "practical": "Tarif annoncé : Gratuit. Entrée libre Lieu PMR et accessible aux personnes déficientes mentales ; pas de LSF ni accessibilité auditive/visuelle annoncée",
+      "registration": false,
+      "time": "15:00",
+      "title": "Joep, Lola et les Routes à venir",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Médiathèque Hélène Berr, 70 rue de Picpus, 75012 Paris"
+    },
+    "16b9a33a-7fdf-4f95-a0de-63c08b0551ea": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-07-12",
+      "description": "1er festival du livre de l'association Les Plumes de Nacre qui a pour but de promouvoir la littérature locale de la Côte de Nacre (Calvados)",
+      "end": "2026-07-12",
+      "id": "16b9a33a-7fdf-4f95-a0de-63c08b0551ea",
+      "point": [
+        49.316252,
+        -0.373688
+      ],
+      "registration": false,
+      "title": "1er Festival du livre",
+      "town": "Langrune sur Mer",
+      "type": "Festival"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

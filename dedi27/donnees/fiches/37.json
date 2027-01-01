@@ -1,0 +1,124 @@
+{
+  "events": {
+    "370ceb38-61a4-49c6-8a4d-93a75bf96fa3": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-20",
+      "description": "La Fête du livre réunira des auteurs et des maisons d'édition le 20 septembre 2026.\n-  de 15 h à 17h \"jeux de mots\" à la médiathèque\n-  de 17h30 à 20h concours d’éloquence sur le thème « La mémoire qui flanche »",
+      "end": "2026-09-20",
+      "id": "370ceb38-61a4-49c6-8a4d-93a75bf96fa3",
+      "point": [
+        44.6811,
+        0.8938
+      ],
+      "registration": false,
+      "title": "Fête du livre",
+      "town": "Monpazier",
+      "type": "Salon"
+    },
+    "371b8047-3120-4d31-afa3-ed68a1ec3fff": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-02",
+      "description": "Rencontre avec Cécile Kovacshazy, annoncée par la librairie Nouvel Équipage à 20 h. Ouvrage et conditions d’accès non précisés.\n\nLieu : Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris\n\nHoraire annoncé : 20:00",
+      "end": "2027-02-02",
+      "id": "371b8047-3120-4d31-afa3-ed68a1ec3fff",
+      "point": [
+        48.855284,
+        2.39962
+      ],
+      "registration": false,
+      "time": "20:00",
+      "title": "Rencontre avec Cécile Kovacshazy",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris"
+    },
+    "3790ead2-a312-41a8-9db7-438d6df362ca": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2027-01-30",
+      "description": "Marie Aimer présente et dédicace son roman Au creux de moi. De 15 h à 18 h, rencontre avec l’autrice autour de son livre consacré aux liens familiaux, aux choix et à la résilience.\n\nLieu : Librairie Studio Livres, 33 place Max Lejeune, 80100 Abbeville\n\nHoraire annoncé : 15:00",
+      "end": "2027-01-30",
+      "id": "3790ead2-a312-41a8-9db7-438d6df362ca",
+      "point": [
+        50.106464,
+        1.833669
+      ],
+      "registration": false,
+      "time": "15:00",
+      "title": "Dédicace de Marie Aimer – Au creux de moi",
+      "town": "Abbeville",
+      "type": "Dédicace",
+      "venue": "Librairie Studio Livres, 33 place Max Lejeune, 80100 Abbeville"
+    },
+    "37a2f2ed-ffc8-41d0-b88e-7f2d3b049d93": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-02",
+      "description": "Rencontre avec Isabelle Desesquelles pour Toute la vie n’est pas assez (J.C. Lattès), récit consacré à quatre femmes artistes. Entrée 10 €, adhérents 5 € ; réservation proposée.\n\nLieu : Maison de la Poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris\n\nHoraire annoncé : 19:30",
+      "end": "2027-02-02",
+      "id": "37a2f2ed-ffc8-41d0-b88e-7f2d3b049d93",
+      "point": [
+        48.86218,
+        2.351844
+      ],
+      "practical": "10 € ; adhérents 5 € · Billetterie proposée",
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre avec Isabelle Desesquelles – Toute la vie n’est pas assez",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Maison de la Poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris"
+    },
+    "37bff440-4ada-47f0-9be8-f767889ef13a": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2027-01-12",
+      "description": "Rencontre autour du livre, suivie de la projection du documentaire Nous sommes des champs de batailles.\n\nLieu : Librairie Les Villes Invisibles, 1 rue Basse des Halles, 44190 Clisson\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-12",
+      "id": "37bff440-4ada-47f0-9be8-f767889ef13a",
+      "point": [
+        47.087359,
+        -1.28175
+      ],
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre avec Mathieu Rigouste – La guerre globale contre les peuples",
+      "town": "Clisson",
+      "type": "Autre",
+      "venue": "Librairie Les Villes Invisibles, 1 rue Basse des Halles, 44190 Clisson"
+    },
+    "37e9ce42-7fcd-4c8f-bdc1-f09e7a2d4f50": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Présentation d'une saga de science-fiction-fantaisie, dont 3 tomes sont publiés sur 5 depuis fin 2022.\nEssai présenté sur un modèle d'échantillonnage de sciences diverses pour exposer ce qu'est la nature de l'amour en tant qu'énergie, dans sa mécanique. Ouvrage utile au développement personnel.",
+      "end": "2026-10-03",
+      "id": "37e9ce42-7fcd-4c8f-bdc1-f09e7a2d4f50",
+      "point": [
+        48.3695,
+        2.9317
+      ],
+      "registration": false,
+      "title": "Séance de Dédicace du jeune auteur de Bourgogne - Cédric Leroux",
+      "town": "Varennes-sur-Seine",
+      "type": "Dédicace"
+    },
+    "37f3e220-32aa-41f0-8294-2315878dfc8c": {
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "date": "2027-01-26",
+      "description": "Rencontre avec Faïza Guène autour de Salam Manifesto (Ex-Empire), sur la mémoire familiale, la transmission et l’identité. Échange modéré par Timour de la librairie Météores. Début annoncé à 19 h.\n\nLieu : Espace Magh, 17 rue du Poinçon, 1000 Bruxelles\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-26",
+      "id": "37f3e220-32aa-41f0-8294-2315878dfc8c",
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre avec Faïza Guène – Salam Manifesto",
+      "town": "Bruxelles",
+      "type": "Autre",
+      "venue": "Espace Magh, 17 rue du Poinçon, 1000 Bruxelles"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

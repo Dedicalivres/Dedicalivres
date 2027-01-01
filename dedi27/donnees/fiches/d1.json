@@ -1,0 +1,133 @@
+{
+  "events": {
+    "d1262155-dfb6-43df-87fa-c5b45146941d": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Le Salon du Livre « Autour du Livre » de Vic-en-Bigorre est un rendez-vous littéraire annuel organisé chaque année fin septembre par l'association Au Tour du Livre. Accueilli à l'Espace Claude Miqueu, ce salon gratuit rassemble une cinquantaine d'auteurs et éditeurs autour de rencontres, dédicaces et échanges couvrant tous les genres littéraires : roman, littérature jeunesse, histoire, bande dessinée et polar. Chaque édition invite un parrain ou une marraine de renom pour enrichir ce moment privilégié de partage autour de la lecture et de la transmission culturelle. ",
+      "end": "2026-09-26",
+      "id": "d1262155-dfb6-43df-87fa-c5b45146941d",
+      "point": [
+        43.3926,
+        0.0481
+      ],
+      "registration": false,
+      "title": "Salon du livre de Vic en Bigorre ",
+      "town": "Vic-en-Bigorre",
+      "type": "Salon"
+    },
+    "d1836633-6338-40c4-a75f-458713e77843": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2027-02-03",
+      "description": "Lectures et échange sur les littératures politiques et sociales avec Lucía Etchart et Sandra Lucbert, animés par Christine Chaumeau. Autour de Valle Silicona (Catabase, La Découverte). Entrée libre, accès aux personnes à mobilité réduite annoncé. En partenariat avec la Maison Julien Gracq.\n\nLieu : Le Lieu Unique, quai Ferdinand-Favre, 44000 Nantes (accès PMR : 2 rue de la Biscuiterie)\n\nHoraire annoncé : 19:30",
+      "end": "2027-02-03",
+      "id": "d1836633-6338-40c4-a75f-458713e77843",
+      "point": [
+        47.2153,
+        -1.544966
+      ],
+      "practical": "Entrée libre",
+      "registration": false,
+      "time": "19:30",
+      "title": "Soirée littéraire avec Sandra Lucbert et Lucia Etchart",
+      "town": "Nantes",
+      "type": "Autre",
+      "venue": "Le Lieu Unique, quai Ferdinand-Favre, 44000 Nantes (accès PMR : 2 rue de la Biscuiterie)"
+    },
+    "d193abe9-302c-47fb-93a2-dbb4cb7791e5": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-06",
+      "description": "A la rencontre de l'auteure et de l'illustratrice de la bande dessinée \"A voie haute\"",
+      "end": "2026-10-06",
+      "id": "d193abe9-302c-47fb-93a2-dbb4cb7791e5",
+      "point": [
+        48.1535,
+        -1.7744
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Sophie Adriansen et Alma",
+      "town": "Pacé",
+      "type": "Dédicace"
+    },
+    "d198605d-f9c1-4f51-854a-132482158b8e": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-26",
+      "description": "Rencontre avec Zakaria El-Sem et Antoine Jobard, coauteurs du Coiffeur mal béni (Lux éditeur). Date et heure affichées : 26/11/2026 à 19 h 30. Lieu annoncé : Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris. Horaire de fin et modalités d'inscription non confirmés sauf indication contraire.",
+      "end": "2026-11-26",
+      "id": "d198605d-f9c1-4f51-854a-132482158b8e",
+      "point": [
+        48.8742788,
+        2.3896709
+      ],
+      "registration": false,
+      "title": "Rencontre avec Zakaria El-Sem et Antoine Jobard — Le Coiffeur mal béni",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "d1a73ec9-255f-49a5-9991-50e7f9c3ced9": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2027-03-17",
+      "description": "Douzième édition du festival autour du thème La force du lombric : films, livres, conférences, ateliers et spectacles. Le OFF se déroule dans le Jura dès février. Programme par lieu et billetterie à confirmer sur le site officiel.\n\nLieu : Plusieurs lieux de Lons-le-Saunier, Jura",
+      "end": "2027-03-21",
+      "id": "d1a73ec9-255f-49a5-9991-50e7f9c3ced9",
+      "registration": false,
+      "title": "Les Rendez-vous de l’Aventure — 12e édition",
+      "town": "Lons-le-Saunier",
+      "type": "Festival",
+      "venue": "Plusieurs lieux de Lons-le-Saunier, Jura"
+    },
+    "d1b25ba4-4127-49f5-930d-e4226a920418": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-01-29",
+      "description": "Rencontre et dédicace avec Sarah Séguigne à l’occasion de la sortie de La route des grands rêves. La médiathèque propose un échange autour des traditions et de l’univers russe, à 19 h.\n\nLieu : Médiathèque municipale, 46 avenue du Léman, 74890 Bons-en-Chablais\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-29",
+      "id": "d1b25ba4-4127-49f5-930d-e4226a920418",
+      "point": [
+        46.265023,
+        6.371309
+      ],
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre et dédicace avec Sarah Séguigne",
+      "town": "Bons-en-Chablais",
+      "type": "Dédicace",
+      "venue": "Médiathèque municipale, 46 avenue du Léman, 74890 Bons-en-Chablais"
+    },
+    "d1b97a71-5900-4ea1-af52-9d0b733974e9": {
+      "area": "Wallonie",
+      "country": "BE",
+      "date": "2026-11-28",
+      "description": "Retrouvez 65 auteurs namurois réunis pour l’occasion!\n\nLe Salon du Livre des Auteurs Namurois est l’occasion de réunir des auteur.e.s proches de chez vous.",
+      "end": "2026-11-29",
+      "id": "d1b97a71-5900-4ea1-af52-9d0b733974e9",
+      "point": [
+        50.4665284,
+        4.8661892
+      ],
+      "registration": false,
+      "title": "11e Salon du livre des auteurs namurois",
+      "town": "Namur",
+      "type": "Salon"
+    },
+    "d1bdd2a8-9119-4f1d-b4cf-f1ec99684a4c": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-05-17",
+      "description": "Quatrième salon littéraire organisé par l’ACATIA, association locale de commerçants, artisans et indépendants. Une trentaine d'auteurs sont annoncés avec des animations musicales et des contes.\n\nLieu : Cour de l’ancien couvent, rue du Bastidon, 13980 Alleins\n\nHoraire annoncé : 10:00–18:00",
+      "end": "2027-05-17",
+      "id": "d1bdd2a8-9119-4f1d-b4cf-f1ec99684a4c",
+      "registration": false,
+      "time": "10:00",
+      "title": "Salon du livre d’Alleins – 4e édition",
+      "town": "Alleins",
+      "type": "Salon",
+      "venue": "Cour de l’ancien couvent, rue du Bastidon, 13980 Alleins"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

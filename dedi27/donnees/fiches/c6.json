@@ -1,0 +1,67 @@
+{
+  "events": {
+    "c631a198-73bb-410d-b6a8-b24f62217c9c": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-15",
+      "description": "Rencontre avec Catherine Zittoun autour de son recueil « Les coulisses de l'ombre », qui aborde les trajectoires migratoires et la mémoire familiale. Seule l'heure de début est communiquée par la librairie.\n\nDate : 15/11/2026 ; horaire : à 16 h (fin non communiquée).\nLieu : La Terrasse de Gutenberg, 9 rue Émilio-Castelar, 75012 Paris.\nVisuel : photographie d'ambiance NON officielle, sous licence Unsplash.",
+      "end": "2026-11-15",
+      "id": "c631a198-73bb-410d-b6a8-b24f62217c9c",
+      "point": [
+        48.849081,
+        2.376266
+      ],
+      "registration": false,
+      "title": "Rencontre avec Catherine Zittoun — Les coulisses de l'ombre",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "c643b047-3717-454e-8a1c-3ce3783a4df4": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2027-10-09",
+      "description": "Rendez-vous consacré aux littératures de l’imaginaire, avec écrivains, éditeurs, illustrateurs, artisans et activités ludiques.\n\nLieu : Azay-le-Rideau, 1 allée Chalmin selon l’office de tourisme (salle à confirmer)\n\nHoraire annoncé : 10:00–18:00",
+      "end": "2027-10-10",
+      "id": "c643b047-3717-454e-8a1c-3ce3783a4df4",
+      "registration": false,
+      "time": "10:00–18:00",
+      "title": "Grim’Loire – salon des littératures de l’imaginaire",
+      "town": "Azay-le-Rideau",
+      "type": "Salon",
+      "venue": "Azay-le-Rideau, 1 allée Chalmin selon l’office de tourisme (salle à confirmer)"
+    },
+    "c65f27f2-7d36-4b31-9466-f3457fd2fae0": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-07",
+      "description": "Retrouvez Louis Gildas, auteur aux Éditions du Palémon, pour une séance de dédicace le samedi 7 novembre, de 9h à 12h30, à l’Espace Culturel E.Leclerc Scaër.\n\nUne belle occasion de rencontrer l’auteur et de faire dédicacer vos ouvrages !",
+      "end": "2026-11-07",
+      "id": "c65f27f2-7d36-4b31-9466-f3457fd2fae0",
+      "point": [
+        48.0268,
+        -3.7267
+      ],
+      "registration": false,
+      "title": "Dédicace Louis Gildas - Espace Culturel E.Leclerc Scaër",
+      "town": "Scaër",
+      "type": "Dédicace"
+    },
+    "c686d2bd-5b95-4d8c-b028-06ce5b073587": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-11-07",
+      "description": "Cinquième salon du polar « Noires Sœurs », samedi 7 novembre 2026, de 10 h à 12 h 30 puis de 14 h à 18 h, à la salle des sports, place Kensington, 62153 Souchez. Entrée gratuite. Vingt-quatre auteurs de romans noirs, polars, thrillers, BD et jeunesse annoncés, dont Jess Kaan, Céline Bréant, Audrey Brière et Yomgui Dumont (parrain). Une ancienne liste d’annuaire indiquait le 8 novembre, mais l’agenda de la communauté d’agglomération et plusieurs éditeurs confirment le samedi 7 novembre.",
+      "end": "2026-11-07",
+      "id": "c686d2bd-5b95-4d8c-b028-06ce5b073587",
+      "point": [
+        50.39094,
+        2.741048
+      ],
+      "registration": false,
+      "title": "Salon du polar « Noires Sœurs » — Souchez",
+      "town": "Souchez",
+      "type": "Salon"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

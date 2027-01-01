@@ -1,4 +1,5 @@
 // Read-only evidence for deferring independent edits. Never claims a job.
+import {gitBlobs} from './publication-git-blobs.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
@@ -40,7 +41,7 @@ export function sealIsolation(source,queue,selected,root=process.cwd(),base=git(
   const catalogue=JSON.parse(blob(root,base,CATALOG)), before=new Map(catalogue.events.map(e=>[e.id,e]));
   if(before.size!==catalogue.events.length||before.size!==Object.keys(map).length
       ||Object.keys(map).some(id=>!before.has(id))||new Set(Object.values(map)).size!==before.size)stop('catalogue/canonical incohérent');
-  const deferred={};
+  const deferred={}, pendingPages=[];
   const sourceHashPath='docs/territoires/public-page-source-hashes.json';
   // This inventory records the full public source, independently of enriched HTML.
   // An unchanged source must not cause unrelated editorial enrichments to be regenerated.
@@ -67,7 +68,11 @@ export function sealIsolation(source,queue,selected,root=process.cwd(),base=git(
         ||j.batch_id!==null||j.commit_sha!==null||!Number.isFinite(Date.parse(j.requested_at))))stop('job tiers incompatible : '+id);
     const page=map[id];
     if(!/^evenement\/[a-z0-9-]+\.html$/.test(page)||page==='evenement/index.html')stop('canonical tiers invalide');
-    const html=blob(root,base,page);
+    pendingPages.push({id,page,j});
+  }
+  const blobs=gitBlobs(root,base,pendingPages.map(x=>x.page));
+  for(const {id,page,j} of pendingPages){
+    const html=blobs.get(page).toString('utf8');
     if(!html.includes('data-event-id="'+id+'"')||!html.includes('<link rel="canonical" href="https://dedicalivres.fr/'+page+'">'))stop('identité de fiche tierce incohérente');
     deferred[id]={job_id:j?.id??null,page,page_sha256:hash(html)};
   }

@@ -1,0 +1,106 @@
+{
+  "events": {
+    "eb15d872-2f26-4d89-bc33-7547dd7a11f4": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-03",
+      "description": "Rencontre avec l'écrivain et essayiste Pierre Bayard, ouvrage non précisé dans la capture. Date : 03/11/2026, début annoncé à 19 h 00. Lieu : Librairie Compagnie, 58 rue des Écoles, 75005 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-03",
+      "id": "eb15d872-2f26-4d89-bc33-7547dd7a11f4",
+      "point": [
+        48.8501,
+        2.34357
+      ],
+      "registration": false,
+      "title": "Rencontre avec Pierre Bayard",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "eb56040e-1217-4ed7-b99f-e6ecaf323800": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-09-19",
+      "description": "40 auteurs \n2eme edition\nTemple protestant \nBoulevard lundy \n51100 Reims",
+      "end": "2026-09-20",
+      "id": "eb56040e-1217-4ed7-b99f-e6ecaf323800",
+      "point": [
+        49.2535,
+        4.0551
+      ],
+      "registration": false,
+      "title": "Les belles lectures remoises",
+      "town": "Reims",
+      "type": "Salon"
+    },
+    "ebb4b30e-64f6-414c-b9cd-c6265c438daf": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-05-29",
+      "description": "Salon de littérature chrétienne et rencontres avec des auteurs, dont des indépendants. L'association Livre Ouvert prépare l’édition 2027 et recherche des soutiens pour maintenir une entrée gratuite.\n\nTarif : Gratuité souhaitée par l’organisateur, à confirmer\n\nLieu : Espace Laffon – Maison Action Solidarité, 10–18 rue des Terres au Curé, Paris 13e",
+      "end": "2027-05-29",
+      "id": "ebb4b30e-64f6-414c-b9cd-c6265c438daf",
+      "point": [
+        48.824077,
+        2.372349
+      ],
+      "practical": "Gratuité souhaitée par l’organisateur, à confirmer",
+      "registration": false,
+      "title": "Salon du Livre Chrétien",
+      "town": "Paris",
+      "type": "Salon",
+      "venue": "Espace Laffon – Maison Action Solidarité, 10–18 rue des Terres au Curé, Paris 13e"
+    },
+    "ebbab7f5-0837-496e-9e26-aea43d3989c7": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-01-21",
+      "description": "Rencontre avec Ananda Devi autour de son roman Chronique d’un royaume perdu (Grasset), à partir de 19 h 30.\n\nLieu : Librairie du Centre, 9 bis Grand’ Rue, 01210 Ferney-Voltaire\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-21",
+      "id": "ebbab7f5-0837-496e-9e26-aea43d3989c7",
+      "point": [
+        46.256038,
+        6.110249
+      ],
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre avec Ananda Devi – Chronique d’un royaume perdu",
+      "town": "Ferney-Voltaire",
+      "type": "Autre",
+      "venue": "Librairie du Centre, 9 bis Grand’ Rue, 01210 Ferney-Voltaire"
+    },
+    "ebd61084-2fc0-42f9-956b-4dcb69610975": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-06-27",
+      "description": "Certaines histoires marquent. D’autres remuent.\nEt puis il y a celles qui laissent une trace un peu plus profonde.\n\nLe 27 juin, Lily W. B. vous donne rendez-vous à la Librairie des Couleurs à Morestel pour une rencontre autour de son roman Les Ombres ne guérissent pas.\n\nÀ travers une écriture à la première personne, brute et sans filtre, l’autrice plonge au cœur des mécanismes de dépendance affective, des contradictions intérieures et de cette lutte invisible entre ce que l’on sait… et ce que l’on ressent.\n\nEntre échanges sincères et confidences sur les coulisses de l’écriture, cette rencontre sera aussi l’occasion d’aborder le parcours d’une autrice indépendante et la manière dont une histoire personnelle peut devenir matière à fiction.\nLa rencontre sera aussi l'occasion de faire dédicacer votre exemplaire directement auprès de l'autrice.\n\nUn moment hors du temps, pour celles et ceux qui aiment les récits qui bousculent autant qu’ils questionnent.",
+      "end": "2026-06-27",
+      "id": "ebd61084-2fc0-42f9-956b-4dcb69610975",
+      "point": [
+        45.680859,
+        5.470847
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace Lily W. B.",
+      "town": "Morestel",
+      "type": "Dédicace"
+    },
+    "ebf11019-0bd9-401b-81ee-095b8306aa75": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2027-02-03",
+      "description": "Rencontre et dédicace de Gérard Mordillat à l’occasion de la parution de Fortissimo (Calmann-Lévy), prévue le 3 février 2027. Horaire à confirmer auprès de la librairie.\n\nLieu : Librairie La Machine à lire, 8 place du Parlement, 33000 Bordeaux",
+      "end": "2027-02-03",
+      "id": "ebf11019-0bd9-401b-81ee-095b8306aa75",
+      "point": [
+        44.840534,
+        -0.572187
+      ],
+      "registration": false,
+      "title": "Dédicace de Gérard Mordillat – Fortissimo",
+      "town": "Bordeaux",
+      "type": "Dédicace",
+      "venue": "Librairie La Machine à lire, 8 place du Parlement, 33000 Bordeaux"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

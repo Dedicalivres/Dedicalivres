@@ -1,0 +1,90 @@
+{
+  "events": {
+    "9382e8b8-ec9e-4dc6-bd32-c9aabe964722": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-10",
+      "description": "Emmanuelle Loyer présente son ouvrage « Françoise Dolto » (Gallimard) à la Librairie Compagnie. Mardi 10 novembre 2026 à 19 h ; heure de fin non communiquée. Librairie Compagnie, 58 rue des Écoles, 75005 Paris. La date, le début à 19 h et le lieu sont confirmés par l'agenda de l'éditeur Gallimard. Tarif et modalités d'accès non précisés. Visuel documentaire : photographie d'Emmanuelle Loyer au Prix Femina 2015, prise par ActuaLitté ; ce n'est pas une photographie de la rencontre annoncée. Licence Creative Commons CC BY-SA 2.0 : https://creativecommons.org/licenses/by-sa/2.0/ ; source : https://commons.wikimedia.org/wiki/File:Emmanuelle_Loyer_Prix_Femina_2015_-_22765243182.jpg ; image non modifiée.",
+      "end": "2026-11-10",
+      "id": "9382e8b8-ec9e-4dc6-bd32-c9aabe964722",
+      "point": [
+        48.850092,
+        2.343529
+      ],
+      "registration": false,
+      "title": "Rencontre avec Emmanuelle Loyer — Françoise Dolto",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "9388c03d-0ac9-4de9-ae6c-d1f6e17329bc": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-17",
+      "description": "Rencontre littéraire dans le cadre de Dangereuses Lectrices",
+      "end": "2026-10-17",
+      "id": "9388c03d-0ac9-4de9-ae6c-d1f6e17329bc",
+      "point": [
+        48.1159,
+        -1.6884
+      ],
+      "registration": false,
+      "title": "Balade littéraire avec Alice Raybaud",
+      "town": "Rennes",
+      "type": "Dédicace"
+    },
+    "93b89a15-04d5-4e6d-b3f5-edcb7c8d0e9c": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-28",
+      "description": "Venez découvrir le nouveau roman de Julien Hache Ghirard qui s'essaie à un nouveau genre le roman horrifique .",
+      "end": "2026-11-28",
+      "id": "93b89a15-04d5-4e6d-b3f5-edcb7c8d0e9c",
+      "point": [
+        49.3833,
+        1.0909
+      ],
+      "registration": false,
+      "title": "Dédicaces Julien Hache Ghirard",
+      "town": "Saint-Étienne-du-Rouvray",
+      "type": "Dédicace"
+    },
+    "93ecf7d4-3ffd-4034-82c2-42fb490c36c6": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-09-19",
+      "description": "✨ Salon du livre des Plumes indépendantes – rendez-vous lecteurs & lectrices ✨\n\nLe Salon du livre des Plumes indépendantes arrive bientôt 📚\nLes auteurs sont au complet, les tables prêtes à accueillir vos coups de cœur… il ne manque plus que vous 💛\n👉 Venez rencontrer des auteurs et autrices indépendants, découvrir des romans qui font vibrer, échanger autour des livres, des histoires, des émotions.\n👉 Tous les genres seront représentés, de la romance au fantastique, en passant par la poésie, le témoignage, le thriller ou le développement personnel, etc.\n👉 Animations, tables rondes, et ateliers gratuits\n\n📍Espace Michel Escandé, Villeséquelande\n📅 19/20 septembre 2026\n⏰ 10 h à 18 h\n🎟️ Entrée libre\nSi vous aimez flâner entre les stands, repartir avec un livre dédicacé et discuter littérature sans chichis, ce salon est fait pour vous.\nN’hésitez pas à partager autour de vous et à venir accompagné·e 🤍\nOn vous attend avec impatience.",
+      "end": "2026-09-20",
+      "id": "93ecf7d4-3ffd-4034-82c2-42fb490c36c6",
+      "point": [
+        43.237291,
+        2.231111
+      ],
+      "registration": false,
+      "title": "Salon des plumes indépendantes d'Occitanie",
+      "town": "Villesèquelande",
+      "type": "Salon"
+    },
+    "93fe9995-01ee-49a5-9e92-f24707bf3b3d": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-09-18",
+      "description": "Première rencontre dédiée à la romance et aux littératures de l’imaginaire, avec auteurs, éditeurs indépendants et créateurs. Le programme annoncé est prévisionnel.\n\nLieu : Salle polyvalente de l’Étang, rue de l’Étang, Saint-Onen-la-Chapelle\n\nHoraire annoncé : 10:00–19:00\n\nTarifs annoncés : 2 € en prévente, 4 € sur place.\n\nBilletterie prévue en février 2027 selon l'annonce ; candidatures exposants jusqu’au 31 janvier selon Dealbooks, formulaire organisateur inaccessible.",
+      "end": "2027-09-18",
+      "id": "93fe9995-01ee-49a5-9e92-f24707bf3b3d",
+      "point": [
+        48.167531,
+        -2.159072
+      ],
+      "practical": "Tarifs annoncés : 2 € en prévente, 4 € sur place. · Billetterie prévue en février 2027 selon l'annonce ; candidatures exposants jusqu’au 31 janvier selon Dealbooks, formulaire organisateur inaccessible.",
+      "registration": true,
+      "registrationEnd": "2027-01-31",
+      "registrationOpen": "2026-12-02",
+      "time": "10:00–19:00",
+      "title": "Brocéliande Romances",
+      "town": "Saint-Onen-la-Chapelle",
+      "type": "Salon",
+      "venue": "Salle polyvalente de l’Étang, rue de l’Étang, Saint-Onen-la-Chapelle"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

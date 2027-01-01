@@ -1,0 +1,964 @@
+{
+  "events": [
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-31",
+      "description": "Espace Culturel - E. Leclerc, St Pierre d'Oléron\n11h00-18h00",
+      "end": "2026-08-31",
+      "id": "bc5eb4cd-4f82-4958-9ae2-27c9f8ae698b",
+      "point": [
+        45.9354,
+        -1.3008
+      ],
+      "registration": false,
+      "title": "Dédicaces - Espace Culturel E. Leclerc - St Pierre d'Oléron",
+      "town": "Saint-Pierre-d'Oléron",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-31",
+      "description": "Espace Culturel - E. Leclerc, St Pierre d'Oléron\n11h00-18h00",
+      "end": "2026-08-31",
+      "id": "4c9cc8b7-1d9c-4564-a5c7-98675aa7b928",
+      "point": [
+        45.9354,
+        -1.3008
+      ],
+      "registration": false,
+      "title": "Dédicaces St Pierre d'Oléron",
+      "town": "Saint-Pierre-d'Oléron",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-08-30",
+      "description": "Découvrez le Festival Psy'Polar de Rouffach : dates, programme, auteurs invités, dédicaces, conférences et informations pratiques.",
+      "end": "2026-08-30",
+      "id": "f144674f-b6d5-46b7-a95b-b54267ee0520",
+      "point": [
+        47.9688,
+        7.2773
+      ],
+      "registration": false,
+      "title": "Festival Psy'Polar de Rouffach : dates, programme et auteurs",
+      "town": "Rouffach",
+      "type": "Festival"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-30",
+      "description": "Sous le titre « Plumes et Patrimoine au Logis du Colombier », cette journée sera dédiée à la promotion de la lecture et à la mise en lumière des talents d’auteurs locaux. Dans le cadre enchanteur de ce logis historique, situé aux portes du Parc naturel régional de Gâtine, une douzaine d’auteurs viendront à la rencontre de leur public pour des séances de dédicaces, des échanges et des lectures. Lectures flash, arbre à mots, atelier calligraphie, cadavre exquis, visites du Logis du Colombier, exposition de documents anciens.",
+      "end": "2026-08-30",
+      "id": "e2227900-f770-48a3-9d0f-4de8d5c1f8d7",
+      "point": [
+        46.4969,
+        -0.485
+      ],
+      "registration": false,
+      "title": "Plumes et Patrimoine",
+      "town": "Xaintray",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-08-30",
+      "description": "Rencontres et dédicaces avec des auteurs locaux. \n25 auteurs et écrivains vosgiens seront présents.\nPetits moments lecture pour enfants et adultes par les auteurs.\nEntrée libre.",
+      "end": "2026-08-30",
+      "id": "ca731304-b3f6-4bfe-b06b-4e7c9fd70b50",
+      "point": [
+        48.18,
+        6.6691
+      ],
+      "registration": false,
+      "title": "Volo'Lire",
+      "town": "Lépanges-sur-Vologne",
+      "type": "Salon"
+    },
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-08-30",
+      "description": "Dimanche 30 août 2026 à Chanceaux-près-Loches. La 30e édition de « La Forêt des Livres ». Entrée gratuite. Venez nombreux rencontrer vos auteurs préférés !",
+      "end": "2026-08-30",
+      "id": "aab86c9a-870f-4784-9f74-6f3286677343",
+      "point": [
+        47.1392,
+        0.947
+      ],
+      "registration": false,
+      "title": "La Forêt des Livres chez Gonzague Saint Bris - 30 août 2026",
+      "town": "Chanceaux-près-Loches",
+      "type": "Salon"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-08-30",
+      "description": "Bonjour Chères autrices et Chers auteurs, \nPour information, le salon du livre créé par Annick et Simon en 2007 se tiendra à Allevard les Bains (38580) le 30 août 2026, à La Pléiade.\nVenez nombreux.",
+      "end": "2026-08-30",
+      "id": "aa813c42-5223-4271-8cc5-43c7752bbbe5",
+      "point": [
+        45.3776,
+        6.1189
+      ],
+      "registration": false,
+      "title": "Salon du livre d’Allevard",
+      "town": "Allevard",
+      "type": "Salon"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-08-30",
+      "description": "Venez me retrouver à la foire commerciale de Gouy en Ternois pour découvrir la trilogie Sinner et peut être d’autres surprises.",
+      "end": "2026-08-30",
+      "id": "80354ab2-1a7e-4be5-834e-a547c52ea2b9",
+      "point": [
+        50.319384,
+        2.412165
+      ],
+      "registration": false,
+      "title": "Enirak Niamor en dédicace",
+      "town": "Gouy-en-Ternois",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-08-30",
+      "description": "Lussan vous invite le dernier dimanche d’août 2026 pour sa 22ème édition de Lussan se Livre. Rencontrez des écrivains d’ici et d’ailleurs dans ce beau village. Un rendez-vous littéraire à ne pas manquer !",
+      "end": "2026-08-30",
+      "id": "72d07f7a-02be-4086-b1ac-bde50c22dee9",
+      "point": [
+        44.1538,
+        4.3669
+      ],
+      "registration": false,
+      "title": "Lussan se livre - 22ème édition - Place aux écrivains !",
+      "town": "Lussan",
+      "type": "Salon"
+    },
+    {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-08-29",
+      "description": "Margareth Chatelain nous rejoins pour une séance de dédicaces de ses livres de haïkus “Quelques mots” et le recueille de nouvelles “La commedia è finita”, parmi d'autres de ses productions.\n\nA la boutique l’office de tourisme le samedi 29/08 de 9h à 12h30 et de 13h30 à 17h.",
+      "end": "2026-08-29",
+      "id": "fbf1d1eb-5301-4654-910d-a9a206c7f60d",
+      "point": [
+        47.1,
+        6.1534
+      ],
+      "registration": false,
+      "title": "Dédicaces Margareth Chatelain",
+      "town": "Ornans",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-29",
+      "description": "Quand l'enfer n'est pas seulement un lieu, mais un héritage... Sur une île bretonne battue par les vents, un corps est retrouvé crucifié. Pour le capitaine de gendarmerie Benjamin Lusen, c'est le début d'une enquête hors norme.\nCorps mutilés, exécutions filmées, pistes menant jusqu'à Londres et au Nigeria... Derrière ces crimes d'une brutalité extrême se dessine l'ombre d'un passé que certains ont tout fait pour enterrer. Mais sur la scène de crime se tient aussi Hugo. Son frère.\nPompier. Impulsif. Rongé par une colère...",
+      "end": "2026-08-29",
+      "id": "c5462304-e3f4-4a25-b23a-0b991ea8ebcc",
+      "point": [
+        47.8558,
+        -3.5586
+      ],
+      "registration": false,
+      "title": "Rencontre & dédicace Ludovic Lancien",
+      "town": "Quimperlé",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-29",
+      "description": "À l'occasion de la parution de son septième roman publié aux éditions Astobelarra, Étienne Boyer sera présent à Mauléon.\nUn cauchemar sans nom est un thriller fantastique où les songes du personnage agissent comme un prisme qui altère le monde réel et engendre des réalités parallèles. Il sera ravi de vous parler de son roman et de vous le dédicacer si vous le souhaitez. En raison de l'espace, nous vous invitons à vous inscrire.",
+      "end": "2026-08-29",
+      "id": "857c5c0e-f5c2-45ee-8dd6-3a6974c5da74",
+      "point": [
+        43.214,
+        -0.8842
+      ],
+      "registration": false,
+      "title": "Étienne Boyer en séance de dédicaces",
+      "town": "Mauléon-Licharre",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-08-29",
+      "description": "50 auteurs BD en dédicace : bandes dessinées et manga\nBouquinistes\nDétails à venir",
+      "end": "2026-08-30",
+      "id": "2af500a2-2ae5-4d11-bd46-c2cc0c90630c",
+      "point": [
+        49.018,
+        1.1406
+      ],
+      "registration": false,
+      "title": "26e Festival BD Evreux",
+      "town": "EVREUX",
+      "type": "Festival"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-08-29",
+      "description": "{\"summary\":\"Salon du Livre à Saint-Cyprien : rencontre des auteurs catalans, échanges avec éditeurs, dédicaces, balade en bateau et défi de dictée. Gratuit, laissez-vous emporter par la passion des mots.\"}",
+      "end": "2026-08-29",
+      "id": "05765278-04cf-4a7c-b5cf-0e853c48fdc1",
+      "point": [
+        42.6205,
+        3.0139
+      ],
+      "registration": false,
+      "title": "SALON DU LIVRE",
+      "town": "Saint-Cyprien",
+      "type": "Salon"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-28",
+      "description": "Découvrez le Salon du Livre de l'Île de Ré – L'Île aux Livres : dates, programme, auteurs invités, dédicaces, conférences et toutes les informations pratiques pour votre visite.",
+      "end": "2026-08-30",
+      "id": "8545419c-9e2f-460d-8ba0-c1fecdcbd534",
+      "point": [
+        46.1811,
+        -1.3782
+      ],
+      "registration": false,
+      "title": "Salon du Livre de l’Île de Ré",
+      "town": "Le Bois-Plage-en-Ré",
+      "type": "Salon"
+    },
+    {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-08-28",
+      "description": "Rendez-vous pour un moment convivial de dédicaces, autour du livre le Canal des secrets.\nL'auteur Bruno Hayotte vous présentera son second roman où il a choisi de placer l' action sur le canal des Vosges, entre Le réservoir de Bouzey et Fontenoy le Château. Un décor local pour un récit intimiste. A découvrir!\nAttention le 24 juillet de 15h à 18h évènement à la crêperie le coin du Seb\nPrésence de l'auteur dans la salle de convivialité.",
+      "end": "2026-08-28",
+      "id": "5a079c05-62bf-47bc-88cc-fb86dcf1b075",
+      "point": [
+        48.017,
+        6.2543
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace - Bruno Hayotte",
+      "town": "La Vôge-les-Bains",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-08-27",
+      "description": "Le temps d'une matinée, la librairie itinérante La Semeuse de mots a l'honneur de recevoir Antoine Tricot dans le cadre de la parution de son dernier livre \"9-3 : une Histoire plurielle de la Seine-Saint-Denis\" (Éditions du Seuil).",
+      "end": "2026-08-27",
+      "id": "a52ae7ae-879c-4ac0-b24d-f6afa194e8e1",
+      "point": [
+        44.9069,
+        4.6443
+      ],
+      "registration": false,
+      "title": "Rencontre avec l'auteur Antoine Tricot (séance de dédicaces)",
+      "town": "Vernoux-en-Vivarais",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-08-26",
+      "description": "Atlantic librairie,  13 Rue du Général de Gaulle, Saint-Gilles-Croix-de-Vie accueille Marie-France Lapeyre, autrice Vendéenne, à partir de 10h, mercredi 26 aout. \nElle dédicacera son roman La pièce manquante. \nUn roman inspiré par les balades en Vendée de l'autrice et par l'imaginaire des contes et légendes.",
+      "end": "2026-08-26",
+      "id": "af9b4911-f27d-43f8-bccb-f16bd2284c53",
+      "point": [
+        46.688,
+        -1.9207
+      ],
+      "registration": false,
+      "title": "Dédicace de Marie-France Lapeyre à St Gilles Croix-de-Vie",
+      "town": "Saint-Gilles-Croix-de-Vie",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-08-25",
+      "description": "Séance de dédicace de 9h à 12h de Nadia Creyssels pour ses ouvrages de recettes à la maison de la presse de Laissac.",
+      "end": "2026-08-25",
+      "id": "bf42ccc3-8f48-4243-9bf1-7da9c83a3eaa",
+      "point": [
+        44.3692,
+        2.8352
+      ],
+      "registration": false,
+      "title": "Séance de dédicaces avec Nadia Creyssels à Laissac",
+      "town": "Laissac-Sévérac l'Église",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-08-25",
+      "description": "Prendre le large, seul face à l’océan… Gerald de Hemptinne nous entraîne dans les récits fascinants de navigateurs solitaires, entre exploits, tempêtes, solitude et dépassement de soi. Une rencontre pour tous ceux que le large fait rêver.",
+      "end": "2026-08-25",
+      "id": "0b8601aa-2dd9-4304-a05f-b6b1296c4810",
+      "point": [
+        42.5034,
+        3.1048
+      ],
+      "registration": false,
+      "title": "RENCONTRE LITTÉRAIRE AVEC GERALD DE HEMPTINNE - MAISON DES MOTS - LIBRAIRIE OXYMORE",
+      "town": "Port-Vendres",
+      "type": "Autre"
+    },
+    {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-08-23",
+      "description": "Lecture et dédicace \"Le fabuleux destin\" de Christophe Kittler\nDimanche 23 août à 16h\n\nLong : Lecture et dédicace du recueil de dessin et poésie de Christophe Kittler.\nEn résonance avec l'exposition de dessin et peinture d'Arnaud Brière (du 11 au 30 août à L'îlot). \nCourt : Lecture et dédicace du recueil de Christophe Kittler, entre dessins à l’encre et poésie, en écho à l’exposition d’Arnaud Brière.\nExposition / art / poésie\nEntrée libre.\nAjouter notre insta et mail.",
+      "end": "2026-08-23",
+      "id": "d54534d9-c5f5-441e-8cda-102cf30a34a8",
+      "point": [
+        47.1,
+        6.1534
+      ],
+      "registration": false,
+      "title": "Lecture et dédicace \"Le fabuleux destin\" de Christophe Kittler",
+      "town": "Ornans",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-08-23",
+      "description": "Auteurs et lecteurs se retrouvent en bord de mer pour échanger sur tous les styles littéraires : roman, polar, jeunesse, histoire, bande dessinée… Par curiosité ou par affinité, ils sont des centaines chaque année à pousser les portes du Villare et à repartir avec un livre sous le bras, dédicacé par leur auteur préféré ou par celui avec qui ils auront eu plaisir à partager.",
+      "end": "2026-08-23",
+      "id": "52795743-1183-4be6-93d9-b996442d6c1a",
+      "point": [
+        49.3113,
+        0.0061
+      ],
+      "registration": false,
+      "title": "12ᵉ Salon du Livre de Villers-sur-Mer - inDeauville - Tourisme, Evénements, City Guide - Site officiel du territoire Deauville",
+      "town": "Villers-sur-Mer",
+      "type": "Salon"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-23",
+      "description": "Séance dédicace:\n\nLe 23 août 2026 venez faire signer votre livre par Mr Simat .\n\nLieu : Maison de presse, 7 Av. de la Plage, 33740 Arès",
+      "end": "2026-08-23",
+      "id": "51ecb563-98cd-4987-86ca-12d3615233dd",
+      "point": [
+        44.7997,
+        -1.0837
+      ],
+      "registration": false,
+      "title": "Séance signature par Mr Simat",
+      "town": "Arès",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-08-23",
+      "description": "Salon du livre au Moulin d'Angibault...",
+      "end": "2026-08-23",
+      "id": "447d1df6-fe1e-4854-8de0-492316584c2b",
+      "point": [
+        46.6578,
+        1.9093
+      ],
+      "registration": false,
+      "title": "Salon du livre",
+      "town": "MONTIPOURET",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-22",
+      "description": "Retrouvez-moi en dédicace le 22 août à l'espace culturel E Leclerc de quimperlé, de 10h à 18h ! ",
+      "end": "2026-08-22",
+      "id": "dae977f2-e656-4cf7-b7e0-b79d0d88629b",
+      "point": [
+        47.861737,
+        -3.559902
+      ],
+      "registration": false,
+      "title": "dédicace Katell POQUET",
+      "town": "Quimperlé",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-22",
+      "description": "30 auteurs finistériens proposeront leur production de thrillers, romans policiers jeunesse, bandes dessinées, romans policiers régionaux, classiques, mêlés de science-fiction, dans l’univers Fantasy…\nOrganisé par L’association « L’Assassin Habite Dans Le 29 »\nL’entrée est gratuite.",
+      "end": "2026-08-23",
+      "id": "a1978215-9973-444f-bf7a-3d8f182d0056",
+      "point": [
+        47.8977,
+        -3.8993
+      ],
+      "registration": false,
+      "title": "Salon du livre policier",
+      "town": "Concarneau",
+      "type": "Salon"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-08-22",
+      "description": "La 9e édition du Festival de la Bande Dessinée, du Livre Jeunesse, du Manga et de la Caricature de Naucelle se tiendra les 22 et 23 août 2026. Porté par l’association Naucelle Actions, ce rendez-vous culturel majeur poursuit un objectif clair : rendre la culture et la lecture accessibles à tous, en particulier en milieu rural, tout en valorisant la création et les auteurs.\n\nLe festival proposera, comme les années précédentes, un événement gratuit et ouvert à tous, réunissant environ 40 auteurs et autrices autour de séances de dédicaces, d’expositions, d’ateliers, d’animations jeunesse et de tables rondes. Il s’adresse à un public large : familles, jeunes, passionnés de BD, lecteurs occasionnels et scolaires.\n\nCette année le président d’honneur sera Jean-Louis TRIPP, scénariste et dessinateur de talent qui se distingue surtout dans le « roman graphique » ; quelques titres récents « le petit frère », « un père ».\n\nLe festival repose sur une forte mobilisation bénévole, véritable pilier de son organisation, et sur un réseau de partenaires institutionnels, éducatifs et médiatiques. Il contribue activement à la dynamisation du territoire, au lien social et à la visibilité culturelle de Naucelle et du Naucellois.\n\nCette 9e édition s’inscrit dans la continuité des précédentes, avec la volonté de consolider le fonctionnement de l’association, de renforcer son action culturelle et éducative, et de poursuivre le développement d’un événement reconnu et attendu, tant par le public que par les auteurs.",
+      "end": "2026-08-23",
+      "id": "49a0bea3-914c-4569-9097-d70a0b1c530a",
+      "point": [
+        44.1863,
+        2.3468
+      ],
+      "registration": false,
+      "title": "Festival BD, livres jeunesse, manga et caricatures de Naucelle",
+      "town": "Naucelle",
+      "type": "Festival"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-22",
+      "description": "Samedi 22 août venez rencontrer Stéphanie Rault et Kat' et partager avec elles un moment d'échange autour de leurs ouvrages.\n\nEntrez dans l'univers de Kat' qui, à travers ses albums jeunesse qui invitent à réfléchir mais toujours de façon ludique et bienveillante, aident les enfants à grandir (à partir de 2 ans)\n\nOu laissez-vous emporter par les nouvelles de Stéphanie Rault, sensibles et poétiques !\n",
+      "end": "2026-08-22",
+      "id": "35e8682f-98f5-4cf0-adf4-dae0eaa1c362",
+      "point": [
+        47.9548,
+        -2.5517
+      ],
+      "registration": false,
+      "title": "Rencontre-Dédicaces Stéphanie Rault et Kat'",
+      "town": "Josselin",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-08-22",
+      "description": "Au programme :\nDédicaces des auteurs de 10h à 12h et de 15h à 18h, le samedi et le dimanche.\nLe 1er étage (dédicaces + achat de BD neuves) sera accessible dès 14h30.\nRencontres avec les auteurs : Erik Arnoux, Serge Carrère, Crisse, Dan, Claude Guth, Frédéric Pillot, Adi Granov, Hugues Labiano, Jean-Louis Mourier, Alexis Sentenac et Olivier Vatine.\nUn coin lecture sera proposé aux enfants.\nDurant le salon, il sera possible d’acheter des BD neuves et d'occasion.\nUne buvette et restauration avec tartes flambées pour les gourmands.",
+      "end": "2026-08-23",
+      "id": "32b6a372-7a9c-4450-8233-f280800bc5d2",
+      "point": [
+        48.5456,
+        7.4988
+      ],
+      "registration": false,
+      "title": "Salon de la Bande Dessinée et de l’illustration",
+      "town": "Molsheim",
+      "type": "Salon"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-08-21",
+      "description": "De 9H à 12H30 sur le marché du Bleymard, présentation dédicace de l'ouvrage \"Quand l'activité minière animait nos territoires\" de Jean-Louis MAURIN\nDans ce territoire parcouru par de nombreuses failles, les dépôts minéraux ont été nombreux et variés (minerais de plomb, zinc, fer, manganèse ou cuivre, baryte, fluorine). A la recherche d'affleurements de galène, les habitants de certains secteurs (Allenc, Mont Lozère) se transformaient, en période hivernale, en exploitants d'alquifoux.",
+      "end": "2026-08-21",
+      "id": "972b1d4a-d1f1-42c2-b07f-9ff84267ac08",
+      "point": [
+        44.5099,
+        3.749
+      ],
+      "registration": false,
+      "title": "PRÉSENTATION OUVRAGE \"QUAND L'ACTIVITÉ MINIÈRE ANIMAIT NOS TERRITOIRES",
+      "town": "Mont Lozère et Goulet",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-08-21",
+      "description": "Séance de dédicaces de Benoit Ers, dessinateur Belge de la série en 10 tomes de la bande dessinés “les enfants de la Résistance” \n\nDescription : \nLe Débarquement de Normandie tant attendu crée un immense espoir au sein de la population qui prépare déjà en cachette les festivités de la libération. Fidèle à son sens de l'engagement, le Lynx participe activement à l'insurrection nationale visant partout en France à enrayer la machine de guerre nazie. Hélas, l'avancée des Alliés est lente et la répression s’intensifie, Mme Marnier en faisant les frais. François, Lisa et Eusèbe adaptent leur lutte en permanence tant le climat est instable. Les dernières semaines seront sans doute les plus dangereuses. Et même si cette fois la fin de Pétain approche, la guerre n'est pas finie. \n\nLa séance de déd",
+      "end": "2026-08-22",
+      "id": "6326e84b-9cb8-4253-b6c3-80dd33a365c6",
+      "point": [
+        48.494,
+        7.2026
+      ],
+      "registration": false,
+      "title": "Séance de dédicaces - Benoit Ers",
+      "town": "Schirmeck",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-08-20",
+      "description": "Conférence avec l'écrivain Bernard Werber. Le célèbre auteur de la trilogie des Fourmis participe au Festival \"Les entretiens de l'été\" et vient présenter à Marseille son dernier roman : \"La Voix de l'arbre\".\n\nInscription réservée aux abonnés du festival \"Les entretiens de l'été\". Pour s'abonner, rendez-vous sur le site: https://my.weezevent.com/conference-bernard-werber-marseille\n(Abonnement donnant accès aux conférences du festival \"les entretiens de l'été\" valable uniquement dans le cadre des conférences qui se déroulent à Marseille du 15 au 31 août 2026)\nLieu : Collège Saint Joseph de Cluny - L'entrée se fait par le 4, rue Daumier\nConférence suivie d'une séance de dédicaces",
+      "end": "2026-08-20",
+      "id": "a01689fe-8aa0-4af3-a194-7ba3a5463d6a",
+      "point": [
+        43.2430316,
+        5.378865
+      ],
+      "registration": false,
+      "title": "Conférence Bernard Werber",
+      "town": "Marseille",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-19",
+      "description": "Rencontre et dédicaces avec Mathilde Bédouet. \nAutrice, illustratrice et réalisatrice de films d'animation, Mathilde réalise en 2024 le court-métrage \"été 96\" qui reçoit un César. Quelques mois après, ce court-métrage d'animation est adapté en album jeunesse : \"Le Grand Large\". \n\nC'est un souvenir d'enfance que Mathilde nous partage, en famille, sur l'île Callot, à Carantec, entre 2 marées. \n\nEntrée libre, réservation conseillée.",
+      "end": "2026-08-19",
+      "id": "5acdc5d0-cdd8-48c9-ad73-2c7d00af4523",
+      "point": [
+        48.6693,
+        -3.9118
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicaces avec Mathilde Bédouet",
+      "town": "Carantec",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-08-18",
+      "description": "Adresse : 26-28 rue neuve",
+      "end": "2026-08-18",
+      "id": "fc2e446c-0ec8-4e4f-a890-0166eef29542",
+      "point": [
+        44.4253,
+        3.2583
+      ],
+      "registration": false,
+      "title": "SÉANCE DE DÉDICACE DE MYRIAM ANGILELLA-SCOT",
+      "town": "LA CANOURGUE",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-08-17",
+      "description": "Il n&rsquo;y a pas de place pour la mort et autres textes r&eacute;cents de Pascal Quignard par&nbsp;Danielle M&eacute;rope-Gardenier et Bernard Bellacicco : la litt&eacute;rature au sommet.",
+      "end": "2026-08-17",
+      "id": "33cfcde5-4e90-4029-b9c5-ef72af369b85",
+      "point": [
+        44.0244,
+        5.6496
+      ],
+      "registration": false,
+      "title": "Sieste littéraire du Bleuet ",
+      "town": "Banon",
+      "type": "Autre"
+    },
+    {
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "date": "2026-08-17",
+      "description": "« Quand j’écris le mot famille, allez savoir pourquoi, je mange le m – on lit faille.\nC’est depuis cette fêlure que j’ai écrit ce livre. D’aussi loin que je me  souvienne, sortir de chez moi allait avec un immense soulagement et, plus secrète, une profonde joie. L’extérieur était une promesse. Là où certains voient un refuge, d’autres voient une prison. Ceux-là préfèrent la fuite à l’ancrage, et s’inquiètent d’une vie trop normée. C’est à ces personnes que je m’intéresse ici : celles qui, par instinct, se méfient du familier. Celles qui se sentent fauves, désaxées, intimement exilées. Celles que le groupe a expulsé, ou qui le rejettent, pour des raisons intimes, politiques ou métaphysiques - tout à la fois. Celles qui, tout en aimant leur foyer, s’y sentent parfois piégées. Celles qui refusent, ne parviennent pas, ou n’aspirent pas, à s’établir.Toutes celles qui doivent couper pour rester vivantes. » B.R",
+      "end": "2026-08-17",
+      "id": "1fb9347c-7fb1-4734-8cea-a37c178a1dbe",
+      "point": [
+        50.8467372,
+        4.352493
+      ],
+      "registration": false,
+      "title": "Rencontre avec Blandine Rinkel",
+      "town": "Bruxelles",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-08-16",
+      "description": "une quarantaine d'auteurs scénaristes et dessinateurs\nmarché artisanal (producteurs et artistes)\nconférence de PUYRAUD EDMOND  (dans l\"esprit de la permaculture)\nlecture a 17h30\n AUTEURS\nBattave-Matton Muriel - Bruine Lou -Brogniart Colette - Chéreau Patrick - Delamare Philippe - Bruno Delmas -Dominguez Didier -Dolegeal Bertrand - GILBERT DANIELE - Jeany Richard -Kubler Jean -L'Hermine Jeanne -Le Mestre Jean François - Larraillet Giselle - Maurice Maide - Morens Lou - Nespolous Olivier - Pascarel Magda - Puyraud Edmond - Ranou Claude - Schneider Pierre - Tressens Genevieve - Vaissiere Jean François - Vidal Schneider Patricia\nAUTEURS BD\nAlbi Amédéé - Bernard Lucy - Clapat Patrick - Kriss Arnal - Lambel Jean Pierre - Lovato Yann - Laffitte Philippe - Nivart Adelle  - Pencrec'h François - \nCARICATURISTE \nHurr Stanley\nCALLIGRAPHE \nRichart Thierry",
+      "end": "2026-08-16",
+      "id": "654df9dc-8fc4-4c55-9a68-15439cd49759",
+      "point": [
+        44.3616,
+        1.8702
+      ],
+      "registration": false,
+      "title": "Salon du livre et de la BD de Laramière",
+      "town": "Laramière",
+      "type": "Salon"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-08-16",
+      "description": "Le dimanche 16 août à 11 h, la librairie L'Usage du Papier accueille le dessinateur Pascal Lemaître pour une séance de dédicace.\n\nAuteur-illustrateur installé à Bruxelles, où il enseigne à l'école nationale supérieure des arts visuels de La Cambre, Pascal Lemaître partage son travail entre la presse jeunesse et adulte en Belgique, en France, où il livre chaque semaine un dessin d'humeur dans le journal « La Croix », et aux États-Unis, où ses illustrations paraissent notamment dans le « New Yorker », le « New York Times » et le « Wall Street Journal ». Son œuvre, traduite en Chine, en Corée, au Japon, en Italie, en Russie, en Espagne et aux États-Unis, témoigne d'un rayonnement international rare pour un illustrateur.\n\nCe rendez-vous est l'occasion de rencontrer un artiste au parcours singu",
+      "end": "2026-08-16",
+      "id": "1560d698-6a60-4673-bd73-344ae33dfc54",
+      "point": [
+        49.3726,
+        0.1034
+      ],
+      "registration": false,
+      "title": "Dédicace du dessinateur Pascal Lemaître – Librairie L'Usage du Papier",
+      "town": "Trouville-sur-Mer",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-08-15",
+      "description": "Le samedi 15 août à 11 h, la librairie L'Usage du Papier accueille Victor Coutard pour une séance de signature autour de son ouvrage « L'Art du détour – Du bonheur de se perdre en France », publié aux éditions Arthaud.\n\nDans cet essai qui n'est pas un guide mais une invitation au voyage, l'auteur explore une autre manière de parcourir le territoire français : celle qui privilégie l'égarement volontaire, le temps suspendu et les rencontres imprévues plutôt que les itinéraires optimisés par les outils numériques. Face à une époque où même le voyage se rationalise, Victor Coutard défend le détour comme un geste de résistance, une façon de renouer avec une géographie sensible et une France qui échappe aux clichés des adresses recommandées en ligne et des villages figés en cartes postales.\n\nCe",
+      "end": "2026-08-15",
+      "id": "e567c5fb-1eeb-4e2d-a778-ebae012bc614",
+      "point": [
+        49.3726,
+        0.1034
+      ],
+      "registration": false,
+      "title": "Rencontre et signature avec Victor Coutard – Librairie L'Usage du Papier",
+      "town": "Trouville-sur-Mer",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-15",
+      "description": "Le salon du livre à Sourzac promet une journée exceptionnelle pour les amateurs de lecture et d'échanges littéraires ! De nombreux auteurs seront présents pour partager leur passion et dédicacer leurs ouvrages.\n\nProfitez de cette occasion unique pour échanger avec vos auteurs préférés, découvrir de nouveaux talents et peut-être dénicher quelques pépites littéraires. Que vous soyez passionné de romans, de poésie, de bande dessinée ou de littérature jeunesse, il y en aura pour tous les goûts.\n\nL'entrée est gratuite, alors n'hésitez pas à venir nombreux et à partager ce moment d'échange et de convivialité !\nCette année, le salon se tiendra exceptionnellement à la salle des fêtes. 10h-18h",
+      "end": "2026-08-15",
+      "id": "e300d216-b756-4776-a630-e353eb6b8a86",
+      "point": [
+        45.05,
+        0.4149
+      ],
+      "registration": false,
+      "title": "Salon du livre",
+      "town": "SOURZAC",
+      "type": "Salon"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-08-15",
+      "description": "Autour du Salon du livre et de la poésie, animé par des auteurs et autrices issu·es de tous les horizons, deux jours pour valoriser le livre, l’écrit et la créativité.\n\nSamedi 15 août 2026 : Salon du livre, dédicaces, conférence, buffet littéraire, récital, ateliers créatifs, film. (Entrée libre)\nDimanche 16 août : balade et scène ouverte.",
+      "end": "2026-08-16",
+      "id": "729470aa-3ca3-499f-adae-8206bc65756c",
+      "point": [
+        43.9792,
+        3.5356
+      ],
+      "registration": false,
+      "title": "Salon du Livre et de la poésie",
+      "town": "BEZ-ET-ESPARON",
+      "type": "Salon"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-08-15",
+      "description": "Venez rencontrer l'auteur Bernard Cabanier en dédicace à la Maison de la Presse, La Monaco du nord. Il vous présentera sa trilogie Passeur de l'être (1), Labyrinthe de l'être (2) et Des lettres vers l'être (3). \n\nDe 10h30 à 13h00 et de 14h30 à 18h00.",
+      "end": "2026-08-16",
+      "id": "5486d205-39c5-449f-ac94-e7b1f8346f06",
+      "point": [
+        48.8724,
+        -1.7657
+      ],
+      "registration": false,
+      "title": "Dédicace de Bernard Cabanier",
+      "town": "Granville",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-15",
+      "description": "Avis aux Amateurs de romans noirs.\n\nSamedi 15 août, la Librairie Récréation aura le plaisir d'accueillir Jean Toulko qui vous présentera Marais Rouges, son premier roman pour lequel il a reçu le Prix des Détectives 2025.\n\nDépart pour la Pologne, au cœur des Marais Rouges, où il faudra se replonger dans le passé pour élucider les meurtres d'aujourd'hui. De son annexion par l'Allemagne nazie, à nos jours, en passant par le communisme, ce sont près de 80 ans de l'histoire du pays qui sont ainsi un personnage à part entière de ce roman \"hors norme\" ou tous ont un secret à protéger !\n",
+      "end": "2026-08-15",
+      "id": "5143e087-24b4-4320-9e47-cc1ff640ae2c",
+      "point": [
+        47.95471,
+        -2.547028
+      ],
+      "registration": false,
+      "title": "Rencontre-Dédicaces Jean Toulko",
+      "town": "Josselin",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-08-15",
+      "description": "Venez rencontrer l'auteur Thierry Fusalba pour une séance de dédicaces, découvrez dans le parc du château les fables de la Touraine et visitez les souterrains, théâtre des aventures de la taupe qui creusait trop profond...",
+      "end": "2026-08-16",
+      "id": "40e5626a-78a4-4d27-8d1e-04b6a756aea0",
+      "point": [
+        47.0021,
+        0.9553
+      ],
+      "registration": false,
+      "title": "Les Fables de la Touraine",
+      "town": "Betz-le-Château",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-15",
+      "description": "Dédicace de Christine Adamo \"Je suis un monstre\" - 15 août 2026 - Espace Culturel Leclerc Saint Pierre d'Oléron - 10h30-13h00 14h00-18h00",
+      "end": "2026-08-15",
+      "id": "16313bea-510e-4a31-ac65-2a89e7678bb4",
+      "point": [
+        45.9354,
+        -1.3008
+      ],
+      "registration": false,
+      "title": "Dédicace de Christine Adamo \"Je suis un monstre\" 15 août 2026 Espace Culturel Leclerc Saint Pierre d'Oléron",
+      "town": "Saint-Pierre-d'Oléron",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-15",
+      "description": "Ce salon est une occasion de découvrir des auteurs locaux ou résidents du Finistère, avec une diversité de styles et de genres liés au polar. \nOrganisé par L’association « L’Assassin Habite Dans Le 29 »\nL’entrée est gratuite.",
+      "end": "2026-08-16",
+      "id": "1538413f-1219-4497-84a8-448d558f07fa",
+      "point": [
+        48.1868,
+        -3.8244
+      ],
+      "registration": false,
+      "title": "Salon du livre Policier",
+      "town": "Châteauneuf-du-Faou",
+      "type": "Salon"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-08-14",
+      "description": "Dominic Dernis viendra signer ses livres\n\nAuteurs annoncés : Dominic Dernis, Dominic Dernis Séance, Dominic Dernis Vendredi",
+      "end": "2026-08-14",
+      "id": "c41e7840-dfd8-483a-9ff4-4977bac1b56b",
+      "point": [
+        44.9281,
+        2.4416
+      ],
+      "registration": false,
+      "title": "Séance de Dédicace de Dominic Dernis",
+      "town": "Aurillac",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-08-14",
+      "description": "21e édition de \"La semaine acadienne\": dans le cadre de la journée thématique \"La vie au 18e siècle\" sur-mer, dédicace / vente du livre \"Normandie Nouvelle-France\" qui vient d'être publié chez In Octavo Editions\n\nCet ouvrage, réalisé par plus d’une vingtaine d’autrices et d’auteurs de la Société des Écrivains Normands, est le témoignage de leur attachement profond au Canada et plus particulièrement au Québec, attachement nourri par les rêves de conquête des rois de France, il y a bien longtemps.",
+      "end": "2026-08-14",
+      "id": "bcde103e-895d-410f-a964-0195e2536f98",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "Festival La Semaine Acadienne : dédicace / vente du livre \"Normandie Nouvelle France\"",
+      "town": "SAINT-AUBIN-SUR-MER",
+      "type": "Festival"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-14",
+      "description": "Le festival du livre rassemble bouquinistes, auteurs, artisans du livre, animations variées autour du livre et la lecture pour tout public. Animations musicales dans les rues, contes en déambulation, lecture dans les jardins, conférences, dictée. Cette année une lecture est présentée en hommage au 150ème anniversaire de la mort de George Sand. Restauration et buvette sur place. Parking gratuit.",
+      "end": "2026-08-16",
+      "id": "591776cc-c943-4baa-b043-1c3363d56c4b",
+      "point": [
+        46.7028,
+        0.8961
+      ],
+      "registration": false,
+      "title": "FESTIVAL DU LIVRE",
+      "town": "Angles-sur-l'Anglin",
+      "type": "Festival"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-13",
+      "description": "L’auteur viendra nous parler de son dernier livre : Le vieux a tué cette nuit-là, paru aux éditions du Sonneur au printemps dernier. Dans ce récit à la lisière du roman noir, Alain Emery mène l’enquête et remonte le fil de l’histoire cabossée d’un père et de son fils. Un texte entre désillusion et élan, dont la langue donne une force implacable à l’interrogation fondamentale qui le traverse : l’heure de la réconciliation peut-elle sonner ?",
+      "end": "2026-08-13",
+      "id": "d85c430d-a704-4f82-a7df-dc7806cb0f33",
+      "point": [
+        48.618,
+        -2.4571
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicaces avec Alain Emery",
+      "town": "Erquy",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-08-13",
+      "description": "À Marcenat, le jeudi 13 août 2026, le Petit Salon du Livre entre Amis tiendra sa 16ème édition, avec sa sympathique formule qui consiste à réunir quelques auteurs amis pour une séance de dédicace.",
+      "end": "2026-08-13",
+      "id": "49d6050c-e472-4fb0-b6a1-9ef1ac81ac73",
+      "point": [
+        45.3119,
+        2.8569
+      ],
+      "registration": false,
+      "title": "Petit Salon du livre entre Amis 2026",
+      "town": "Marcenat",
+      "type": "Salon"
+    },
+    {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-08-13",
+      "description": "Rencontre et dédicaces avec Claude Rizzo",
+      "end": "2026-08-13",
+      "id": "057e86f4-747e-4344-aa59-e9a665b45fd0",
+      "point": [
+        48.3457,
+        6.6312
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicaces avec Claude Rizzo",
+      "town": "Rambervillers",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-12",
+      "description": "A quelques pas de la plage centrale de Montalivet , la bouquinerie accueille en dédicace plusieurs auteurs .\nEntre 10 h 15 et 13 h et de 15 h à 19 h ",
+      "end": "2026-08-12",
+      "id": "bda19cfa-e211-4be6-aa31-d15aa92ecc7e",
+      "point": [
+        45.3378,
+        -1.0953
+      ],
+      "registration": false,
+      "title": "Les 14 jours de Léa ",
+      "town": "Vendays-Montalivet",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-08-12",
+      "description": "Ancienne professeure de lettres devenue autrice, Mireille Grosjean entretient un lien profond avec la Normandie et l'histoire de Trouville-sur-Mer. Ses recueils de nouvelles, inspirés de faits réels, du patrimoine normand et des personnages qui ont marqué la région, constituent une invitation à redécouvrir ces terres sous un regard littéraire et intime. Le mercredi 12 août, de 11 h à 13 h, elle sera présente à la boutique de l'Office de Tourisme pour dédicacer ses ouvrages, disponibles à la vente sur place.\n\nInfos pratiques\n\n- Date : mercredi 12 août\n- Horaires : 11 h – 13 h\n- Lieu : boutique de l'Office de Tourisme, 32 boulevard Fernand-Moureaux, Trouville-sur-Mer",
+      "end": "2026-08-12",
+      "id": "aac705d7-7f40-4e9d-ae41-69a32aa3a063",
+      "point": [
+        49.3726,
+        0.1034
+      ],
+      "registration": false,
+      "title": "Dédicace — Mireille Grosjean",
+      "town": "Trouville-sur-Mer",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-12",
+      "description": "L'écrivaine Guillemette de la Borie viendra vous parler de son ouvrage littéraire \"Adjugé/vendu\". Venez la rencontrer et échanger avec elle lors de cette soirée.",
+      "end": "2026-08-12",
+      "id": "547df883-2fd4-4dde-be58-5f24e8bbf204",
+      "point": [
+        44.816,
+        0.6709
+      ],
+      "registration": false,
+      "title": "Rencontre littéraire | Guillemette de la Borie",
+      "town": "Lanquais",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-08-11",
+      "description": "Adresse : 26-28 rue neuve",
+      "end": "2026-08-11",
+      "id": "b301e3ec-63ee-45cd-a3cd-f598b17c79fd",
+      "point": [
+        44.4253,
+        3.2583
+      ],
+      "registration": false,
+      "title": "SÉANCE DE DÉDICACE DE MYRIAM ANGILELLA-SCOT",
+      "town": "LA CANOURGUE",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-08-09",
+      "description": "Le Jardin de Boisbelle à Henrichemont accueille Thierry Monicault pour une rencontre-dédicace autour de son roman Mystère de Famille en Sancerrois. À travers l’histoire d’un carnet et d’une malle retrouvés dans une cave, l’auteur invite les lecteurs à suivre une enquête familiale au cœur du Sancerrois. Un rendez-vous littéraire convivial pour échanger avec l’auteur, découvrir un roman régionaliste captivant et repartir avec un exemplaire dédicacé, disponible sur place. Profitez également de votre venue pour découvrir les aquarelles de Claude Gordet et flâner dans le jardin. Rencontre les samedi 25 juillet et dimanche 9 août, de 10h à 12h et de 15h à 18h.",
+      "end": "2026-08-09",
+      "id": "fba72bc3-6735-4e1d-ac3c-a8378503f97e",
+      "point": [
+        47.3,
+        2.5376
+      ],
+      "registration": false,
+      "title": "Rencontre Dédicace Jardin de Boisbelle",
+      "town": "Henrichemont",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-08-09",
+      "description": "Journée dédicace avec Joséphine, l'enfant de Peyrusse-le-Roc par Myriam GUIBERT. Rendez-vous à partir de 11 h à la Maison Petrucia. Renseignements 07 66 69 96 95.",
+      "end": "2026-08-09",
+      "id": "87b4fb55-67c5-43f6-840d-fc92715cc3e8",
+      "point": [
+        44.48,
+        2.214
+      ],
+      "registration": false,
+      "title": "Journée dédicace",
+      "town": "Montbazens",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-08-09",
+      "description": "Jean-Louis Calvert dédicace son thriller Grabuge au Mas de l’Anis Rouge .\nDe 9h à 12h, à la Librairie le Roc Nantais   .\n\nRue de l’église Nant 12230 Aveyron Occitanie",
+      "end": "2026-08-09",
+      "id": "2bf6e847-69ce-4dfd-b9a0-53f24b5a809d",
+      "point": [
+        44.022527,
+        3.301563
+      ],
+      "registration": false,
+      "title": "Séance de dédicace",
+      "town": "Nant",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-08",
+      "description": "Avis aux amateurs de polars, thrillers, et suspenses  !\n\nRendez-vous samedi 8 août à la librairie Récréation à Josselin pour un moment d'échange et de partage avec Ludovic Lancien et Cyriac Guillard.\n\nLudovic Lancien, auteur du Singe d'Harlow, Prix Fyctia 2019 du meilleur suspense, présentera son dernier roman, L'Enfer est vide, thriller intense aux multiples rebondissements qui vous mènera d'une île bretonne jusqu'au Nigéria, avec sur la route meurtres sanglants et secrets enfouis. Âmes sensibles s'abstenir !\n\nQuant à Cyriac Guillard, outre ses propres romans, il vous présentera NOIR EDITION, maison d'édition bretonne spécialisée dans les romans noirs.\n\nDécouvrez leurs ouvrages et venez frissonner de terreur.\n\nSueurs froides garanties !  \n",
+      "end": "2026-08-08",
+      "id": "f5ddca0a-cf33-498b-8202-25cc2f582bff",
+      "point": [
+        47.9548,
+        -2.5517
+      ],
+      "registration": false,
+      "title": "Rencontre-Dédicaces Spécial polar",
+      "town": "Josselin",
+      "type": "Dédicace"
+    }
+  ],
+  "next": 60,
+  "period": "2026-08",
+  "schema": "dedi27.archives/1"
+}

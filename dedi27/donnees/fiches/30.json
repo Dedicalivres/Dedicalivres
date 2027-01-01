@@ -1,0 +1,51 @@
+{
+  "events": {
+    "302b9b9d-3fa8-403c-b8f1-16c80b38f868": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "18e édition du Salon du livre jeunesse Crocmillivre, samedi 14 et dimanche 15 novembre 2026 de 10 h à 18 h à la Salle Devosge, 5 rue Devosge, 21000 Dijon. Rencontres avec une vingtaine d'auteurs et illustrateurs jeunesse, séances de dédicaces, lectures, animations, ateliers et tombola ; présence d'un espace de lecture avec l'association Lire et faire Lire. Salon organisé par l'association Crocmillivre issue des librairies Grangier et Autrement dit. Entrée libre et gratuite ; inscription obligatoire pour les ateliers jeunesse auprès de l'organisateur. Sources vérifiées le 30/10/2026 : agenda TheBookEdition ; communiqué organisateur https://crocmillivre.wordpress.com/2026/09/16/accueil/ ; agenda Dijon https://adijon.fr/agenda/2026-11-14/281/crocmillivre-salon-du-livre-jeunesse-18e-edition ; adresse municipale https://www.dijon.fr/annuaire/salle-devosge/. Coordonnées GPS de la Salle Devosge.",
+      "end": "2026-11-15",
+      "id": "302b9b9d-3fa8-403c-b8f1-16c80b38f868",
+      "point": [
+        47.32489,
+        5.03413
+      ],
+      "registration": false,
+      "title": "18e Salon du livre jeunesse Crocmillivre — Dijon",
+      "town": "Dijon",
+      "type": "Salon"
+    },
+    "30f5559e-1fc4-451c-abd7-f0ae697826b8": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-10-24",
+      "description": "Dédicaces des auto-éditeurs.\nConférences - Débats\nAtelier reliure\nAtelier vidéo\nAtelier photo d'art\nAtelier dessin caricature\nAtelier maquillage enfants\nSoirée concert rock (événement privé)\nSoirée danse \"annèes 80\" (événement privé)",
+      "end": "2026-10-25",
+      "id": "30f5559e-1fc4-451c-abd7-f0ae697826b8",
+      "point": [
+        43.3219,
+        -0.3435
+      ],
+      "registration": false,
+      "title": "Salon national du livre autoédité",
+      "town": "Pau",
+      "type": "Salon"
+    },
+    "30ca13c4-cfc1-436a-ab07-c1c0805c32b6": {
+      "id": "30ca13c4-cfc1-436a-ab07-c1c0805c32b6",
+      "title": "Rencontre Nicolas Geibel — La Brûlure",
+      "type": "Autre",
+      "area": "Grand Est",
+      "country": "FR",
+      "town": "Strasbourg",
+      "date": "2027-01-20",
+      "end": "2027-01-20",
+      "description": "Rencontre autour du roman La Brûlure, prévue de 18 h à 19 h 15 selon l’annonce relayée. Gratuit sur inscription. La librairie reçoit actuellement dans ses locaux provisoires ; aucune dédicace explicitement annoncée.\n\nLieu : Librairie Kléber éphémère, salle Pic-Pic, 30 rue du 22 Novembre, 67000 Strasbourg\n\nHoraire annoncé : 18:00",
+      "registration": false,
+      "venue": "Librairie Kléber éphémère, salle Pic-Pic, 30 rue du 22 Novembre, 67000 Strasbourg",
+      "time": "18:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

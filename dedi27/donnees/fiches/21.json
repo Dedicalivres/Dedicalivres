@@ -1,0 +1,99 @@
+{
+  "events": {
+    "2105c82f-c011-493f-b693-72c3a96e5e62": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-10",
+      "description": "Les autrices Flora Baumlin et Marie Gariazzo présentent leur essai « Libérées, délivrées ? Le féminisme à l'épreuve du quotidien » (éditions de l'Aube). Échange avec le public suivi d'une dédicace.\n\nDate : 10/11/2026 ; horaire : 19 h à 20 h 30.\nLieu : Les Guetteurs de Vent, 108 avenue Parmentier, 75011 Paris.\nVisuel : photographie d'ambiance NON officielle, sous licence Unsplash.",
+      "end": "2026-11-10",
+      "id": "2105c82f-c011-493f-b693-72c3a96e5e62",
+      "point": [
+        48.867069,
+        2.373389
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Flora Baumlin et Marie Gariazzo — Libérées, délivrées ?",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "210b51c1-ed4a-4401-98fe-62735d60b40e": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-09-23",
+      "description": "Cet événement culturel rassemble plus de 30 auteurs, des auteurs et des éditeurs régionaux et propose 15 rencontres et des dédicaces pour tous les publics autour du thème : « La mer en partage ».\n\nElles s’ouvriront officiellement le mercredi 23 septembre au musée Paul-Valéry avec un hommage à George Sand pour les 150 ans de sa disparition. La Compagnie du moment (Toulouse) avec la comédienne Nathalie Barolle offrira une lecture théâtralisée de Moi George Sand – L’amoureuse affranchie (Hello Éditions – 2026) de Vanessa Roma.\nVendredi 25/09 Lecture musicale de Léonor de Récondo ; Conversation croisée, Jean Lebrun historien, Antoine Compagnon de l’Académie française 1966, année mirifique (Gallimard) et Alain Ferry 26, rue Desaix (Bleu autour). Samedi 26 : Philippe Bordas Les Parrhésiens (Gallimard) ; Philippe Fusaro Solo tu (Sabine Weispeiser) ; Aude Walker Plage noire (Stock) et Plage arrière Mildred Simantov (Les Nouveaux Éditeurs) ; Amaury da Cunha Touche fantôme (L’Iconoclaste)  ; Lecture musicale La mer et son double (Éditions du Sous-sol) Julia Lepère accompagnée par le musicien Mathias Bourre ; dimanche 27/09 : Christian Chavassieux, illustrateur Cédric Fernandez Cortés T. 1 et 2 (Glénat) ; Mye Belette (Le Tripode)  ; Michèle Pedinielli Un seul œil (L’Aube) et Les Flots rances de l’Arno (Moby Dick) ; Anouchka Vasak Le lieu du bleu (Anamosa) ; Olympia Alberti Promenade des Anglais (Gallimard) \n",
+      "end": "2026-09-27",
+      "id": "210b51c1-ed4a-4401-98fe-62735d60b40e",
+      "point": [
+        43.3844,
+        3.6441
+      ],
+      "registration": false,
+      "title": "Festival du livre de Sète \"Les Automn'Halles\"",
+      "town": "Sète",
+      "type": "Festival"
+    },
+    "21528c7e-c013-443e-b463-c988058ddadd": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-11-29",
+      "description": "Découvrez le Salon du Livre de Saillenard : auteurs invités, séances de dédicaces, animations, programme complet, horaires, accès et toutes les informations pratiques pour préparer votre visite.",
+      "end": "2026-11-29",
+      "id": "21528c7e-c013-443e-b463-c988058ddadd",
+      "point": [
+        46.6966,
+        5.3701
+      ],
+      "registration": false,
+      "title": "Salon du Livre de Saillenard",
+      "town": "Saillenard",
+      "type": "Salon"
+    },
+    "21862472-2cc1-4d2c-8109-2d6e8e125248": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-10-01",
+      "description": "Installé à Eymet depuis plus de 40 ans, Jean-Michel Magnac a été le médecin de famille de beaucoup d'entre vous !\nIl vient de publier \"Un médecin à la campagne\", un livre dans lequel il revient sur sa vie professionnelle et partage son regard sur la médecine rurale, son évolution et les enjeux auxquels elle est aujourd’hui confrontée.",
+      "end": "2026-10-01",
+      "id": "21862472-2cc1-4d2c-8109-2d6e8e125248",
+      "point": [
+        44.6762,
+        0.4001
+      ],
+      "registration": false,
+      "title": "Marché-dédicace avec Jean-Michel Magnac",
+      "town": "Eymet",
+      "type": "Dédicace"
+    },
+    "21a2964e-0270-4389-95eb-c5381352b469": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-07-16",
+      "description": "À l’occasion du marché nocturne, La Renaissance Lochoise accueille quatre auteurs du Sud Touraine en dédicace : Sylvie Pouliquen, Pascal Dubrisay, Jean-Paul Ragot et Christophe Meunier. Venez les rencontrer et vous procurer leurs livres qui vous accompagneront cet été !",
+      "end": "2026-07-16",
+      "id": "21a2964e-0270-4389-95eb-c5381352b469",
+      "point": [
+        47.1223,
+        0.9745
+      ],
+      "registration": false,
+      "title": "Soirée dédicace - La Loire à Vélo",
+      "town": "Loches",
+      "type": "Dédicace"
+    },
+    "2145792f-0c16-4b78-9cb2-4a08e5e24529": {
+      "id": "2145792f-0c16-4b78-9cb2-4a08e5e24529",
+      "title": "Dédicace Nicolas Keramidas — Mamie Luger, tome 2",
+      "type": "Dédicace",
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "town": "Lyon",
+      "date": "2027-01-20",
+      "end": "2027-01-20",
+      "description": "Événement de 17 h à 19 h autour de la BD : dédicace en accès libre, enquête immersive sur inscription (30 participants par créneau). Horaire exact de la signature distincte non précisé.\n\nLieu : Fnac Lyon Bellecour, 85 rue de la République, 69002 Lyon\n\nHoraire annoncé : 17:00",
+      "registration": false,
+      "venue": "Fnac Lyon Bellecour, 85 rue de la République, 69002 Lyon",
+      "time": "17:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

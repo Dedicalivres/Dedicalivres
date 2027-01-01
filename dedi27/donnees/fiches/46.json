@@ -1,0 +1,191 @@
+{
+  "events": {
+    "4606f796-c0d7-45c0-86cc-36266384acc1": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-13",
+      "description": "A l'occasion du Festival médiéval à Josselin, la librairie Récréation a le plaisir d'accueillir l'auteur-illustrateur Jim Colorex.\n\nVenez découvrir son univers empreint de légendes et de féerie, et partager avec lui autour de ses œuvres pour petits et grands !\n\nIl sera présent lors du marché nocturne le lundi 13 juillet à partir de 18h, et le mardi 14 juillet toute la journée.",
+      "end": "2026-07-14",
+      "id": "4606f796-c0d7-45c0-86cc-36266384acc1",
+      "point": [
+        47.9548,
+        -2.5517
+      ],
+      "registration": false,
+      "title": "Rencontre-Dédicaces Jim Colorex - Librairie Récréation, Josselin",
+      "town": "Josselin",
+      "type": "Dédicace"
+    },
+    "4628aa38-4ba7-472b-b41e-7c7e2b374ff5": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2027-01-21",
+      "description": "Festival associant rencontres avec des écrivains, débats et arts de la scène. Entrée gratuite sauf certains rendez-vous ; réservation en ligne conseillée à partir du 4 janvier 2027 et possible jusqu’à deux heures avant chaque séance. Horaires et lieux sur le programme officiel.\n\nLieu : Plusieurs lieux culturels du Havre",
+      "end": "2027-01-24",
+      "id": "4628aa38-4ba7-472b-b41e-7c7e2b374ff5",
+      "practical": "Gratuit sauf certains rendez-vous ; Réservation conseillée ; ouverture billetterie 4 janvier 2027",
+      "registration": false,
+      "title": "Le Goût des Autres – festival littéraire",
+      "town": "Le Havre",
+      "type": "Festival",
+      "venue": "Plusieurs lieux culturels du Havre"
+    },
+    "46507074-7e73-4dab-af14-42050fd40f60": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-03-13",
+      "description": "Festival de bande dessinée avec rencontres, dédicaces, ateliers et animations pour petits et grands. Entrée libre. Les auteurs invités et le programme détaillé restent à confirmer.\n\nLieu : Bibliothèque Senghor, 20 rue Châtelain, 69110 Sainte-Foy-lès-Lyon\n\nHoraire annoncé : 10 h – 18 h 30",
+      "end": "2027-03-13",
+      "id": "46507074-7e73-4dab-af14-42050fd40f60",
+      "point": [
+        45.735648,
+        4.797696
+      ],
+      "registration": false,
+      "time": "10 h – 18 h 30",
+      "title": "Sainte Foy les Bulles",
+      "town": "Sainte-Foy-lès-Lyon",
+      "type": "Festival",
+      "venue": "Bibliothèque Senghor, 20 rue Châtelain, 69110 Sainte-Foy-lès-Lyon"
+    },
+    "46532d72-dbd9-47d4-a012-ce6e12069451": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-11-21",
+      "description": "3e édition du Salon du livre organisée par la médiathèque municipale. Salle polyvalente, 2 rue Antoine de Saint-Exupéry, 89340 Villeneuve-la-Guyard. Samedi 21 novembre : 10h-18h ; dimanche 22 novembre : 10h-17h. Auteurs, conférences, rencontres, dédicaces, nouveautés et animations enfants et adultes. Ateliers créatifs, calligraphie chinoise, découverte du manga avec Owen Drillaud, coin lecture. Restauration sur place. Source : affiche transmise à Dédicalivres le 30 octobre 2026.",
+      "end": "2026-11-22",
+      "id": "46532d72-dbd9-47d4-a012-ce6e12069451",
+      "point": [
+        48.34059,
+        3.07124
+      ],
+      "registration": false,
+      "title": "Salon du livre de Villeneuve-la-Guyard (3e édition)",
+      "town": "Villeneuve-la-Guyard",
+      "type": "Salon"
+    },
+    "468975a7-7d64-473d-9b63-8c05af94d90f": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Salon du livre et de l’édition – Auteurs, éditeurs, romans, romans policiers, bandes dessinées, conférence…de 10h à 17h au Foyer Municipal 06 07 87 81 78",
+      "end": "2026-11-14",
+      "id": "468975a7-7d64-473d-9b63-8c05af94d90f",
+      "point": [
+        45.0163,
+        0.147
+      ],
+      "registration": false,
+      "title": "Salon du livre et de l'édition",
+      "town": "Montpon-Ménestérol",
+      "type": "Salon"
+    },
+    "46d69d39-d535-4f75-b8ca-9d72e9e3685a": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-19",
+      "description": "Rencontre avec Solveig Touzé. Rendez-vous à la librairie Nouvel Équipage.\n\nLieu : Librairie Nouvel Équipage, 104 rue Alexandre Dumas, Paris 20e\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-19",
+      "id": "46d69d39-d535-4f75-b8ca-9d72e9e3685a",
+      "point": [
+        48.855284,
+        2.39962
+      ],
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre avec Solveig Touzé",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris"
+    },
+    "46eff145-ea07-4fca-9be0-60b85d42fd56": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-10-17",
+      "end": "2026-10-18",
+      "id": "46eff145-ea07-4fca-9be0-60b85d42fd56",
+      "point": [
+        49.2535,
+        4.0551
+      ],
+      "registration": false,
+      "title": "Frisson festival",
+      "town": "Reims",
+      "type": "Festival"
+    },
+    "46f35b0e-0d87-463d-8d05-a8951d990918": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-17",
+      "description": "Les auteurs Dylan Heskin et Mathieu Le Berre dédicaceront leurs ouvrages :\n\n- Le vendredi 17 juillet\n- Au bar Le Rocher (Port-Manech, 29920 Névez)\n- De 8h à 13h\n\nDylan Heskin : SF - anticipation\nMathieu Le Berre : jeunesse",
+      "end": "2026-07-17",
+      "id": "46f35b0e-0d87-463d-8d05-a8951d990918",
+      "point": [
+        47.8091,
+        -3.7745
+      ],
+      "registration": false,
+      "title": "Dylan Heskin et Mathieu Le Berre en dédicace au bar Le Rocher (Névez)",
+      "town": "Névez",
+      "type": "Dédicace"
+    },
+    "46fdbf78-7a0f-4d0d-81b0-a56780a92273": {
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "date": "2027-01-14",
+      "description": "Conférence de Renaud Denuit autour de l’œuvre de Michel Joiret, suivie d’une lecture par Eric Parisis. Entrée gratuite.\n\nLieu : Association des Écrivains belges de langue française, 150 chaussée de Wavre, 1050 Bruxelles (Ixelles)\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-14",
+      "id": "46fdbf78-7a0f-4d0d-81b0-a56780a92273",
+      "practical": "Tarif annoncé : Gratuit.",
+      "registration": false,
+      "time": "18:00",
+      "title": "Hommage littéraire à Michel Joiret",
+      "town": "Bruxelles",
+      "type": "Autre",
+      "venue": "Association des Écrivains belges de langue française, 150 chaussée de Wavre, 1050 Bruxelles (Ixelles)"
+    },
+    "466b7a1a-8188-4840-ace1-e6e25c899113": {
+      "id": "466b7a1a-8188-4840-ace1-e6e25c899113",
+      "title": "Rencontre et dédicace H. Lenoir",
+      "type": "Dédicace",
+      "area": "Occitanie",
+      "country": "FR",
+      "town": "Toulouse",
+      "date": "2027-01-29",
+      "end": "2027-01-29",
+      "description": "Séance de dédicace annoncée. Début annoncé à 19 h 00. Gratuit sans réservation dans la limite des places disponibles.\n\nLieu : Librairie L’Autre Rive (Saint-Cyprien), 24 avenue Étienne-Billières, 31300 Toulouse\n\nHoraire annoncé : 19:00",
+      "registration": false,
+      "venue": "Librairie L’Autre Rive (Saint-Cyprien), 24 avenue Étienne-Billières, 31300 Toulouse",
+      "time": "19:00"
+    },
+    "46d8d8ab-7178-4786-8363-57160caa6712": {
+      "id": "46d8d8ab-7178-4786-8363-57160caa6712",
+      "title": "Dédicace Pierre Jovanovic",
+      "type": "Dédicace",
+      "area": "Normandie",
+      "country": "FR",
+      "town": "Rouen",
+      "date": "2027-01-30",
+      "end": "2027-01-30",
+      "description": "Séance de dédicace de 14 h à 18 h, entrée libre.\n\nLieu : Librairie Le Lotus, 49 rue d’Amiens, 76000 Rouen\n\nHoraire annoncé : 14:00",
+      "registration": false,
+      "venue": "Librairie Le Lotus, 49 rue d’Amiens, 76000 Rouen",
+      "time": "14:00"
+    },
+    "467c3c90-d029-47a2-85b9-24db0f5a06a9": {
+      "id": "467c3c90-d029-47a2-85b9-24db0f5a06a9",
+      "title": "Dédicace Hugo Blanchet — Les mots pour dire le quotidien",
+      "type": "Dédicace",
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "town": "Limoges",
+      "date": "2027-01-30",
+      "end": "2027-01-30",
+      "description": "Séance de dédicace de 10 h à 18 h, entrée libre et gratuite.\n\nLieu : Librairie Page et Plume, 4 place de la Motte, 87000 Limoges\n\nHoraire annoncé : 10:00",
+      "registration": false,
+      "venue": "Librairie Page et Plume, 4 place de la Motte, 87000 Limoges",
+      "time": "10:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

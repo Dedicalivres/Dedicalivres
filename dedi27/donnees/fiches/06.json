@@ -1,0 +1,156 @@
+{
+  "events": {
+    "0614e0eb-f5b8-44f5-8b0d-c02c40c2f322": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-10-10",
+      "description": "Le 10/10, le Festival BD du Bas Chantenay investit la péniche du Saint Christophe sur les Docks de Chantenay : 8 auteurs, expos, dédicaces, vente d’albums, concert, DJ set sur les bords de Loire !",
+      "end": "2026-10-10",
+      "id": "0614e0eb-f5b8-44f5-8b0d-c02c40c2f322",
+      "point": [
+        47.2382,
+        -1.5603
+      ],
+      "registration": false,
+      "title": "Festival BD du Bas Chantenay",
+      "town": "Nantes",
+      "type": "Festival"
+    },
+    "0627ab62-44b8-4e12-baa7-c29b158ed664": {
+      "area": "Wallonie",
+      "country": "BE",
+      "date": "2026-09-26",
+      "description": "Le plus grand rendez-vous littéraire de Wallonie. Un week-end exceptionnel avec 100 maisons d'édition, près de 1 000 auteurs en dédicace et de nombreux invités d'honneur.",
+      "end": "2026-09-27",
+      "id": "0627ab62-44b8-4e12-baa7-c29b158ed664",
+      "point": [
+        50.4549568,
+        3.951958
+      ],
+      "registration": false,
+      "title": "Salon littéraire à Mons | Salon du Livre de Wallonie",
+      "town": "Mons",
+      "type": "Salon"
+    },
+    "0635d5ce-c459-49ec-9c93-f54ba00d2a46": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-01-15",
+      "description": "Rencontre avec François Cuillandre autour de son abécédaire Mon Brest de A à Z (éditions du Parapluie Jaune), consacré à l’histoire et aux transformations de la ville. Gratuit, sur inscription à partir du 1er janvier à 20 h ; fin non précisée.\n\nLieu : Librairie Dialogues, parvis Marie-Paul Kermarec, square Monseigneur Roull, 29200 Brest\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-15",
+      "id": "0635d5ce-c459-49ec-9c93-f54ba00d2a46",
+      "point": [
+        48.38753,
+        -4.49038
+      ],
+      "practical": "Gratuit · Sur inscription dès le 1er janvier à 20 h",
+      "registration": false,
+      "time": "18:00",
+      "title": "Rencontre avec François Cuillandre – Mon Brest de A à Z – éd. du Parapluie Jaune",
+      "town": "Brest",
+      "type": "Autre",
+      "venue": "Librairie Dialogues, parvis Marie-Paul Kermarec, square Monseigneur Roull, 29200 Brest"
+    },
+    "06743aae-d4b5-4437-85ea-22e4b6820638": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-05-22",
+      "description": "Salon littéraire dans le jardin de la Villa Les Camélias, organisé avec la mairie et la librairie Mots en Marge. Dédicaces, ateliers et échanges autour du roman, du polar, de la jeunesse et du patrimoine. Entrée gratuite ; inscription proposée pour les ateliers. Le programme des auteurs sera publié ultérieurement.\n\nLieu : Villa Les Camélias, 17 avenue Raymond Gramaglia, 06320 Cap-d’Ail\n\nHoraire annoncé : 14:00–19:00",
+      "end": "2027-05-22",
+      "id": "06743aae-d4b5-4437-85ea-22e4b6820638",
+      "point": [
+        43.720709,
+        7.397665
+      ],
+      "registration": false,
+      "time": "14:00",
+      "title": "Les Auteurs au jardin – 11e édition",
+      "town": "Cap-d’Ail",
+      "type": "Salon",
+      "venue": "Villa Les Camélias, 17 avenue Raymond Gramaglia, 06320 Cap-d’Ail"
+    },
+    "067c0cc3-9cd8-4284-81df-ad07ac6f734a": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-25",
+      "description": "Mercredi 25 novembre 2026 à 19 h. « Des bulles et des bulles » : rendez-vous de lecture et d'échanges autour des bandes dessinées, mangas et comics, au bar Le Carbone à Cherbourg. Rendez-vous figurant dans le programme mensuel de la librairie Ryst.\n\nBar Le Carbone, 34 rue du Maréchal-Foch, 50100 Cherbourg-en-Cotentin (Manche).\nLa photographie présente la façade du bar et ne constitue pas l'affiche de l'événement.",
+      "end": "2026-11-25",
+      "id": "067c0cc3-9cd8-4284-81df-ad07ac6f734a",
+      "point": [
+        49.63875,
+        -1.62177
+      ],
+      "registration": false,
+      "title": "Des bulles et des bulles — rencontre BD, mangas et comics",
+      "town": "Cherbourg-en-Cotentin",
+      "type": "Rencontre"
+    },
+    "06cec287-4f7b-4dd7-bdce-57ad16fcc2ef": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-20",
+      "description": "Rencontre avec Hervé Hamon autour de son roman Trajectoire de l’électron libre (Métailié).\n\nLieu : Librairie De Beaux Lendemains, 8 allée Rosa Parks, 93170 Bagnolet\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-20",
+      "id": "06cec287-4f7b-4dd7-bdce-57ad16fcc2ef",
+      "point": [
+        48.867969,
+        2.416128
+      ],
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre avec Hervé Hamon – Trajectoire de l’électron libre",
+      "town": "Bagnolet",
+      "type": "Autre",
+      "venue": "Librairie De Beaux Lendemains, 8 allée Rosa Parks, 93170 Bagnolet"
+    },
+    "06dd45b5-a616-4e73-abdf-e224a5b2dfc9": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-07-18",
+      "description": "Le rendez-vous annuel de la BD à Dieppe ! Direction le front de mer, traverse Colonel Dollard-Ménard, face à l'hôtel Aguado, pour un week-end de rencontres avec des dizaines d'invités. L'occasion de faire dédicacer vos ouvrages favoris ou de découvrir de nouvelles lectures pour l'été.\n\nDessinateurs, scénaristes, coloristes, éditeurs seront répartis sous les tentes, spécialités et nationalités mêlées.\n\n→ Programmation bientôt disponible.",
+      "end": "2026-07-19",
+      "id": "06dd45b5-a616-4e73-abdf-e224a5b2dfc9",
+      "point": [
+        49.9199,
+        1.0838
+      ],
+      "registration": false,
+      "title": "[Festival de bande-dessinées]",
+      "town": "Dieppe",
+      "type": "Festival"
+    },
+    "06f944f5-e6f3-45b5-8649-73cdf936c38b": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-01-09",
+      "description": "Rencontre et dédicace avec Johana Gustawsson autour de son roman Les Ombres de Lidingö. De 19 h à 21 h.\n\nLieu : Maison de la presse, 12 boulevard Mirabeau, 13210 Saint-Rémy-de-Provence\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-09",
+      "id": "06f944f5-e6f3-45b5-8649-73cdf936c38b",
+      "point": [
+        43.788479,
+        4.833289
+      ],
+      "registration": false,
+      "time": "19:00",
+      "title": "Dédicace de Johana Gustawsson",
+      "town": "Saint-Rémy-de-Provence",
+      "type": "Dédicace",
+      "venue": "Maison de la presse, 12 boulevard Mirabeau, 13210 Saint-Rémy-de-Provence"
+    },
+    "06df8e4b-7705-4bd8-a156-ad418530783b": {
+      "id": "06df8e4b-7705-4bd8-a156-ad418530783b",
+      "title": "Dédicace Émilie Chani",
+      "type": "Dédicace",
+      "area": "Île-de-France",
+      "country": "FR",
+      "town": "Égly",
+      "date": "2027-02-20",
+      "end": "2027-02-20",
+      "description": "Séance de dédicaces de 10 h à 18 h. Livre et modalités d’accès non annoncés.\n\nLieu : Librairie Espace-Temps, 24 rue Molière, 91520 Égly\n\nHoraire annoncé : 10:00",
+      "registration": false,
+      "venue": "Librairie Espace-Temps, 24 rue Molière, 91520 Égly",
+      "time": "10:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

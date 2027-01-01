@@ -1,0 +1,101 @@
+{
+  "events": {
+    "c30d2bac-6ca6-4365-89bc-3cadd8b582e1": {
+      "area": "Luxembourg",
+      "country": "LU",
+      "date": "2027-02-18",
+      "description": "Conférence en français autour du livre Une philosophie des sanglots : Estelle Ferrarese examine ce que les sanglots révèlent de la vulnérabilité et de notre rapport aux autres. Tarifs 15 € plein, 8 € pour les moins de 26 ans, 1,50 € Kulturpass, groupe de dix personnes ou plus 10 € par personne. Billetterie sur le site de neimënster.\n\nLieu : neimënster, salle José Ensch, 28 rue Münster, L-2160 Luxembourg\n\nHoraire annoncé : 19:00",
+      "end": "2027-02-18",
+      "id": "c30d2bac-6ca6-4365-89bc-3cadd8b582e1",
+      "point": [
+        49.6099529,
+        6.1360378
+      ],
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre avec Estelle Ferrarese – Et si nos sanglots en disaient long ?",
+      "town": "Luxembourg",
+      "type": "Autre",
+      "venue": "neimënster, salle José Ensch, 28 rue Münster, L-2160 Luxembourg"
+    },
+    "c3356a7c-3564-40fe-8c96-f1f79f2c34ed": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2027-02-07",
+      "description": "Une journée consacrée à la bande dessinée et à la littérature jeunesse, avec auteurs, illustrateurs et rencontres autour du livre. Les associations I’itoi, Le p’tit choucas et Deald’art organisent ce salon avec le soutien de la mairie. De 10 h à 18 h.\n\nLieu : Salle festive, Bonneuil-Matours (86210)\n\nHoraire annoncé : 10:00",
+      "end": "2027-02-07",
+      "id": "c3356a7c-3564-40fe-8c96-f1f79f2c34ed",
+      "registration": false,
+      "time": "10:00",
+      "title": "PasSage – Salon BD et jeunesse",
+      "town": "Bonneuil-Matours",
+      "type": "Salon",
+      "venue": "Salle festive, Bonneuil-Matours (86210)"
+    },
+    "c33d7284-9e55-4813-a9aa-0cfcdcfd000b": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-12",
+      "description": "Jérôme Chasques dédicace son ouvrage « Les signaux faibles » (Décryptage Éditions). Seule l'heure de début est communiquée par la librairie.\n\nDate : 12/11/2026 ; horaire : à 18 h (fin non communiquée).\nLieu : Librairie Lamartine, 118 rue de la Pompe, 75016 Paris.\nVisuel : photographie d'ambiance NON officielle, sous licence Unsplash.",
+      "end": "2026-11-12",
+      "id": "c33d7284-9e55-4813-a9aa-0cfcdcfd000b",
+      "point": [
+        48.866649,
+        2.280313
+      ],
+      "registration": false,
+      "title": "Dédicace avec Jérôme Chasques — Les signaux faibles",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "c38ebbee-57c5-49cb-9eaf-d87168d6f73f": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-12",
+      "description": "Rencontre-dédicace avec Aurélien Bellanger à la Librairie Le Divan. Réservation proposée via https://www.eventbrite.fr/e/billets-aurelien-bellanger-1998633776427. L'heure de fin affichée à 23 h 59 par OpenAgenda est une valeur technique, non un horaire confirmé.\n\nDate : 12/11/2026 ; horaire annoncé : 19 h (fin non annoncée).\nLieu : Librairie Le Divan, 203 rue de la Convention, 75015 Paris.\n\nCrédit image : Librairie Mollat — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Page de description : https://commons.wikimedia.org/wiki/File:Aur%C3%A9lien_Bellanger1.jpg. Capture d'une vidéo de la librairie Mollat montrant Aurélien Bellanger en 2023, non photographie de l'événement du 12 novembre 2026. Image source non modifiée.",
+      "end": "2026-11-12",
+      "id": "c38ebbee-57c5-49cb-9eaf-d87168d6f73f",
+      "point": [
+        48.836589,
+        2.298742
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Aurélien Bellanger — Le Divan",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "c3aafdda-11ca-4342-9686-6a5212e946c3": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2027-03-27",
+      "description": "Bulles en Barrois présente la 5ème édition du festival de la bande dessinée et du livre d'illustration.\nSalon des auteurs, dédicaces, conférences, expositions, projections, ateliers dessin et lecture, \nanimations.\n\nEntrée gratuite.",
+      "end": "2027-03-28",
+      "id": "c3aafdda-11ca-4342-9686-6a5212e946c3",
+      "point": [
+        48.7849,
+        5.1102
+      ],
+      "registration": false,
+      "title": "Bulles en-Barrois - Festival de la BD et du livre d'illustration",
+      "town": "Fains-Véel",
+      "type": "Festival"
+    },
+    "c3af9bac-a762-47a9-b748-d471997dcc19": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "c3af9bac-a762-47a9-b748-d471997dcc19",
+      "point": [
+        46.6184,
+        3.7623
+      ],
+      "registration": false,
+      "title": "Dédicace de livres et rencontre avec Jean Leclercq",
+      "town": "Bourbon-Lancy",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

@@ -1,0 +1,105 @@
+{
+  "events": {
+    "f92e2d0d-8cee-49e5-b31e-f2f9e0b584e0": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-21",
+      "description": "Samedi 21 novembre 2026 à 17 h, rencontre avec Olivier Rolin autour de son ouvrage « La Guerre éternelle » (Gallimard), animée par Pierre-Henri Allain au bar Le Panama, 28 rue Bigot-de-Préameneu, 35000 Rennes, avec la librairie Comment dire. Gratuit, réservation obligatoire auprès de l'organisateur (contact sur l'agenda Livre et lecture en Bretagne). Le Panama est le lieu de l'événement et non le titre du livre.",
+      "end": "2026-11-21",
+      "id": "f92e2d0d-8cee-49e5-b31e-f2f9e0b584e0",
+      "point": [
+        48.096938,
+        -1.667206
+      ],
+      "registration": false,
+      "title": "Rencontre avec Olivier Rolin — La Guerre éternelle (Rennes)",
+      "town": "Rennes",
+      "type": "Rencontre"
+    },
+    "f951e64d-b685-4508-95d9-4332dd011231": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Résumé : Estelle et Joline ont vécu une enfance merveilleuse dans la ville du Bugue, au cœur du Périgord noir. Après un drame épouvantable, Jo-line a disparu, le lendemain de ses 18 ans.\nEnseignante passionnée dans un collège de Bergerac, Estelle re-cherche inlassablement la trace de sa sœur. Vingt-deux années plus tard, est-elle morte, esclave, amnésique ?\nLe quotidien d’Estelle est très perturbé dans son paisible village de Sigoulès. Elle est harcelée par un individu qui dépose devant sa porte, la nuit, des cadavres d’animaux sauvages, avec une étrange mise en scène.\nAccompagné de son chat gourmand et philosophe, fervent lecteur de romans policiers, son ami Félicien tient une boutique de thés à Ey-met. Il se sent une âme de détective et va mener l’enquête avec style et distinction.",
+      "end": "2026-09-26",
+      "id": "f951e64d-b685-4508-95d9-4332dd011231",
+      "point": [
+        44.7544,
+        0.4133
+      ],
+      "registration": false,
+      "title": "Rencontre dédicace",
+      "town": "Sigoulès-et-Flaugeac",
+      "type": "Dédicace"
+    },
+    "f95d663c-ee59-4d71-b3e4-50eb5ff9d80a": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-15",
+      "description": "Rencontre avec Mohamed Amer Meziane. Rendez-vous à la librairie Nouvel Équipage.\n\nLieu : Librairie Nouvel Équipage, 104 rue Alexandre Dumas, Paris 20e\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-15",
+      "id": "f95d663c-ee59-4d71-b3e4-50eb5ff9d80a",
+      "point": [
+        48.855284,
+        2.39962
+      ],
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre avec Mohamed Amer Meziane",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris"
+    },
+    "f9b86216-b30f-4e5b-8cdb-f246aac3f493": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-10",
+      "description": "Didier Meïr Long dédicace « Nos métamorphoses », paru aux éditions La Sirène aux yeux Verts. Seule l'heure de début est communiquée par la librairie.\n\nDate : 10/11/2026 ; horaire : à 18 h (fin non communiquée).\nLieu : Librairie Lamartine, 118 rue de la Pompe, 75016 Paris.\n\nCrédit visuel : Didier Long — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Didier_Me%C3%AFr_LONG.jpg. Portrait de l'auteur, non photographie de la séance du 10/11/2026. Aucun recadrage ni modification.",
+      "end": "2026-11-10",
+      "id": "f9b86216-b30f-4e5b-8cdb-f246aac3f493",
+      "point": [
+        48.866649,
+        2.280313
+      ],
+      "registration": false,
+      "title": "Dédicace avec Didier Meïr Long — Nos métamorphoses",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "f9da7677-f6b0-4b99-8a0f-19e1ccc1dd5a": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-08",
+      "description": "Rencontre autour de la revue Chimères – Le racisme. Rendez-vous à la librairie Nouvel Équipage.\n\nLieu : Librairie Nouvel Équipage, 104 rue Alexandre Dumas, Paris 20e\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-08",
+      "id": "f9da7677-f6b0-4b99-8a0f-19e1ccc1dd5a",
+      "point": [
+        48.855284,
+        2.39962
+      ],
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre autour de la revue Chimères – Le racisme",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Nouvel Équipage, 104 rue Alexandre Dumas, Paris 20e"
+    },
+    "f9ff0489-c763-4463-8bd7-7e74e23841ef": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-06-05",
+      "description": "L'association Science-Fiction et Fantastique en Périgord (SFFP24) est née d'une idée : créer le premier festival dédié à la SF et au Fantastique en Périgord ! \n\nPour que cet évènement soit intergénérationnel, populaire et gratuit, l'association souhaite mobiliser autour de lui de nombreux partenaires associatifs et culturels mais aussi ceux qui œuvrent auprès de la jeunesse de notre territoire.\n\n \n\nSCIENCE-FICTION ET FANTASTIQUE EN PÉRIGORD\n\nPromotion de la science-fiction et du fantastique en Périgord à travers toutes les formes d'arts, fédération d'un réseau d'acteurs, organisation d'un événement culturel annuel.\n\nTout public\n\nTel : 06.63.20.73.83\n\nMail : sffp24@gmail.com\n\n 1er Festival Science-Fiction et Fantastique en Périgord qui se déroulera les vendredi 5, samedi 6 et dimanche 7 juin 2026 au Sîlot à Coulounieix-Chamiers mais aussi au CGR de Périgueux et dans des salles de cinéma de Dordogne avec un salon du livre de près de 40 auteurs, des animations jeux de plateau jeux de rôle défilé de cosplayeur possibilité de faire des photos avec maquillage fantastique, cinéma de plein air et spectacle. \n\n ",
+      "end": "2026-06-07",
+      "id": "f9ff0489-c763-4463-8bd7-7e74e23841ef",
+      "point": [
+        45.171873,
+        0.68834
+      ],
+      "registration": false,
+      "title": "Festival science-fiction et fantastique en Périgord",
+      "town": "Coulounieix-Chamiers",
+      "type": "Festival"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

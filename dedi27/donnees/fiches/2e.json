@@ -1,0 +1,86 @@
+{
+  "events": {
+    "2e47b1ea-42be-4f93-8729-1ed2ef6ce3ce": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-05-15",
+      "description": "Festival du noir et des littératures de genre, anniversaire des 25 ans du 15 au 17 mai. L’association annonce une fête au port de Kérity le 15 mai. Autres lieux et programme à confirmer.\n\nLieu : Penmarc’h ; port de Kérity pour la fête du 15 mai",
+      "end": "2027-05-17",
+      "id": "2e47b1ea-42be-4f93-8729-1ed2ef6ce3ce",
+      "registration": false,
+      "title": "Festival international Le Goéland masqué – 25 ans",
+      "town": "Penmarc’h",
+      "type": "Festival",
+      "venue": "Penmarc’h ; port de Kérity pour la fête du 15 mai"
+    },
+    "2e68dffe-b390-47ec-884a-b08c47da367f": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-09",
+      "description": "Saverio Ansaldi et Giorgio Passerone présentent « Leopardi, un intempestif » (éditions Kimé), lors d'une rencontre consacrée à la pensée philosophique de Giacomo Leopardi.\n\nDate : 09/11/2026 ; horaire : 19 h à 20 h 30.\nLieu : La Libreria, 89 rue du Faubourg-Poissonnière, 75009 Paris.\nVisuel : photographie d'ambiance NON officielle, sous licence Unsplash.",
+      "end": "2026-11-09",
+      "id": "2e68dffe-b390-47ec-884a-b08c47da367f",
+      "point": [
+        48.876771,
+        2.348633
+      ],
+      "registration": false,
+      "title": "Rencontre avec Saverio Ansaldi et Giorgio Passerone — Leopardi, un intempestif",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "2e705b7a-8749-4f30-a520-1046a3ef4a80": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-03-20",
+      "description": "Festival littéraire de la 19e édition autour du thème des combats, avec livres, rencontres, auteurs, illustrateurs et animations. Accès en métro B (Gros-Chêne) ou bus C3 (Volney). Parking vélo sur place ; places automobiles limitées. Des accueils de groupes et actions pour les publics éloignés de la lecture sont proposés.\n\nLieu : Cadets de Bretagne, 139 rue d’Antrain, Rennes\n\nHoraire annoncé : Samedi 10 h–19 h ; dimanche 10 h–18 h",
+      "end": "2027-03-21",
+      "id": "2e705b7a-8749-4f30-a520-1046a3ef4a80",
+      "point": [
+        48.124061,
+        -1.668361
+      ],
+      "practical": "Accueils de groupes et actions pour publics éloignés du livre ; consulter les conditions précises.",
+      "registration": false,
+      "time": "Samedi 10 h–19 h ; dimanche 10 h–18 h",
+      "title": "Rue des livres — 19e édition",
+      "town": "Rennes",
+      "type": "Festival",
+      "venue": "Cadets de Bretagne, 139 rue d’Antrain, Rennes"
+    },
+    "2e88a3a8-c722-4a18-aedd-e270284a76cf": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2027-01-14",
+      "description": "Lecture et rencontre gratuites.\n\nLieu : Musée d’Arts · 10 rue Georges-Clemenceau\n\nHoraire annoncé : 19:15",
+      "end": "2027-01-14",
+      "id": "2e88a3a8-c722-4a18-aedd-e270284a76cf",
+      "point": [
+        47.219277,
+        -1.547096
+      ],
+      "practical": "Tarif annoncé : Gratuit.",
+      "registration": false,
+      "time": "19:15",
+      "title": "Poète à l’œuvre – Claudine Galea",
+      "town": "Nantes",
+      "type": "Autre",
+      "venue": "Musée d’Arts, 10 rue Georges Clemenceau, 44000 Nantes"
+    },
+    "2ee71ba7-68ed-4cf9-9f17-f41b8d4fa6a1": {
+      "id": "2ee71ba7-68ed-4cf9-9f17-f41b8d4fa6a1",
+      "title": "Dédicace de Thomas Verdois — Moonstone",
+      "type": "Dédicace",
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "town": "Bordeaux",
+      "date": "2027-01-16",
+      "end": "2027-01-16",
+      "description": "Séance de dédicace annoncée. Début annoncé à 15 h 00.\n\nLieu : Librairie Mollat, 15 rue Vital-Carles, Bordeaux\n\nHoraire annoncé : 15:00",
+      "registration": false,
+      "venue": "Librairie Mollat, 15 rue Vital-Carles, Bordeaux",
+      "time": "15:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

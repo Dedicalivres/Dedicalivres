@@ -1,0 +1,915 @@
+{
+  "events": [
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-06-28",
+      "description": "Salon du Livre de Catus (46), de 10h00 à 18h00, sous la halle en centre-ville, ou au foyer rural en cas de pluie, situé lui aussi en centre-ville.\nTous les genres de la littérature seront représentés.\nUne vingtaine d'auteurs invités, des animations, possibilité de restauration sur place.\nEntré gratuite.",
+      "end": "2026-06-28",
+      "id": "a05b64f4-c828-4506-a742-d997861793b2",
+      "point": [
+        44.557598,
+        1.34085
+      ],
+      "registration": false,
+      "title": "Salon du Livre de Catus",
+      "town": "Catus",
+      "type": "Salon"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-06-28",
+      "end": "2026-06-28",
+      "id": "436a9e03-f1fc-40b1-9658-89183766af6d",
+      "point": [
+        46.476425,
+        2.659927
+      ],
+      "registration": false,
+      "title": "Les Z'arts et les livres passionnément ",
+      "town": "Haut-Bocage",
+      "type": "Salon"
+    },
+    {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-06-28",
+      "description": "Lieu : Parc du Casino Solvay – Dombasle-sur-Meurthe (54)\nHoraires : 10h – 18h\nOrganisé par : La Confrérie du Polar, en partenariat avec la Bibliothèque CSE Solvay",
+      "end": "2026-06-28",
+      "id": "31537da5-6091-4849-894c-91729cc52901",
+      "point": [
+        48.6209,
+        6.3613
+      ],
+      "registration": false,
+      "title": "Festival Scène de Crime",
+      "town": "Dombasle-sur-Meurthe",
+      "type": "Festival"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-06-27",
+      "description": "Amoureux des livres, lecteurs passionnés ou simples curieux, cette journée est faite pour vous !\n\nRetrouvez-nous le samedi 27 juin, de 9h à 18h, à la Salle de l'Union (Rue Jules Chevalier à Aulnoy-lez-Valenciennes) pour notre Bourse aux livres.\n\n✨ Des ouvrages pour tous les goûts vous attendent, classés par genre afin de faciliter vos recherches : romans, policiers, jeunesse, BD, documentaires et bien d'autres trésors à découvrir.\n\n☕ Une petite restauration sera également proposée sur place pour faire une pause entre deux trouvailles.\n\nVenez dénicher votre prochaine lecture tout en partageant un moment convivial !\n\n📍 Aulnoy-lez-Valenciennes – Salle de l'Union\n📅 Samedi 27 juin\n🕘 De 9h00 à 18h00\n\nNous vous attendons nombreux ! 📖✨",
+      "end": "2026-06-27",
+      "id": "f48a1091-89b2-4de9-8442-0985e3380ff1",
+      "point": [
+        50.3246,
+        3.5362
+      ],
+      "registration": false,
+      "title": "Bourse aux Livres",
+      "town": "Aulnoy-lez-Valenciennes",
+      "type": "Autre"
+    },
+    {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-06-27",
+      "description": "100% artisanal. Avec une cinquantaine d’exposants, ambiance musicale, tombola.",
+      "end": "2026-06-27",
+      "id": "edaf34d6-dec7-48a4-b28b-172c115bc491",
+      "point": [
+        48.792443,
+        6.999563
+      ],
+      "registration": false,
+      "title": "Dédicace collection Âme soeur",
+      "town": "Gosselming",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-06-27",
+      "description": "Certaines histoires marquent. D’autres remuent.\nEt puis il y a celles qui laissent une trace un peu plus profonde.\n\nLe 27 juin, Lily W. B. vous donne rendez-vous à la Librairie des Couleurs à Morestel pour une rencontre autour de son roman Les Ombres ne guérissent pas.\n\nÀ travers une écriture à la première personne, brute et sans filtre, l’autrice plonge au cœur des mécanismes de dépendance affective, des contradictions intérieures et de cette lutte invisible entre ce que l’on sait… et ce que l’on ressent.\n\nEntre échanges sincères et confidences sur les coulisses de l’écriture, cette rencontre sera aussi l’occasion d’aborder le parcours d’une autrice indépendante et la manière dont une histoire personnelle peut devenir matière à fiction.\nLa rencontre sera aussi l'occasion de faire dédicacer votre exemplaire directement auprès de l'autrice.\n\nUn moment hors du temps, pour celles et ceux qui aiment les récits qui bousculent autant qu’ils questionnent.",
+      "end": "2026-06-27",
+      "id": "ebd61084-2fc0-42f9-956b-4dcb69610975",
+      "point": [
+        45.680859,
+        5.470847
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace Lily W. B.",
+      "town": "Morestel",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-06-27",
+      "description": "ℰ́𝓋ℯ́𝓃ℯ𝓂ℯ𝓃𝓉 𝒹ℯ́𝒹𝒾𝒸𝒶𝒸ℯ 𝒶̀ 𝓁𝒶 𝓁𝒾𝒃𝓇𝒶𝒾𝓇𝒾ℯ/𝓈𝒶𝓁ℴ𝓃 𝒹ℯ 𝓉𝒽ℯ́ « ℒℯ 𝒱ℴ𝓁 𝒟𝓮𝓈 ℳℴ𝓉𝓈 » !\n\n🤎 La librairie/salon de thé « Le Vol des Mots » a le plaisir d’accueillir Justine Liam, à l’occasion de la sortie de son roman « Oxygène », publié chez Contre Dires.\n\n📚 Avec Oxygène, Justine Liam nous offre une romance intense et émouvante, où l’amour devient vital, les émotions prennent toute la place et les personnages nous touchent en plein cœur. Véritable coup de cœur pour de nombreuses lectrices, ce roman séduit par son atmosphère captivante, sa tension palpable et sa profondeur saisissante.\n\n🖋️ Authentique, passionnée et toujours ravie d’échanger avec ses lecteurs, Justine Liam sera présente pour partager les coulisses de son écriture, discuter de son univers et dédicacer ses exemplaires.\n\n🫖 Thés parfumés, douceurs maison et ambiance chaleureuse : tout est réuni pour une bel après-midi littéraire placée sous le signe de l’émotion, de la littérature et des belles rencontres.\n\n📍 Rendez-vous le samedi 27 juin, de 14h00 à 18h00\n54 rue Paul Machy, 59240 Dunkerque\nENTRÉE LIBRE\n\n#dedicace #hautsdefrance #romancebooks #romancecontemporaine #dunkerque",
+      "end": "2026-06-27",
+      "id": "dec9b37b-90e5-4263-92f2-30e5c111a98b",
+      "point": [
+        51.0183,
+        2.3431
+      ],
+      "registration": false,
+      "title": "Dédicace avec Justine Liam",
+      "town": "Dunkerque",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-06-27",
+      "description": "Pour sa 15e édition, le Salon du Roman Historique de Levallois, rendez-vous estival incontournable, se tiendra les 27 et 28 juin au coeur du Parc de la Planchette, avec plus d’une centaine d’auteurs en littérature générale, près d’une trentaine en jeunesse et une vingtaine en bande dessinée. Deux jours bucoliques de dédicaces, rencontres, conférences, prix des lecteurs et ateliers… sous la présidence d’Adélaïde de Clermont-Tonnerre, lauréate du Grand Prix du roman de l’Académie française et du Prix Renaudot 2025. En partenariat avec quatre librairies levalloisiennes, Les Beaux Titres, Sevezen, Bulles de Salon et CharlyLit, il y en aura pour tous les lecteurs, petits et grands, érudits ou néophytes, passionnés ou occasionnels. Et pour prolonger le plaisir, des transats de lecture à l’ombre des marronniers invitent à la détente entre deux découvertes. Des aventures à lire sur place… ou à emporter ! Bonne lecture à tous.",
+      "end": "2026-06-28",
+      "id": "ad1c1061-45ff-431a-9d3f-1fd27c792d78",
+      "point": [
+        48.8946,
+        2.2874
+      ],
+      "registration": false,
+      "title": "15 eme salon du roman historique de Levallois",
+      "town": "Levallois-Perret",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-06-27",
+      "description": "Et si vous deveniez enquêteur le temps d'une journée ?\nÀ l'occasion d'une séance de dédicace de son roman Amnésie Funèbre, l'auteure Morgane Le Guennic propose une animation originale mêlant littérature, jeu d'enquête et immersion. Les visiteurs pourront participer librement à une murder party inédite intitulée :\n« Disparition à Quéven : menez l'enquête ! »\n",
+      "end": "2026-06-27",
+      "id": "a67e395b-6020-495b-9e74-9e0024d7815f",
+      "point": [
+        47.788456,
+        -3.41623
+      ],
+      "registration": false,
+      "title": "Dédicaces et murder party",
+      "town": "Quéven",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Wallonie",
+      "country": "BE",
+      "date": "2026-06-27",
+      "description": "Entrez dans le monde de Dragonia !\nLe festival médiéval fantastique où vous pourrez voyager dans le temps et l’espace pour vous plonger dans un monde rempli de magie, de chevaliers, de dragons et de créatures fantastiques.\nSamedi 27/06 10h-19h\nDimanche 28/06 10h-18h\nChâteau de Spontin (Belgique)",
+      "end": "2026-06-28",
+      "id": "9f3b5d30-d3d8-4481-a69f-98b6d9820190",
+      "point": [
+        50.3232161,
+        5.007496
+      ],
+      "registration": false,
+      "title": "Festival Dragonia",
+      "town": "Spontin",
+      "type": "Festival"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-06-27",
+      "description": "Deux journées particulières sous le soleil de l'Italie !\nEttore Scola en 1977 avait réalisé son film « Une journée particulière ». \nNous reprenons son titre pour faire du week-end des 27 et 28 juin 2026 « Deux journées particulières » à Créteil en Poche sous le ciel de l’Italie !\nNous mettrons à l’honneur, le cinéma italien, les auteur-e-s italien- ne-s de tous les genres littéraires, notamment avec un hommage spécial dédié à notre ami Luca Di Fulvio. La musique italienne sera aussi notre bande son sur les airs de  Luciano Pavarotti, Andrea Bocelli, Eros Ramazzotti, Zucchero, Laura Pausini, Toto Cutugno, Adriano Celentano et bien d’autres dans tous les registres de voix.\nVenez aussi vous régaler avec la gastronomie italienne qui sera elle aussi bien présente avec ses pizzas, ses pâtes, son tiramisu, ses gelatis, ses vins de Toscane…\nRendez-vous les 27 et 28 juin 2026 prochains sous le soleil de l’Italie !",
+      "end": "2026-06-28",
+      "id": "85ed0169-d8ab-467c-9da9-3043c9800f9f",
+      "point": [
+        48.7845,
+        2.4523
+      ],
+      "registration": false,
+      "title": "Salon international du livre au format de poche",
+      "town": "Créteil",
+      "type": "Salon"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-06-27",
+      "description": "Rencontrez M.L Benoist à l’occasion de la sortie de son premier roman de romantasy, Les Larmes de la Lune. Venez échanger autour de l’écriture, découvrir les coulisses de la création du livre et repartir avec votre exemplaire dédicacé. Une belle occasion de partager un moment convivial avec l’autrice.",
+      "end": "2026-06-27",
+      "id": "3d6414c7-8ad0-4788-86dd-23dbddcc8a68",
+      "point": [
+        46.2061,
+        6.2579
+      ],
+      "registration": false,
+      "title": "Dédicace",
+      "town": "Ville-la-Grand",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-06-27",
+      "description": "ℰ́𝓋ℯ́𝓃ℯ𝓂ℯ𝓃𝓉 𝒹ℯ́𝒹𝒾𝒸𝒶𝒸ℯ 𝒶̀ 𝓁𝒶 𝓁𝒾𝒃𝓇𝒶𝒾𝓇𝒾ℯ/𝓈𝒶𝓁ℴ𝓃 𝒹ℯ 𝓉𝒽ℯ́ « ℒℯ 𝒱ℴ𝓁 𝒟𝓮𝓈 ℳℴ𝓉𝓈 » !\n\n🤎 La librairie/salon de thé « Le Vol des Mots » a le plaisir d’accueillir K.R. Hopeking, à l’occasion de la sortie de son roman « L’Emprise », publié chez Contre Dires.\n\n📚 Avec L’Emprise, K.R. Hopeking nous plonge dans un univers sombre et captivant où secrets, pouvoir et émotions intenses s’entremêlent. Ce roman séduit par son atmosphère envoûtante, ses personnages complexes et sa tension addictive. \nSa série « Shadow Of Ghost » sera également disponible sur place !\n\n🖋️ Authentique, passionnée et toujours ravie d’échanger avec ses lecteurs, K.R. Hopeking sera présente pour partager les coulisses de son écriture, discuter de ses univers et dédicacer ses ouvrages.\n\n🫖 Thés parfumés, douceurs maison et ambiance chaleureuse : tout est réuni pour une bel après-midi littéraire placée sous le signe de l’émotion, de la littérature et des belles rencontres.\n\n📍 Rendez-vous le samedi 27 juin, de 14h00 à 18h00\n54 rue Paul Machy, 59240 Dunkerque\n\nENTRÉE LIBRE\n\n#dedicace #hautsdefrance #thriller #romancebooks #dunkerque ",
+      "end": "2026-06-27",
+      "id": "29f8b71d-f0a3-464b-8cfd-51c683f1eec6",
+      "point": [
+        51.0183,
+        2.3431
+      ],
+      "registration": false,
+      "title": "Dédicace avec K.R. Hopeking",
+      "town": "Dunkerque",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-06-27",
+      "description": "Rendez-vous au Leclerc de Sainte-Eulalie le samedi 27 juin de 10h30 à 13h et de 14h à 17h pour une séance dédicace du roman L'Oiseau de la Fenêtre",
+      "end": "2026-06-27",
+      "id": "28d9f5cf-3eb9-47c1-acdf-a191d3eb7186",
+      "point": [
+        44.9027,
+        -0.48
+      ],
+      "registration": false,
+      "title": "Dédicace du roman L'Oiseau de la Fenêtre - Anaïs BOISSAY",
+      "town": "Sainte-Eulalie",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-06-26",
+      "end": "2026-06-28",
+      "id": "e16f09e8-cb60-40c1-aa9b-4201bd26c042",
+      "point": [
+        44.580732,
+        -0.19107
+      ],
+      "registration": false,
+      "title": "Festival Les Fifres de Garonne",
+      "town": "Saint-Pierre-d'Aurillac",
+      "type": "Festival"
+    },
+    {
+      "area": "Valais",
+      "country": "CH",
+      "date": "2026-06-26",
+      "description": "Pour cette 30e édition, la station balnéaire haut-valaisanne vous invite du 26 au 28 juin 2026 au Festival international de littérature de Loèche-les-Bains. Une quarantaine d’auteur·rice·s, scientifiques, traducteur·rice·s et journalistes proposeront des lectures et des débats de haut vol à Loèche-les-Bains et dans ses environs : tout ce qu’il faut pour voir plus loin en littérature ! En guise d’ouverture du festival, nous vous accompagnons à nouveau le jeudi (25 juin) précédant le festival pour une randonnée litt…",
+      "end": "2026-06-28",
+      "id": "c1e5f65f-1902-4d8f-967d-373218c4b7fa",
+      "point": [
+        46.383,
+        7.633
+      ],
+      "registration": false,
+      "title": "Festival international de littérature de Loèche-les-Bains",
+      "town": "loèche-les-bains",
+      "type": "Festival"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-06-26",
+      "description": "La prochaine Nuit Blanche des Livres aura lieu vendredi 26 juin 2026 de 18 heures à 23 heures, sous le parrainage d’Erik Orsenna accompagné pour l’occasion de la pianiste Claire-Marie Le Guay.\nNous sommes très heureux de pouvoir vous proposer de rencontrer des « stars » de la littérature aussi bien que des auteurs et autrices dont la notoriété croît de livre en livre.\n\nSeront présents, en invités d’honneur, Olivia Ruiz, Marc Levy et Laurent Gounelle. Vous pourrez aussi rencontrer David Foenkinos, Melissa Da Costa, Marie Vareille, Olivier Bourdeaut, des auteurs de romans policiers, de récits historiques, d’histoires de vies, etc.\n\nPour les plus jeunes, ARE viendra avec ses BD « CIZO ». Anne Goscinny signera sa série « Le monde de Lucrèce » aux côtés d’autres autrices jeunesse très talentueuse.\n\nComme tous les ans cette soirée promet d’être inoubliable !",
+      "end": "2026-06-26",
+      "id": "4527f9f8-e769-45e0-b6bf-e17141c7f157",
+      "point": [
+        48.907164,
+        2.244406
+      ],
+      "registration": false,
+      "title": "Nuit Blanche des Livres, 12ème édition",
+      "town": "La Garenne-Colombes",
+      "type": "Salon"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-06-26",
+      "description": "ℰ́𝓋ℯ́𝓃ℯ𝓂ℯ𝓃𝓉 𝒹ℯ́𝒹𝒾𝒸𝒶𝒸ℯ 𝒶̀ 𝓁𝒶 𝓁𝒾𝒃𝓇𝒶𝒾𝓇𝒾ℯ/𝓈𝒶𝓁ℴ𝓃 𝒹ℯ 𝓉𝒽ℯ́ « ℒℯ 𝒱ℴ𝓁 𝒟𝓮𝓈 ℳℴ𝓉𝓈 » !\n\n🤎 La librairie/salon de thé « Le Vol des Mots » a le plaisir d’accueillir Manon Tettart, à l’occasion de la sortie de son roman « Soirs d’Été », publié chez Hachette Romans.\n\n📚 Avec Soirs d’Été, Manon Tettart nous invite dans une romance estivale douce et lumineuse, pleine de charme, d’émotions et de beaux moments. Coup de cœur de nombreuses lectrices, ce roman séduit par son atmosphère chaleureuse, ses personnages attachants et sa touche de douceur irrésistible.\n\n🖋️ Authentique, passionnée et toujours ravie d’échanger avec ses lecteurs, Manon Tettart sera présente pour partager les coulisses de son écriture, discuter de son univers et dédicacer ses exemplaires.\n\n🫖 Thés parfumés, douceurs maison et ambiance chaleureuse : tout est réuni pour une bel après-midi littéraire placée sous le signe de l’émotion, de la littérature et des belles rencontres.\n\n📍 Rendez-vous le vendredi 26 juin, de 15h00 à 18h00\n54 rue Paul Machy, 59240 Dunkerque\nENTRÉE LIBRE\n\n#dedicace #hautsdefrance #romancebooks #romancecontemporaine #dunkerque",
+      "end": "2026-06-26",
+      "id": "1677dbfe-6616-408c-9190-df6085024a27",
+      "point": [
+        51.0183,
+        2.3431
+      ],
+      "registration": false,
+      "title": "Dédicace avec Manon Tettart",
+      "town": "Dunkerque",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-06-23",
+      "description": "Marie Auriol, autrice et avocate parisienne, sera en dédicace le mardi 23 juin à partir de 18 h 15 à la librairie Libres Champs Léa, 18 rue Le Verrier, 75006 Paris, à l’occasion de la parution de son nouvel ouvrage \"Au bord de la Granoua\" (éditions Colie), une réflexion poétique inspirée des Pensées de Marc Aurèle.",
+      "end": "2026-06-23",
+      "id": "352a4601-5797-41f3-b677-09651047d3e1",
+      "point": [
+        48.8589,
+        2.347
+      ],
+      "registration": false,
+      "title": "Annonce de dédicace – Marie Auriol",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-06-20",
+      "description": "Vous pourrez rencontrer Love Sand dans la librairie L'atelier des Romances à La Rochelle, 36 rue Albert 1er.\nL'autrice sera présente avec ses romances :\nLa Mécanique des cœurs brisés : plongez dans une romance estivale nostalgique qui vous fera regretter vos vacances d'été d'adolescence.\nLe Second Souffle : revenir aux sources ne vous aura jamais semblé aussi délicieusement piquant.\nLa Brûlure du Péché : quand une nouvelle créature débarque, il faudra plus qu'une brigade d'anciens combattants pour cette traque intense.",
+      "end": "2026-06-20",
+      "id": "fb25849e-4ae2-49e5-a1d9-626d56cbde7b",
+      "point": [
+        46.157457,
+        -1.170642
+      ],
+      "registration": false,
+      "title": "Séance de dédicaces Love Sand",
+      "town": "La Rochelle",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Fribourg",
+      "country": "CH",
+      "date": "2026-06-20",
+      "description": "Après Montreux en 2022, Prilly en 2024, les Estivales du Livre, le festival romand du livre prend ses quartiers à Bulle, à Espace Gruyère, avec comme thèmes littérature, terroir et patrimoine, le rendez-vous culturel de l’été, parrainé par Anne Philipona et Pierre Philippe Bugnard.\nLes organisateurs vous attendent les 20 et 21 juin 2026",
+      "end": "2026-06-21",
+      "id": "ee0d8cc2-f6a9-49ea-87e2-2af06b81c6a1",
+      "point": [
+        46.6190969,
+        7.0581152
+      ],
+      "registration": false,
+      "title": "Estivales du Livre",
+      "town": "Bulle",
+      "type": "Festival"
+    },
+    {
+      "area": "Fribourg",
+      "country": "CH",
+      "date": "2026-06-20",
+      "description": "Un rendez-vous du livre original ouvert à toutes les maisons d’éditions intéressées, aux autrices et auteurs indépendants et aux associations culturelles en rapport avec l’écriture et la lecture.\n\nFiche candidate issue de la veille Dédicalivres.\nSource à vérifier : https://www.estivalesdulivre.ch/\n\nÀ compléter et relire avant validation.",
+      "end": "2026-06-21",
+      "id": "e45c488f-0aff-42f7-9de5-e0a2c62b4b8d",
+      "point": [
+        46.6190969,
+        7.0581152
+      ],
+      "registration": false,
+      "title": "ESTIVALES DU LIVRE, le Festival romand du livre",
+      "town": "Bulle",
+      "type": "Festival"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-06-20",
+      "description": "Salon du livre à l'espace culturel avec des rencontres auteurs",
+      "end": "2026-06-20",
+      "id": "dcd6b1dd-572a-401f-a71a-8bb6b8e0fe5e",
+      "point": [
+        45.735444,
+        0.371541
+      ],
+      "registration": false,
+      "title": "Salon livre",
+      "town": "La Rochefoucauld-en-Angoumois",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-06-20",
+      "description": "Rencontre et dédicace avec Linda Percheron et Laetitia Percheron\n\nLa librairie Jardin des Bulles à Vannes a le plaisir d’accueillir Linda Percheron, auteure du roman jeunesse Le Colosse de l’Île-aux-Moines, ainsi que Laetitia Percheron, illustratrice de l’ouvrage, pour un après-midi de rencontres et de dédicaces.\n\nPartez à la découverte de Lande de légende, une saga jeunesse mêlant aventure, mystères et légendes bretonnes. Suivez Thomas et Malou dans une enquête captivante au cœur de l’Île-aux-Moines, entre mégalithes, secrets oubliés et phénomènes inexpliqués.\n\nLes deux créatrices seront présentes pour échanger avec les lecteurs, partager les coulisses de la création du livre et dédicacer les exemplaires.\n\n📅 Samedi 20 juin\n🕑 De 14h à 18h\n📍 Librairie Jardin des Bulles – Vannes\n\nEntrée libre. Nous vous attendons nombreux pour ce moment de partage autour de la littérature jeunesse et des légendes de Bretagne !",
+      "end": "2026-06-20",
+      "id": "d6354508-0961-40c2-b558-8ccd2e06ebb5",
+      "point": [
+        47.6577,
+        -2.7485
+      ],
+      "registration": false,
+      "title": "Rencontre et Dédicace",
+      "town": "Vannes",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-06-20",
+      "description": "Bibliothèque de Coulommiers",
+      "end": "2026-06-20",
+      "id": "87ba796c-41ba-48a5-a1f7-b867535adc3f",
+      "point": [
+        48.813927,
+        3.091115
+      ],
+      "registration": false,
+      "title": "Salon du livre de Coulommiers",
+      "town": "Coulommiers",
+      "type": "Salon"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-06-20",
+      "description": "Un week-end dédié aux livres, aux rencontres et à la passion de la lecture. Venez découvrir des auteurs aux univers variés, échanger et repartir avec de belles découvertes littéraires.",
+      "end": "2026-06-21",
+      "id": "7e88914e-1d68-4def-ac24-f73ce01b224c",
+      "point": [
+        45.671004,
+        6.396774
+      ],
+      "registration": false,
+      "title": "Crazy Books",
+      "town": "Albertville",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-06-20",
+      "description": "Pour sa troisième édition le salon du noir et de l'imaginaire de Quimperlé confirme sa place parmi les rendez vous incontournables de la littératures de  genre en Bretagne . \nOrganisé a l'espace culturel de Quimperlé, cet évènement réunit chaque année  lecteurs passionnés et auteurs talentueux autour des genres qui font battre les cœurs plus vite ; SF, Policier, Fantasy…\nLe samedi 20 juin 14 auteurs seront présents pour dédicacer et échanger avec leur public .\nUne journée gratuite , ouverte a tous et toutes !\nAuteur présent : \n* Pierre Martin — Policier historique\n* Dylan Heskin — Dystopie\n* Ghislain Fernandez — Imaginaire pour petit et grand\n* Charlotte Bruno — Cosy crime\n* Laurent Reynart — Polar\n* Louise Roullier — Fantasy\n* Benjamin Lupu — Dark fantasy\n* Alexandre Desoutter — Saga viking\n* André David — Science-fiction\n* Eva Martin — Fantasy\n* Richard Canal — Science-fiction\n* Sébastien Vidal — Policier — Prix Landerneau 2024\n* Gwénael Bulteau — Policier — Prix Landerneau 2021\n* Jérémie Claes — Thriller",
+      "end": "2026-06-20",
+      "id": "1f0589c6-b1d5-44f5-b0b7-4f80e2684731",
+      "point": [
+        47.861737,
+        -3.559902
+      ],
+      "registration": false,
+      "title": "3 eme édition du Salon du noir et de l'imaginaire Quimperlé",
+      "town": "Quimperlé",
+      "type": "Festival"
+    },
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-06-20",
+      "description": "Manifestation organisée par Françoise Houvenaghel avec une exposition de tableaux de J-M Boisseau et la participation de \"Lueurs d'histoire\"\nManifestation organisée par Françoise Houvenaghel avec une exposition de tableaux de J-M Boisseau et la participation de \"Lueurs d'histoire\"",
+      "end": "2026-06-21",
+      "id": "18a26cb3-ee56-47b5-9519-ef530ce3faf6",
+      "point": [
+        47.1,
+        0.2166667
+      ],
+      "registration": false,
+      "title": "Salon du Livre",
+      "town": "Marçay",
+      "type": "Salon"
+    },
+    {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-06-19",
+      "description": "Pour 2026, des temps forts…\nUn livre sinon rien ! Des séniors des résidences autonomie et des bénéficiaires du service Stop Solitude publient leur recueil d’histoires et nouvelles : Plumes touloises. Un projet fou, un défi, relevé haut la main par les volontaires qui seront heureux de partager leurs mots et histoires dans cet ouvrage intime. Venez rencontrer ces jeunes auteurs le temps du week-end.\n\nUne grande dictée viendra défier les amateurs d’orthographe et de grammaire. Rendez-vous le vendredi 19 juin ! Sous la houlette de Karine Dijoud, plus connue sous son pseudo @lesparentheseselementaires, faites un saut dans vos années studieuses et affrontez l’épreuve de la dictée. Le temps du week-end @boutdegomme, l’institutrice bavarde, proposera d’autres dictées dans le cloître de la cathédrale.\n\nUne exposition et une illustratrice, un accord parfait ! Dans le cloître, découvrez l’exposition « Nature & architecture » par CRUSCHIFORM, autrice-illustratrice. Ces illustrations, aux lignes très contemporaines, font dialoguer construction humaine et nature avec finesse et poésie afin de questionner notre regard sur le monde.\n\nPour les mélomanes, Anne-Laure Bondoux fera une lecture musicale de son roman Nous traverserons des orages, avec le musicien Sean Seago. Depuis la guerre de 14-18 jusqu’à la chute du Mur de Berlin, en passant par l’Occupation et la guerre d’Algérie, venez écouter l’histoire de la famille Balaguère sur quatre générations. De père en fils, de chanson en chanson, les secrets, les drames, les rêves et les amours contrariés se mêlent aux grands événements du siècle, suggérant une réflexion sur nos mémoires collectives et sur la violence subie ou exercée par les hommes. En entrelaçant des extraits du roman à la musique, l’autrice et le compositeur vous emmènent par petites touches dans un voyage auditif qui ouvrira votre appétit de lecture..",
+      "end": "2026-06-21",
+      "id": "a1bb4d6e-81a0-4619-a037-5a7962d81146",
+      "point": [
+        48.67,
+        5.89
+      ],
+      "registration": false,
+      "title": "Salon du Livre",
+      "town": "Toul",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-06-14",
+      "description": "📚✨ Le Salon du Livre de Kervignac revient ! ✨📚\nL’association 56 Boulevard du Livre a le plaisir de vous inviter au Salon du Livre de Kervignac, le dimanche 14 juin.\nAu programme :\n✍️ 35 auteurs présents (c'est complet) pour échanger, dédicacer et partager leur passion des livres\n🎨 Une exposition des créations des élèves de Kervignac autour du thème de la biodiversité\n🌿 Un moment culturel et convivial à partager en famille ou entre amis\nNous vous attendons nombreux pour célébrer la lecture, la créativité et la nature !",
+      "end": "2026-06-14",
+      "id": "f646f365-dc45-4ca5-ba69-00a22e7e3c7b",
+      "point": [
+        47.774982,
+        -3.25472
+      ],
+      "registration": false,
+      "title": "Salon du livre de Kervignac",
+      "town": "Kervignac",
+      "type": "Salon"
+    },
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-06-14",
+      "end": "2026-06-14",
+      "id": "2730a765-6fe3-4c74-b765-134becddd5e8",
+      "point": [
+        47.161867,
+        1.152758
+      ],
+      "registration": false,
+      "title": "Salon du livre - La Chartreuse du Liget",
+      "town": "Chemillé-sur-Indrois",
+      "type": "Salon"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-06-13",
+      "description": "ℰ́𝓋ℯ́𝓃ℯ𝓂ℯ𝓃𝓉 𝒹ℯ́𝒹𝒾𝒸𝒶𝒸ℯ 𝒶̀ 𝓁𝒶 𝓁𝒾𝒃𝓇𝒶𝒾𝓇𝒾ℯ/𝓈𝒶𝓁ℴ𝓃 𝒹ℯ 𝓉𝒽ℯ́ « ℒℯ 𝒱ℴ𝓁 𝒟𝓮𝓈 ℳℴ𝓉𝓈 » !\n\n🤎 La librairie/salon de thé Le Vol des Mots a le plaisir d’accueillir Claire Dust, à l’occasion de la sortie de son dernier roman « Pink Demon », publié chez Éditions LL.\n\n📚 Avec Pink Démon, Claire Dust nous plonge dans un univers envoûtant mêlant touches d’humour, mystère sombre et émotions intenses. Véritable coup de cœur de nombreuses lectrices de la librairie.\n\n🖋️ Authentique, passionnée et toujours ravie d’échanger avec ses lecteurs, Claire Dust sera présente tout l’après-midi pour partager les coulisses de son écriture, discuter de ses univers et dédicacer sa dernière sortie.\n\n🫖 Thés parfumés, douceurs maison et ambiance chaleureuse : tout est réuni pour une belle journée littéraire placée sous le signe de l’émotion, de la créativité et des belles rencontres.\n\n📍 Rendez-vous le samedi 13 juin, de 14h00 à 18h00\n54 rue Paul Machy, 59240 Dunkerque\n\nENTRÉE LIBRE\n\n#dedicace #hautsdefrance #romancebooks #romantasy #dunkerque",
+      "end": "2026-06-13",
+      "id": "f8790660-fcc5-465a-b202-b7b6998c60cd",
+      "point": [
+        51.0183,
+        2.3431
+      ],
+      "registration": false,
+      "title": "Dédicace Claire Dust",
+      "town": "Dunkerque",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-06-13",
+      "description": "Le seizième Salon du Livre et de la BD d’Ile-de-France aura lieu les samedi 13 et dimanche 14 juin 2026 à Mennecy.\n\nAu fil des années, grâce au travail des organisateurs, au soutien sans faille de la municipalité et à l’implication croissante des auteurs, le Salon a gagné ses lettres de noblesse et s’est installé durablement dans le paysage littéraire régional.\nLe Salon sera présidé par Pierre Perret. Présence de Thierry Beccaro, Danielle Gilbert, Douchka, Philippe Risoli, Frédéric Zeitoun, Dominique Grandfils, Jean-François Pré...",
+      "end": "2026-06-14",
+      "id": "e7b8647f-c99e-4146-aad6-f14da4bd2da9",
+      "point": [
+        48.560075,
+        2.435966
+      ],
+      "registration": false,
+      "title": "Salon du Livre d'Ile de France",
+      "town": "Mennecy",
+      "type": "Salon"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-06-13",
+      "end": "2026-06-13",
+      "id": "d63a8fe6-9941-4efc-b781-63f45d465744",
+      "point": [
+        44.3527,
+        -1.0879
+      ],
+      "registration": false,
+      "title": "Salon du livre",
+      "town": "Parentis-en-Born",
+      "type": "Salon"
+    },
+    {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-06-13",
+      "description": "Bonjour,\nJe vous transmets un petit résumé de notre événement :\nFesti’Livres d’Ollioules est la première édition d’une fête du livre familiale, culturelle et conviviale, organisée à Ollioules.\nCette journée mettra à l’honneur les auteurs, la lecture sous toutes ses formes, les rencontres, les dédicaces, les animations pour enfants, les spectacles, ainsi que des actions autour du thème « Mille et une façons de lire ».\nL’événement s’adresse aux familles, aux enfants, aux passionnés de lecture, mais aussi à toutes les personnes curieuses de découvrir des auteurs locaux, jeunesse et adultes, dans une ambiance chaleureuse et accessible à tous.\nEn amont de la fête, un mois littéraire sera également proposé avec des actions dans les écoles et plusieurs rendez-vous autour du livre :\n📚 Samedi 30 mai, au restaurant Le Cyrano à Ollioules, rencontre avec l’autrice Delphine Blavy.\n📚 Vendredi 5 juin, table ronde autour du thème « Mille et une façons de lire », avec la marraine de l’événement Virginie Peyré, la future directrice de la médiathèque, ainsi que Laetitia Durbec, sophrologue et autrice jeunesse.\n📚 Mercredi 10 juin, rencontre et dédicace avec l’autrice Christine Borde, chez Les Petits Débrouillards, ouverte aux enfants à partir de 8 ans.\nUne belle aventure autour du livre, du partage et de la culture, au cœur d’Ollioules.",
+      "end": "2026-06-13",
+      "id": "cb01df44-1560-4473-abf4-1a7537a13b42",
+      "point": [
+        43.134973,
+        5.853916
+      ],
+      "registration": false,
+      "title": "Festi’Livres d’Ollioules ",
+      "town": "Ollioules",
+      "type": "Salon"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-06-13",
+      "description": "Le samedi 13 juin de 10h à 18h au Cultura Brive Centre, Sébastien Theveny dédicacera ses romans à suspense. Près de 300000 lecteurs ont plébiscité ses oeuvres autopubliées.",
+      "end": "2026-06-13",
+      "id": "c2c5934b-a63a-40f9-b861-742ea8510369",
+      "point": [
+        45.148038,
+        1.517353
+      ],
+      "registration": false,
+      "title": "Dédicace Sébastien Theveny au Cultura Brive Centre",
+      "town": "Brive-la-Gaillarde",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-06-13",
+      "description": "L’association Imaginambulles organisera la 5e édition du festival Imaginambulles à Rochefort-en-Terre le week end du 13 et 14 juin 2026.",
+      "end": "2026-06-14",
+      "id": "a1c0b6c6-5db0-4ca2-a37d-5f6397a55fa6",
+      "point": [
+        47.6994444,
+        -2.3366667
+      ],
+      "registration": false,
+      "title": "Imaginambulles",
+      "town": "Rochefort-en-Terre",
+      "type": "Festival"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-06-13",
+      "description": "Je serai en dédicace à l'Espace Culturel E.Leclerc de Pleuven, le samedi 13 juin, de 13h à 18h.\n\nJe présenterai mes deux livres :\n• Performants, un roman d'anticipation sur les conséquences du dépassement de soi.\n• La Nuit des Taille-Crayons, un recueil de douze nouvelles sur les dérives de la modernité.\n\nMots clés : science-fiction, dystopie, hiérarchie sociale, dépassement de soi, burnout, dérives idéologiques.",
+      "end": "2026-06-13",
+      "id": "91be739a-c6eb-4d41-8cf6-bfbb80e92cc7",
+      "point": [
+        47.910684,
+        -4.051072
+      ],
+      "registration": false,
+      "title": "Dédicace Dylan Heskin | Espace Culturel Pleuven",
+      "town": "Pleuven",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-06-13",
+      "description": "Dans la toute nouvelle maison des auteurs à Cholet, 17, avenue de l’ancien hôpital, nous proposons des échanges de livres, des lectures, des dédicaces, des Conseil, d’écriture… Le 13 juin, nous accueillons, Sophie Chauviré, qui présente son roman addictifs de l’été si j’avais su, un roman d’aventures, policier, sur fond de Narcotrafic",
+      "end": "2026-06-13",
+      "id": "3c5fcce3-f681-4445-b6f0-b30856d57e30",
+      "point": [
+        47.0358,
+        -0.875
+      ],
+      "registration": false,
+      "title": "Rencontres, échanges, dédicaces",
+      "town": "Cholet",
+      "type": "Autre"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-06-12",
+      "description": "ÉVÉNEMENT EXCEPTIONNEL À GAILLAC 🚨\nAprès une série d’événements incroyables… Aubonlivre frappe encore plus fort.\n📚 Le 12 JUIN, nous aurons l’immense honneur de recevoir SÉBASTIEN THEVENY, considéré comme l’auteur indépendant le plus lu de France !\n🔥 À chaque sortie, ses romans explosent les ventes et captivent des milliers de lecteurs partout en France. Thriller, émotion, suspense… un véritable phénomène littéraire sera à Gaillac pour une rencontre UNIQUE.\n✍️ Dédicaces\n📸 Photos\n💬 Rencontres et échanges avec l’auteur\n📖 Découvrez l’univers d’un écrivain devenu incontournable\nLe 12 juin, Aubonlivre devient le rendez-vous des passionnés de romans et de sensations fortes.\n⚡ Préparez-vous à un mois de juin HISTORIQUE chez Aubonlivre…\nGaillac va vibrer au rythme des plus grands auteurs !!!!! 🔥🔥🔥",
+      "end": "2026-06-12",
+      "id": "32565cd8-f848-498d-a675-634f2fad9b68",
+      "point": [
+        43.910024,
+        1.890514
+      ],
+      "registration": false,
+      "title": "Soirée de dédicaces librairie Aubonlivre",
+      "town": "Gaillac",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-06-12",
+      "description": "Un salon convivial où se pressent, le long du port de Vannes et dans toute la ville, près de 40 000 visiteurs à la découverte de plus de 200 auteurs et autrices. Rencontres, ateliers, conférences, dictée, dédicaces font le bonheur d’un public toujours plus curieux et avide d’échanges lors de cet évènement littéraire incontournable en Bretagne.\n\nTous les goûts et les genres sont à l’honneur à travers la littérature généraliste et bretonne, jeunesse, culinaire, polar, bande dessinée et manga. La fête du livre se vit avec ferveur, le temps d’un week-end, avec la complicité des nombreux libraires invités de la cité des Vénètes.\n\nLe Salon reste sous le double-parrainage littéraire historique d’Irène Frain et de Yann Queffélec. Romanciers et essayistes de renom, personnalités du monde des arts et des médias, seront bientôt dévoilés…",
+      "end": "2026-06-14",
+      "id": "01e0b1b8-3a3c-45a1-86cf-e060737bb705",
+      "point": [
+        47.659971,
+        -2.752192
+      ],
+      "registration": false,
+      "title": "Livr'à Vannes",
+      "town": "Vannes",
+      "type": "Salon"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-06-07",
+      "description": "Salon du livre et de l'illustration.\n\nEditeurs, écrivains, créateurs, libraires.",
+      "end": "2026-06-07",
+      "id": "f1844015-0fea-42a7-83c8-092a4dc2993f",
+      "point": [
+        45.751578,
+        4.869577
+      ],
+      "registration": false,
+      "title": "Salon du livre Montchat-lit",
+      "town": "Lyon",
+      "type": "Salon"
+    },
+    {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-06-07",
+      "description": "Rencontre d’auteurs et moments festifs. Ateliers et petite restauration pour un salon du livre en toute convivialité, pour tous les âges.",
+      "end": "2026-06-07",
+      "id": "3f5beb2e-1ed0-4eef-be85-553e5a291025",
+      "point": [
+        48.579682,
+        7.687513
+      ],
+      "registration": false,
+      "title": "3e Printemps du livre d'Eckbolsheim",
+      "town": "Eckbolsheim",
+      "type": "Salon"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-06-07",
+      "description": "\"Le dimanche 07 juin 2026, la passion des mots s’empare de notre beau village de Presles !\nQue vous soyez un grand dévoreur de romans, un amateur de polars frissonnants ou simplement curieux de belles rencontres, le Salon du Livre de Presles vous ouvre ses portes pour une journée placée sous le signe de l'évasion et du partage.\nInfos Pratiques :\n📅 Date : Dimanche 07 juin 2026\n📍 Lieu : Salles annexes du CSL\n⏰ Horaires : de 10h à 18h\n🎟️ Entrée : Libre et gratuite\nPlongez dans l'imaginaire, soutenez la culture locale et laissez-vous transporter par la magie du livre !\"",
+      "end": "2026-06-07",
+      "id": "078f9c92-82a2-4437-aa84-6b04f11df054",
+      "point": [
+        49.112925,
+        2.286244
+      ],
+      "registration": false,
+      "title": "Salon du livre à Presles",
+      "town": "Presles",
+      "type": "Salon"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-06-06",
+      "description": "Et si on se rencontrait ?\n\nJe vous donne rendez-vous le 6 juin 2026 à la librairie Le Vol des Mots (54 Rue Paul Machy, 59240 Dunkerque) de 11h à 18h pour une journée pleine d’échanges et de belles histoires ✨\n\nQue vous soyez de Dunkerque, Rosendaël, Malo-les-Bains ou des environs, venez papoter de mes derniers romans et repartir avec une dédicace personnalisée 🖋️\n\nJ’ai tellement hâte de vous rencontrer !",
+      "end": "2026-06-06",
+      "id": "fb26413b-00b6-4372-8c23-f405d6c6c828",
+      "point": [
+        51.028256,
+        2.346525
+      ],
+      "registration": false,
+      "title": "Rencontre Lily Lefébure",
+      "town": "Dunkerque",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-06-06",
+      "description": "Retrouvez des maisons d’édition, des auteurs et des ouvrages variés liés au fantastique, à la fantasy, à la science-fiction, au merveilleux, au polar et à bien d’autres genres de littérature populaire (historique, steampunk, thriller, gothique, aventures…), prouvant le dynamisme et la diversité éditoriale de ces univers littéraires.\nMojenn Editions vous y attend avec plaisir, représenté par les auteurs Léon Samoth et Nicolas Skinner.",
+      "end": "2026-06-07",
+      "id": "ba013873-311c-4f5d-8edd-1a12dbd2d577",
+      "point": [
+        47.655967,
+        -2.073255
+      ],
+      "registration": false,
+      "title": "Les Mystériales de Redon",
+      "town": "Redon",
+      "type": "Festival"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-06-06",
+      "description": "Gabriel Gachen, auteur de Saône et Loire, dédicacera son dernier roman:\" Le dernier voyage de Pat Martigan\"",
+      "end": "2026-06-06",
+      "id": "b514f19d-ca28-4201-9c72-194563cac703",
+      "point": [
+        46.120759,
+        4.732028
+      ],
+      "registration": false,
+      "title": "Dédicace Gabriel Gachen",
+      "town": "Belleville-en-Beaujolais",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-06-06",
+      "description": "En tant qu'autrice du livre témoignage \"De l'épreuve à la résilience\", j’aurai la joie d'être présente au salon Sens en R’éveil à Clisson.\n\nJ'y serai tout le week-end pour échanger avec vous autour de mon livre autobiographique, vous parler de ce chemin de vie particulier, et partager ensemble des moments simples, sincères et profondément humains.\n\nSi vous avez envie de me rencontrer, faire dédicacer votre livre, découvrir mon univers… ou simplement partager un sourire et un moment de douceur, ce sera avec grand plaisir 💛\n\nBien-être, développement personnel, spiritualité..., ce salon réunira thérapeutes, créateurs, auteurs... dans une ambiance chaleureuse et inspirante. \n\nUne quarantaine d'exposants passionnés vous accueille tout le week-end avec un programme riche en conférences gratuites !\n\n📍 Espace Arlekino – Clisson\n📅 Les 6 & 7 juin 2026\n🎟️ Entrée gratuite\n\nNous espérons vous y retrouver nombreux ! 🌸\n\nEt si vous venez sur l'heure du déjeuner, vous pourrez profiter également d’un food truck sur place (samedi : cuisine bretonne (galettes, crêpes...) ; dimanche : cuisine créole).\n\nA très vite !",
+      "end": "2026-06-07",
+      "id": "9abc861a-d4eb-4a84-baf4-b08f80abed80",
+      "point": [
+        47.092311,
+        -1.27044
+      ],
+      "registration": false,
+      "title": "Salon Sens en R'Eveil",
+      "town": "Clisson",
+      "type": "Salon"
+    },
+    {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-06-06",
+      "description": "Rencontre avec Meg Andrews, auteure de comédies romantiques et romances feel-good. ",
+      "end": "2026-06-06",
+      "id": "949dcbdc-97e1-423a-8455-0dda26d49097",
+      "point": [
+        47.474128,
+        -0.628861
+      ],
+      "registration": false,
+      "title": "Dédicace ",
+      "town": "Beaucouzé",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-06-06",
+      "description": "Ce salon se déroulera sur deux jours au Palais des Congrès de Pontivy 56. Une cinquantaine d'auteur(e)s y seront présents ainsi qu'une demi douzaine d'éditeurs, d'associations littéraires. Il y aura plusieurs expositions d'arts avec un invité d'honneur Jean-Marc Vernus. L'association SAMSAD y proposera une grande exposition sur l'histoire du livre.",
+      "end": "2026-06-07",
+      "id": "79c64c5b-18b1-48ad-8552-a2e0893ad4fc",
+      "point": [
+        48.065625,
+        -2.975174
+      ],
+      "registration": false,
+      "title": "Salon Livre et Art",
+      "town": "Pontivy",
+      "type": "Salon"
+    },
+    {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-06-06",
+      "description": "La programmation s’articule autour du thème “Écologie et luttes des classes”, avec la présence de 31 maisons d’édition indépendantes.",
+      "end": "2026-06-07",
+      "id": "6d6f8ae2-5e95-47db-acc2-91be11028e3b",
+      "point": [
+        43.282,
+        5.405
+      ],
+      "registration": false,
+      "title": "Festival du livre indépendant et politique de Marseille",
+      "town": "Marseille",
+      "type": "Festival"
+    },
+    {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-06-06",
+      "description": "Manifestation littéraire autour du roman noir, du polar et du thriller.\n\nAu programme : projections, théâtre, rencontres, conférences, dédicaces, expositions\n\nLe parrain en est cette année l’auteur du Rove Maurice Gouiran, qui sera donc présent parmi une quarantaine d’autres auteurs locaux, régionaux et nationaux.",
+      "end": "2026-06-07",
+      "id": "27919690-bca4-49cd-bf7a-b4ed18560136",
+      "point": [
+        43.282,
+        5.405
+      ],
+      "registration": false,
+      "title": "Printemps du Polar Marseille-L'Estaque",
+      "town": "Marseille",
+      "type": "Festival"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-06-06",
+      "description": "Samedi 6 juin, la librairie Récréation aura le plaisir d'accueillir Thierry BOURCY pour un moment d'échange autour de son dernier ouvrage, Le Secret de l'étang, roman à suspense dans lequel nous suivons Cyril Boyer, jeune étudiant vannetais, à la recherche de la vérité sur la mort de son père, retrouvé assassiné dans un étang près de Josselin. Entre secrets de famille  et non-dit, il découvrira un père qu'il ne connaissait peut-être pas.\nVous pourrez également retrouver les romans de la série des Célestin Louise, soldat enquêteur de la Grand Guerre, dont Thierry Bourcy est aussi l'auteur.\n\nLibrairie Récréation \n6 rue Beaumanoir \n56120 JOSSELIN \n09.88.34.83.97\ncontact@librairierecreation.fr",
+      "end": "2026-06-06",
+      "id": "0cf31a46-574b-44d6-8efb-46e070444ba4",
+      "point": [
+        47.95471,
+        -2.547028
+      ],
+      "registration": false,
+      "title": "Rencontre-Dédicaces Thierry Bourcy",
+      "town": "Josselin",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-06-06",
+      "description": "Salon du livre « Les Rencontres autour du livre », 20e édition",
+      "end": "2026-06-06",
+      "id": "07427b96-dcda-488c-9ba4-b2eb7b49d703",
+      "point": [
+        46.325859,
+        4.810979
+      ],
+      "registration": false,
+      "title": "« Les Rencontres autour du livre »",
+      "town": "Mâcon",
+      "type": "Salon"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-06-05",
+      "description": "L'association Science-Fiction et Fantastique en Périgord (SFFP24) est née d'une idée : créer le premier festival dédié à la SF et au Fantastique en Périgord ! \n\nPour que cet évènement soit intergénérationnel, populaire et gratuit, l'association souhaite mobiliser autour de lui de nombreux partenaires associatifs et culturels mais aussi ceux qui œuvrent auprès de la jeunesse de notre territoire.\n\n \n\nSCIENCE-FICTION ET FANTASTIQUE EN PÉRIGORD\n\nPromotion de la science-fiction et du fantastique en Périgord à travers toutes les formes d'arts, fédération d'un réseau d'acteurs, organisation d'un événement culturel annuel.\n\nTout public\n\nTel : 06.63.20.73.83\n\nMail : sffp24@gmail.com\n\n 1er Festival Science-Fiction et Fantastique en Périgord qui se déroulera les vendredi 5, samedi 6 et dimanche 7 juin 2026 au Sîlot à Coulounieix-Chamiers mais aussi au CGR de Périgueux et dans des salles de cinéma de Dordogne avec un salon du livre de près de 40 auteurs, des animations jeux de plateau jeux de rôle défilé de cosplayeur possibilité de faire des photos avec maquillage fantastique, cinéma de plein air et spectacle. \n\n ",
+      "end": "2026-06-07",
+      "id": "f9ff0489-c763-4463-8bd7-7e74e23841ef",
+      "point": [
+        45.171873,
+        0.68834
+      ],
+      "registration": false,
+      "title": "Festival science-fiction et fantastique en Périgord",
+      "town": "Coulounieix-Chamiers",
+      "type": "Festival"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-06-05",
+      "description": "Par l'association L.E.C.T.E.U.R.",
+      "end": "2026-06-07",
+      "id": "cd2f04b3-1458-4e87-81c3-9d6c2a563819",
+      "point": [
+        49.847398,
+        3.28745
+      ],
+      "registration": false,
+      "title": "Festival du livre de St Quentin",
+      "town": "Saint-Quentin",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-06-03",
+      "description": "C’est un festival de petit format qui accueille une douzaine d’écrivains de renommée nationale voire internationale, écrivains dont on entend parler au moment des prix littéraires. Ces rencontres prennent diverses formes. Il y a les groupes de lecteurs autour d’un livre, les cafés littéraires autour d’un auteur ou d’une autrice et les tables rondes autour d’un thème (l’an dernier par exemple la biographie romanesque).",
+      "end": "2026-06-07",
+      "id": "20add376-f45a-41d9-bc3c-e83b4cff4806",
+      "point": [
+        48.66701,
+        -3.91459
+      ],
+      "registration": false,
+      "title": "Les Rencontres de la Baie",
+      "town": "Carantec",
+      "type": "Festival"
+    }
+  ],
+  "next": null,
+  "period": "2026-06",
+  "schema": "dedi27.archives/1"
+}

@@ -1,0 +1,96 @@
+{
+  "events": {
+    "9c07eae3-d8f8-4ce6-a267-119ecb0a7a24": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Pour cette 3ème édition cinq écrivains :  Thierry Roux, Hélène Montbrecq, Delphine Berbinau, Chantal Pamies et Denis Demouge jalonneront les temps forts du parcours de visite de la Maison Chrestia en proposant une séance de dédicace et d'échanges avec les visiteurs.",
+      "end": "2026-09-26",
+      "id": "9c07eae3-d8f8-4ce6-a267-119ecb0a7a24",
+      "point": [
+        43.4945,
+        -0.7777
+      ],
+      "registration": false,
+      "title": "Les rencontres de Francis Jammes",
+      "town": "Orthez",
+      "type": "Dédicace"
+    },
+    "9c127f9b-744b-41c7-9b64-baf75a557b86": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-05-15",
+      "description": "Festival international du livre et du film, rencontres avec écrivains, poètes, cinéastes et illustrateurs. Les journées scolaires des 13 et 14 mai précèdent le festival public du 15 au 17 mai. Programme et horaires à venir.\n\nLieu : Palais du Grand Large, Quai Saint-Malo, cinéma Le Vauban 2 à la Grande Passerelle et autres sites",
+      "end": "2027-05-17",
+      "id": "9c127f9b-744b-41c7-9b64-baf75a557b86",
+      "registration": false,
+      "title": "Étonnants Voyageurs",
+      "town": "Saint-Malo",
+      "type": "Festival",
+      "venue": "Palais du Grand Large, Quai Saint-Malo, cinéma Le Vauban 2 à la Grande Passerelle et autres sites"
+    },
+    "9c23d3e8-a458-4dc4-93b8-3ac7c6e02b19": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-01-27",
+      "description": "Rencontre et dédicaces organisées par la librairie Le Failler. Sur inscription selon les modalités indiquées par la librairie. Fin annoncée à 20h30.\n\nLieu : Espace Ouest-France, 38 rue du Pré Botté\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-27",
+      "id": "9c23d3e8-a458-4dc4-93b8-3ac7c6e02b19",
+      "registration": false,
+      "time": "18:00",
+      "title": "Rencontre et dédicace avec Paul Gogo – Moscou parano",
+      "town": "Rennes",
+      "type": "Dédicace",
+      "venue": "Espace Ouest-France, 38 rue du Pré Botté"
+    },
+    "9c79d2f2-cfe7-4cb0-8f84-b41abc9284a6": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Rencontre-dédicace avec Patrice et Dominique Blanc-Francard. Date : 04/11/2026, début annoncé à 19 h 00. Lieu : Librairie de Paris, 7-11 place de Clichy, 75017 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "9c79d2f2-cfe7-4cb0-8f84-b41abc9284a6",
+      "point": [
+        48.883799,
+        2.326878
+      ],
+      "registration": false,
+      "title": "Rencontre avec Patrice et Dominique Blanc-Francard",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "9cb973cf-5e2c-4c53-9f5d-135cb7ee6d9a": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-02-25",
+      "description": "Rencontre et dédicace avec Anne Godard autour de Nous aussi. Début 19:00 ; fin annoncée 21:00.\n\nLieu : Librairie Maison Jaune · 36 rue de la République\n\nHoraire annoncé : 19:00",
+      "end": "2027-02-25",
+      "id": "9cb973cf-5e2c-4c53-9f5d-135cb7ee6d9a",
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre et dédicace avec Anne Godard – Nous aussi",
+      "town": "Neuville-sur-Saône",
+      "type": "Autre",
+      "venue": "Librairie Maison Jaune · 36 rue de la République"
+    },
+    "9cbd9481-59a9-469b-ad45-f9e59122f27f": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2027-03-19",
+      "description": "Festival consacré au polar et aux littératures du mystère, destiné à tous les publics. La commune annonce les 19, 20 et 21 mars 2027 et une entrée gratuite. Le programme et les horaires de cette édition restent à confirmer.\n\nLieu : Salle polyvalente Auguste Delaune, 19 rue François Mitterrand, 14123 Fleury-sur-Orne",
+      "end": "2027-03-21",
+      "id": "9cbd9481-59a9-469b-ad45-f9e59122f27f",
+      "point": [
+        49.152041,
+        -0.372255
+      ],
+      "practical": "Gratuit",
+      "registration": false,
+      "title": "Bloody Fleury",
+      "town": "Fleury-sur-Orne",
+      "type": "Festival",
+      "venue": "Salle polyvalente Auguste Delaune, 19 rue François Mitterrand, 14123 Fleury-sur-Orne"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

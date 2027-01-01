@@ -1,0 +1,239 @@
+{
+  "events": {
+    "35178920-4248-4695-b1d4-8c1bf989fa3e": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-03-13",
+      "description": "Deux journées sur la bande dessinée et la culture du vin, avec signatures, expositions et animations. Programme détaillé et horaires de l’édition 2027 à confirmer.\n\nLieu : Salle de l’Arbuel, place du Marché aux Fruits, 69420 Condrieu",
+      "end": "2027-03-14",
+      "id": "35178920-4248-4695-b1d4-8c1bf989fa3e",
+      "registration": false,
+      "title": "Vendanges Graphiques",
+      "town": "Condrieu",
+      "type": "Festival",
+      "venue": "Salle de l’Arbuel, place du Marché aux Fruits, 69420 Condrieu"
+    },
+    "352a4601-5797-41f3-b677-09651047d3e1": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-06-23",
+      "description": "Marie Auriol, autrice et avocate parisienne, sera en dédicace le mardi 23 juin à partir de 18 h 15 à la librairie Libres Champs Léa, 18 rue Le Verrier, 75006 Paris, à l’occasion de la parution de son nouvel ouvrage \"Au bord de la Granoua\" (éditions Colie), une réflexion poétique inspirée des Pensées de Marc Aurèle.",
+      "end": "2026-06-23",
+      "id": "352a4601-5797-41f3-b677-09651047d3e1",
+      "point": [
+        48.8589,
+        2.347
+      ],
+      "registration": false,
+      "title": "Annonce de dédicace – Marie Auriol",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "35419d76-cb03-4e65-9de1-3ac26657eb24": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-11-28",
+      "description": "12e Week-end de la BD indépendante les samedi 28 et dimanche 29 novembre 2026, de 10h à 18h, à la médiathèque Georges Pompidou, 68 rue Léon Bourgeois, 51000 Châlons-en-Champagne. Trente auteurs annoncés, rencontres, dédicaces, ateliers jeunesse, animation photo dessinée, éditeurs et librairie. Co-organisation : La Bande Du 9 et collectif Egoscopic. Entrée gratuite.",
+      "end": "2026-11-29",
+      "id": "35419d76-cb03-4e65-9de1-3ac26657eb24",
+      "point": [
+        48.960297,
+        4.36581
+      ],
+      "registration": false,
+      "title": "12e Week-end de la BD indépendante — Châlons-en-Champagne",
+      "town": "Châlons-en-Champagne",
+      "type": "Festival"
+    },
+    "354c824d-f52a-4dc8-b726-0e0a86f4aa35": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-09-19",
+      "description": "9e salon du livre de l’armée de Terre",
+      "end": "2026-09-20",
+      "id": "354c824d-f52a-4dc8-b726-0e0a86f4aa35",
+      "point": [
+        48.8589,
+        2.347
+      ],
+      "registration": false,
+      "title": "9e salon du livre de l’armée de Terre",
+      "town": "Paris",
+      "type": "Salon"
+    },
+    "35664c5e-1a5f-4bcf-9316-ab2529f4cd73": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-01-07",
+      "description": "Rencontre autour du livre.\n\nLieu : Librairie Les Volcans, 80 boulevard François Mitterrand, 63000 Clermont-Ferrand\n\nHoraire annoncé : 17:00",
+      "end": "2027-01-07",
+      "id": "35664c5e-1a5f-4bcf-9316-ab2529f4cd73",
+      "registration": false,
+      "time": "17:00",
+      "title": "Rencontre avec Gérard Davet et Fabrice Lhomme – Le complot contre la France",
+      "town": "Clermont-Ferrand",
+      "type": "Autre",
+      "venue": "Librairie Les Volcans, 80 boulevard François Mitterrand, 63000 Clermont-Ferrand"
+    },
+    "357e39e1-6a5b-4580-9d47-b5e8b2ca793a": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-12-04",
+      "description": "Rencontres et ateliers autour de la littérature générale, de la BD, du manga et de la jeunesse, sous la présidence d’honneur de Charles Pépin. Entrée libre. Deux lieux voisins : l’hôtel de ville et l’espace Landowski, avenue André-Morizet.",
+      "end": "2026-12-06",
+      "id": "357e39e1-6a5b-4580-9d47-b5e8b2ca793a",
+      "point": [
+        48.83613,
+        2.2394621
+      ],
+      "registration": false,
+      "title": "Salon du livre de Boulogne-Billancourt 2026",
+      "town": "Boulogne-Billancourt",
+      "type": "Salon"
+    },
+    "3586b8f1-7133-4d9c-97c6-89317f713708": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-10-10",
+      "description": "Heureuse de vous retrouver samedi 10 octobre 2026 de 10h à 12h et de 14h à 18h à l'Espace culturel E. Leclerc de Caen pour une séance de dédicaces. Je vous y attends pour vous présenter Nixium. A samedi 🙂",
+      "end": "2026-10-10",
+      "id": "3586b8f1-7133-4d9c-97c6-89317f713708",
+      "point": [
+        49.1846,
+        -0.3722
+      ],
+      "registration": false,
+      "title": "Dédicace espace culturel E. LECLERC de Caen",
+      "town": "Caen",
+      "type": "Dédicace"
+    },
+    "35883259-d4f4-45d1-bda8-9c84259a8943": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-03-13",
+      "description": "L’agenda régional annonce les 13 et 14 mars 2027 un festival jeunesse au Pôle culturel Auguste Escoffier, avec rencontres, animations et librairie jeunesse. Le numéro d’édition doit être confirmé : la mairie nommait déjà l’événement de mai 2026 « 8e édition ». Dates et programme à revérifier auprès de l’organisateur.\n\nLieu : Pôle culturel Auguste Escoffier, allée Simone Veil, 06270 Villeneuve-Loubet",
+      "end": "2027-03-14",
+      "id": "35883259-d4f4-45d1-bda8-9c84259a8943",
+      "registration": false,
+      "title": "Festival du livre jeunesse – 8e édition",
+      "town": "Villeneuve-Loubet",
+      "type": "Festival",
+      "venue": "Pôle culturel Auguste Escoffier, allée Simone Veil, 06270 Villeneuve-Loubet"
+    },
+    "35937eac-afed-45e4-b9f5-ad0e7bd2c777": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-09-05",
+      "description": "Découvrez le Salon du Livre de Quettehou dans la Manche : auteurs invités, dédicaces, rencontres littéraires, programme, horaires et toutes les informations pratiques.",
+      "end": "2026-09-06",
+      "id": "35937eac-afed-45e4-b9f5-ad0e7bd2c777",
+      "point": [
+        49.5853,
+        -1.3266
+      ],
+      "registration": false,
+      "title": "Salon du Livre de Quettehou",
+      "town": "Quettehou",
+      "type": "Salon"
+    },
+    "35ad5eac-46d3-4766-adef-6e7e0f94f028": {
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "date": "2027-01-08",
+      "description": "Rencontre littéraire autour du récit Demeure, en coproduction avec TULITU, animée par Ariane Herman. Portes à 17 h 30, rencontre de 18 h à 19 h. Tarifs au choix : 6 €, 12 € ou 18 €.\n\nBilletterie complète au 26 décembre 2026 ; liste d’attente sur place le soir même à l’ouverture des portes. Vérifier la disponibilité auprès de la billetterie officielle.\n\nLieu : Maison poème, 30 rue d’Écosse, 1060 Saint-Gilles\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-08",
+      "id": "35ad5eac-46d3-4766-adef-6e7e0f94f028",
+      "registration": false,
+      "time": "18:00",
+      "title": "Rencontre avec Diglee – Demeure",
+      "town": "Saint-Gilles",
+      "type": "Autre",
+      "venue": "Maison poème, 30 rue d’Écosse, 1060 Saint-Gilles"
+    },
+    "35b1b01c-a461-4142-832a-4326a01e5b01": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-11-21",
+      "description": "Nouvelle séance de dédicace en approche. Samedi 21 à partir de 14h, venez rencontrer François Picca, qui se fera une joie de vous présenter ces ouvrages. Ce qui est cool: il y a en pour tous les âges. De la jeunesse (parfait pour donner envie de lire à vos enfants), de l'adulte, du métal. Ici, on apprécie beaucoup!\nEt comme d'hab, petite présentation du bonhomme, piquée sur le site de Terres D'Emizane \n\"Passionné de frissons et d'histoires qui dérangent, Franz Bergen explore les zones d'ombres de l'imaginaire fantastique et horrifique. Nourri par des auteurs comme Stephen King ou Graham Masterton, il publie son premier roman en 2016 : \"Le Coffre\".\nIl enchaine avec \"Chroniques Macabres\" : un recueil de récits sombres et oppressants confirmant son goût pour les atmosphères sinistres.\nEn 2024, il publie \"Dans l'ombre des terrils\" : point de départ de sa chaine Youtube \"les entretiens du terril\" consacré au métal extrême des Hauts de France : là où le charbon à peut-être laissé des gaillettes de noirceur...\nEn 2026, il revient avec \"les disparus de Molière\", un clin d'oeil appuyé à la série \"Chair de poule\" inspiré par son fils Evan.\"\nEt ça, ça vaut tous les Black Fridays du monde!!!!",
+      "end": "2026-11-21",
+      "id": "35b1b01c-a461-4142-832a-4326a01e5b01",
+      "point": [
+        50.379896,
+        3.094897
+      ],
+      "registration": false,
+      "title": "Rencontre/dédicace Franz Bergen",
+      "town": "Douai",
+      "type": "Dédicace"
+    },
+    "35b978e9-117e-4956-98d2-db38036fb795": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-09-11",
+      "description": "Les artistes Jérôme Le Gris, Benoît Dellac et Paolo Martinello s’emparent du cycle arthurien pour des bandes dessinées bien épiques ! Vous prendrez plaisir à reconnaître ces figures mythiques qui peuplent l’imagination collective depuis des siècles. Toutefois, ne vous appuyez pas trop sur ce que vous connaissez des légendes, car les auteurs sauront vous surprendre ! Graphiquement, c’est splendide et dynamique à souhait : impossible de s’ennuyer… Le découpage des planches ajoute à la vivacité du récit, tandis que la précision du travail sur les décors permet l’immersion totale. Une série à ne pas rater !",
+      "end": "2026-09-11",
+      "id": "35b978e9-117e-4956-98d2-db38036fb795",
+      "point": [
+        48.4481,
+        1.5046
+      ],
+      "registration": false,
+      "title": "Séance de dédicace de Paolo Martinello pour Pendragon T.3",
+      "town": "Chartres",
+      "type": "Dédicace"
+    },
+    "35c48cef-f16b-4d18-8e4a-62a58e480b92": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2027-04-23",
+      "description": "Deux rendez-vous fantasy : Bal Opalin le vendredi 19h30–23h59, convention immersive le samedi 10h–18h, avec des acteurs de la fantasy et des métiers créatifs. Tarifs distincts pour le bal et la convention.\n\nTarif : Bal 159,99 € / convention 10,99 € ; Carte jeune 135,99 € / 9,55 € selon Bordeaux Métropole\n\nLieu : Centre de Congrès Cité Mondiale, 18 parvis des Chartrons, Bordeaux",
+      "end": "2027-04-24",
+      "id": "35c48cef-f16b-4d18-8e4a-62a58e480b92",
+      "point": [
+        44.850082,
+        -0.571275
+      ],
+      "practical": "Bal 159,99 € / convention 10,99 € ; Carte jeune 135,99 € / 9,55 € selon Bordeaux Métropole",
+      "registration": false,
+      "title": "Fragments de Brume",
+      "town": "Bordeaux",
+      "type": "Salon",
+      "venue": "Centre de Congrès Cité Mondiale, 18 parvis des Chartrons, Bordeaux"
+    },
+    "35cd0c28-8d8d-488a-ae50-885d8d3afc89": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-16",
+      "description": "Dédicace de Claire Berest autour de La Chair des autres, de 14 h à 18 h.\n\nLieu : Médiathèque Raymond Aron, 2 rue des Bois, 91230 Montgeron\n\nHoraire annoncé : 14:00",
+      "end": "2027-01-16",
+      "id": "35cd0c28-8d8d-488a-ae50-885d8d3afc89",
+      "point": [
+        48.706947,
+        2.454555
+      ],
+      "registration": false,
+      "time": "14:00",
+      "title": "Dédicaces de Claire Berest – La Chair des autres",
+      "town": "Montgeron",
+      "type": "Dédicace",
+      "venue": "Médiathèque Raymond Aron, 2 rue des Bois, 91230 Montgeron"
+    },
+    "35e8682f-98f5-4cf0-adf4-dae0eaa1c362": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-22",
+      "description": "Samedi 22 août venez rencontrer Stéphanie Rault et Kat' et partager avec elles un moment d'échange autour de leurs ouvrages.\n\nEntrez dans l'univers de Kat' qui, à travers ses albums jeunesse qui invitent à réfléchir mais toujours de façon ludique et bienveillante, aident les enfants à grandir (à partir de 2 ans)\n\nOu laissez-vous emporter par les nouvelles de Stéphanie Rault, sensibles et poétiques !\n",
+      "end": "2026-08-22",
+      "id": "35e8682f-98f5-4cf0-adf4-dae0eaa1c362",
+      "point": [
+        47.9548,
+        -2.5517
+      ],
+      "registration": false,
+      "title": "Rencontre-Dédicaces Stéphanie Rault et Kat'",
+      "town": "Josselin",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

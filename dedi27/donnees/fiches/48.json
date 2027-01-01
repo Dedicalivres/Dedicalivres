@@ -1,0 +1,67 @@
+{
+  "events": {
+    "48081319-91ec-41fc-ac60-b3f6b306d735": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-01-15",
+      "description": "Salon jeunesse : rencontres, dédicaces et spectacles. Le programme débute le 14 janvier pour les scolaires ; premier créneau tout public le 15 janvier à 17h, inauguration à 18h. Entrée libre. Ouvert au public les 15, 19 et 22 janvier de 17h à 19h ; 16, 17, 20, 23 et 24 janvier de 10h à 12h30 et 14h à 18h. Dédicaces les 23 et 24 janvier de 14h à 17h avec Jean-Baptiste Drouot, Delphine Chedru, Bruno Gibert et Laura Lion. Les autres créneaux scolaires sont réservés.\n\nLieu : Salle des fêtes de Tronjoly, 56110 Gourin",
+      "end": "2027-01-24",
+      "id": "48081319-91ec-41fc-ac60-b3f6b306d735",
+      "practical": "Gratuit",
+      "registration": false,
+      "title": "Salon du livre jeunesse du Pays du Roi Morvan – étape de Gourin",
+      "town": "Gourin",
+      "type": "Salon",
+      "venue": "Salle des fêtes de Tronjoly, 56110 Gourin"
+    },
+    "485aa840-7256-42c1-8353-92a58df20877": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-08",
+      "description": "Le 30ᵉ Salon du livre de Plestin-les-Grèves se tiendra le dimanche 8 novembre 2026, de 10 h à 18 h, à l'espace culturel An Dour Meur, dans les Côtes-d'Armor.\n\nOrganisé par l'association Dañs Treger, ce rendez-vous littéraire réunira une cinquantaine d'auteurs et d'exposants, invitant les visiteurs à découvrir des ouvrages, à échanger avec leurs auteurs et à partager leur passion de la lecture.\n\nCette édition proposera également plusieurs conférences, notamment avec François de Beaulieu, autour de la place de la lande dans la culture bretonne, ainsi qu'avec Frédéric Veny et Stéphane Druais, qui présenteront la géologie du Yaudet.\n\nDes animations consacrées aux métiers du livre viendront enrichir cette journée, avec notamment la présence de Sylvie Tarralle, relieuse d'art, qui fera découvrir son savoir-faire autour de la restauration des ouvrages.\n\nUn rendez-vous culturel et convivial, ouvert à tous les amoureux des livres, mettant à l'honneur la littérature, le patrimoine et la culture bretonne.\n\n",
+      "end": "2026-11-08",
+      "id": "485aa840-7256-42c1-8353-92a58df20877",
+      "point": [
+        48.6508,
+        -3.6197
+      ],
+      "registration": false,
+      "title": "30e Salon du livre",
+      "town": "Plestin-les-Grèves",
+      "type": "Salon"
+    },
+    "48805061-274c-4d89-a6e7-02b7c0027cea": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-05-23",
+      "description": "→ Espace Culturel E.Leclerc de Concarneau, 10h-18h.\n\nVenez rencontrer l'auteur finistérien Dylan Heskin, qui présentera ses deux ouvrages :\n• « Performants », un roman sur les conséquences du dépassement de soi ;\n• « La Nuit des Taille-Crayons », un recueil de douze nouvelles dans le même univers.",
+      "end": "2026-05-23",
+      "id": "48805061-274c-4d89-a6e7-02b7c0027cea",
+      "point": [
+        47.891735,
+        -3.896018
+      ],
+      "registration": false,
+      "title": "Dédicace Dylan Heskin",
+      "town": "Concarneau",
+      "type": "Dédicace"
+    },
+    "48ea9c37-3d60-4c2e-a364-990774744579": {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-09",
+      "description": "Rencontre et dédicace d’Elvire Cassan pour « L’Odyssée des Dys », dans le cadre de l’exposition de Lou Sarda sur les handicaps invisibles. À 14 h 30 à la galerie du Forum de la BFM, 2 place Aimé-Césaire. Accès libre.\n\nSource : BFM de Limoges (Licence Ouverte 2.0). Visuel : Lou Sarda.",
+      "end": "2026-12-09",
+      "id": "48ea9c37-3d60-4c2e-a364-990774744579",
+      "point": [
+        45.826614,
+        1.259146
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Elvire Cassan — L’Odyssée des Dys",
+      "town": "Limoges",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

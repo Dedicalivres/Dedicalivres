@@ -18,7 +18,9 @@ assert.match(
 );
 
 
+const isDedi27 = fs.readFileSync("index.html","utf8").includes('data-dedi27-release="1"');
 const targets = [
+  ...(isDedi27 ? [["home","agenda-classique.html","results-count","app.js"]] : []),
   ["home", "index.html", "results-count", "app.js"],
   ["salons", "salons-du-livre.html", "seo-count", "seo-pages.js"],
   ["dedicaces", "dedicaces.html", "seo-count", "seo-pages.js"]
@@ -89,10 +91,16 @@ for (
   const runtimeScript =
     html.indexOf(runtime);
 
-  assert(
-    canonicalScript >= 0 &&
-    runtimeScript > canonicalScript
-  );
+  if (isDedi27 && file === "index.html") {
+    assert.match(html,/data-dedi27-release="1"/);
+    assert.match(html,/id="current-events-grid"/);
+    assert.match(html,/fetch\('\/dedi27\/adresses-publiques\.json'\)/);
+    assert.match(html,/function setPublicEventLink\(/);
+    assert(!html.includes("app.js?v=calendar-startup-1"),"pas de double moteur");
+    assert.equal((html.match(/data-dedi27-release="1"/g)||[]).length,1);
+  } else {
+    assert(canonicalScript >= 0 && runtimeScript > canonicalScript);
+  }
 }
 
 console.log(

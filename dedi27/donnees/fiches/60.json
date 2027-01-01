@@ -1,0 +1,128 @@
+{
+  "events": {
+    "6032223b-bace-436c-84cb-1140e0cd16fc": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-08",
+      "description": "Rencontre littéraire en librairie. Fin annoncée à 22h00.\n\nLieu : Librairie L’Atelier, 2 bis rue du Jourdain\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-08",
+      "id": "6032223b-bace-436c-84cb-1140e0cd16fc",
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre avec Ella Merejkowsky – Et nous racontons aussi des choses légères",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie L’Atelier, 2 bis rue du Jourdain"
+    },
+    "603b7dcc-ee3a-41da-a0a4-4e73ab671224": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-01-12",
+      "description": "Rencontre et dédicace avec Anne Godard autour de Nous aussi. Début 17:00 ; fin annoncée 19:00.\n\nLieu : Librairie Les Volcans\n\nHoraire annoncé : 17:00",
+      "end": "2027-01-12",
+      "id": "603b7dcc-ee3a-41da-a0a4-4e73ab671224",
+      "registration": false,
+      "time": "17:00",
+      "title": "Rencontre et dédicace avec Anne Godard – Nous aussi",
+      "town": "Clermont-Ferrand",
+      "type": "Autre",
+      "venue": "Librairie Les Volcans"
+    },
+    "6056f9f1-9c09-4327-acc2-b6b12a665b3d": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Le jeune auteur écrivain et essayiste de l'Yonne, Cédric Leroux, sera en séance de dédicace ce samedi 14 novemnre à la l'Espace culturel E.Leclerc de Vierzon (18).\n\nIl vous y présentera son roman saga de science-fiction-fantasy : Les Portes Cristallines au-delà des Monts. Trois tomes sont publiés sur cinq, donc le dernier tome 3 en février 2026. Il présentera également un essai qui développe plusieurs sciences autour des mécaniques de notre vie et de nos sentiments en tant qu'essayiste.\n\nIl sera ravi de vous rencontrer et de partager avec vous lors de cette séance.\n\nBien à vous !",
+      "end": "2026-11-14",
+      "id": "6056f9f1-9c09-4327-acc2-b6b12a665b3d",
+      "point": [
+        47.2351,
+        2.0776
+      ],
+      "registration": false,
+      "title": "Séance de dédicace à l'Espace culturel E.Leclerc de Vierzon (18)",
+      "town": "Vierzon",
+      "type": "Dédicace"
+    },
+    "6066a8b3-1389-4ce6-8316-9f91a261a482": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-13",
+      "description": "Joe Hume dédicace David Bowie au Japon (Rockyvision), premier volume de la collection Mini Otomo. Date et heure affichées : 13/11/2026 à 18 h 00. Lieu annoncé : Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris. Horaire de fin et modalités d'inscription non confirmés sauf indication contraire.",
+      "end": "2026-11-13",
+      "id": "6066a8b3-1389-4ce6-8316-9f91a261a482",
+      "point": [
+        48.8742788,
+        2.3896709
+      ],
+      "registration": false,
+      "title": "Dédicace avec Joe Hume — David Bowie au Japon",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "606f4098-de70-4581-968b-65a3e0a4e0bc": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-09-20",
+      "description": "Dédicace de Benoit Falaize, auteur de l'ouvrage \"Libérer Orléans 1944-1945 d'Orléans à Berchtesgaden\" paru chez Corsaire Éditions.",
+      "end": "2026-09-20",
+      "id": "606f4098-de70-4581-968b-65a3e0a4e0bc",
+      "point": [
+        47.863,
+        2.502
+      ],
+      "registration": false,
+      "title": "Dédicace de Benoit Falaize",
+      "town": "Lorris",
+      "type": "Dédicace"
+    },
+    "609fd578-81bf-419c-a037-8e8363439191": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2027-04-01",
+      "description": "35e édition du Festival du Premier Roman et des littératures contemporaines. Rencontres, débats, lectures, spectacles, dédicaces et expositions. Une trentaine d’écrivains sont annoncés ; dix-huit premiers romans sont sélectionnés, les invités seront révélés à partir du 15 janvier 2027 et le programme en mars.\n\nLieu : Le Quarante, 40 rue du Britais, 53000 Laval",
+      "end": "2027-04-04",
+      "id": "609fd578-81bf-419c-a037-8e8363439191",
+      "point": [
+        48.073529,
+        -0.776162
+      ],
+      "practical": "Le Quarante annonce des espaces fauteuil et un système d’écoute assistée sur demande, selon activité.",
+      "registration": false,
+      "title": "Festival du Premier Roman et des littératures contemporaines – 35e édition",
+      "town": "Laval",
+      "type": "Festival",
+      "venue": "Le Quarante, 40 rue du Britais, 53000 Laval"
+    },
+    "60d70d51-1a2d-434b-872a-cfdc70cc72be": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-01",
+      "description": "1er salon du livre de Roscanvel (29)\n\n10h - 17h30\nSalle polyvalente\nEntrée Gratuite\n\n20 auteur(e)s présent(e)s\n\nPolars - Romans historiques - Science-fiction - Fantasy - Littérature contemporaine - Jeunesse - Poésie...",
+      "end": "2026-11-01",
+      "id": "60d70d51-1a2d-434b-872a-cfdc70cc72be",
+      "point": [
+        48.317,
+        -4.5577
+      ],
+      "registration": false,
+      "title": "Salon du livre de Roscanvel",
+      "town": "Roscanvel",
+      "type": "Salon"
+    },
+    "60ea1c53-2234-4e3a-a0e8-e0776f1684c1": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-21",
+      "description": "Rencontre et dédicace annoncée par l’éditeur : Emma Férey et Francesca Marinelli – Stefan le varan. Horaire à confirmer.\n\nLieu : Librairie L’Humeur Vagabonde, rue du Poteau, Paris 18e",
+      "end": "2027-01-21",
+      "id": "60ea1c53-2234-4e3a-a0e8-e0776f1684c1",
+      "registration": false,
+      "title": "Dédicace de Emma Férey et Francesca Marinelli – Stefan le varan",
+      "town": "Paris",
+      "type": "Dédicace",
+      "venue": "Librairie L’Humeur Vagabonde, rue du Poteau, Paris 18e"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

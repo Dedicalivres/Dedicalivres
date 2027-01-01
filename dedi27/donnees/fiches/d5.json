@@ -1,0 +1,66 @@
+{
+  "events": {
+    "d5304f8f-c5e8-4c93-8ac4-fb0a769880e6": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2027-02-27",
+      "description": "Salon du livre et de l’illustration avec Henri Sannier comme invité d’honneur. Remise des prix du premier concours national de nouvelles de la ville à cette occasion. Ouvert de 10 h à 18 h, entrée libre.\n\nLieu : Salle Édith Piaf, rue du Bois des Sapins, 62180 Rang-du-Fliers\n\nHoraire annoncé : 10:00",
+      "end": "2027-02-27",
+      "id": "d5304f8f-c5e8-4c93-8ac4-fb0a769880e6",
+      "practical": "Gratuit",
+      "registration": false,
+      "time": "10:00",
+      "title": "Salon du livre et de l’illustration de Rang-du-Fliers",
+      "town": "Rang-du-Fliers",
+      "type": "Salon",
+      "venue": "Salle Édith Piaf, rue du Bois des Sapins, 62180 Rang-du-Fliers"
+    },
+    "d54534d9-c5f5-441e-8cda-102cf30a34a8": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-08-23",
+      "description": "Lecture et dédicace \"Le fabuleux destin\" de Christophe Kittler\nDimanche 23 août à 16h\n\nLong : Lecture et dédicace du recueil de dessin et poésie de Christophe Kittler.\nEn résonance avec l'exposition de dessin et peinture d'Arnaud Brière (du 11 au 30 août à L'îlot). \nCourt : Lecture et dédicace du recueil de Christophe Kittler, entre dessins à l’encre et poésie, en écho à l’exposition d’Arnaud Brière.\nExposition / art / poésie\nEntrée libre.\nAjouter notre insta et mail.",
+      "end": "2026-08-23",
+      "id": "d54534d9-c5f5-441e-8cda-102cf30a34a8",
+      "point": [
+        47.1,
+        6.1534
+      ],
+      "registration": false,
+      "title": "Lecture et dédicace \"Le fabuleux destin\" de Christophe Kittler",
+      "town": "Ornans",
+      "type": "Dédicace"
+    },
+    "d59a5040-9c18-4ab7-9c1a-d26a275ac795": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-12-18",
+      "description": "Cédric Leroux présente et dédicace sa saga de science-fiction et de fantasy « Les Portes Cristallines au-delà des Monts » à l’Auchan de Gien, vendredi 18 décembre, de 10 h à 18 h.",
+      "end": "2026-12-18",
+      "id": "d59a5040-9c18-4ab7-9c1a-d26a275ac795",
+      "point": [
+        47.688935,
+        2.621914
+      ],
+      "registration": false,
+      "title": "Séance de dédicace - Auchan Gien (45)",
+      "town": "Gien",
+      "type": "Dédicace"
+    },
+    "d55865bd-6355-4842-9508-97c2e23d7423": {
+      "id": "d55865bd-6355-4842-9508-97c2e23d7423",
+      "title": "Dédicace Éric-Emmanuel Schmitt — Juste après Dieu, il y a papa",
+      "type": "Dédicace",
+      "area": "Berne",
+      "country": "CH",
+      "town": "Saanen",
+      "date": "2027-01-06",
+      "end": "2027-01-06",
+      "description": "Séance de signature de 11 h à 13 h. Conditions d’accès non annoncées.\n\nLieu : Librairie des Alpages, Dorfstrasse 81, 3792 Saanen\n\nHoraire annoncé : 11:00",
+      "registration": false,
+      "venue": "Librairie des Alpages, Dorfstrasse 81, 3792 Saanen",
+      "time": "11:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

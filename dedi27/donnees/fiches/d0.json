@@ -1,0 +1,70 @@
+{
+  "events": {
+    "d018fecb-f108-43c0-92ae-2415745871f6": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2027-02-12",
+      "description": "Salon du livre et dédicaces, avec participation annoncée de Rolande Moreau. Entrée libre.\n\nLieu : Université catholique de Lille",
+      "end": "2027-02-12",
+      "id": "d018fecb-f108-43c0-92ae-2415745871f6",
+      "registration": false,
+      "title": "Salon du livre de la Catho",
+      "town": "Lille",
+      "type": "Salon",
+      "venue": "Université catholique de Lille"
+    },
+    "d04e32a8-1f92-4068-bf73-d17e672950aa": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-10-17",
+      "description": "Bonjour, je vous donne à nouveau rendez-vous à la Bouquinerie du Douaisis, 7 rue Gambetta à Douai, pour une séance de dédicaces de 15h à 18h samedi prochain. \n\nEn espérant vous voir nombreuses et nombreux pour mon livre \"La vie (sexuelle) des Cécile\" , que vous pouvez trouver sur Amazon ou  la boutique en ligne Ecrins d'Eros. \n\nLucas Heller",
+      "end": "2026-10-17",
+      "id": "d04e32a8-1f92-4068-bf73-d17e672950aa",
+      "point": [
+        50.3785,
+        3.1004
+      ],
+      "registration": false,
+      "title": "Dédicace",
+      "town": "Douai",
+      "type": "Dédicace"
+    },
+    "d0830d75-027f-4d18-b2c0-d4c28ffd1c00": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2027-05-22",
+      "description": "Festival de bande dessinée. Éditions Le Lombard annoncent deux auteurs, L’Homme Étoilé et Matz, les 22 et 23 mai. Deux sites habituels sont indiqués par l’organisateur ; règles et horaires 2027 restent à préciser.\n\nLieu : Centre culturel Les Écraignes, 6 rue Albert Ier, Villers-lès-Nancy ; parc et château Madame de Graffigny en face",
+      "end": "2027-05-23",
+      "id": "d0830d75-027f-4d18-b2c0-d4c28ffd1c00",
+      "point": [
+        48.670355,
+        6.146862
+      ],
+      "registration": false,
+      "title": "Villers BD – 15e édition",
+      "town": "Villers-lès-Nancy",
+      "type": "Festival",
+      "venue": "Centre culturel Les Écraignes, 6 rue Albert Ier, Villers-lès-Nancy ; parc et château Madame de Graffigny en face"
+    },
+    "d0bf6634-9f6a-4902-abe6-93a93ec317a8": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2027-05-19",
+      "description": "Lectures et performances de quatre autrices sur la poésie du quotidien, avec les éditions Gros Textes et Les Bonnes feuilles. Soirée de fin de saison en partenariat avec le Marché de la Poésie de Paris.\n\nTarif : Entrée libre\n\nAccessibilité : Accès PMR au 2 rue de la Biscuiterie (lieu)\n\nLieu : Le Lieu Unique, quai Ferdinand-Favre, Nantes (accès PMR : 2 rue de la Biscuiterie)\n\nHoraire annoncé : 19:30",
+      "end": "2027-05-19",
+      "id": "d0bf6634-9f6a-4902-abe6-93a93ec317a8",
+      "point": [
+        47.2153,
+        -1.544966
+      ],
+      "practical": "Entrée libre · Accès PMR au 2 rue de la Biscuiterie (lieu)",
+      "registration": false,
+      "time": "19:30",
+      "title": "Périphérie du marché – Clara Lamaze, Claire Médard, Sophie Braganti et Suzanne Louis",
+      "town": "Nantes",
+      "type": "Autre",
+      "venue": "Le Lieu Unique, quai Ferdinand-Favre, Nantes (accès PMR : 2 rue de la Biscuiterie)"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

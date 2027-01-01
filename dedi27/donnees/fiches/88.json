@@ -1,0 +1,104 @@
+{
+  "events": {
+    "88191139-bceb-450a-99b8-a91e193d9b38": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-04",
+      "description": "Rencontre et débat avec Christine Montalbetti autour de Riccardo ou l’exil, à l’occasion de sa parution chez P.O.L.\n\nLieu : Librairie La 25e Heure, 8 place du Général Beuret, 75015 Paris\n\nHoraire annoncé : 19:00",
+      "end": "2027-02-04",
+      "id": "88191139-bceb-450a-99b8-a91e193d9b38",
+      "point": [
+        48.841783,
+        2.302825
+      ],
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre avec Christine Montalbetti – Riccardo ou l’exil",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie La 25e Heure, 8 place du Général Beuret, 75015 Paris"
+    },
+    "88206313-9de1-4656-abbe-08f3d0ce2dad": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-09-19",
+      "description": "La 20e édition annonce des auteurs de BD et de littérature jeunesse et des animations pour les enfants. Programme définitif à venir.\n\nLieu : Salle omnisports du Devès, 11 chemin du Devès Ouest, 69360 Ternay\n\nHoraire annoncé : 09:30–18:00\n\nEntrée gratuite annoncée dans la fiche 2027 mise à jour par l’organisation.",
+      "end": "2027-09-19",
+      "id": "88206313-9de1-4656-abbe-08f3d0ce2dad",
+      "point": [
+        45.601664,
+        4.802718
+      ],
+      "practical": "Entrée gratuite annoncée dans la fiche 2027 mise à jour par l’organisation.",
+      "registration": false,
+      "time": "09:30–18:00",
+      "title": "20e Festival BD Ternay",
+      "town": "Ternay",
+      "type": "Festival",
+      "venue": "Salle omnisports du Devès, 11 chemin du Devès Ouest, 69360 Ternay"
+    },
+    "8883c4f6-e332-48ab-8b12-7bc7e17f329e": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-11-26",
+      "description": "Victor Dumiot présente « Lola va mourir », jeudi 26 novembre 2026 à la librairie La Litote, 14 avenue Joseph-Fitte, 65500 Vic-en-Bigorre. L’agenda de l’éditeur orthographie « La Lilote » ; la librairie existante vérifiée est « La Litote ». Horaire non indiqué.\n\nCrédit photographique : Librairie Mollat — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), source originale : https://commons.wikimedia.org/wiki/File:Victor_Dumiot_in_the_video_%27Victor_Dumiot_-_Acide%27.png. Capture d'une vidéo de la librairie Mollat présentant Victor Dumiot, sans rapport photographique direct avec les séances de 2026. Fichier non recadré ni modifié.",
+      "end": "2026-11-26",
+      "id": "8883c4f6-e332-48ab-8b12-7bc7e17f329e",
+      "point": [
+        43.3839419,
+        0.0552863
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace de Victor Dumiot – Librairie La Litote",
+      "town": "Vic-en-Bigorre",
+      "type": "Dédicace"
+    },
+    "888bda8f-fc1e-4b86-ad58-06f324130780": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-09-19",
+      "description": "1 dessinateur BD en dédicace",
+      "end": "2026-09-19",
+      "id": "888bda8f-fc1e-4b86-ad58-06f324130780",
+      "point": [
+        44.3859,
+        2.7088
+      ],
+      "registration": false,
+      "title": "Rencontres et dédicaces BD",
+      "town": "Montrozier",
+      "type": "Dédicace"
+    },
+    "88a188fb-657c-443c-abff-b90ccd34fde8": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-30",
+      "description": "Rencontre et dédicace avec Sébastien Lapaque autour de Le rappel des oiseaux. Début 18:30 ; fin annoncée 20:30.\n\nLieu : Librairie Les Pêcheurs d’étoiles\n\nHoraire annoncé : 18:30",
+      "end": "2027-01-30",
+      "id": "88a188fb-657c-443c-abff-b90ccd34fde8",
+      "registration": false,
+      "time": "18:30",
+      "title": "Rencontre et dédicace avec Sébastien Lapaque – Le rappel des oiseaux",
+      "town": "Fontenay-aux-Roses",
+      "type": "Autre",
+      "venue": "Librairie Les Pêcheurs d’étoiles"
+    },
+    "88b75bbf-1fc4-4301-b932-8a2f40d8bcec": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-12",
+      "description": "Rencontre et dédicace avec Stéphane His pour la parution de La fin du feu, aux éditions La Butineuse. Inscription proposée par l'organisateur sur Eventbrite : https://www.eventbrite.fr/e/rencontre-et-dedicace-avec-stephane-his-tickets-2003665113291\n\nDate : 12/11/2026 ; horaire annoncé : 19 h à 21 h.\nLieu : Ici Librairie, 25 boulevard Poissonnière, 75002 Paris.\nIllustration d'ambiance générique (pas une affiche officielle), photographie Caleb Woods, licence Unsplash.",
+      "end": "2026-11-12",
+      "id": "88b75bbf-1fc4-4301-b932-8a2f40d8bcec",
+      "point": [
+        48.8711917,
+        2.3438479
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Stéphane His — La fin du feu",
+      "town": "Paris",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

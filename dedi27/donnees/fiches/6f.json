@@ -1,0 +1,74 @@
+{
+  "events": {
+    "6f0602ef-c631-4373-b75a-7cbe2a133b84": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2027-01-08",
+      "description": "Rencontre et dédicace avec Lisa Gardner. Réservation d’un créneau indispensable : 16 h–17 h rencontre et dédicace ; 17 h–18 h et 18 h–19 h dédicace seule. Respecter le créneau choisi.\n\nLieu : Hall du Livre, 53-55 rue Saint-Dizier, 54000 Nancy\n\nHoraire annoncé : 16:00",
+      "end": "2027-01-08",
+      "id": "6f0602ef-c631-4373-b75a-7cbe2a133b84",
+      "point": [
+        48.690172,
+        6.183066
+      ],
+      "registration": false,
+      "time": "16:00",
+      "title": "Dédicace de Lisa Gardner",
+      "town": "Nancy",
+      "type": "Dédicace",
+      "venue": "Hall du Livre, 53-55 rue Saint-Dizier"
+    },
+    "6f348a48-adcc-4c4c-b6b2-1cd7aba70c13": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-01-08",
+      "description": "Rencontre et dédicace avec Johana Gustawsson autour de son roman Les Ombres de Lidingö. Horaire non annoncé par l’éditeur.\n\nLieu : Librairie Les Furtifs, 3 rue de la République, 13400 Aubagne",
+      "end": "2027-01-08",
+      "id": "6f348a48-adcc-4c4c-b6b2-1cd7aba70c13",
+      "point": [
+        43.292642,
+        5.567911
+      ],
+      "registration": false,
+      "title": "Dédicace de Johana Gustawsson",
+      "town": "Aubagne",
+      "type": "Dédicace",
+      "venue": "Librairie Les Furtifs, 3 rue de la République, 13400 Aubagne"
+    },
+    "6f5b1dc4-04e7-49cb-bdee-51c24db5087f": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-29",
+      "description": "Rencontre avec Barbara Glowczewski dans le cycle Les Sommitées, à 19 h 30.\n\nLieu : Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-29",
+      "id": "6f5b1dc4-04e7-49cb-bdee-51c24db5087f",
+      "point": [
+        48.855284,
+        2.39962
+      ],
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre avec Barbara Glowczewski",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris"
+    },
+    "6fae9861-1d63-46c1-b417-b1612f0e5aac": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-11-29",
+      "description": "3e édition du salon du livre « Saint Antoine sur Livres », dimanche 29 novembre 2026 de 10 h à 18 h au foyer rural (salle des fêtes), place du 19 Mars 1945, rue de Verdun, 33660 Saint-Antoine-sur-l'Isle (Gironde). Entrée gratuite pour tous les publics. Plus de 27 auteurs annoncés, invité d'honneur : William Théviot. Animation : Inès Orchani. Deux librairies présentes : Bulles et Brioches (Libourne) et L'Atypique (Montpon-Ménestérol). Tombola, restauration et buvette prévues. Parmi les auteurs indiqués sur l'affiche : Georges Barax, Guylaine Bisson, Anaël Calmel-Train, Fabrice Castanet, Delphine Ducourneau, Georges Fayad, Noémie Floissac, Patrick Gelos, Edith Jacquemot, Olivier Lastère, Michel Moyrand, Cédric Pardon, Christophe Petit, Gérard Sansey et Hervé Staal. La liste complète est à vérifier avant transcription exhaustive.",
+      "end": "2026-11-29",
+      "id": "6fae9861-1d63-46c1-b417-b1612f0e5aac",
+      "point": [
+        45.0268,
+        0.0386
+      ],
+      "registration": false,
+      "title": "Saint Antoine sur livres",
+      "town": "Saint-Antoine-sur-l'Isle",
+      "type": "Salon"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

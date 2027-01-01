@@ -1,0 +1,152 @@
+{
+  "events": {
+    "e7052295-d270-434a-9fee-9c08c199f006": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-25",
+      "description": "Rendez-vous incontournable pour celles et ceux qui aiment les livres, le festival du livre de Carhaix est un événement unique en Bretagne. Il permet en effet, le temps d’un week-end, de rassembler une large majorité des maisons d’édition du pays, (environ une centaine) qu’elles éditent en langue française ou en breton. Près de 300 auteurs, des plus connus aux anonymes, sont présents sur les différents stands. Chaque année, des éditeurs calent la sortie de leurs principaux ouvrages sur la date du festival faisant de Carhaix le lieu de la rentrée littéraire en Bretagne. Il a accueilli en 2025 10 000 visiteurs.\n\nAprès avoir ouvert, ces dernières années, ses portes et ses fenêtres sur l’Ecosse, la Catalogne, la Corse, la Kabylie… le festival aura pour thème cette année le sport, et sera présid",
+      "end": "2026-10-25",
+      "id": "e7052295-d270-434a-9fee-9c08c199f006",
+      "point": [
+        48.2708,
+        -3.5654
+      ],
+      "registration": false,
+      "title": "Festival du Livre en Bretagne",
+      "town": "Carhaix-Plouguer",
+      "type": "Festival"
+    },
+    "e71f348b-b7d8-465d-b899-3b1f3d6cb022": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2027-04-03",
+      "description": "Salon généraliste du livre, du disque et du jeu les 3 et 4 avril 2027. Auteurs, illustrateurs, éditeurs, disquaires et acteurs du jeu. L’organisateur propose les inscriptions exposants en ligne, nominatives pour les auteurs et illustrateurs ; disponibilité selon catégorie.\n\nLieu : Château de Dormans, avenue des Victoires, 51700 Dormans\n\nHoraires relayés : 10 h–18 h les deux jours (relais, à confirmer).",
+      "end": "2027-04-04",
+      "id": "e71f348b-b7d8-465d-b899-3b1f3d6cb022",
+      "practical": "Formulaire exposants officiel; disponibilité à vérifier, statut COMPLET affiché pour un type",
+      "registration": false,
+      "title": "Les Carottes se livrent en Dormans – 7e salon du livre, du disque et du jeu",
+      "town": "Dormans",
+      "type": "Salon",
+      "venue": "Château de Dormans, avenue des Victoires, 51700 Dormans"
+    },
+    "e721bbe0-2904-47dc-b336-1006f1d9f20c": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-02-11",
+      "description": "Rencontre et dédicace avec Sébastien Lapaque autour de Le rappel des oiseaux. Début 18:30 ; fin annoncée 20:30.\n\nLieu : Librairie La Procure\n\nHoraire annoncé : 18:30",
+      "end": "2027-02-11",
+      "id": "e721bbe0-2904-47dc-b336-1006f1d9f20c",
+      "registration": false,
+      "time": "18:30",
+      "title": "Rencontre et dédicace avec Sébastien Lapaque – Le rappel des oiseaux",
+      "town": "Lyon",
+      "type": "Autre",
+      "venue": "Librairie La Procure"
+    },
+    "e75edc5a-b87f-4bdb-a1a6-66382a610848": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-10-09",
+      "description": "L’événement est aujourd’hui l’un des rendez-vous les plus identifiés de la littérature africaine en France. Pourtant, son histoire a commencé de manière beaucoup plus modeste. Lancé en 2016 par Ide Rosine Deumaga, écrivaine et médiatrice culturelle camerounaise installée à Nantes, le festival est né d’une ambition simple : offrir aux auteurs africains et afrodescendants un espace de visibilité, de dialogue et de rencontre avec le public français. À une époque où les manifestations consacrées exclusivement aux littératures africaines étaient encore peu nombreuses, cette initiative apparaissait presque comme un pari.",
+      "end": "2026-10-11",
+      "id": "e75edc5a-b87f-4bdb-a1a6-66382a610848",
+      "point": [
+        47.2382,
+        -1.5603
+      ],
+      "registration": false,
+      "title": "Le Festival des littératures africaines de Nantes prêt à emballer le public",
+      "town": "Nantes",
+      "type": "Festival"
+    },
+    "e7ab324d-866c-444d-9d5c-48d43fa55180": {
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "date": "2027-01-15",
+      "description": "Dédicace de Gaspard Yvan pour Le Lien, de 15 h 30 à 19 h. Achat d’un album et inscription par e-mail auprès de la librairie requis ; heure de passage communiquée en retour.\n\nLieu : Skull BD, chaussée de Waterloo 336, 1060 Bruxelles\n\nHoraire annoncé : 15:30",
+      "end": "2027-01-15",
+      "id": "e7ab324d-866c-444d-9d5c-48d43fa55180",
+      "point": [
+        50.8244012917836,
+        4.35050233884199
+      ],
+      "practical": "Achat d’un album et inscription obligatoire par e-mail",
+      "registration": false,
+      "time": "15:30",
+      "title": "Dédicace de Gaspard Yvan – Le Lien",
+      "town": "Bruxelles",
+      "type": "Dédicace",
+      "venue": "Skull BD, 336 chaussée de Waterloo, 1060 Saint-Gilles (Bruxelles)"
+    },
+    "e7b8647f-c99e-4146-aad6-f14da4bd2da9": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-06-13",
+      "description": "Le seizième Salon du Livre et de la BD d’Ile-de-France aura lieu les samedi 13 et dimanche 14 juin 2026 à Mennecy.\n\nAu fil des années, grâce au travail des organisateurs, au soutien sans faille de la municipalité et à l’implication croissante des auteurs, le Salon a gagné ses lettres de noblesse et s’est installé durablement dans le paysage littéraire régional.\nLe Salon sera présidé par Pierre Perret. Présence de Thierry Beccaro, Danielle Gilbert, Douchka, Philippe Risoli, Frédéric Zeitoun, Dominique Grandfils, Jean-François Pré...",
+      "end": "2026-06-14",
+      "id": "e7b8647f-c99e-4146-aad6-f14da4bd2da9",
+      "point": [
+        48.560075,
+        2.435966
+      ],
+      "registration": false,
+      "title": "Salon du Livre d'Ile de France",
+      "town": "Mennecy",
+      "type": "Salon"
+    },
+    "e7c19b70-2b01-49fd-b720-f7aed2f5f059": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-07-21",
+      "description": "Le salon du livre de Pornic est un événement incontournable pour les amoureux de la littérature.\nPourquoi venir ?\nRencontrer des auteurs et autrices de talent. Le salon réunit chaque année des auteurs et autrices de tous horizons. Vous aurez l'occasion de les rencontrer, d'échanger avec eux sur leurs œuvres et de faire dédicacer vos livres préférés.\nDécouvrir de nouveaux livres et de nouvelles idées. Le salon est l'occasion idéale pour découvrir de nouveaux genres littéraires et de nouvelles maisons d'édition. Vous pourrez également assister à des conférences, des ateliers et des animations autour du livre. Alors, n'hésitez pas à venir au salon du livre de Pornic ! Vous y passerez un moment enrichissant et inoubliable.\nProfiter d'une ambiance festive pour petits et grands. Sur place, des animations, des jeux, des livres à gagner et des rencontres sont organisés !",
+      "end": "2026-07-23",
+      "id": "e7c19b70-2b01-49fd-b720-f7aed2f5f059",
+      "point": [
+        47.1302,
+        -2.0569
+      ],
+      "registration": false,
+      "title": "Salon du livre de Pornic",
+      "town": "Pornic",
+      "type": "Salon"
+    },
+    "e7cfe553-11b1-4e34-a87b-0e2498f36659": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-04-02",
+      "description": "Salon des littératures africaines et afro-descendantes, sur le thème « Repenser les frontières ». Le Bénin est invité d’honneur. Rencontres, conférences et échanges autour du livre ; accès gratuit. Le site officiel confirme les 2, 3 et 4 avril 2027, alors qu’un dossier de subvention de novembre mentionnait auparavant les 26–28 mars.\n\nLieu : Halle des Blancs Manteaux, 48 rue Vieille du Temple, 75004 Paris",
+      "end": "2027-04-04",
+      "id": "e7cfe553-11b1-4e34-a87b-0e2498f36659",
+      "point": [
+        48.858261,
+        2.358392
+      ],
+      "practical": "Accès salon et conférences gratuit",
+      "registration": false,
+      "title": "Salon du Livre Africain de Paris – 6e édition",
+      "town": "Paris",
+      "type": "Salon",
+      "venue": "Halle des Blancs Manteaux, 48 rue Vieille du Temple, 75004 Paris"
+    },
+    "e7dbbaaa-69dc-44ec-8d49-ae051edc6799": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-13",
+      "description": "Rencontre avec Alexandre Jardin autour de La Nuit des héros.\n\nLieu : Librairie Fontaine Haussmann, 50 rue de Laborde, 75008 Paris\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-13",
+      "id": "e7dbbaaa-69dc-44ec-8d49-ae051edc6799",
+      "point": [
+        48.875443,
+        2.316091
+      ],
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre avec Alexandre Jardin – La Nuit des héros",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Fontaine Haussmann, 50 rue de Laborde, 75008 Paris"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

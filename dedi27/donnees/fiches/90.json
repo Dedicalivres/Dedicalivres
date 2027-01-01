@@ -1,0 +1,100 @@
+{
+  "events": {
+    "901223bf-bcbd-4f98-9818-52ac7cc5772c": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-01-27",
+      "description": "Rencontre avec Alexandre Jardin autour de La Nuit des héros.\n\nLieu : Librairie Autour d’un Livre, 17 rue Jean Jaurès, 06400 Cannes",
+      "end": "2027-01-27",
+      "id": "901223bf-bcbd-4f98-9818-52ac7cc5772c",
+      "point": [
+        43.553578,
+        7.023721
+      ],
+      "registration": false,
+      "title": "Rencontre avec Alexandre Jardin – La Nuit des héros",
+      "town": "Cannes",
+      "type": "Autre",
+      "venue": "Librairie Autour d’un Livre, 17 rue Jean Jaurès, 06400 Cannes"
+    },
+    "90467c01-32c2-4c0b-acd3-e5af13497f5d": {
+      "area": "Corse",
+      "country": "FR",
+      "date": "2026-07-25",
+      "description": "Corsicapolar est le Festival du polar corse et méditerranéen, un événement annuel qui réunit auteurs corses, continentaux et méditerranéens à Ajaccio pour des dédicaces, rencontres, débats et animations autour du roman noir. La 20e édition est prévue fin juillet/début août 2026 place Foch et au cinéma Ellipse, avec environ 25-30 auteurs et musiques corses en soirée.",
+      "end": "2026-08-01",
+      "id": "90467c01-32c2-4c0b-acd3-e5af13497f5d",
+      "point": [
+        41.9228,
+        8.7058
+      ],
+      "registration": false,
+      "title": "Festival du Polar corse et méditerranéen à Ajaccio",
+      "town": "Ajaccio",
+      "type": "Festival"
+    },
+    "904b07bb-8715-49aa-bef2-5290ece68139": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Festival Passion Romance, les samedi 14 et dimanche 15 novembre 2026 au Château de Gondole, rue de Gondole, 63670 Le Cendre. Samedi 10h–18h ; dimanche 10h–16h30. Rencontres et dédicaces avec environ 100 auteurs, maisons d’édition et exposants, conférences, librairie et ateliers autour de la romance. Entrée gratuite avec billet à réserver obligatoirement : https://www.helloasso.com/associations/passion-romance/evenements/billet-d-entree . Certaines activités nécessitent une réservation payante ; soirée « Love, Games & Drama » le samedi à 19h30 (billet séparé). La date du 13 novembre correspond à l’installation des stands, pas à l’ouverture au public. Affiche et annonce : https://www.lecendre.fr/tout-lagenda/227-festival-passion-romance-5/2026-11-14-16-37",
+      "end": "2026-11-15",
+      "id": "904b07bb-8715-49aa-bef2-5290ece68139",
+      "point": [
+        45.717312,
+        3.194224
+      ],
+      "registration": false,
+      "title": "Festival Passion Romance — 2026 au Cendre",
+      "town": "Le Cendre",
+      "type": "Festival"
+    },
+    "90bddf2a-8a9c-421a-9225-08d59436ce9f": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-07-29",
+      "description": "Dédicace avec Céline Ghys à l'occasion de la sortie de son roman \"Jules Verne et le secret de la Tour Eiffel\" - Gratuit",
+      "end": "2026-07-29",
+      "id": "90bddf2a-8a9c-421a-9225-08d59436ce9f",
+      "point": [
+        50.052,
+        1.3759
+      ],
+      "registration": false,
+      "title": "Dédicace de Céline Ghys",
+      "town": "Le Tréport",
+      "type": "Dédicace"
+    },
+    "90e1643b-3df5-4f6f-ae9e-8f52fdd56f66": {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-05",
+      "description": "Présentation du premier roman Tuer le vieux (Flammarion). Dédicace en accès libre de 17 h 30 à 18 h, rencontre de 18 h à 19 h avec inscription conseillée. Source complémentaire : https://www.lorientbretagnesudtourisme.fr/fr/fiche/rencontre-dedicace-avec-daria-marx-lorient_TFOY935179039923/. Lieu : Librairie Au vent des mots, 7 rue du Port, 56100 Lorient. Source : https://www.lorient-agglo.bzh/index.php?L=2&cHash=59552449d0386bc135197e56be06e471&id=254&tx_news_pi1%5Bnews%5D=239306. À REVOIR — Visuel et droits à confirmer. Ne pas publier sans résolution des réserves. ILLUSTRATION DE REMPLACEMENT — Tuer le vieux — Daria Marx, Flammarion. ISBN/EAN : 9782080158789. Source : Bibliothèque nationale de France (BnF), service Couvertures du Catalogue général. Date de récupération : 30/11/2026. Image JPEG 797 × 1240 px, fichier transmis par l’administrateur et contrôle visuel effectué : titre et auteur conformes. Conditions de réutilisation : https://api.bnf.fr/fr/api-service-couvertures-du-catalogue-general. Le visuel représente le livre, pas l’affiche du rendez-vous. Couverture BnF transférée vers R2 le 30/11/2026 (rapport du service d’envoi : succès). Source et date de récupération conservées. Les réserves non liées au visuel demeurent ; ne pas soumettre avant contrôle des conditions pratiques et de l’affichage. Transfert R2 : JPEG optimisé via sips, cible maximale 1000 px et qualité 80, rapport local du 30/11/2026. Vérifier le rendu R2 dans ADMIN. Les autres réserves et la validation humaine restent obligatoires.\nFiche candidate issue de la veille Dédicalivres.\nSource à vérifier : https://www.lorient-agglo.bzh/index.php?L=2&cHash=59552449d0386bc135197e56be06e471&id=254&tx_news_pi1%5Bnews%5D=239306\nÀ compléter et relire avant validation.",
+      "end": "2026-12-05",
+      "id": "90e1643b-3df5-4f6f-ae9e-8f52fdd56f66",
+      "point": [
+        47.747874,
+        -3.362528
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Daria Marx — Tuer le vieux",
+      "town": "Lorient",
+      "type": "Dédicace"
+    },
+    "90f1166f-42ab-4f48-8e81-654311cf654f": {
+      "id": "90f1166f-42ab-4f48-8e81-654311cf654f",
+      "title": "Vernissage et dédicace Vincent Pianina — Les règles du jeu",
+      "type": "Dédicace",
+      "area": "Occitanie",
+      "country": "FR",
+      "town": "Toulouse",
+      "date": "2027-01-27",
+      "end": "2027-01-27",
+      "description": "Séance de dédicace annoncée. Début annoncé à 17 h 00. Vernissage et dédicace, gratuit sans réservation dans la limite des places disponibles.\n\nLieu : Centre culturel Bonnefoy, 4 rue du Faubourg Bonnefoy, 31500 Toulouse\n\nHoraire annoncé : 17:00",
+      "registration": false,
+      "venue": "Centre culturel Bonnefoy, 4 rue du Faubourg Bonnefoy, 31500 Toulouse",
+      "time": "17:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

@@ -1,0 +1,228 @@
+{
+  "events": [
+    {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-04",
+      "description": "Rencontre-dédicace avec Giuliano da Empoli autour de son roman Le Fondateur (Gallimard), à la librairie Gallimard, 15 boulevard Raspail, Paris. Début à 19 h, fin non précisée. Réservation : https://www.eventbrite.fr/e/billets-giuliano-da-empoli-presente-le-fondateur-2005374812046. Photographie : © Francesca Mantovani.",
+      "end": "2026-12-04",
+      "id": "fbcb60d0-9fc6-405c-8fef-6c8180626cbe",
+      "point": [
+        48.854434,
+        2.326215
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Giuliano da Empoli — Le Fondateur",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-12-04",
+      "description": "Festival de romance et de romantasy au Palais Brongniart, 16 place de la Bourse. Au programme : dédicaces, ateliers et rencontres avec des autrices. Vendredi de 14 h à 20 h, samedi de 10 h à 18 h et dimanche de 10 h à 17 h. Entrée payante et réservation pour certaines activités.",
+      "end": "2026-12-06",
+      "id": "deff2fce-d0d0-4b92-a307-5b6e47010ae2",
+      "point": [
+        48.869312,
+        2.340737
+      ],
+      "registration": false,
+      "title": "Salon Love After Reading — Paris 2026",
+      "town": "Paris",
+      "type": "Salon"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-12-04",
+      "description": "Salon de la bande dessinée à la Halle des Blancs-Manteaux, 48 rue Vieille-du-Temple. Dédicaces, conférences et ateliers. Vendredi de 16 h à 20 h ; samedi et dimanche de 11 h à 19 h. Entrée gratuite ; badge requis pour certaines activités.",
+      "end": "2026-12-06",
+      "id": "da89d42c-9c3f-4b7d-aa7f-1e1cee52bc9c",
+      "point": [
+        48.858261,
+        2.358392
+      ],
+      "registration": false,
+      "title": "SoBD 2026 — Salon de la bande dessinée au cœur de Paris",
+      "town": "Paris",
+      "type": "Salon"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-12-04",
+      "description": "Dédicace de Sylvain Bordesoules autour de « Nycthémère », vendredi 4 décembre 2026 de 16 h 30 à 19 h 30 à la librairie La Rubrique à Bulles, 110 boulevard Richard-Lenoir, 75011 Paris.\n\nCrédit photographique : Gérald Garitan — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), source originale : https://commons.wikimedia.org/wiki/File:Sylvain_bordesoules_LSlaP_1508268.jpg. Photographie d'auteur d'archive, ne représente pas la dédicace annoncée. Fichier non recadré ni modifié.",
+      "end": "2026-12-04",
+      "id": "c7ac6adf-af34-47d8-b37a-db786a5ae35d",
+      "point": [
+        48.8640932,
+        2.3713739
+      ],
+      "registration": false,
+      "title": "Dédicace de Sylvain Bordesoules – La Rubrique à Bulles",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-12-04",
+      "description": "Manuscrits, livres anciens, estampes, gravures et reliures au Carreau du Temple, 4 rue Eugène-Spuller. Vendredi et samedi de 11 h à 20 h ; dimanche de 11 h à 18 h. Entrée payante.",
+      "end": "2026-12-06",
+      "id": "c5863e1a-b1f7-4293-b2cf-796e1d8b714d",
+      "point": [
+        48.864479,
+        2.362067
+      ],
+      "registration": false,
+      "title": "Salon international du Livre rare et des Arts graphiques 2026",
+      "town": "Paris",
+      "type": "Salon"
+    },
+    {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-12-04",
+      "description": "L’association des Auteurs du Pays de Retz réunit des auteurs locaux à la salle de la Marine, rue de la Marine. Romans, jeunesse, histoire et ateliers. Entrée libre ; le dimanche, le salon ferme à 17 h 30.",
+      "end": "2026-12-06",
+      "id": "5e454288-75f3-414b-93ee-f87cf049d995",
+      "point": [
+        47.115429,
+        -2.10185
+      ],
+      "registration": false,
+      "title": "Salon du livre de Noël de Pornic — 2026",
+      "town": "Pornic",
+      "type": "Salon"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-12-04",
+      "description": "Rencontres et ateliers autour de la littérature générale, de la BD, du manga et de la jeunesse, sous la présidence d’honneur de Charles Pépin. Entrée libre. Deux lieux voisins : l’hôtel de ville et l’espace Landowski, avenue André-Morizet.",
+      "end": "2026-12-06",
+      "id": "357e39e1-6a5b-4580-9d47-b5e8b2ca793a",
+      "point": [
+        48.83613,
+        2.2394621
+      ],
+      "registration": false,
+      "title": "Salon du livre de Boulogne-Billancourt 2026",
+      "town": "Boulogne-Billancourt",
+      "type": "Salon"
+    },
+    {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-04",
+      "description": "Rencontre avec Salomé Saqué autour de son livre C’est dans votre tête, publié chez Payot, consacré à la prise en compte de la douleur des femmes. Rendez-vous à la Station Ausone (8 rue de la Vieille Tour, Bordeaux), de 18 h à 19 h 30. Entrée libre et gratuite, selon les places disponibles. Crédit du visuel annoncé : Emma Briski.",
+      "end": "2026-12-04",
+      "id": "1a0e8e2d-8e67-4e06-8369-e3079b6599cf",
+      "point": [
+        44.841346,
+        -0.579448
+      ],
+      "registration": false,
+      "title": "Rencontre avec Salomé Saqué — C’est dans votre tête",
+      "town": "Bordeaux",
+      "type": "Autre"
+    },
+    {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-03",
+      "description": "Dédicace d’Olivia Ruiz autour de ¡ Vamos ! (JC Lattès), à la librairie Delamain, 155 rue Saint-Honoré, Paris. Début à 19 h, fin non précisée. Réservation : https://www.eventbrite.fr/e/billets-dedicace-de-noel-avec-olivia-ruiz-2005506336439. Photographie : © Marie Rouge.",
+      "end": "2026-12-03",
+      "id": "64f87590-fde2-4782-b012-ebb19f477e21",
+      "point": [
+        48.862935,
+        2.336038
+      ],
+      "registration": false,
+      "title": "Dédicace de Noël avec Olivia Ruiz — ¡ Vamos !",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-03",
+      "description": "Rencontre avec Agathe Portail, animée par Julie Sigougneau (Le Pavé dans la Marge), suivie d’une vente-dédicace. Bibliothèque du Haillan, 30 rue de Los Héros, de 18 h 30 à 20 h 30. Entrée libre, public adulte ; accessibilité moteur et visuel annoncée. Renseignements : 05 57 93 11 31. Photographie : @Amelie_Carles.",
+      "end": "2026-12-03",
+      "id": "5472e9da-e3ba-4202-b35a-465fe6a88292",
+      "point": [
+        44.873901,
+        -0.675935
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Agathe Portail",
+      "town": "Le Haillan",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-12-02",
+      "description": "Une conférence exclusive où Sylvain Tesson vous partagera sa vision du voyage, de la liberté et vous présentera son dernier livre « Les piliers de la mer », édité aux éditions Albin Michel.",
+      "end": "2026-12-02",
+      "id": "da8992a2-31c0-4a3d-b606-c6a0cb07d0c7",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "Sylvain Tesson - Conférence-Rencontre littéraire autour de son œuvre « Les piliers de la mer »",
+      "town": "Mérignac",
+      "type": "Dédicace"
+    },
+    {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-02",
+      "description": "Rencontre-dédicace avec Colombe Schneck autour de son livre Écrire le roman de sa famille (Denoël). Librairie Gallimard, 15 boulevard Raspail, Paris. Début à 19 h, fin non précisée. Réservation : https://www.eventbrite.fr/e/billets-colombe-schneck-presente-ecrire-le-roman-de-sa-famille-2005370781992. Photographie : © Jean-François Paga.",
+      "end": "2026-12-02",
+      "id": "66b10023-5278-4455-abf9-020d5cf36618",
+      "point": [
+        48.854434,
+        2.326215
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Colombe Schneck — Écrire le roman de sa famille",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-02",
+      "description": "Dédicace de Philippe Aymond pour la bande dessinée Sur les traces de Billy the Kid (Glénat), à la librairie Le Failler, 8–14 rue Saint-Georges, Rennes. Horaire et modalités non précisés. Illustration : couverture du livre (ISBN 9782344056141) issue du service Couvertures du Catalogue général de la BnF, récupérée le 30 novembre 2026 : https://api.bnf.fr/fr/api-service-couvertures-du-catalogue-general. Il ne s’agit pas de l’affiche de l’événement.",
+      "end": "2026-12-02",
+      "id": "383d8251-7f0e-441c-a019-a087a18d115d",
+      "point": [
+        48.111713,
+        -1.677034
+      ],
+      "registration": false,
+      "title": "Dédicace de Philippe Aymond — Sur les traces de Billy the Kid",
+      "town": "Rennes",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-12-01",
+      "description": "Autour de son roman \"La maison vide\", Ed. de Minuit\n\nCrédit visuel : Pymouss — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Source : https://commons.wikimedia.org/wiki/File:FIG_2014_-_Laurent_Mauvignier_02.jpg. Laurent Mauvignier au Festival international de géographie à Saint-Dié-des-Vosges, le 5 octobre 2014. Portrait documentaire d’archive, ne représentant pas la rencontre annoncée. Miniature de 500 pixels fournie par Wikimedia ; aucun recadrage ni retouche par Dédicalivres.",
+      "end": "2026-12-01",
+      "id": "aef8412e-2300-4ae6-8536-21eb2ba83d65",
+      "point": [
+        42.9701,
+        1.609
+      ],
+      "registration": false,
+      "title": "Rencontre littéraire avec Laurent Mauvignier - Les Passagers du livre",
+      "town": "Foix",
+      "type": "Dédicace"
+    }
+  ],
+  "next": null,
+  "period": "2026-12",
+  "schema": "dedi27.archives/1"
+}

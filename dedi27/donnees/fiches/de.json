@@ -1,0 +1,98 @@
+{
+  "events": {
+    "de0fe139-8ee8-4011-92f5-0b84e006e339": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-05-29",
+      "description": "Vendredi 29 mai, Concarneau, bar Le Bek (Brasserie de Bretagne), 18h30.\n\nJe vous convie à la soirée de lancement de mon nouveau livre, « La Nuit des Taille-Crayons », un recueil de nouvelles dans le même univers que « Performants ».\n\nAu programme :\n- JEU-CONCOURS pour tenter de remporter 1 exemplaire dédicacé ;\n- Scènes improvisées sur les thèmes du livre ;\n- Séance de dédicaces.\n\nLa Firterie Food Truck assurera la restauration.\n\nInformations sur l'ouvrage :\n- Format broché (couverture souple)\n- 192 pages\n- 17 €",
+      "end": "2026-05-29",
+      "id": "de0fe139-8ee8-4011-92f5-0b84e006e339",
+      "point": [
+        47.891735,
+        -3.896018
+      ],
+      "registration": false,
+      "title": "Soirée de lancement « La Nuit des Taille-Crayons »",
+      "town": "Concarneau",
+      "type": "Dédicace"
+    },
+    "de82b8fb-1959-46d8-bf37-0cb3a106a44c": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-08-05",
+      "description": "11e Nuit du livre à Bormes-les-Mimosas, le 5 août 2026 de 18 h à 23 h. Rencontres et dédicaces au cœur du village, place Gambetta, esplanade Saint-François et rue Carnot.",
+      "end": "2026-08-05",
+      "id": "de82b8fb-1959-46d8-bf37-0cb3a106a44c",
+      "registration": false,
+      "title": "La Nuit du livre - Site officiel de la ville de Bormes les Mimosas",
+      "town": "Bormes-les-Mimosas",
+      "type": "Salon"
+    },
+    "de97329f-1634-4e79-99c2-d46f94e0d465": {
+      "area": "Provence-Alpes-Côte d'Azur",
+      "country": "FR",
+      "date": "2027-01-14",
+      "description": "Entretien littéraire animé par Patrice Zehr, suivi de dédicaces selon l’éditeur. Entrée libre et gratuite ; accès PMR annoncé par la Ville de Nice. La ville confirme 18 h 30 ; l’éditeur indique 18 h, horaire à revérifier avant déplacement.\n\nLieu : Centre universitaire méditerranéen, 65 promenade des Anglais, 06000 Nice\n\nHoraire annoncé : 18:30",
+      "end": "2027-01-14",
+      "id": "de97329f-1634-4e79-99c2-d46f94e0d465",
+      "practical": "Tarif annoncé : Gratuit.",
+      "registration": false,
+      "time": "18:30",
+      "title": "Rencontre et dédicace avec Bernard Werber – Au bord du monde",
+      "town": "Nice",
+      "type": "Dédicace",
+      "venue": "Centre universitaire méditerranéen, 65 promenade des Anglais, 06000 Nice"
+    },
+    "dec9b37b-90e5-4263-92f2-30e5c111a98b": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-06-27",
+      "description": "ℰ́𝓋ℯ́𝓃ℯ𝓂ℯ𝓃𝓉 𝒹ℯ́𝒹𝒾𝒸𝒶𝒸ℯ 𝒶̀ 𝓁𝒶 𝓁𝒾𝒃𝓇𝒶𝒾𝓇𝒾ℯ/𝓈𝒶𝓁ℴ𝓃 𝒹ℯ 𝓉𝒽ℯ́ « ℒℯ 𝒱ℴ𝓁 𝒟𝓮𝓈 ℳℴ𝓉𝓈 » !\n\n🤎 La librairie/salon de thé « Le Vol des Mots » a le plaisir d’accueillir Justine Liam, à l’occasion de la sortie de son roman « Oxygène », publié chez Contre Dires.\n\n📚 Avec Oxygène, Justine Liam nous offre une romance intense et émouvante, où l’amour devient vital, les émotions prennent toute la place et les personnages nous touchent en plein cœur. Véritable coup de cœur pour de nombreuses lectrices, ce roman séduit par son atmosphère captivante, sa tension palpable et sa profondeur saisissante.\n\n🖋️ Authentique, passionnée et toujours ravie d’échanger avec ses lecteurs, Justine Liam sera présente pour partager les coulisses de son écriture, discuter de son univers et dédicacer ses exemplaires.\n\n🫖 Thés parfumés, douceurs maison et ambiance chaleureuse : tout est réuni pour une bel après-midi littéraire placée sous le signe de l’émotion, de la littérature et des belles rencontres.\n\n📍 Rendez-vous le samedi 27 juin, de 14h00 à 18h00\n54 rue Paul Machy, 59240 Dunkerque\nENTRÉE LIBRE\n\n#dedicace #hautsdefrance #romancebooks #romancecontemporaine #dunkerque",
+      "end": "2026-06-27",
+      "id": "dec9b37b-90e5-4263-92f2-30e5c111a98b",
+      "point": [
+        51.0183,
+        2.3431
+      ],
+      "registration": false,
+      "title": "Dédicace avec Justine Liam",
+      "town": "Dunkerque",
+      "type": "Dédicace"
+    },
+    "ded92031-3543-49d4-af39-28e8f7ed8b8c": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-03-13",
+      "description": "Festival de bande dessinée de l’association 9e AR’t’LES. L’entrée est gratuite, mais l’accès aux dédicaces nécessite l’achat d’au moins une BD chaque jour auprès du libraire sur place. L’organisateur envisage une ouverture le samedi matin sans dédicaces, à confirmer.\n\nLieu : Salle des fêtes, 2 boulevard des Lices, 13200 Arles\n\nHoraire annoncé : 14:00–18:00 samedi ; 10:00–12:00 et 14:00–18:00 dimanche",
+      "end": "2027-03-14",
+      "id": "ded92031-3543-49d4-af39-28e8f7ed8b8c",
+      "point": [
+        43.675526,
+        4.628753
+      ],
+      "registration": false,
+      "time": "14:00",
+      "title": "La BD se livre à Arles – 7e édition",
+      "town": "Arles",
+      "type": "Festival",
+      "venue": "Salle des fêtes, 2 boulevard des Lices, 13200 Arles"
+    },
+    "deff2fce-d0d0-4b92-a307-5b6e47010ae2": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-12-04",
+      "description": "Festival de romance et de romantasy au Palais Brongniart, 16 place de la Bourse. Au programme : dédicaces, ateliers et rencontres avec des autrices. Vendredi de 14 h à 20 h, samedi de 10 h à 18 h et dimanche de 10 h à 17 h. Entrée payante et réservation pour certaines activités.",
+      "end": "2026-12-06",
+      "id": "deff2fce-d0d0-4b92-a307-5b6e47010ae2",
+      "point": [
+        48.869312,
+        2.340737
+      ],
+      "registration": false,
+      "title": "Salon Love After Reading — Paris 2026",
+      "town": "Paris",
+      "type": "Salon"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

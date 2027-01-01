@@ -1,0 +1,85 @@
+{
+  "events": {
+    "0b409dd5-33b6-4d81-b146-c5a43b793894": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-12",
+      "description": "Rencontre-lecture et signatures avec Sonia Chiambretto, Joëlle Sambi et Claire Stavaux, dans le cadre de La Voix des indés 2027, autour de dix ans de la collection Des écrits pour la parole. Gratuit ; réservation conseillée sur la billetterie officielle. Public adulte. Accessible PMR ; accueil LSF non disponible.\n\nLieu : Bibliothèque Robert Sabatier, 29 rue Hermel, 75018 Paris\n\nHoraire annoncé : 19:00–21:00",
+      "end": "2027-01-12",
+      "id": "0b409dd5-33b6-4d81-b146-c5a43b793894",
+      "point": [
+        48.891536,
+        2.344436
+      ],
+      "registration": false,
+      "time": "19:00",
+      "title": "Pouvoir dire c’est déjà agir – Sonia Chiambretto, Joëlle Sambi et Claire Stavaux",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Bibliothèque Robert Sabatier, 29 rue Hermel, 75018 Paris"
+    },
+    "0b8601aa-2dd9-4304-a05f-b6b1296c4810": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-08-25",
+      "description": "Prendre le large, seul face à l’océan… Gerald de Hemptinne nous entraîne dans les récits fascinants de navigateurs solitaires, entre exploits, tempêtes, solitude et dépassement de soi. Une rencontre pour tous ceux que le large fait rêver.",
+      "end": "2026-08-25",
+      "id": "0b8601aa-2dd9-4304-a05f-b6b1296c4810",
+      "point": [
+        42.5034,
+        3.1048
+      ],
+      "registration": false,
+      "title": "RENCONTRE LITTÉRAIRE AVEC GERALD DE HEMPTINNE - MAISON DES MOTS - LIBRAIRIE OXYMORE",
+      "town": "Port-Vendres",
+      "type": "Autre"
+    },
+    "0bb160a9-0152-4f62-b11e-2e34f3bbffc3": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "0bb160a9-0152-4f62-b11e-2e34f3bbffc3",
+      "point": [
+        48.8852,
+        -0.5779
+      ],
+      "registration": false,
+      "title": "Rencontre avec Guillaume Audru (auteur)",
+      "town": "Condé-en-Normandie",
+      "type": "Dédicace"
+    },
+    "0be1c929-5bf2-4430-8bb4-eb643b1e0345": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-05-21",
+      "description": "Clôture festive ouverte au public de la 21e édition du Salon du livre jeunesse dès 16 h 30. Les journées scolaires du 18 au 21 mai et le rendez-vous professionnel du 20 mai ne sont pas inclus ; le spectacle jeune public du 22 mai relève d'un autre rendez-vous.\n\nLieu : Pôle culturel L’Étincelle, 55 avenue de la Grande Bégude, 13770 Venelles\n\nHoraire annoncé : 16:30",
+      "end": "2027-05-21",
+      "id": "0be1c929-5bf2-4430-8bb4-eb643b1e0345",
+      "registration": false,
+      "time": "16:30",
+      "title": "Salon du livre jeunesse de Venelles – clôture publique",
+      "town": "Venelles",
+      "type": "Salon",
+      "venue": "Pôle culturel L’Étincelle, 55 avenue de la Grande Bégude, 13770 Venelles"
+    },
+    "0bfdb926-cd9e-4a46-8816-ed648885aef1": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-05-17",
+      "description": "Salon de la fête des mères - Hartzviller (57) de 10h à 18h \nOrganisé par l’association Elemiah, cet événement soutient les personnes atteintes de la maladie d’Alzheimer ainsi que leurs aidants. Vous pourrez y retrouver mes romans aux côtés d’une trentaine d’artisans et créateurs locaux.\nProche de Sarrebourg (57), c’est une belle occasion d’offrir, de se faire plaisir et également de soutenir une association locale qui a pour objectif la création et le fonctionnement d'un accueil de jour autonome (maladie d'Alzheimer et apparentées...) et aussi le café des Aidants (familiaux et professionnels).\nSi vous êtes dans le secteur, venez me faire un petit coucou au salon et quel livre aimeriez-vous voir dédicacé sur place ?",
+      "end": "2026-05-17",
+      "id": "0bfdb926-cd9e-4a46-8816-ed648885aef1",
+      "point": [
+        48.668932,
+        7.085596
+      ],
+      "registration": false,
+      "title": "Dédicace collection Âme soeur™",
+      "town": "Hartzviller",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

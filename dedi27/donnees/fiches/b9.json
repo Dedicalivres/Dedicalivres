@@ -1,0 +1,72 @@
+{
+  "events": {
+    "b92b7e36-d85e-418f-96b7-b84b5818746a": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-10-18",
+      "description": "Découvrez Lafitte Bouquine à Lafitte-sur-Lot : dates, programme, auteurs invités, dédicaces, animations, exposants et toutes les informations pratiques pour votre visite.",
+      "end": "2026-10-18",
+      "id": "b92b7e36-d85e-418f-96b7-b84b5818746a",
+      "point": [
+        44.3579,
+        0.4314
+      ],
+      "registration": false,
+      "title": "Lafitte Bouquine",
+      "town": "Lafitte-sur-Lot",
+      "type": "Dédicace"
+    },
+    "b961f07d-0aee-456d-a1c5-55c2d2437aee": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2027-03-23",
+      "description": "Rencontre avec Julien Jeusette autour de Claustropolis (La Fabrique), essai examinant les espaces clos modernes, l’isolement vis-à-vis du dehors et leurs liens avec la crise écologique. Le rendez-vous est annoncé par l’éditeur ; conditions d’accès à confirmer auprès de la librairie.\n\nLieu : Librairie Ombres Blanches, 50 rue Léon Gambetta, 31000 Toulouse\n\nHoraire annoncé : 18 h",
+      "end": "2027-03-23",
+      "id": "b961f07d-0aee-456d-a1c5-55c2d2437aee",
+      "point": [
+        43.603382,
+        1.442265
+      ],
+      "registration": false,
+      "time": "18 h",
+      "title": "Rencontre avec Julien Jeusette – Claustropolis",
+      "town": "Toulouse",
+      "type": "Autre",
+      "venue": "Librairie Ombres Blanches, 50 rue Léon Gambetta, 31000 Toulouse"
+    },
+    "b971942a-83df-47c0-bd2d-d3861c3cf431": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-24",
+      "description": "Chloé Delaume invite Lucie Sarfaty, Louise Groult et Aurore Déon pour une heure de lectures poétiques, à partir de 18 h. Tarif 10 €, adhérents 5 €. Réservation proposée sur la billetterie officielle.\n\nLieu : Maison de la Poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-24",
+      "id": "b971942a-83df-47c0-bd2d-d3861c3cf431",
+      "point": [
+        48.86218,
+        2.351844
+      ],
+      "practical": "10 € / 5 € adhérents · Billetterie proposée sur la page officielle",
+      "registration": false,
+      "time": "18:00",
+      "title": "Lectures poétiques avec Chloé Delaume, Lucie Sarfaty, Louise Groult et Aurore Déon",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Maison de la Poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris"
+    },
+    "b99d18a0-8cf1-43ce-81ab-fa8c0b136f91": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-07",
+      "description": "Rencontre littéraire en librairie. Fin annoncée à 22h00.\n\nLieu : Librairie L’Atelier, 2 bis rue du Jourdain\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-07",
+      "id": "b99d18a0-8cf1-43ce-81ab-fa8c0b136f91",
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre avec Benoît Coquard – Les nouvelles têtes",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie L’Atelier, 2 bis rue du Jourdain"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

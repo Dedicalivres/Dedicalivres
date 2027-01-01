@@ -1,0 +1,56 @@
+{
+  "events": {
+    "6102bab7-a9ff-47be-aebe-efc0e6459a1a": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-09-13",
+      "description": "Le Festival, en accès libre et gratuit, rassemble à Perros-Guirec, le 2e weekend de septembre, une sélection d'une vingtaine d'auteurs de romans noirs.\n\nAu programme du 10 au 13 septembre :\nCiné Polar, Films, Débats, Rencontres, Prix littéraires, Animations, Dédicaces, Tables rondes...",
+      "end": "2026-09-13",
+      "id": "6102bab7-a9ff-47be-aebe-efc0e6459a1a",
+      "point": [
+        48.8376,
+        -3.476
+      ],
+      "registration": false,
+      "title": "Roznoir : Festival du Polar",
+      "town": "Perros-Guirec",
+      "type": "Festival"
+    },
+    "6119e197-f4ee-44b0-a91f-c0af3459f3b6": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2027-01-24",
+      "description": "23e salon organisé par l’association Livre d’Hiver, avec une quarantaine d’auteurs annoncés, dont Maylis Adhemar, Xavier-Marie Bonnot, Georges-Patrick Gleize, Nicolas Drouart et Hélène Montarde. Ouvert de 10 h à 13 h puis de 14 h à 18 h. Entrée gratuite, tout public, accessible PMR selon l’annonce régionale.\n\nLieu : Salle du Faubourg du Sers, 8 route du Faubourg du Sers, 31450 Montgiscard\n\nHoraire annoncé : 10:00",
+      "end": "2027-01-24",
+      "id": "6119e197-f4ee-44b0-a91f-c0af3459f3b6",
+      "point": [
+        43.460611,
+        1.571784
+      ],
+      "practical": "Gratuit",
+      "registration": false,
+      "time": "10:00",
+      "title": "Salon du livre d’hiver – 23e édition",
+      "town": "Montgiscard",
+      "type": "Salon",
+      "venue": "Salle du Faubourg du Sers, 8 route du Faubourg du Sers, 31450 Montgiscard"
+    },
+    "612c54a8-903e-4b7f-af60-8f537e35f434": {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-16",
+      "description": "Amélie Nothomb dédicace « L’Adolescence du perroquet », en présence de Juliette Nothomb, à la Fnac de Lille, 20 rue Saint-Nicolas. De 16 h à 19 h 30.\n\nIllustration : couverture du livre, Catalogue général de la BnF.",
+      "end": "2026-12-16",
+      "id": "612c54a8-903e-4b7f-af60-8f537e35f434",
+      "point": [
+        50.636012,
+        3.064724
+      ],
+      "registration": false,
+      "title": "Dédicace d’Amélie Nothomb en présence de Juliette Nothomb",
+      "town": "Lille",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

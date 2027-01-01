@@ -1,0 +1,125 @@
+{
+  "events": {
+    "0f1384f4-65d8-48a9-a68f-7fcca5342665": {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-09",
+      "description": "Lectures en ukrainien et en français et échange autour des poèmes de Yuliya Musakovska. Théâtre Le Puits-Manu, Grand Mail, de 20 h 30 à 22 h. Entrée libre, dès 15 ans.\n\nSource : Ville de Beaugency (Licence Ouverte 2.0). Visuel : Les fous de bassan !",
+      "end": "2026-12-09",
+      "id": "0f1384f4-65d8-48a9-a68f-7fcca5342665",
+      "registration": false,
+      "title": "Lecture-rencontre avec Yuliya Musakovska",
+      "town": "Beaugency",
+      "type": "Autre"
+    },
+    "0f16651a-fd7b-4e3b-be63-86b1c0a2ad1c": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2027-03-06",
+      "description": "Deuxième salon littéraire à Falleron, avec différents genres, dédicaces, rencontres, lectures et ateliers. L’organisateur annonce une liste d’exposants complète et un programme encore en préparation ; les horaires et les invités précis seront publiés progressivement.\n\nLieu : Salle des Sarments d’Or, 85670 Falleron",
+      "end": "2027-03-07",
+      "id": "0f16651a-fd7b-4e3b-be63-86b1c0a2ad1c",
+      "registration": false,
+      "title": "Plumes à la Source – 2e édition",
+      "town": "Falleron",
+      "type": "Salon",
+      "venue": "Salle des Sarments d’Or, 85670 Falleron"
+    },
+    "0f4cb878-2bec-4dfa-8df5-d0db1b23ba85": {
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "date": "2027-01-04",
+      "description": "Causerie littéraire consacrée à Victor Hugo et la bonne chère, avec lectures, présentation d’ouvrages et dédicaces. Participation libre et consciente (5 € indicatifs).\n\nLieu : Petit Chapeau Rond Rouge, 12 rue Père Eudore Devroye, 1040 Etterbeek (Bruxelles)\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-04",
+      "id": "0f4cb878-2bec-4dfa-8df5-d0db1b23ba85",
+      "registration": false,
+      "time": "19:00",
+      "title": "Les 1000 vies de Victor Hugo par Gaëtan Faucer",
+      "town": "Etterbeek",
+      "type": "Autre",
+      "venue": "Petit Chapeau Rond Rouge, 12 rue Père Eudore Devroye, 1040 Etterbeek (Bruxelles)"
+    },
+    "0f652b5d-8eae-45a1-a0cf-a56589892923": {
+      "area": "Luxembourg",
+      "country": "LU",
+      "date": "2027-02-02",
+      "description": "Lecture et échange en français avec Corinne Desarzens, lauréate du Grand Prix suisse de littérature 2026, modéré par Inge Orlowski. Tarif 15 €, moins de 26 ans 8 €, Kulturpass 1,50 €, groupes dès 10 personnes : 10 € par billet. Réservation proposée.\n\nLieu : neimënster, 28 rue Münster, L-2160 Luxembourg-Grund\n\nHoraire annoncé : 19:00",
+      "end": "2027-02-02",
+      "id": "0f652b5d-8eae-45a1-a0cf-a56589892923",
+      "point": [
+        49.6099529,
+        6.1360378
+      ],
+      "practical": "15 € ; réductions selon public · Billetterie proposée",
+      "registration": false,
+      "time": "19:00",
+      "title": "Le murmure des mots – Corinne Desarzens",
+      "town": "Luxembourg",
+      "type": "Autre",
+      "venue": "neimënster, 28 rue Münster, L-2160 Luxembourg-Grund"
+    },
+    "0fd4a4da-3e58-4415-bbb5-909b990d4429": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-11-21",
+      "description": "2e Salon du livre de Villepail « Des livres et vous », samedi 21 et dimanche 22 novembre 2026, de 10 h à 18 h, à la salle des fêtes, 53250 Villepail (Mayenne). Dédicaces et rencontres avec les auteurs, lecture de conte le samedi à 15 h et dictée le dimanche à 15 h. Organisé par l'association Les Ri-Pail de la Corniche. Entrée gratuite. Source : affiche transmise le 30 octobre 2026 et site de l'organisateur. Coordonnées du village.",
+      "end": "2026-11-22",
+      "id": "0fd4a4da-3e58-4415-bbb5-909b990d4429",
+      "point": [
+        48.39641,
+        -0.26695
+      ],
+      "registration": false,
+      "title": "2e Salon du livre de Villepail – Des livres et vous",
+      "town": "Villepail",
+      "type": "Salon"
+    },
+    "0fe7bebf-6034-4a00-8d7c-ac5a6449e1cd": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-09-27",
+      "description": "Festival du Livre - Rencontres, dédicaces, ateliers et animations",
+      "end": "2026-09-27",
+      "id": "0fe7bebf-6034-4a00-8d7c-ac5a6449e1cd",
+      "point": [
+        50.7559,
+        3.1614
+      ],
+      "registration": false,
+      "title": "Festival du Livre",
+      "town": "Neuville-en-Ferrain",
+      "type": "Festival"
+    },
+    "0feba7bf-a6d4-40eb-b441-7ce91f290756": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-09-08",
+      "description": "Antoine Duclercq auteur - et Président de Auteurs des Hauts de France ADAN - association de référence des auteurs indépendants au Nord de Paris - présentera ses deux premiers Atlas intimes : Mékong – Mère de tous les fleuves et Ispahan – La moitié du monde à partir de 14h30 . Sur réservation . \nNé pendant le confinement, ce projet original d’Alain Fabre, écrivain, et de son fils Olivier, bibliothécaire, a vu le jour grâce au directeur de la prestigieuse Maison Méert de Lille. Plus vieille pâtisserie au monde . Les rencontres littéraires chez Méert permettent au public de dialoguer avec des auteurs invités autour de leurs œuvres dans un cadre historique. Elles sont animées par Olivier Fabre, bibliothécaire. \nFormat : Présentation et débats animés en présence d'écrivains, suivis d'échanges avec le public.",
+      "end": "2026-09-08",
+      "id": "0feba7bf-a6d4-40eb-b441-7ce91f290756",
+      "point": [
+        50.6311,
+        3.0468
+      ],
+      "registration": false,
+      "title": "Rencontres littéraires Meert",
+      "town": "Lille",
+      "type": "Dédicace"
+    },
+    "0f29313b-08fc-4e74-91c1-34365af4fd7e": {
+      "id": "0f29313b-08fc-4e74-91c1-34365af4fd7e",
+      "title": "Dédicace Pauline Oltmanns — Les 3 Mousquechats",
+      "type": "Dédicace",
+      "area": "Grand Est",
+      "country": "FR",
+      "town": "Thionville",
+      "date": "2027-01-30",
+      "end": "2027-01-30",
+      "description": "Séance de signature de 14 h à 18 h. Titres disponibles, prix et conditions d’accès non annoncés.\n\nLieu : Librairie Hisler Tome 5, 46 rue de Paris, 57100 Thionville\n\nHoraire annoncé : 14:00",
+      "registration": false,
+      "venue": "Librairie Hisler Tome 5, 46 rue de Paris, 57100 Thionville",
+      "time": "14:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

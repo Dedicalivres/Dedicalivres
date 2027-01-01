@@ -1,0 +1,96 @@
+{
+  "events": {
+    "401bbc8c-e021-4e07-a165-4fa8aafbda8d": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-07-04",
+      "description": "Dédicace du roman \"Je suis un monstre\" par Christine Adamo\nEspace Culturel Leclerc de Saint-Pierre d'Oléron\n14h00-18h00",
+      "end": "2026-07-04",
+      "id": "401bbc8c-e021-4e07-a165-4fa8aafbda8d",
+      "point": [
+        45.9354,
+        -1.3008
+      ],
+      "registration": false,
+      "title": "Dédicace Espace Culturel Leclerc Saint-Pierre d'Oléron",
+      "town": "Saint-Pierre-d'Oléron",
+      "type": "Dédicace"
+    },
+    "404e09ed-7503-444d-92bc-37847740b81e": {
+      "area": "Genève",
+      "country": "CH",
+      "date": "2027-02-03",
+      "description": "Cinquième édition consacrée à Rodolphe Töpffer et au bicentenaire de la bande dessinée genevoise. Ouverture au Cinéma Bio le 3 février dès 19 h avec Top Fiers ! ; expositions en ville et à la bibliothèque du 22 février au 10 avril, dédicaces, ateliers et jeu de piste. Plusieurs lieux, horaires selon le programme.\n\nLieu : Cinéma Bio, 47 rue Saint-Joseph, 1227 Carouge (vernissage) ; Bibliothèque de Carouge, 2bis boulevard des Promenades ; autres lieux du centre-ville",
+      "end": "2027-04-18",
+      "id": "404e09ed-7503-444d-92bc-37847740b81e",
+      "registration": false,
+      "title": "Carouge fête la BD ! – 5e édition, année Töpffer",
+      "town": "Carouge",
+      "type": "Festival",
+      "venue": "Cinéma Bio, 47 rue Saint-Joseph, 1227 Carouge (vernissage) ; Bibliothèque de Carouge, 2bis boulevard des Promenades ; autres lieux du centre-ville"
+    },
+    "405e2ee5-9af8-4098-9315-bcd206e4f5cc": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-07-28",
+      "description": "Séance de dédicace de 9h à 12h de Bruno DELMAS et découvrir l'ensemble de ses ouvrages adulte et jeunesse à la maison de la presse de Laissac.",
+      "end": "2026-07-28",
+      "id": "405e2ee5-9af8-4098-9315-bcd206e4f5cc",
+      "point": [
+        44.3692,
+        2.8352
+      ],
+      "registration": false,
+      "title": "Dédicace avec Bruno DELMAS à Laissac",
+      "town": "Laissac-Sévérac l'Église",
+      "type": "Dédicace"
+    },
+    "40b4d75c-5ea3-4185-9d2b-7f63ba564587": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-12",
+      "description": "Rencontre avec Nathalie Calvet et l'illustratrice Clara Panetier autour de Zodiaque chinois, un ouvrage illustré comprenant trente planches détachables sur les signes et les éléments de l'astrologie chinoise.\n\nDate : 12/11/2026 ; horaire annoncé : 19 h 30 à 20 h.\nLieu : Librairie Albin Michel, 137 boulevard Raspail, 75006 Paris.\nIllustration d'ambiance générique (pas une affiche officielle), photographie Caleb Woods, licence Unsplash.",
+      "end": "2026-11-12",
+      "id": "40b4d75c-5ea3-4185-9d2b-7f63ba564587",
+      "point": [
+        48.8433835,
+        2.3293856
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Nathalie Calvet et Clara Panetier — Zodiaque chinois",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "40e5626a-78a4-4d27-8d1e-04b6a756aea0": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-08-15",
+      "description": "Venez rencontrer l'auteur Thierry Fusalba pour une séance de dédicaces, découvrez dans le parc du château les fables de la Touraine et visitez les souterrains, théâtre des aventures de la taupe qui creusait trop profond...",
+      "end": "2026-08-16",
+      "id": "40e5626a-78a4-4d27-8d1e-04b6a756aea0",
+      "point": [
+        47.0021,
+        0.9553
+      ],
+      "registration": false,
+      "title": "Les Fables de la Touraine",
+      "town": "Betz-le-Château",
+      "type": "Dédicace"
+    },
+    "403c90d5-b2e7-4d95-a8a1-5904fa79fec4": {
+      "id": "403c90d5-b2e7-4d95-a8a1-5904fa79fec4",
+      "title": "Rencontre Ananda Devi — Chronique d’un royaume perdu",
+      "type": "Autre",
+      "area": "Genève",
+      "country": "CH",
+      "town": "Genève",
+      "date": "2027-01-26",
+      "end": "2027-01-26",
+      "description": "L’auteure présente son roman situé à Maurice, animé par Typhaine Marc. Rencontre en français. 12h30–14h ; buffet dès 12h. Réservation : membres dès maintenant ; non-membres à partir du 4 janvier 2027, 8 h. Tarifs : 30 CHF membre, 45 CHF non-membre, 10 CHF étudiant. Dédicace non annoncée.\n\nLieu : Société de Lecture, 11 Grand’Rue, 1204 Genève\n\nHoraire annoncé : 12:30",
+      "registration": false,
+      "venue": "Société de Lecture, 11 Grand’Rue, 1204 Genève",
+      "time": "12:30"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

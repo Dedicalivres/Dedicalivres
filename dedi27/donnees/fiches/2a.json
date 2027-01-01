@@ -1,0 +1,98 @@
+{
+  "events": {
+    "2a194732-e8d9-4a7f-9217-b44d9222074a": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "📚 𝗥𝗘𝗡𝗖𝗢𝗡𝗧𝗥𝗘 𝗔𝗨𝗧𝗘𝗨𝗥 | Ce samedi 14 novembre, de 10h à 18h, retrouvez Francis Roudaut, auteur des bandes dessinées L’Artiglio et ses hommes et La Piste Bozeman, pour une séance de dédicace dans votre Espace Culturel E.Leclerc de Scaër !\n\nL'occasion de rencontrer l'auteur, d'échanger avec lui et de repartir avec un ouvrage dédicacé !",
+      "end": "2026-11-14",
+      "id": "2a194732-e8d9-4a7f-9217-b44d9222074a",
+      "point": [
+        48.0268,
+        -3.7267
+      ],
+      "registration": false,
+      "title": "Dédicace de Francis Roudaut à l’Espace Culturel E.Leclerc de Scaër",
+      "town": "Scaër",
+      "type": "Dédicace"
+    },
+    "2a1e2cab-2ce7-49d8-8395-090e046c5ab5": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-11",
+      "description": "Si vous suivez l'actualité de la Tanière, vous connaissez déjà ces auteurs car Audrey les recommande chaudement. \n\nLe dernier paru a été le coup de cœur du mois dernier \"Sous les vagues de Barcelone\" de Gabriel Blancard.\n\nIl vient avec Juliette Elamine que l'on ne présente plus ainsi que Magali Discours, l'autrice de \"Revoir Palerme\".\n\nNous espérons vous voir nombreux-ses pour cette rencontre avec ces trois auteurs.",
+      "end": "2026-07-11",
+      "id": "2a1e2cab-2ce7-49d8-8395-090e046c5ab5",
+      "point": [
+        47.6358,
+        -3.1568
+      ],
+      "registration": false,
+      "title": "Séance de dédicace d'auteurs de la collection Voyage Voyage",
+      "town": "Erdeven",
+      "type": "Dédicace"
+    },
+    "2a77d14e-f682-4101-9fad-4c89e53e7f8c": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-01-22",
+      "description": "Rencontre et dédicaces organisées par la librairie Le Failler. Sur inscription selon les modalités indiquées par la librairie. Fin annoncée à 20h30.\n\nLieu : Librairie Le Failler, 8-14 rue Saint-Georges\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-22",
+      "id": "2a77d14e-f682-4101-9fad-4c89e53e7f8c",
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre et dédicace avec Tiffany Tavernier – Congés payés",
+      "town": "Rennes",
+      "type": "Dédicace",
+      "venue": "Librairie Le Failler, 8-14 rue Saint-Georges"
+    },
+    "2aa0ada0-2248-4e47-9688-6a46430ef16d": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2027-03-13",
+      "description": "23e festival BD autour des Normands à travers les âges : rencontres et signatures, exposition de productions scolaires, tournois de dessin et enchères. Samedi 14 h–18 h ; dimanche 10 h–12 h 30 puis 14 h–18 h. Pass week-end 6 €, gratuit pour les enfants jusqu’au collège ; dédicaces prioritaires sur les ouvrages achetés au festival. Remise du trophée dimanche à 18 h.\n\nLieu : Salle polyvalente Albert Lemaréchal, rue Waldeck-Rousseau, 50600 Saint-Hilaire-du-Harcouët\n\nHoraire annoncé : 14:00",
+      "end": "2027-03-14",
+      "id": "2aa0ada0-2248-4e47-9688-6a46430ef16d",
+      "practical": "Pass week-end 6 € ; gratuit enfants jusqu’au collège",
+      "registration": false,
+      "time": "14:00",
+      "title": "Dessinator — Festival de dessin et de BD",
+      "town": "Saint-Hilaire-du-Harcouët",
+      "type": "Festival",
+      "venue": "Salle polyvalente Albert Lemaréchal, rue Waldeck-Rousseau, 50600 Saint-Hilaire-du-Harcouët"
+    },
+    "2ab6bded-a2fd-41e6-8f56-4fe2b9e619be": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-10-14",
+      "description": "Événement gratuit sur inscription via notre site internet, billetterie ci-dessus  Michel Bussi est de retour après Que la mort nous fr&#244;le pour la rentrée littéraire, en ouvrant les coul ...",
+      "end": "2026-10-14",
+      "id": "2ab6bded-a2fd-41e6-8f56-4fe2b9e619be",
+      "point": [
+        48.5691,
+        7.7621
+      ],
+      "registration": false,
+      "title": "Rencontre avec Michel Bussi",
+      "town": "Strasbourg",
+      "type": "Dédicace"
+    },
+    "2af500a2-2ae5-4d11-bd46-c2cc0c90630c": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-08-29",
+      "description": "50 auteurs BD en dédicace : bandes dessinées et manga\nBouquinistes\nDétails à venir",
+      "end": "2026-08-30",
+      "id": "2af500a2-2ae5-4d11-bd46-c2cc0c90630c",
+      "point": [
+        49.018,
+        1.1406
+      ],
+      "registration": false,
+      "title": "26e Festival BD Evreux",
+      "town": "EVREUX",
+      "type": "Festival"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

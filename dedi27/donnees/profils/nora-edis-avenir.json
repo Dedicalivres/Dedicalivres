@@ -1,0 +1,33 @@
+{
+  "events": [
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-02-13",
+      "end": "2027-02-14",
+      "id": "1ebc51fb-3934-4103-839d-1dc9cb4f6ab5",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Breizh Romance",
+      "town": "Noyal-Pontivy",
+      "type": "Salon"
+    },
+    {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2027-09-18",
+      "description": "Un salon littéraire spécial romance jusqu'à 90 stands entre auteurs, créateurs et prestataires à la salle Les Pléïades de Louverné !\nDes animations seront prévues tout au long du week-end, dont certaines avec des lots à gagner ✨️",
+      "end": "2027-09-19",
+      "id": "433a1069-e745-4de8-bfc5-94ddbddb5b65",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Salon du livre Thornslove : Romance sous tous ses genres",
+      "town": "Louverné",
+      "type": "Salon"
+    }
+  ],
+  "period": "avenir",
+  "schema": "dedi27.profil/1"
+}

@@ -1,0 +1,210 @@
+{
+  "events": {
+    "c50c48ed-8326-4eaf-a714-0f2d836e2209": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-25",
+      "description": "42e édition du Salon du livre et de la presse jeunesse en Seine-Saint-Denis, du mercredi 25 au lundi 30 novembre 2026, à Paris Montreuil Expo, 128 rue de Paris, 93100 Montreuil. Thème : « Aux frontières du réel ». Rencontres avec auteurs et autrices, lectures, débats, expositions, ateliers et littérature jeunesse. Horaires : mercredi 25 et jeudi 26 de 9 h à 18 h ; vendredi 27 de 9 h à 21 h ; samedi 28 de 9 h à 20 h ; dimanche 29 de 10 h à 19 h ; lundi 30 de 9 h à 18 h. Entrée gratuite, MAIS billet réservé en ligne obligatoire pour chaque personne. Sources : affiche transmise le 30 octobre 2026, site officiel slpj.fr, Ville de Montreuil et Centre national de la littérature pour la jeunesse (BnF). Coordonnées du lieu fournies par Seine-Saint-Denis Tourisme.",
+      "end": "2026-11-30",
+      "id": "c50c48ed-8326-4eaf-a714-0f2d836e2209",
+      "point": [
+        48.8564223080912,
+        2.42584348650814
+      ],
+      "registration": false,
+      "title": "42e Salon du livre et de la presse jeunesse en Seine-Saint-Denis — Montreuil",
+      "town": "Montreuil",
+      "type": "Salon"
+    },
+    "c5462304-e3f4-4a25-b23a-0b991ea8ebcc": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-29",
+      "description": "Quand l'enfer n'est pas seulement un lieu, mais un héritage... Sur une île bretonne battue par les vents, un corps est retrouvé crucifié. Pour le capitaine de gendarmerie Benjamin Lusen, c'est le début d'une enquête hors norme.\nCorps mutilés, exécutions filmées, pistes menant jusqu'à Londres et au Nigeria... Derrière ces crimes d'une brutalité extrême se dessine l'ombre d'un passé que certains ont tout fait pour enterrer. Mais sur la scène de crime se tient aussi Hugo. Son frère.\nPompier. Impulsif. Rongé par une colère...",
+      "end": "2026-08-29",
+      "id": "c5462304-e3f4-4a25-b23a-0b991ea8ebcc",
+      "point": [
+        47.8558,
+        -3.5586
+      ],
+      "registration": false,
+      "title": "Rencontre & dédicace Ludovic Lancien",
+      "town": "Quimperlé",
+      "type": "Dédicace"
+    },
+    "c55d3cad-5be3-48d5-a6ae-39e038ca6fef": {
+      "area": "Luxembourg",
+      "country": "LU",
+      "date": "2026-07-18",
+      "description": "des bulles, des planches, des dédicaces, de l’animation, des exposants\n\nUne fête pour les irréductibles de la bande dessinée, des mangas, des comics, mais aussi pour toute la famille avec… :\n\nune cinquantaine d’auteurs internationaux, une dizaine d’auteurs luxembourgeois \nune centaine d’exposants BD\nune animation de rue pour petits et grands (voir programme !)\nune super Parade-BD\nune restauration diversifiée proposée par nos associations et entreprises locales\nEt bien plus encore!",
+      "end": "2026-07-19",
+      "id": "c55d3cad-5be3-48d5-a6ae-39e038ca6fef",
+      "point": [
+        49.5858294,
+        6.2262883
+      ],
+      "registration": false,
+      "title": "Festival de la Bande Dessinée Contern – 1er Festival de BD de la Grande Région",
+      "town": "Contern",
+      "type": "Festival"
+    },
+    "c56d87ef-0182-4739-a2f0-53ffbd23c8b3": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-09-25",
+      "end": "2026-09-26",
+      "id": "c56d87ef-0182-4739-a2f0-53ffbd23c8b3",
+      "point": [
+        45.1842,
+        5.7155
+      ],
+      "registration": false,
+      "title": "Festi Kitoko BD Grenoble",
+      "town": "Grenoble",
+      "type": "Festival"
+    },
+    "c574ed06-0989-42bb-8bf9-2159d9ab3281": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-28",
+      "description": "Pourquoi vivre cet événement ?\nA l'occasion des 50 ans de la librairie Dialogues, ne manquez pas cet événement ! Pendant deux jours, auteurs et autrices, professionnel·les du livre et grand public se réuniront autour d’une même passion : la littérature sous toutes ses formes.\nPremier festival du livre généraliste organisé à Brest, il proposera une programmation mêlant rencontres littéraires, dédicaces, échanges, ateliers et propositions artistiques, avec l’ambition d’offrir une expérience culturelle riche, accessible et fédératrice.\n",
+      "end": "2026-11-29",
+      "id": "c574ed06-0989-42bb-8bf9-2159d9ab3281",
+      "point": [
+        48.4085,
+        -4.4996
+      ],
+      "registration": false,
+      "title": "Festival du livre - 1ère édition",
+      "town": "Brest",
+      "type": "Festival"
+    },
+    "c57debb2-10df-4ee1-8e20-bb7ca0179ffe": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-11-22",
+      "description": "Laissez-vous porter par une belle parenthèse littéraire au cœur d’Avignonet. Vous découvrirez un salon du livre réunissant 35 auteurs aux univers variés, du roman au polar, en passant par la littérature historique et les ouvrages jeunesse.\n\nTout au long de la journée, vous pourrez échanger avec les écrivains présents, feuilleter leurs ouvrages et partager votre passion de la lecture. Une table ronde réunira également Maylis Adhémar et Pascal Dessaint autour du thème « Écrire pour résister », offrant un moment d’échange et de réflexion autour de la création littéraire.\n\nRendez-vous au foyer de 10h à 17h pour profiter de cette journée placée sous le signe de la découverte, de la lecture et des rencontres.",
+      "end": "2026-11-22",
+      "id": "c57debb2-10df-4ee1-8e20-bb7ca0179ffe",
+      "point": [
+        43.3773,
+        1.7777
+      ],
+      "registration": false,
+      "title": "SALON DU LIVRE",
+      "town": "Avignonet-Lauragais",
+      "type": "Salon"
+    },
+    "c5863e1a-b1f7-4293-b2cf-796e1d8b714d": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-12-04",
+      "description": "Manuscrits, livres anciens, estampes, gravures et reliures au Carreau du Temple, 4 rue Eugène-Spuller. Vendredi et samedi de 11 h à 20 h ; dimanche de 11 h à 18 h. Entrée payante.",
+      "end": "2026-12-06",
+      "id": "c5863e1a-b1f7-4293-b2cf-796e1d8b714d",
+      "point": [
+        48.864479,
+        2.362067
+      ],
+      "registration": false,
+      "title": "Salon international du Livre rare et des Arts graphiques 2026",
+      "town": "Paris",
+      "type": "Salon"
+    },
+    "c5a10e4e-5302-400c-8a3c-cbbce33aac89": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-10-11",
+      "description": "19e édition du Salon du livre de Chalvignac, 30 auteurs seront présents pour dédicacer leurs livres. Tous genres littéraires seront représentés, avec en invités d'honneur : Danièle Gilbert et le sosie officiel de Charlie Chaplin.",
+      "end": "2026-10-11",
+      "id": "c5a10e4e-5302-400c-8a3c-cbbce33aac89",
+      "point": [
+        45.251,
+        2.2624
+      ],
+      "registration": false,
+      "title": "Salon du livre de Chalvignac 19e édition",
+      "town": "Chalvignac",
+      "type": "Salon"
+    },
+    "c5b7adfd-bf17-4d28-ab48-82460a0c968c": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-09-19",
+      "description": "Un rendez-vous à rugir de plaisir !\nOrganisé par l’association du livre de l’Ic, le Salon du livre jeunesse aura lieu le samedi 19 septembre, à la salle des fêtes de Lantic. Ce rendez-vous familial et à taille humaine est conçu pour promouvoir la lecture en milieu rural. Albums illustrés, BD, romans, documentaires, cartonnés… Chacun trouvera son bonheur parmi les ouvrages des 12 artistes-auteurs invités, qui se prêteront au jeu des dédicaces de 10 h à 12 h et de 14 h à 18 h.\nComme chaque année, la journée sera rythmée par des spectacles, avec à la manette le Quatuor Vestibule et ses quatre clarinettistes à 11 h, 15 h et 16 h. Un espace de création sera proposé aux enfants, avec diverses activités artistiques autour du thème du tigre, l’animal-totem de cette 21ᵉ édition. Enfin, la sympathique \"caravane des ados\" fera son retour sur l’esplanade et accueillera les 10 - 17 ans dans un cocon 100 % interdit aux adultes, garni d’une sélection de livres adaptés à leur âge.",
+      "end": "2026-09-19",
+      "id": "c5b7adfd-bf17-4d28-ab48-82460a0c968c",
+      "point": [
+        48.6057,
+        -2.8969
+      ],
+      "registration": false,
+      "title": "Salon du livre jeunesse de Lantic",
+      "town": "Lantic",
+      "type": "Salon"
+    },
+    "c5e7c9b7-0080-4f10-bee9-98315f8b2666": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Salon consacré à la romance et à ses sous-genres : dédicaces, rencontres et ateliers. Boulevard du 8 Mai 1945, salles Zaragosa, Tosi (médiathèque Alexandre Jardin) et Grégoire. Samedi 10 h–18 h ; dimanche 10 h–17 h.",
+      "end": "2026-10-04",
+      "id": "c5e7c9b7-0080-4f10-bee9-98315f8b2666",
+      "point": [
+        42.6545,
+        2.9539
+      ],
+      "registration": false,
+      "title": "L’Automne des romances",
+      "town": "Saleilles",
+      "type": "Salon"
+    },
+    "c5ec47ef-254c-44bb-983e-d300f385f11b": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-25",
+      "description": "Julien Jeusette présente Claustropolis, un essai à paraître le 19 février aux éditions La Fabrique. Il examine les espaces de plus en plus clos dans lesquels s’organisent les modes de vie et leurs liens avec la crise écologique.\n\nLieu : Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris\n\nHoraire annoncé : 19:30",
+      "end": "2027-02-25",
+      "id": "c5ec47ef-254c-44bb-983e-d300f385f11b",
+      "point": [
+        48.874199,
+        2.389644
+      ],
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre avec Julien Jeusette – Claustropolis",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris"
+    },
+    "c5f3e87b-407e-4a58-a4ae-097bfc19a283": {
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "date": "2027-02-08",
+      "description": "Rencontre et dédicace avec Anne Godard autour de Nous aussi. Début 19:00 ; fin annoncée 21:00.\n\nLieu : Librairie À Livre ouvert · 2 cour Paul-Henri Spaak\n\nHoraire annoncé : 19:00",
+      "end": "2027-02-08",
+      "id": "c5f3e87b-407e-4a58-a4ae-097bfc19a283",
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre et dédicace avec Anne Godard – Nous aussi",
+      "town": "Bruxelles",
+      "type": "Autre",
+      "venue": "Librairie À Livre ouvert · 2 cour Paul-Henri Spaak"
+    },
+    "c55c9802-59c3-4dbe-baaa-8e93a08b0ae4": {
+      "id": "c55c9802-59c3-4dbe-baaa-8e93a08b0ae4",
+      "title": "Dédicace Loïc Lobut — trois nouvelles",
+      "type": "Dédicace",
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "town": "Saint-Gengoux-le-National",
+      "date": "2027-01-23",
+      "end": "2027-01-23",
+      "description": "Rencontre et signatures autour des trois nouvelles DesVies, Un mur trop blanc et Juste un hasard ? ; 10h30–13h, gratuit.\n\nLieu : Le Baron Perché, 2 route de Joncy, 71460 Saint-Gengoux-le-National\n\nHoraire annoncé : 10:30",
+      "registration": false,
+      "venue": "Le Baron Perché, 2 route de Joncy, 71460 Saint-Gengoux-le-National",
+      "time": "10:30"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

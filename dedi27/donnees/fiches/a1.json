@@ -1,0 +1,202 @@
+{
+  "events": {
+    "a13244ad-8b8e-4ef7-a48c-ed8603825996": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-04-10",
+      "description": "33e festival consacré à la BD asiatique et aux influences manga francophones. Dédicaces, expositions et ateliers ; 10 h–18 h les deux jours. Quatre sites, billetterie principale à la Rotonde et deuxième à la Maison des Traouïéro ; navettes gratuites entre trois lieux.\n\nTarif : 5 € la journée, 8 € le week-end, réduit 2,50 €, gratuit moins de 12 ans accompagnés\n\nInscription : Billetterie en ligne sur le site organisateur\n\nAccessibilité : Tarif réduit PMR et accompagnant sur justificatif\n\nLieu : Palais des congrès, plage de Trestraou, rue du Maréchal Foch, et autres sites, Perros-Guirec\n\nHoraire annoncé : 10:00",
+      "end": "2027-04-11",
+      "id": "a13244ad-8b8e-4ef7-a48c-ed8603825996",
+      "practical": "5 € la journée, 8 € le week-end, réduit 2,50 €, gratuit moins de 12 ans accompagnés · Billetterie en ligne sur le site organisateur · Tarif réduit PMR et accompagnant sur justificatif",
+      "registration": false,
+      "time": "10:00",
+      "title": "Festival BD de Perros-Guirec",
+      "town": "Perros-Guirec",
+      "type": "Festival",
+      "venue": "Palais des congrès, plage de Trestraou, rue du Maréchal Foch, et autres sites, Perros-Guirec"
+    },
+    "a156857f-e455-4922-b023-275345dda94d": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2027-03-17",
+      "description": "Lectures en français, anglais et bengali et échange animé par Henri Landré. Jonaki Ray et Thibault Marthouret abordent les transformations climatiques en Inde et leurs traductions mutuelles. Entrée libre. Projet en partenariat avec l’Institut français en Inde (Villa Swagatam).\n\nLieu : Le Lieu Unique, quai Ferdinand-Favre, 44000 Nantes (accès PMR : 2 rue de la Biscuiterie)\n\nHoraire annoncé : 19 h 30",
+      "end": "2027-03-17",
+      "id": "a156857f-e455-4922-b023-275345dda94d",
+      "point": [
+        47.2153,
+        -1.544966
+      ],
+      "practical": "Entrée libre ; Accès PMR par le 2 rue de la Biscuiterie",
+      "registration": false,
+      "time": "19 h 30",
+      "title": "Inde en transformation climatique – Jonaki Ray et Thibault Marthouret",
+      "town": "Nantes",
+      "type": "Autre",
+      "venue": "Le Lieu Unique, quai Ferdinand-Favre, 44000 Nantes (accès PMR : 2 rue de la Biscuiterie)"
+    },
+    "a168112b-c1a8-4809-b446-0e7fd3014e4d": {
+      "area": "Vaud",
+      "country": "CH",
+      "date": "2027-02-17",
+      "description": "Conférence sur l’écriture et le rapport aux lieux, dans un cycle consacré aux liens entre pédagogie, environnement et territoire. En français, ouverte au grand public. Entrée libre, inscription obligatoire jusqu’à la veille.\n\nLieu : HEP Vaud, bâtiment C33, avenue de Cour 33, Lausanne (salle C33-229 à confirmer)\n\nHoraire annoncé : 18:00",
+      "end": "2027-02-17",
+      "id": "a168112b-c1a8-4809-b446-0e7fd3014e4d",
+      "point": [
+        46.5128936767578,
+        6.62161254882812
+      ],
+      "registration": false,
+      "time": "18:00",
+      "title": "Conférence d’Elisa Shua Dusapin – Écrire le lieu",
+      "town": "Lausanne",
+      "type": "Autre",
+      "venue": "HEP Vaud, bâtiment C33, avenue de Cour 33, Lausanne (salle C33-229 à confirmer)"
+    },
+    "a179f891-ffb5-4a92-806d-b840a09d8122": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2027-06-12",
+      "description": "Première édition dédiée aux romances et aux imaginaires, avec auteurs, éditeurs et créateurs. Horaires annoncés dans les agendas : samedi 10 h–18 h, dimanche 10 h–16 h. Programme à confirmer auprès de l’association.\n\nInscription : Formulaires exposants disponibles depuis les liens de l’association ; ne pas confondre avec billetterie visiteurs.\n\nLieu : Salle des sports Paul-Durot, avenue du Président Allende, Seclin\n\nHoraire annoncé : 10:00",
+      "end": "2027-06-13",
+      "id": "a179f891-ffb5-4a92-806d-b840a09d8122",
+      "practical": "Formulaires exposants disponibles depuis les liens de l’association ; ne pas confondre avec billetterie visiteurs.",
+      "registration": false,
+      "time": "10:00",
+      "title": "Romance en Nord – première édition",
+      "town": "Seclin",
+      "type": "Salon",
+      "venue": "Salle des sports Paul-Durot, avenue du Président Allende, Seclin"
+    },
+    "a1857373-da07-4805-a167-2bda276e7b79": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Jeudi 5 novembre 2026 à 19 h 15. Le rendez-vous des livres à la librairie Ryst, autour de « L'invincible été de Liliana » de Cristina Rivera Garza (éditions du Sous-Sol). Le récit revient sur la vie de Liliana, la sœur de l'autrice, et interroge les violences faites aux femmes, la mémoire et la justice.\n\nLibrairie Ryst, 16–22 rue Grande Rue, 50100 Cherbourg-en-Cotentin (Manche).\nOrganisateur : librairie Ryst. Tél. 02 33 53 48 57.",
+      "end": "2026-11-05",
+      "id": "a1857373-da07-4805-a167-2bda276e7b79",
+      "point": [
+        49.639823,
+        -1.623566
+      ],
+      "registration": false,
+      "title": "Le rendez-vous des livres : L’invincible été de Liliana",
+      "town": "Cherbourg-en-Cotentin",
+      "type": "Rencontre"
+    },
+    "a189eb48-a96a-41bb-970a-85d5c47892c3": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-06",
+      "description": "Rencontres et dédicaces autour du livre au centre socioculturel d’Elven.",
+      "end": "2026-12-06",
+      "id": "a189eb48-a96a-41bb-970a-85d5c47892c3",
+      "point": [
+        47.7319,
+        -2.5955
+      ],
+      "registration": false,
+      "title": "Généraliste Salon du livre d'Elven 6 décembre 2026 Elven (56)",
+      "town": "Elven",
+      "type": "Salon"
+    },
+    "a192635c-de49-4e91-a6aa-d56fd87910b0": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-12",
+      "description": "Lecture de la pièce « Keshi » de Solenn Denis par des élèves du Studio JLMB, en présence de l'autrice pour un échange. Inscription demandée par la librairie.\n\nDate : 12/11/2026 ; horaire : 19 h 30 à 21 h 30.\nLieu : Librairie Théâtrale, 3 rue de Marivaux, 75002 Paris.\nVisuel : photographie d'ambiance sous licence Unsplash, NON officielle et sans lien avec l'affiche de l'événement.",
+      "end": "2026-11-12",
+      "id": "a192635c-de49-4e91-a6aa-d56fd87910b0",
+      "point": [
+        48.870633,
+        2.337286
+      ],
+      "registration": false,
+      "title": "Lectures communes — Keshi de Solenn Denis",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "a1978215-9973-444f-bf7a-3d8f182d0056": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-22",
+      "description": "30 auteurs finistériens proposeront leur production de thrillers, romans policiers jeunesse, bandes dessinées, romans policiers régionaux, classiques, mêlés de science-fiction, dans l’univers Fantasy…\nOrganisé par L’association « L’Assassin Habite Dans Le 29 »\nL’entrée est gratuite.",
+      "end": "2026-08-23",
+      "id": "a1978215-9973-444f-bf7a-3d8f182d0056",
+      "point": [
+        47.8977,
+        -3.8993
+      ],
+      "registration": false,
+      "title": "Salon du livre policier",
+      "town": "Concarneau",
+      "type": "Salon"
+    },
+    "a1b48619-dbe4-47a4-b649-ca1dee46a016": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2027-01-09",
+      "description": "Rencontre avec Daria Marx autour de son livre Tuer le vieux.\n\nLieu : Librairie-café La Parenthèse, 16 rue du Pont, 37150 Bléré\n\nHoraire annoncé : 15:00",
+      "end": "2027-01-09",
+      "id": "a1b48619-dbe4-47a4-b649-ca1dee46a016",
+      "point": [
+        47.329618,
+        0.991848
+      ],
+      "registration": false,
+      "time": "15:00",
+      "title": "Rencontre avec Daria Marx – Tuer le vieux",
+      "town": "Bléré",
+      "type": "Autre",
+      "venue": "Librairie-café La Parenthèse, 16 rue du Pont, 37150 Bléré"
+    },
+    "a1bb4d6e-81a0-4619-a037-5a7962d81146": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-06-19",
+      "description": "Pour 2026, des temps forts…\nUn livre sinon rien ! Des séniors des résidences autonomie et des bénéficiaires du service Stop Solitude publient leur recueil d’histoires et nouvelles : Plumes touloises. Un projet fou, un défi, relevé haut la main par les volontaires qui seront heureux de partager leurs mots et histoires dans cet ouvrage intime. Venez rencontrer ces jeunes auteurs le temps du week-end.\n\nUne grande dictée viendra défier les amateurs d’orthographe et de grammaire. Rendez-vous le vendredi 19 juin ! Sous la houlette de Karine Dijoud, plus connue sous son pseudo @lesparentheseselementaires, faites un saut dans vos années studieuses et affrontez l’épreuve de la dictée. Le temps du week-end @boutdegomme, l’institutrice bavarde, proposera d’autres dictées dans le cloître de la cathédrale.\n\nUne exposition et une illustratrice, un accord parfait ! Dans le cloître, découvrez l’exposition « Nature & architecture » par CRUSCHIFORM, autrice-illustratrice. Ces illustrations, aux lignes très contemporaines, font dialoguer construction humaine et nature avec finesse et poésie afin de questionner notre regard sur le monde.\n\nPour les mélomanes, Anne-Laure Bondoux fera une lecture musicale de son roman Nous traverserons des orages, avec le musicien Sean Seago. Depuis la guerre de 14-18 jusqu’à la chute du Mur de Berlin, en passant par l’Occupation et la guerre d’Algérie, venez écouter l’histoire de la famille Balaguère sur quatre générations. De père en fils, de chanson en chanson, les secrets, les drames, les rêves et les amours contrariés se mêlent aux grands événements du siècle, suggérant une réflexion sur nos mémoires collectives et sur la violence subie ou exercée par les hommes. En entrelaçant des extraits du roman à la musique, l’autrice et le compositeur vous emmènent par petites touches dans un voyage auditif qui ouvrira votre appétit de lecture..",
+      "end": "2026-06-21",
+      "id": "a1bb4d6e-81a0-4619-a037-5a7962d81146",
+      "point": [
+        48.67,
+        5.89
+      ],
+      "registration": false,
+      "title": "Salon du Livre",
+      "town": "Toul",
+      "type": "Salon"
+    },
+    "a1c0b6c6-5db0-4ca2-a37d-5f6397a55fa6": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-06-13",
+      "description": "L’association Imaginambulles organisera la 5e édition du festival Imaginambulles à Rochefort-en-Terre le week end du 13 et 14 juin 2026.",
+      "end": "2026-06-14",
+      "id": "a1c0b6c6-5db0-4ca2-a37d-5f6397a55fa6",
+      "point": [
+        47.6994444,
+        -2.3366667
+      ],
+      "registration": false,
+      "title": "Imaginambulles",
+      "town": "Rochefort-en-Terre",
+      "type": "Festival"
+    },
+    "a1e89603-b360-4f82-9cd9-b5bd15215771": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-10-06",
+      "description": "Événement des bibliothèques de Marseille",
+      "end": "2026-10-10",
+      "id": "a1e89603-b360-4f82-9cd9-b5bd15215771",
+      "point": [
+        43.2803,
+        5.3806
+      ],
+      "registration": false,
+      "title": "Rencontre avec Sophie Boutière-Damahi",
+      "town": "Marseille",
+      "type": "Festival"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

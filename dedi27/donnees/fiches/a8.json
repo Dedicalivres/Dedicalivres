@@ -1,0 +1,65 @@
+{
+  "events": {
+    "a81e6df4-1467-4ed6-bd15-a5aeedda006b": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-06",
+      "description": "Soirée de lancement du roman.\n\nLieu : Librairie Gallimard, 15 boulevard Raspail, 75007 Paris\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-06",
+      "id": "a81e6df4-1467-4ed6-bd15-a5aeedda006b",
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre avec Brigitte Giraud – Je n’ai besoin de rien",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Gallimard, 15 boulevard Raspail, 75007 Paris"
+    },
+    "a86e592f-a461-4ba5-8ec8-406659cea833": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-11-12",
+      "description": "Jeudi 12 novembre 2026 de 15 h à 17 h, rencontre-dédicace avec Isabelle Duquesnoy autour de « Une couronne d'immortelles » (Seuil), à la librairie Les Volcans, 80 boulevard François-Mitterrand, 63000 Clermont-Ferrand. Séance gratuite annoncée dans l'agenda culturel local et confirmée par le calendrier de la Ville de Clermont-Ferrand.",
+      "end": "2026-11-12",
+      "id": "a86e592f-a461-4ba5-8ec8-406659cea833",
+      "point": [
+        45.771265,
+        3.084369
+      ],
+      "registration": false,
+      "title": "Rencontre avec Isabelle Duquesnoy — Une couronne d’immortelles",
+      "town": "Clermont-Ferrand",
+      "type": "Rencontre"
+    },
+    "a8e2a5f6-b1cf-4fb0-9f55-cdc326f64ada": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-11-07",
+      "description": "Samedi 7 novembre 2026, de 10 h à 18 h, l’Hôtel de Ville de Clermont (Oise) accueille « Les Merveilles du Livre 2026 », sur le thème de la Joie de la Diversité. Au programme : rencontres et dédicaces, lectures, expositions, danses et ateliers, restauration et tombola au profit de l’église Saint-Samson. Entrée gratuite. Annonce publiée par la Ville de Clermont le 16 octobre 2026.",
+      "end": "2026-11-07",
+      "id": "a8e2a5f6-b1cf-4fb0-9f55-cdc326f64ada",
+      "point": [
+        49.3780921,
+        2.4141907
+      ],
+      "registration": false,
+      "title": "Les Merveilles du Livre",
+      "town": "Clermont",
+      "type": "Salon"
+    },
+    "a81e26fc-6c3a-424c-ab7b-0dde6b817043": {
+      "id": "a81e26fc-6c3a-424c-ab7b-0dde6b817043",
+      "title": "Rencontre créative et dédicace Fanny Dreyer et Carole Saturno",
+      "type": "Dédicace",
+      "area": "Occitanie",
+      "country": "FR",
+      "town": "Colomiers",
+      "date": "2027-01-28",
+      "end": "2027-01-28",
+      "description": "Séance de dédicace annoncée. Début annoncé à 17 h 30. Gratuit sans réservation dans la limite des places disponibles.\n\nLieu : Pavillon Blanc Henri-Molina, 4 place Alex-Raymond, 31770 Colomiers\n\nHoraire annoncé : 17:30",
+      "registration": false,
+      "venue": "Pavillon Blanc Henri-Molina, 4 place Alex-Raymond, 31770 Colomiers",
+      "time": "17:30"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

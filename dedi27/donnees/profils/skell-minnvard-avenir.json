@@ -1,0 +1,39 @@
+{
+  "events": [
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2027-01-09",
+      "description": "Stars Books, 2e édition. Les 9 et 10 janvier 2027, Feline et Aurore donnent rendez-vous au public pour deux jours de rencontres littéraires. La billetterie officielle indique une ouverture le samedi à 9 h et une fin le dimanche à 17 h. Réserver son entrée : https://www.billetweb.fr/salon-stars-books-2eme-edition.\n\nLieu : CO’Met, 1 rue du Président Robert Schuman, 45100 Orléans (hall exact à confirmer).",
+      "end": "2027-01-10",
+      "id": "ae50c535-922b-4022-b798-7d0fe1c1fa62",
+      "practical": "Hall exact à confirmer auprès de l’organisateur.",
+      "registration": false,
+      "title": "Stars Books — 2e édition",
+      "town": "Orléans",
+      "type": "Salon",
+      "point": [
+        47.871842,
+        1.913896
+      ],
+      "venue": "CO’Met, 1 rue du Président Robert Schuman, 45100 Orléans (hall exact à confirmer).",
+      "presenceVerified": false
+    },
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2027-04-03",
+      "description": "Le Berry books Love and Tales est LE rendez-vous annuel des passionnés de lecture. Que vous aimiez la romance sous toutes ces formes, le fantastique ou le fantasy, ce salon est fait pour vous !",
+      "end": "2027-04-04",
+      "id": "08ee50b4-6fac-4e18-94f2-ffb500615b49",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Berry Books Love and Tales",
+      "town": "Saint-Germain-du-Puy",
+      "type": "Salon"
+    }
+  ],
+  "period": "avenir",
+  "schema": "dedi27.profil/1"
+}

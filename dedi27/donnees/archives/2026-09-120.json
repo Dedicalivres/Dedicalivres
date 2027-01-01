@@ -1,0 +1,132 @@
+{
+  "events": [
+    {
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "date": "2026-09-05",
+      "description": "Story Heaven lance sa première édition — baptisée Saison 1 — les 5 et 6 septembre 2026 à Tour & Taxis, à Bruxelles. Ce salon littéraire entièrement consacré aux littératures de l'imaginaire et à la romance se présente comme un « sanctuaire littéraire », avec pour thème inaugural le fantastique et le merveilleux.",
+      "end": "2026-09-06",
+      "id": "a9e84fea-5b7d-4f0f-8f80-ef1b98db8f27",
+      "point": [
+        50.8551025,
+        4.3510915
+      ],
+      "registration": false,
+      "title": "Story Heaven 2026",
+      "town": "Bruxelles",
+      "type": "Salon"
+    },
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-09-05",
+      "description": "Samedi 5 septembre à 14h30, rencontre et dédicaces avec Nathalie Cabrol  dans la salle Renaissance au Clos Lucé.\n\nÀ l’occasion de la parution (printemps 2026) du roman Dimensions de Nathalie A. Cabrol, dont une partie de l’intrigue se déroule au Clos Lucé, la boutique culturelle du Clos Lucé organise une rencontre avec l’autrice.\n\nUn entretien d'une heure et demie environ avec l'autrice sera suivi d'une séance de dédicace en libre accès.\n\nRéservation obligatoire (dans la limite des places disponibles) : boutiques.culturelles@vinci-closluce.com\nCapacité : 70 personnes \n\n⚠️ L’accès à l’événement est conditionné à la détention d’un billet d’entrée du Clos Lucé.",
+      "end": "2026-09-05",
+      "id": "53ae3a92-f5da-495d-9fde-0845a7284cf0",
+      "point": [
+        47.3967,
+        0.9989
+      ],
+      "registration": false,
+      "title": "Entretien et séance de dédicaces avec Nathalie Cabrol",
+      "town": "Amboise",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-09-05",
+      "description": "Découvrez le Salon du Livre de Quettehou dans la Manche : auteurs invités, dédicaces, rencontres littéraires, programme, horaires et toutes les informations pratiques.",
+      "end": "2026-09-06",
+      "id": "35937eac-afed-45e4-b9f5-ad0e7bd2c777",
+      "point": [
+        49.5853,
+        -1.3266
+      ],
+      "registration": false,
+      "title": "Salon du Livre de Quettehou",
+      "town": "Quettehou",
+      "type": "Salon"
+    },
+    {
+      "area": "Monaco",
+      "country": "MC",
+      "date": "2026-09-05",
+      "description": "Le Salon International du Livre de Monaco ouvrira à nouveau ses portes au Grimaldi Forum. Ce lieu deviendra une cité des mots où se croiseront romanciers, essayistes, scientifiques, historiens, penseurs et amoureux de littérature,",
+      "end": "2026-09-06",
+      "id": "22609688-bb64-41c4-9eca-0292787fb1e7",
+      "point": [
+        43.7310164,
+        7.4209592
+      ],
+      "registration": false,
+      "title": "Salon International du Livre de Monaco 2026: 5-6 septembre Grimaldi Forum",
+      "town": "Monaco",
+      "type": "Salon"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-09-05",
+      "description": "<p>Le 28ème salon du livre ancien et moderne de Cahors se tiendra à l’espace Valentré.</p><p><br></p><p>L’entrée de ce grand rendez-vous de Midi-Pyrénées des amateurs de livres anciens et modernes est entièrement libre et gratuite. 25 exposants et exposantes, libraires de livres anciens et d’occasion venu·es de toute la France, présenteront une sélection de plus de 30 000 livres et documents curieux ou rares.</p>",
+      "end": "2026-09-06",
+      "id": "1c066d37-25fd-4b0c-881c-29065614ccda",
+      "point": [
+        44.4565,
+        1.439
+      ],
+      "registration": false,
+      "title": "Salon du livre ancien et moderne de Cahors",
+      "town": "Cahors",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-09-04",
+      "description": "12ème édition organisé par l'Espace Culturel Leclerc de Plougastel-Daoulas.\nEntrée gratuite.",
+      "end": "2026-09-05",
+      "id": "18156b5d-2f83-4b85-8cfd-87683c075a66",
+      "point": [
+        48.366023,
+        -4.393423
+      ],
+      "registration": false,
+      "title": "Salon Plougabulles",
+      "town": "Plougastel-Daoulas",
+      "type": "Salon"
+    },
+    {
+      "area": "Vaud",
+      "country": "CH",
+      "date": "2026-09-04",
+      "description": "Toute l’équipe est à pied d’œuvre pour vous préparer une 17e édition riche en coups de cœur littéraires, avec des nouveautés, des découvertes, des autrices et des auteurs venus de Suisse, de France et d’ailleurs. La liste des invité·e·s sera dévoilée au mois de juillet et le programme complet sera disponible au mois d'Aout.",
+      "end": "2026-09-06",
+      "id": "0a2f92ba-ad9a-41fe-96bc-ac7e2ad8669c",
+      "point": [
+        46.5093268,
+        6.498317
+      ],
+      "registration": false,
+      "title": "Édition 2026 - Le livre sur les quais",
+      "town": "Morges",
+      "type": "Festival"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-09-03",
+      "description": "Un événement littéraire incontournable de la région ! Avec des auteurs régionaux, nationaux et internationaux.\nDes expositions et un café littéraire ponctueront deux journées de dédicaces sous les platanes…\n\nCette année l'Arménie est l'inspiratrice et le fil rouge de la programmation 2026.\nLa littérature arménienne naît officiellement au début du Ve siècle avec l’invention de l’alphabet arménien, qui permet la traduction de la Bible et marque le début d’une riche production religieuse et histori",
+      "end": "2026-09-06",
+      "id": "2d6a656f-c1eb-44f4-b95e-4d0394d81c54",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "Salon Littéraire du Pays d'Aix 37ème édition à  Fuveau  - Salon",
+      "town": "Fuveau",
+      "type": "Salon"
+    }
+  ],
+  "next": null,
+  "period": "2026-09",
+  "schema": "dedi27.archives/1"
+}

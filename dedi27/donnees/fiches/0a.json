@@ -1,0 +1,153 @@
+{
+  "events": {
+    "0a17538a-2f3a-4d11-b7a1-e32d228a91f2": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2027-03-20",
+      "description": "Rencontres et dédicaces autour du roman, de la BD, des mangas et du livre jeunesse. Entrée gratuite sans réservation ; certaines dédicaces et certains ateliers nécessiteront une réservation, ouverture prévue début mars. Les candidatures auteurs 2027 étaient prévues de septembre à fin octobre 2026. L’accès PMR est annoncé, de même que des zones de repos et un accueil personnalisé.\n\nLieu : Espace Poher, 6 chemin Saint-Georges, 59910 Bondues\n\nHoraire annoncé : Samedi et dimanche 9 h 30–18 h 30",
+      "end": "2027-03-21",
+      "id": "0a17538a-2f3a-4d11-b7a1-e32d228a91f2",
+      "point": [
+        50.69513,
+        3.08717
+      ],
+      "practical": "Entrée libre et gratuite ; Réservation pour certaines dédicaces et ateliers ; ouverture annoncée début mars. Candidatures auteurs closes selon FAQ. ; Accès PMR, accueil personnalisé et zones de repos annoncés.",
+      "registration": false,
+      "time": "Samedi et dimanche 9 h 30–18 h 30",
+      "title": "28e Salon du livre de Bondues",
+      "town": "Bondues",
+      "type": "Salon",
+      "venue": "Espace Poher, 6 chemin Saint-Georges, 59910 Bondues"
+    },
+    "0a182a20-efc4-4767-8e0b-7c70231841f2": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2027-05-29",
+      "description": "Le salon du livre se tient globalement du 27 au 30 mai 2027. Les horaires d’accueil annoncés pour le week-end public sont ceux des 29 et 30 mai. Détails du programme et liste d’auteurs à venir. Horaires : Samedi 10 h–19 h ; dimanche 10 h–17 h.\n\nLieu : Cours Mirabeau, Narbonne",
+      "end": "2027-05-30",
+      "id": "0a182a20-efc4-4767-8e0b-7c70231841f2",
+      "registration": false,
+      "title": "Salon du livre du Grand Narbonne",
+      "town": "Narbonne",
+      "type": "Salon",
+      "venue": "Cours Mirabeau, Narbonne"
+    },
+    "0a2b7f14-4274-4348-bfa8-1bf9f1f6b4f0": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-12-26",
+      "description": "Échange avec l’écrivain sur ses romans, ses voyages et son parcours. Accès libre dans la limite des places disponibles.\n\nLieu : Hôtel de ville, place Littré\n\nHoraire annoncé : 20:30",
+      "end": "2026-12-26",
+      "id": "0a2b7f14-4274-4348-bfa8-1bf9f1f6b4f0",
+      "registration": false,
+      "time": "20:30",
+      "title": "Rencontre littéraire avec Jean-Christophe Rufin à Avranches",
+      "town": "Avranches",
+      "type": "Autre",
+      "venue": "Hôtel de ville, place Littré"
+    },
+    "0a2f92ba-ad9a-41fe-96bc-ac7e2ad8669c": {
+      "area": "Vaud",
+      "country": "CH",
+      "date": "2026-09-04",
+      "description": "Toute l’équipe est à pied d’œuvre pour vous préparer une 17e édition riche en coups de cœur littéraires, avec des nouveautés, des découvertes, des autrices et des auteurs venus de Suisse, de France et d’ailleurs. La liste des invité·e·s sera dévoilée au mois de juillet et le programme complet sera disponible au mois d'Aout.",
+      "end": "2026-09-06",
+      "id": "0a2f92ba-ad9a-41fe-96bc-ac7e2ad8669c",
+      "point": [
+        46.5093268,
+        6.498317
+      ],
+      "registration": false,
+      "title": "Édition 2026 - Le livre sur les quais",
+      "town": "Morges",
+      "type": "Festival"
+    },
+    "0a6ab14f-9b0b-4973-8792-61a9693c1fe4": {
+      "area": "Provence-Alpes-Côte d'Azur",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Jeudi 5 novembre 2026 de 19 h 30 à 21 h, dédicace de Laetitia Faure autour de son premier roman « Possédés » (Seuil), à la Librairie Masséna, 55 rue Gioffredo, 06000 Nice. L’autrice présente un récit sur l’emprise familiale et les carcans religieux. La presse locale annonce la séance ; gratuité et inscription non précisées.",
+      "end": "2026-11-05",
+      "id": "0a6ab14f-9b0b-4973-8792-61a9693c1fe4",
+      "point": [
+        43.698283,
+        7.270549
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Laetitia Faure — Possédés",
+      "town": "Nice",
+      "type": "Rencontre"
+    },
+    "0a9f92ea-ca88-43e2-9474-3e2930e77c71": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-03-11",
+      "description": "Bruno Remaury rencontre ses lecteurs à l’occasion de la publication de Les Fins dernières aux éditions Corti, le jeudi 11 mars à 19 h.\n\nLieu : Librairie Le Bonheur, 99 avenue de la République, 92120 Montrouge\n\nHoraire annoncé : 19:00",
+      "end": "2027-03-11",
+      "id": "0a9f92ea-ca88-43e2-9474-3e2930e77c71",
+      "point": [
+        48.814132,
+        2.316986
+      ],
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre avec Bruno Remaury – Les Fins dernières",
+      "town": "Montrouge",
+      "type": "Autre",
+      "venue": "Librairie Le Bonheur, 99 avenue de la République, 92120 Montrouge"
+    },
+    "0adb38ee-4abe-499c-9d31-da6df412bc8f": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-05-18",
+      "description": "ℰ́𝓋ℯ́𝓃ℯ𝓂ℯ𝓃𝓉 𝒹ℯ́𝒹𝒾𝒸𝒶𝒸ℯ 𝒶̀ 𝓁𝒶 𝓁𝒾𝒃𝓇𝒶𝒾𝓇𝒾ℯ/𝓈𝒶𝓁ℴ𝓃 𝒹ℯ 𝓉𝒽ℯ́ « ℒℯ 𝒱ℴ𝓁 𝒟𝓮𝓈 ℳℴ𝓉𝓈 » !\n\n🤎 La librairie/salon de thé Le Vol des Mots a le plaisir d’accueillir Dana Blue, auteure canadienne publiée chez MxM Bookmark, à l’occasion de la sortie, et en avant-première, de son nouveau roman Café & Dragon.\n\n📚 Avec Café & Dragon, Dana Blue nous entraîne dans un univers tendre, pétillant et délicieusement dépaysant. Une histoire pleine de charme, d’humour et de douceur, portée par une plume lumineuse et profondément humaine.\n\n🖋️ Souriante, passionnée et toujours ravie d’échanger avec ses lecteurs, Dana Blue sera présente tout l’après-midi pour discuter de son processus créatif, partager les coulisses de son roman et dédicacer son ouvrage en avant-première.\n\n🍰 Un moment d’échange autour d’une pause gourmande sera également organisé pour le goûter, afin de rendre ce moment encore plus convivial et chaleureux.\n\n🫖 Thés parfumés, douceurs maison, atmosphère cosy : tout est réuni pour un lundi littéraire placé sous le signe de la romantasy, de la douceur et des belles découvertes.\n\n📍 Rendez-vous le lundi 18 mai, de 14h00 à 18h00\n54 rue Paul Machy, 59240 Dunkerque\n(OUVERTURE EXCEPTIONNELLE)\n\nENTRÉE LIBRE\n\n#dedicace #hautsdefrance #romancefantasy #mxmbookmark #romantasy #dunkerque",
+      "end": "2026-05-18",
+      "id": "0adb38ee-4abe-499c-9d31-da6df412bc8f",
+      "point": [
+        51.028256,
+        2.346525
+      ],
+      "registration": false,
+      "title": "Dédicace Avant-Première Dana Blue",
+      "town": "Dunkerque",
+      "type": "Dédicace"
+    },
+    "0adc7764-f335-4ee9-952f-936d1811f7f6": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-01-16",
+      "description": "Deuxième édition du salon des livres féministes organisé par Femmes Solidaires Marseille. Rencontres, lectures, dédicaces et musique. Ouverture au public à 8 h 45, programme de 9 h à 21 h.\n\nLieu : Agora La Marseillaise, 19 cours Honoré-d’Estienne-d’Orves, 13001 Marseille\n\nHoraire annoncé : 08:45",
+      "end": "2027-01-16",
+      "id": "0adc7764-f335-4ee9-952f-936d1811f7f6",
+      "point": [
+        43.292704,
+        5.374103
+      ],
+      "registration": false,
+      "time": "08:45",
+      "title": "Délivrées ! Salon des livres féministes – 2e édition",
+      "town": "Marseille",
+      "type": "Salon",
+      "venue": "Agora La Marseillaise, 19 cours Honoré-d’Estienne-d’Orves, 13001 Marseille"
+    },
+    "0af30b00-32ff-4e43-8c2e-24f72b94a99d": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-01-28",
+      "description": "Rencontre avec Michel Layaz autour de son roman Un imprévu, à 19 h 30.\n\nLieu : Librairie du Centre, 9 bis Grand’rue, 01210 Ferney-Voltaire\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-28",
+      "id": "0af30b00-32ff-4e43-8c2e-24f72b94a99d",
+      "point": [
+        46.256038,
+        6.110249
+      ],
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre avec Michel Layaz – Un imprévu",
+      "town": "Ferney-Voltaire",
+      "type": "Autre",
+      "venue": "Librairie du Centre, 9 bis Grand’rue, 01210 Ferney-Voltaire"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

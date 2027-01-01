@@ -1,0 +1,101 @@
+{
+  "events": {
+    "fa29f3df-875b-4e87-842f-f6bb3c3fb238": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-09-18",
+      "description": "Venez rencontrer Jacques Lavergne et son dernier polar \"Mémoire de la mer\" (TDO). Toulousain et auteur de romans policiers, ses intrigues mêlent habilement suspense et histoire.",
+      "end": "2026-09-18",
+      "id": "fa29f3df-875b-4e87-842f-f6bb3c3fb238",
+      "point": [
+        43.4407,
+        1.2987
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Jacques Lavergne",
+      "town": "Muret",
+      "type": "Dédicace"
+    },
+    "fa31917c-5772-40d8-a630-934088e7746b": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-09-16",
+      "description": "Photographie © Chloé Vollmer-Lo",
+      "end": "2026-09-16",
+      "id": "fa31917c-5772-40d8-a630-934088e7746b",
+      "point": [
+        48.8589,
+        2.347
+      ],
+      "registration": false,
+      "title": "Jeunesse : Clara Héraut dédicace",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "fa669296-6dfc-42f6-b015-388c3a900019": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-11-14",
+      "end": "2026-11-15",
+      "id": "fa669296-6dfc-42f6-b015-388c3a900019",
+      "point": [
+        51.0747,
+        2.5267
+      ],
+      "registration": false,
+      "title": "Fête du livre",
+      "town": "Bray-Dunes",
+      "type": "Salon"
+    },
+    "fa8e4598-79d5-4ed5-be95-657364b3c548": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-22",
+      "description": "6e édition du Salon du livre consacré à l'histoire, la littérature et au patrimoine, dimanche 22 novembre 2026 de 10 h à 18 h. Salle Léo Lagrange, rue Léon Godin, 95260 Beaumont-sur-Oise. Métiers du livre, dédicaces, conférences et animations. Organisateur : Cercle beaumontois du patrimoine. Entrée gratuite. Source : affiche transmise le 30 octobre 2026, annonce OPALEBD et site de la Ville de Beaumont-sur-Oise. Coordonnées de la commune (non du bâtiment).",
+      "end": "2026-11-22",
+      "id": "fa8e4598-79d5-4ed5-be95-657364b3c548",
+      "point": [
+        49.14193,
+        2.28493
+      ],
+      "registration": false,
+      "title": "6e Salon du livre historique de Beaumont-sur-Oise",
+      "town": "Beaumont-sur-Oise",
+      "type": "Salon"
+    },
+    "fad94a15-1230-4984-b57f-963b7955b9ea": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2027-07-02",
+      "description": "Festival itinérant dédié à la romance et aux rencontres entre auteurs et lecteurs. Erika Boyer annonce être l’une des marraines de la première édition, prévue du 2 au 4 juillet à Castelnau-d’Estrétefonds. Horaires, lieu détaillé et programme à confirmer.\n\nLieu : Castelnau-d’Estrétefonds, lieu exact à confirmer",
+      "end": "2027-07-04",
+      "id": "fad94a15-1230-4984-b57f-963b7955b9ea",
+      "point": [
+        43.7956,
+        1.3516
+      ],
+      "registration": false,
+      "title": "ROAD ROMANCE FESTIVAL",
+      "town": "Castelnau-d'Estrétefonds",
+      "type": "Festival",
+      "venue": "Castelnau-d’Estrétefonds, lieu exact à confirmer"
+    },
+    "fae678e1-747f-4e3b-9acf-824e11f88d0c": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-10-08",
+      "description": "Événement gratuit sur inscription via notre site internet, billetterie ci-dessus Après Les Nuits bleues publié aux éditions de L'Observatoire, Anne-Fleur Multon est de retour",
+      "end": "2026-10-08",
+      "id": "fae678e1-747f-4e3b-9acf-824e11f88d0c",
+      "point": [
+        48.5691,
+        7.7621
+      ],
+      "registration": false,
+      "title": "Rencontre avec Anne-Fleur Multon",
+      "town": "Strasbourg",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

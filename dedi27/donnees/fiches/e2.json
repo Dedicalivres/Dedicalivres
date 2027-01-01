@@ -1,0 +1,85 @@
+{
+  "events": {
+    "e210704b-d8f9-4c13-87e9-748a63ca029e": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-10-24",
+      "description": "Dans le cadre de la semaine de l’horreur proposée par l’association Lille aux Ecrits",
+      "end": "2026-10-24",
+      "id": "e210704b-d8f9-4c13-87e9-748a63ca029e",
+      "point": [
+        50.6311,
+        3.0468
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec l’autrice Oriane Dardres",
+      "town": "Lille",
+      "type": "Dédicace"
+    },
+    "e2227900-f770-48a3-9d0f-4de8d5c1f8d7": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-30",
+      "description": "Sous le titre « Plumes et Patrimoine au Logis du Colombier », cette journée sera dédiée à la promotion de la lecture et à la mise en lumière des talents d’auteurs locaux. Dans le cadre enchanteur de ce logis historique, situé aux portes du Parc naturel régional de Gâtine, une douzaine d’auteurs viendront à la rencontre de leur public pour des séances de dédicaces, des échanges et des lectures. Lectures flash, arbre à mots, atelier calligraphie, cadavre exquis, visites du Logis du Colombier, exposition de documents anciens.",
+      "end": "2026-08-30",
+      "id": "e2227900-f770-48a3-9d0f-4de8d5c1f8d7",
+      "point": [
+        46.4969,
+        -0.485
+      ],
+      "registration": false,
+      "title": "Plumes et Patrimoine",
+      "town": "Xaintray",
+      "type": "Dédicace"
+    },
+    "e22800cd-fcb1-4a7f-b25d-9632f32907f2": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-08",
+      "description": "5e édition du Salon du livre normand, dimanche 8 novembre 2026, de 10h à 12h et de 14h à 18h. Centre culturel Le Casino, avenue Numa Servin, 76240 Bonsecours. Invitée d'honneur : Annie Pétrel-Mathieu, autrice de mangas, de romans et de livres pour enfants. Atelier dessin manga de 15h à 16h30 pour les 7-10 ans. Salon organisé par la Ville de Bonsecours, entrée gratuite. Source : affiche transmise à Dédicalivres le 30 octobre 2026 et règlement officiel municipal.",
+      "end": "2026-11-08",
+      "id": "e22800cd-fcb1-4a7f-b25d-9632f32907f2",
+      "point": [
+        49.423097,
+        1.121076
+      ],
+      "registration": false,
+      "title": "Salon du livre normand de Bonsecours 2026",
+      "town": "Bonsecours",
+      "type": "Salon"
+    },
+    "e2345a07-4374-425c-b243-63d3ab9ec57d": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-09-20",
+      "description": "Le Château de Preisch ouvrira ses portes pour une édition 2026 des Journées Européennes du Patrimoine placée sous le signe des livres. Avec le salon « Des auteurs au Château », littérature et patrimoine se donnent rendez-vous dans un même lieu de mémoire. Dimanche 20 septembre : de 10h à 18h, la demeure accueillera, dans sa salle de réception, un salon du livre exceptionnel : « Des auteurs au Château ».\nL’idée est simple et séduisante : faire dialoguer les visiteurs avec celles et ceux qui écrivent, racontent et transmettent le patrimoine lorrain. Dans l’atmosphère si particulière de ce  château du 17ème siècle, les visiteurs pourront découvrir des livres, échanger directement avec leurs auteurs et passer de la littérature à l’histoire, du récit à la mémoire .\nDes plumes locales aux auteurs reconnus\nLe salon réunira une belle diversité d’écrivains. Certains sont publiés à compte d’auteurs parfois issus de villages voisins. D’autres bénéficient déjà d’une solide reconnaissance littéraire.\nParmi les invités figureront notamment Anne Villemin-Sicherman, récompensée du prix Historia du roman policier historique ou Franck Gérard, dont le premier roman est en lice pour le Prix Hors Concours, décerné par les maisons d’édition indépendantes et qui proposera au salon son deuxième ouvrage en avant-première, sa sortie étant prévue le 1er octobre. Monique Bernard, lauréate du prix de littérature de l’Académie nationale de Metz, viendra à la rencontre des lecteurs. Quant à Michel Louyot, récipiendaire du prix Erckmann-Chatrian il y a quelques années, il profitera de cette journée pour présenter son nouvel ouvrage.\nÀ 16 h, une table ronde sera animée par Évelyne Zannier, responsable de La Petite Librairie d’Ars-sur-Moselle. Elle échangera avec plusieurs écrivains invités autour de l’inspiration, du processus d’écriture et de la naissance d’un livre. Un moment privilégié pour entrer dans les coulisses de la création littéraire et partager, entre passionnés, réflexions, expériences et curiosités.\nRoman historique, polar, thriller, bande dessinée, dystopie, jeunesse… La programmation promet de faire voyager les lecteurs dans des univers très différents. Une diversité qui illustre aussi la richesse de la création littéraire de notre territoire.",
+      "end": "2026-09-20",
+      "id": "e2345a07-4374-425c-b243-63d3ab9ec57d",
+      "point": [
+        49.4913,
+        6.2007
+      ],
+      "registration": false,
+      "title": "salon \"des auteurs au Château\"",
+      "town": "Basse-Rentgen",
+      "type": "Salon"
+    },
+    "e2b70509-7967-4498-ad6b-aad561b01290": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-11",
+      "description": "Hugo Clément présente l'album Forêts : Le Dernier rempart (Dargaud), coécrit avec Vincent Ravalec et illustré par Dominique Mermoux. Discussion, signature et verre amical annoncés. Entrée libre, livre en vente sur place. Réservation proposée : https://www.eventbrite.fr/e/billets-bande-dessinee-hugo-clement-2003654492524.\n\nDate : 11/11/2026, 19 h (heure de fin non communiquée).\nLieu : Librairie de Paris, 7–11 place de Clichy, 75017 Paris.\nIllustration d'ambiance sous licence Unsplash, non officielle et non représentative de l'événement.",
+      "end": "2026-11-11",
+      "id": "e2b70509-7967-4498-ad6b-aad561b01290",
+      "point": [
+        48.883799,
+        2.326878
+      ],
+      "registration": false,
+      "title": "Rencontre BD avec Hugo Clément — Forêts : Le Dernier rempart",
+      "town": "Paris",
+      "type": "Rencontre"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

@@ -1,0 +1,119 @@
+{
+  "events": {
+    "fe351c7c-84dc-41ce-a778-0a6ab133f783": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Jeudi 5 novembre 2026 à 19 h, rencontre et dédicace avec l’historienne de l’art Lucienne Peiry à la librairie Tschann, 125 boulevard du Montparnasse, 75006 Paris, autour de « Parures et vêtements d’Art Brut » (Seuil). Présentation du livre, lectures de textes par Dominique Reymond et Alain Fromager, échanges, dédicaces et verre offert. Conditions d’accès et éventuelle réservation non précisées dans l’annonce de l’autrice.",
+      "end": "2026-11-05",
+      "id": "fe351c7c-84dc-41ce-a778-0a6ab133f783",
+      "point": [
+        48.841697,
+        2.331142
+      ],
+      "registration": false,
+      "title": "Rencontre avec Lucienne Peiry — Parures et vêtements d’art brut",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "fe67db4a-689d-439f-b891-6be4a4be09f2": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Martin Robic sera en dédicace pour « Une fête sans fin » (label 619 / Rue de Sèvres), le samedi 14 novembre 2026 de 14 h 30 à 17 h 30, à la librairie M’Enfin ?!, 13 rue Victor Hugo, 35000 Rennes. Les places étant limitées, la librairie demande de la contacter impérativement par téléphone pour réserver sa place. Annonce confirmée sur la page de l’événement de la librairie et dans l’agenda des éditions Rue de Sèvres.",
+      "end": "2026-11-14",
+      "id": "fe67db4a-689d-439f-b891-6be4a4be09f2",
+      "point": [
+        48.11244,
+        -1.675964
+      ],
+      "registration": false,
+      "title": "Dédicace de Martin Robic à la librairie M’Enfin ?! — Rennes",
+      "town": "Rennes",
+      "type": "Dédicace"
+    },
+    "fe88cc22-decf-4979-b7e1-0fdc38860d87": {
+      "area": "Genève",
+      "country": "CH",
+      "date": "2027-02-24",
+      "description": "La 41e édition réunit les professionnels du livre et le public à Palexpo : animations, rencontres, dédicaces et expositions. Sophie Marceau, Frédéric Pajak et Augustin Trapenard sont les invités d’honneur annoncés. Espace romance et scène dédiée aux littératures de l’imaginaire. Mercredi et jeudi 9 h 30–19 h ; vendredi et samedi 9 h 30–20 h ; dimanche 9 h 30–18 h. Entrée gratuite sur inscription, billetterie et programme complet à partir du 12 janvier.\n\nLieu : Palexpo, halle 2, route François-Peyrot 30, 1218 Le Grand-Saconnex\n\nHoraire annoncé : 09:30",
+      "end": "2027-02-28",
+      "id": "fe88cc22-decf-4979-b7e1-0fdc38860d87",
+      "point": [
+        46.2337341308594,
+        6.11841583251953
+      ],
+      "practical": "Tarif annoncé : Gratuit. Inscription à partir du 12 janvier 2027 sur salondulivre.ch",
+      "registration": false,
+      "time": "09:30",
+      "title": "Salon du livre de Genève – 41e édition",
+      "town": "Le Grand-Saconnex",
+      "type": "Salon",
+      "venue": "Palexpo, halle 2, route François-Peyrot 30, 1218 Le Grand-Saconnex"
+    },
+    "febe733b-7666-4bfd-a69e-6abae662e2ba": {
+      "area": "Luxembourg",
+      "country": "LU",
+      "date": "2027-01-13",
+      "description": "Présentation et échange en français avec Peter Schöttler et Michel Margue autour de Marc Bloch. Une biographie intellectuelle (Gallimard). Tarif plein 15 €, 8 € pour les moins de 26 ans, 1,50 € avec Kulturpass, 10 € par personne en groupe à partir de 10 selon l’Institut Pierre Werner. Réservation via la billetterie de l’organisateur.\n\nLieu : Neimënster, salle José Ensch, 28 rue Münster, L-2160 Luxembourg-Grund\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-13",
+      "id": "febe733b-7666-4bfd-a69e-6abae662e2ba",
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre avec Peter Schöttler et Michel Margue – Marc Bloch",
+      "town": "Luxembourg",
+      "type": "Autre",
+      "venue": "Neimënster, salle José Ensch, 28 rue Münster, L-2160 Luxembourg-Grund"
+    },
+    "febfd30c-9ee9-4cf6-a4a8-9e0c9698f46d": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-04-24",
+      "description": "Festival autour des différentes formes de romance, du 24 au 25 avril. La billetterie annonce l’ouverture samedi à 10 h et la clôture dimanche à 17 h ; horaires intermédiaires à confirmer.\n\nTarif : Entrée gratuite\n\nInscription : Certaines rencontres avec auteurs et certains ateliers nécessitent une réservation\n\nLieu : Espace Charles Trenet, 17 boulevard Aristide Briand, Salon-de-Provence\n\nHoraire annoncé : 10:00",
+      "end": "2027-04-25",
+      "id": "febfd30c-9ee9-4cf6-a4a8-9e0c9698f46d",
+      "point": [
+        43.638224,
+        5.092618
+      ],
+      "practical": "Entrée gratuite · Certaines rencontres avec auteurs et certains ateliers nécessitent une réservation",
+      "registration": false,
+      "time": "10:00",
+      "title": "Festival Plumes de romance",
+      "town": "Salon-de-Provence",
+      "type": "Festival",
+      "venue": "Espace Charles Trenet, 17 boulevard Aristide Briand, Salon-de-Provence"
+    },
+    "fefa7e41-21c5-4a64-a55f-e03fc21f051e": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Présentation du premier roman Vital (Le Soir Venu), autour de l'univers des psychologues. Date : 05/11/2026, début annoncé à 19 h 30. Lieu : Librairie Libralire, 116 rue Saint-Maur, 75011 Paris. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "fefa7e41-21c5-4a64-a55f-e03fc21f051e",
+      "point": [
+        48.867062,
+        2.37623
+      ],
+      "registration": false,
+      "title": "Rencontre avec Adeline Vanek — Vital",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "fee28351-33d0-4f9a-b8f9-cf1be7a25b3f": {
+      "id": "fee28351-33d0-4f9a-b8f9-cf1be7a25b3f",
+      "title": "Dédicace Tim Cheng — La Librairie céleste",
+      "type": "Dédicace",
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "town": "Bordeaux",
+      "date": "2027-01-26",
+      "end": "2027-01-26",
+      "description": "Séance de dédicace annoncée. De 16 h 00 à 19 h 00.\n\nLieu : Librairie Mollat, 15 rue Vital-Carles, Bordeaux\n\nHoraire annoncé : 16:00",
+      "registration": false,
+      "venue": "Librairie Mollat, 15 rue Vital-Carles, Bordeaux",
+      "time": "16:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

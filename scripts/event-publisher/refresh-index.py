@@ -127,8 +127,23 @@ def rebuild(root, today):
     order = {name: position for position, name in enumerate(old_cards)}
 
     events = []
+    map_path = root / 'docs/territoires/event-canonical-map.json'
+    public_paths = None
+    if map_path.is_file():
+        mapping = json.loads(map_path.read_text())
+        public_paths = set(mapping.values())
+        if len(public_paths) != len(mapping) or not all(re.fullmatch(r'evenement/[a-z0-9-]+\.html', x) and x != 'evenement/index.html' for x in public_paths):
+            raise ValueError('carte canonique invalide')
+        if not all((root / x).is_file() for x in public_paths):
+            raise ValueError('fiche canonique absente')
+        entries = ET.parse(root / 'sitemap-evenements.xml').findall('.//{'+SITEMAP_NS+'}loc')
+        urls = [x.text for x in entries]
+        if len(urls) != len(set(urls)) or set(urls) != {base_url+'/'+x for x in public_paths|{'evenement/index.html'}}:
+            raise ValueError('carte et sitemap incohérents')
     for path in sorted(event_root.glob('*.html')):
         if path.name == 'index.html':
+            continue
+        if public_paths is not None and 'evenement/'+path.name not in public_paths:
             continue
         page = path.read_text(encoding='utf-8')
         try:

@@ -1,0 +1,69 @@
+{
+  "events": {
+    "39162ebd-806e-4b6d-ab41-f1fa79e9c7e5": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-09-19",
+      "description": "Rencontre et dédicace",
+      "end": "2026-09-19",
+      "id": "39162ebd-806e-4b6d-ab41-f1fa79e9c7e5",
+      "point": [
+        48.4472,
+        2.6034
+      ],
+      "registration": false,
+      "title": "Rencontre dédicace : Catherine Vigourt",
+      "town": "Barbizon",
+      "type": "Dédicace"
+    },
+    "39982164-8270-4431-b19f-5741b2e6ce8d": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-21",
+      "description": "Je serai en dédicace à l'Espace Culturel E.Leclerc de Concarneau, le mardi 21 juillet, de 10h à 18h.\n\nJe présenterai mes deux livres :\n• Performants, un roman d'anticipation sur les conséquences du dépassement de soi.\n• La Nuit des Taille-Crayons, un recueil de douze nouvelles sur les dérives de la modernité.\n\nMots clés : science-fiction, dystopie, hiérarchie sociale, dépassement de soi, burnout, dérives idéologiques.",
+      "end": "2026-07-21",
+      "id": "39982164-8270-4431-b19f-5741b2e6ce8d",
+      "point": [
+        47.8977,
+        -3.8993
+      ],
+      "registration": false,
+      "title": "Dylan Heskin en dédicace à l'Espace Culturel de Concarneau",
+      "town": "Concarneau",
+      "type": "Dédicace"
+    },
+    "39ab00d1-7649-4bd7-bdb9-97c2b7bd050d": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "10e Salon du Livre Ado de Suresnes, samedi 14 novembre 2026 de 10h30 à 21h, Médiathèque centre-ville, 5 rue Ledru-Rollin, 92150 Suresnes. Entrée gratuite. Rencontres et dédicaces : Marie-Aude Murail de 10h à 14h, Victor Dixen à partir de 14h, ainsi que Cassandra O’Donnell, Flore Vesco, Nathalie Bernard, Clara Héraut, Nathan Lévêque, Élie Hénon, Coline Pierré, Kamel Benaouda, Camille Anssel et Martin Meyronne. Escape game, ateliers d’écriture et de fanzine, battle d’écriture The Write, remise de prix et soirée festive à partir de 19h. Inscriptions aux ateliers sur place le jour de l’événement. Programme : https://www.suresnes.fr/agendas/detail/salon-du-livre-ado-les-10-ans",
+      "end": "2026-11-14",
+      "id": "39ab00d1-7649-4bd7-bdb9-97c2b7bd050d",
+      "point": [
+        48.870577,
+        2.228856
+      ],
+      "registration": false,
+      "title": "10e Salon du Livre Ado de Suresnes",
+      "town": "Suresnes",
+      "type": "Salon"
+    },
+    "39b271cc-ec21-4416-b691-2d6e2524d46a": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Présentation de Guidance, comment la technologie promet le meilleur des mondes, autour de l'IA agentique. Date : 05/11/2026, début annoncé à 18 h 30. Lieu : Librairie Maruani, 171 boulevard Vincent-Auriol, 75013 Paris. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "39b271cc-ec21-4416-b691-2d6e2524d46a",
+      "point": [
+        48.831955,
+        2.360385
+      ],
+      "registration": false,
+      "title": "Rencontre avec Antoine Buéno — Guidance",
+      "town": "Paris",
+      "type": "Rencontre"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

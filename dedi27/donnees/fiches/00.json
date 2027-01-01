@@ -1,0 +1,90 @@
+{
+  "events": {
+    "00117d3c-4b79-4946-8b4a-67760a125a70": {
+      "area": "Neuchâtel",
+      "country": "CH",
+      "date": "2027-05-20",
+      "description": "Rencontre avec Rima Hassan autour de Palestine errante. L’éditeur annonce une étape neuchâteloise après plusieurs rencontres françaises ; la librairie confirme son adresse.\n\nLieu : La Boutique du livre, rue des Chavannes 4, 2000 Neuchâtel\n\nHoraire annoncé : 18:30",
+      "end": "2027-05-20",
+      "id": "00117d3c-4b79-4946-8b4a-67760a125a70",
+      "point": [
+        46.9924507141113,
+        6.92886447906494
+      ],
+      "registration": false,
+      "time": "18:30",
+      "title": "Rencontre avec Rima Hassan – Palestine errante",
+      "town": "Neuchâtel",
+      "type": "Autre",
+      "venue": "La Boutique du livre, rue des Chavannes 4, 2000 Neuchâtel"
+    },
+    "003dee42-7453-4c47-aeec-b3986b767e2d": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "003dee42-7453-4c47-aeec-b3986b767e2d",
+      "point": [
+        45.3563,
+        4.9163
+      ],
+      "registration": false,
+      "title": "Conférence dédicace avec Gilles Leblais",
+      "town": "Sonnay",
+      "type": "Dédicace"
+    },
+    "00413406-fd94-4937-96cd-d2133c4e3e65": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-10-25",
+      "description": "Le dimanche 25 octobre 2026, l'Office de Tourisme et d'Attractivité de Trouville-sur-Mer reçoit Mireille Grosjean, notre conteuse trouvillaise, pour une séance de dédicace. De 11 h à 13 h, l'autrice partagera un moment avec ses lecteurs autour de ses ouvrages consacrés à l'histoire et aux récits de Trouville et de la Normandie.\n\nPlusieurs de ses livres seront proposés à la vente sur place, parmi lesquels « Trouville au temps des crinolines », « La Normandie au temps des criminels » et « Trouville au temps des Belles et de leurs belles demeures ».\n\nUn rendez-vous à ne pas manquer pour échanger avec l'autrice et repartir avec un ouvrage dédicacé.\n\nInfos pratiques\n\nDate : dimanche 25 octobre 2026\nHoraires : 11 h – 13 h\nLieu : Office de Tourisme et d'Attractivité, 32 boulevard Fernand Moureaux",
+      "end": "2026-10-25",
+      "id": "00413406-fd94-4937-96cd-d2133c4e3e65",
+      "point": [
+        49.3726,
+        0.1034
+      ],
+      "registration": false,
+      "title": "Dédicace de Mireille Grosjean",
+      "town": "Trouville-sur-Mer",
+      "type": "Dédicace"
+    },
+    "0099415e-0936-40b4-845b-dc83bb753b4d": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-07-24",
+      "description": "Rendez-vous pour un moment convivial de dédicaces, autour du livre le Canal des secrets.\nL'auteur Bruno Hayotte vous présentera son second roman où il a choisi de placer l' action sur le canal des Vosges, entre Le réservoir de Bouzey et Fontenoy le Château. Un décor local pour un récit intimiste. A découvrir!\nAttention le 24 juillet de 15h à 18h évènement à la crêperie le coin du Seb\nPrésence de l'auteur dans la salle de convivialité.",
+      "end": "2026-07-24",
+      "id": "0099415e-0936-40b4-845b-dc83bb753b4d",
+      "point": [
+        48.017,
+        6.2543
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace - Bruno Hayotte",
+      "town": "LA VOGE LES BAINS",
+      "type": "Dédicace"
+    },
+    "00f7995b-964b-4a0b-9002-f5d997b067b3": {
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "date": "2027-01-21",
+      "description": "Dédicace de Papayou pour L’Éther, de 14 h 30 à 19 h. Achat d’un album de l’auteur et inscription obligatoire par courriel auprès de la librairie ; heure de passage communiquée après inscription.\n\nLieu : Skull BD, chaussée de Waterloo 336, 1060 Saint-Gilles (Bruxelles-Capitale)\n\nHoraire annoncé : 14:30",
+      "end": "2027-01-21",
+      "id": "00f7995b-964b-4a0b-9002-f5d997b067b3",
+      "point": [
+        50.8244012917836,
+        4.35050233884199
+      ],
+      "practical": "Inscription obligatoire par courriel ; achat d’un album de l’auteur obligatoire",
+      "registration": false,
+      "time": "14:30",
+      "title": "Dédicace de Papayou – L’Éther",
+      "town": "Saint-Gilles",
+      "type": "Dédicace",
+      "venue": "Skull BD, chaussée de Waterloo 336, 1060 Saint-Gilles (Bruxelles-Capitale)"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

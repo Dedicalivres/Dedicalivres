@@ -1,0 +1,151 @@
+{
+  "events": {
+    "1024f7e4-22ae-4660-8952-1e1b9ae1de48": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-03-11",
+      "description": "Villejuif prépare le premier Salon international de la littérature féminine\n\nDu 11 au 13 mars 2027, la ville de Villejuif accueillera la première édition du Salon international de la littérature féminine, un nouvel événement culturel consacré à la promotion des autrices, de la lecture et du dialogue interculturel. Porté par l'Association Espoir d'Aujourd'hui, ce rendez-vous se déroulera sous le thème : « Les mots des femmes changent le monde. »\n\nÀ l'initiative de Marlène Pembele, présidente de l'Association Espoir d'Aujourd'hui, ce projet ambitionne de faire de Villejuif une capitale de la littérature féminine francophone en réunissant écrivaines, éditrices, illustratrices, bibliothécaires, universitaires et passionnés du livre autour d'un riche programme de rencontres, conférences, ateliers d'écriture, expositions et séances de dédicaces.\n\nLe salon sera également marqué par la remise du Prix Femme & Plume, qui distinguera des femmes de lettres et des créatrices dans plusieurs catégories, allant du roman à la poésie, en passant par la bande dessinée, le journalisme, la littérature jeunesse et le Prix d'Honneur.\n\nUn Village du livre rassemblera maisons d'édition, librairies, associations et auteures indépendantes, tandis qu'un pays invité d'honneur mettra chaque année en lumière la richesse de sa littérature féminine.\n\nÀ travers cette manifestation, l'Association Espoir d'Aujourd'hui souhaite promouvoir la lecture, encourager les jeunes talents, renforcer les échanges interculturels et contribuer au rayonnement culturel de Villejuif. Cette première édition entend poser les bases d'un rendez-vous annuel incontournable de la francophonie, célébrant les voix féminines qui enrichissent le patrimoine littéraire mondial.",
+      "end": "2027-03-13",
+      "id": "1024f7e4-22ae-4660-8952-1e1b9ae1de48",
+      "point": [
+        48.7934,
+        2.3603
+      ],
+      "registration": false,
+      "title": "Salon International de la Littérature Féminine de Villejuif",
+      "town": "Villejuif",
+      "type": "Salon"
+    },
+    "102d75c7-c656-4098-8d23-4dcd2eee36bb": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-27",
+      "description": "Dédicace de Bernard Vrancken et Tristan Roulot pour 27 cercueils, tome 1, de 16 h à 19 h.\n\nLieu : Bulles en tête Le Peletier, 42 rue Le Peletier, 75009 Paris\n\nHoraire annoncé : 16:00",
+      "end": "2027-01-27",
+      "id": "102d75c7-c656-4098-8d23-4dcd2eee36bb",
+      "point": [
+        48.875588,
+        2.339869
+      ],
+      "registration": false,
+      "time": "16:00",
+      "title": "Dédicace de Bernard Vrancken et Tristan Roulot – 27 cercueils",
+      "town": "Paris",
+      "type": "Dédicace",
+      "venue": "Bulles en tête Le Peletier, 42 rue Le Peletier, 75009 Paris"
+    },
+    "1040d528-1d95-45ae-934c-4ca3c7389fbd": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-09-13",
+      "description": "Le Mini salon du livre est organisé par l’association les Mini salons du livre du Haut-Cantal.  Les passionnés de lecture auront l’opportunité de rencontrer des auteurs talentueux dans une ambiance conviviale et chaleureuse...",
+      "end": "2026-09-13",
+      "id": "1040d528-1d95-45ae-934c-4ca3c7389fbd",
+      "point": [
+        45.018,
+        2.3791
+      ],
+      "registration": false,
+      "title": "Mini salon du livre du Haut Cantal",
+      "town": "Freix-Anglards",
+      "type": "Salon"
+    },
+    "104df8b2-f968-429f-aaa6-db6d1a51dede": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Le Salon du Livre Pyrénéen un moment de rencontres et d'échanges autour du livre et des visages de la montagne des Pyrénées et d'ailleurs.\nThématique de l’édition 2026 : Cartographies\n\nPlus de 80 exposantes, des autrices et des auteurs, illustrateurs et illustratrices, photographes et des maisons d'éditions, des libraires et bouquinistes... et aussi des rencontres, des cafés littéraires, des animations jeunesse, des ateliers pour tous.tes, des expositions...\n\nSamedi 3 octobre\nLa cartographie dans les Pyrénées : représenter et s'approprier. \nAvec Philippe Abadie (IGN), Bertrand Gibert (co-auteur de Relever la montagne. Cairn, 2021), Renaud de Bellefon (historien).\n\nCartographier, c'est raconter: cartographies sensibles, radicales et contre-cartographies.\nAvec Sylvain Guyot (géographe, unive",
+      "end": "2026-10-04",
+      "id": "104df8b2-f968-429f-aaa6-db6d1a51dede",
+      "point": [
+        42.9686,
+        0.1298
+      ],
+      "registration": false,
+      "title": "17e Salon du Livre Pyrénéen",
+      "town": "Bagnères-de-Bigorre",
+      "type": "Salon"
+    },
+    "1054c16c-c505-44d7-810d-187781546412": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2027-01-28",
+      "description": "Rencontre avec Arya Meroni autour de C’est la loose finale.\n\nLieu : Café-librairie Chez Josette, 5 rue de l’Arquebuse, 08000 Charleville-Mézières",
+      "end": "2027-01-28",
+      "id": "1054c16c-c505-44d7-810d-187781546412",
+      "point": [
+        49.771626,
+        4.720493
+      ],
+      "registration": false,
+      "title": "Rencontre avec Arya Meroni – C’est la loose finale",
+      "town": "Charleville-Mézières",
+      "type": "Autre",
+      "venue": "Café-librairie Chez Josette, 5 rue de l’Arquebuse, 08000 Charleville-Mézières"
+    },
+    "109602c5-ef7d-4d4b-84c8-17b4ac6f06e0": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-25",
+      "description": "Venez faire le plein de belles histoires avec Betty et Manech !\n\nIls vous parleront d'amitié, de différence, de découverte de soi et des autres, et toujours avec humour et poésie !\n\nRendez-vous à la Librairie Récréation pour découvrir leurs albums jeunesse et prendre le temps de partager avec eux un moment convivial autour de leur travail.",
+      "end": "2026-07-25",
+      "id": "109602c5-ef7d-4d4b-84c8-17b4ac6f06e0",
+      "point": [
+        47.9548,
+        -2.5517
+      ],
+      "registration": false,
+      "title": "Rencontre-Dédicaces Betty Séré de Rivières et Manech",
+      "town": "Josselin",
+      "type": "Dédicace"
+    },
+    "10bf9339-f0fa-46f3-a812-05431f7abd1a": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-10-02",
+      "description": "Rencontres avec les auteurs de bande dessinée ; l’annonce régionale prévoit 25 invités. Les animations, séances de signatures et conditions d’accès 2027 restent à préciser.\n\nLieu : Salle Le Lido, Lezoux",
+      "end": "2027-10-03",
+      "id": "10bf9339-f0fa-46f3-a812-05431f7abd1a",
+      "registration": false,
+      "title": "Festival BD des Volcans et des Bulles",
+      "town": "Lezoux",
+      "type": "Festival",
+      "venue": "Salle Le Lido, Lezoux"
+    },
+    "10e71fba-065f-469e-af08-ff1dc863c967": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-10-10",
+      "description": "Depuis plus de dix ans, l’association Lire en Soissonnais fait vivre le Salon du livre de Soissons. Pour cette 11e édition, auteurs, éditeurs et lecteurs se retrouveront autour de rencontres, dédicaces, conférences, ateliers jeunesse et animations. Un rendez-vous convivial permettant de retrouver des participants fidèles, de découvrir de nouveaux talents et de partager ensemble le plaisir de lire. Entré libre",
+      "end": "2026-10-11",
+      "id": "10e71fba-065f-469e-af08-ff1dc863c967",
+      "point": [
+        49.3766,
+        3.3235
+      ],
+      "registration": false,
+      "title": "Salon du livre de Soissons 2026 | Conseil départemental de l'Aisne",
+      "town": "Soissons",
+      "type": "Salon"
+    },
+    "10f445ae-e0d0-4813-ab98-e33ed53d930e": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2027-02-06",
+      "description": "15e Rendez-vous des Écrivains : tables rondes, rencontres, séances de dédicaces animées par la librairie de la Baie, exposition et dictée le dimanche à 14 h 30. Week-end principal les 6–7 février, précédé d’une rencontre d’ouverture avec Catherine Nay le 5 février de 18 h à 19 h. Accès gratuit sur inscription, places limitées.\n\nLieu : Palais des congrès Jacques Chirac – Atlantia, 119 avenue de Lattre de Tassigny, 44500 La Baule-Escoublac",
+      "end": "2027-02-07",
+      "id": "10f445ae-e0d0-4813-ab98-e33ed53d930e",
+      "point": [
+        47.282605,
+        -2.409988
+      ],
+      "practical": "Gratuit ; Inscription gratuite, places limitées.",
+      "registration": false,
+      "title": "Rendez-vous des Écrivains",
+      "town": "La Baule-Escoublac",
+      "type": "Salon",
+      "venue": "Palais des congrès Jacques Chirac – Atlantia, 119 avenue de Lattre de Tassigny, 44500 La Baule-Escoublac"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

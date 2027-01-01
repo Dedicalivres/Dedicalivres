@@ -1,0 +1,83 @@
+{
+  "events": {
+    "5143e087-24b4-4320-9e47-cc1ff640ae2c": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-15",
+      "description": "Avis aux Amateurs de romans noirs.\n\nSamedi 15 août, la Librairie Récréation aura le plaisir d'accueillir Jean Toulko qui vous présentera Marais Rouges, son premier roman pour lequel il a reçu le Prix des Détectives 2025.\n\nDépart pour la Pologne, au cœur des Marais Rouges, où il faudra se replonger dans le passé pour élucider les meurtres d'aujourd'hui. De son annexion par l'Allemagne nazie, à nos jours, en passant par le communisme, ce sont près de 80 ans de l'histoire du pays qui sont ainsi un personnage à part entière de ce roman \"hors norme\" ou tous ont un secret à protéger !\n",
+      "end": "2026-08-15",
+      "id": "5143e087-24b4-4320-9e47-cc1ff640ae2c",
+      "point": [
+        47.95471,
+        -2.547028
+      ],
+      "registration": false,
+      "title": "Rencontre-Dédicaces Jean Toulko",
+      "town": "Josselin",
+      "type": "Dédicace"
+    },
+    "514be5fa-b106-476c-959c-8605fe56270a": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-10-02",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "514be5fa-b106-476c-959c-8605fe56270a",
+      "point": [
+        46.1433,
+        1.5176
+      ],
+      "registration": false,
+      "title": "Rencontre avec des auteur.rices",
+      "town": "Fursac",
+      "type": "Dédicace"
+    },
+    "51a099aa-7eb8-4cc4-82e0-dfc06278c3c0": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2027-01-23",
+      "description": "Dédicace de Romane Clessie autour d’Astrafuria (Bookmark), de 15 h à 18 h.\n\nLieu : Espace culturel E.Leclerc, avenue de la Mare aux Daims, ZAC du Madrillet, Saint-Étienne-du-Rouvray\n\nHoraire annoncé : 15:00",
+      "end": "2027-01-23",
+      "id": "51a099aa-7eb8-4cc4-82e0-dfc06278c3c0",
+      "registration": false,
+      "time": "15:00",
+      "title": "Dédicace de Romane Clessie – Astrafuria",
+      "town": "Saint-Étienne-du-Rouvray",
+      "type": "Dédicace",
+      "venue": "Espace culturel E.Leclerc, avenue de la Mare aux Daims, ZAC du Madrillet, Saint-Étienne-du-Rouvray"
+    },
+    "51d80e0b-f07a-48d7-9221-2d5ae546e0a4": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Rencontre et dédicace BD avec Alcante et Djié. Date : 04/11/2026, début annoncé à 19 h 00. Lieu : Librairie Le Divan, 203 rue de la Convention, 75015 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "51d80e0b-f07a-48d7-9221-2d5ae546e0a4",
+      "point": [
+        48.836589,
+        2.298742
+      ],
+      "registration": false,
+      "title": "Rencontre BD avec Alcante et Djié",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "51ecb563-98cd-4987-86ca-12d3615233dd": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-23",
+      "description": "Séance dédicace:\n\nLe 23 août 2026 venez faire signer votre livre par Mr Simat .\n\nLieu : Maison de presse, 7 Av. de la Plage, 33740 Arès",
+      "end": "2026-08-23",
+      "id": "51ecb563-98cd-4987-86ca-12d3615233dd",
+      "point": [
+        44.7997,
+        -1.0837
+      ],
+      "registration": false,
+      "title": "Séance signature par Mr Simat",
+      "town": "Arès",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

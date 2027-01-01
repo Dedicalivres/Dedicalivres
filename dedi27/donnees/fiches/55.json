@@ -1,0 +1,56 @@
+{
+  "events": {
+    "55047694-ad5a-4f45-ba70-bc292e6ee851": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-03-06",
+      "description": "Salon de romance avec créateurs, artisanes, rencontres et ateliers. Billetterie officielle : ouverture samedi 6 mars à 9 h, clôture dimanche 7 mars à 17 h ; les horaires intermédiaires ne sont pas précisés. Pass accompagnant PMR gratuit sur demande à l’organisateur et justificatif.\n\nLieu : Hippodrome de Parilly, 4–6 avenue Pierre Mendès France, 69500 Bron\n\nHoraire annoncé : 09:00",
+      "end": "2027-03-07",
+      "id": "55047694-ad5a-4f45-ba70-bc292e6ee851",
+      "point": [
+        45.722052,
+        4.913379
+      ],
+      "practical": "Billetterie Billetweb ; Pass accompagnant PMR gratuit sur demande et justificatif",
+      "registration": false,
+      "time": "09:00",
+      "title": "Salon des Romances – 2e édition",
+      "town": "Bron",
+      "type": "Salon",
+      "venue": "Hippodrome de Parilly, 4–6 avenue Pierre Mendès France, 69500 Bron"
+    },
+    "554242ef-163a-4b75-96d3-b08936ddbcc0": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-07-24",
+      "description": "La librairie L’Arbre à Palabres accueille Michel De Caurel pour une séance de dédicace autour de son dernier thriller « L’insuffisance du Désir », paru aux éditions La Geste. L’auteur nous entraîne dans une intrigue au cœur d’un village du Périgord.",
+      "end": "2026-07-24",
+      "id": "554242ef-163a-4b75-96d3-b08936ddbcc0",
+      "point": [
+        45.2428,
+        0.3402
+      ],
+      "registration": false,
+      "title": "Dédicace avec Michel de Caurel",
+      "town": "Ribérac",
+      "type": "Dédicace"
+    },
+    "55484325-dd93-407a-9492-82d9997871c8": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Rencontre avec l'écrivaine et cinéaste Natacha Samuel à l'occasion de son premier livre Désastrée, poétique du nom juif (L'Extrême contemporain). Date et heure affichées : 05/11/2026 à 19 h 30. Lieu annoncé : Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris. Horaire de fin et modalités d'inscription non confirmés sauf indication contraire.",
+      "end": "2026-11-05",
+      "id": "55484325-dd93-407a-9492-82d9997871c8",
+      "point": [
+        48.8742788,
+        2.3896709
+      ],
+      "registration": false,
+      "title": "Rencontre avec Natacha Samuel — Désastrée, poétique du nom juif",
+      "town": "Paris",
+      "type": "Rencontre"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

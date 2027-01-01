@@ -3,6 +3,12 @@ set -euo pipefail
 
 MODE="${1:---check}"
 
+# Offline fixture only. Exit before any generator, export or configuration.
+if [[ "$MODE" == "--test-dedi27" ]]; then
+  cd "$(dirname "${BASH_SOURCE[0]}")/.."
+  exec node scripts/test-dedi27-targeted.mjs "${@:2}"
+fi
+
 if [[ "$MODE" != "--check" && "$MODE" != "--apply" ]]; then
   echo "Usage:"
   echo "  scripts/publish-events-local.sh --check"
@@ -394,6 +400,12 @@ if [[ "${PUBLICATION_P0_TARGETED:-false}" == "true" ]]; then
   node scripts/project-p0-publication.mjs aggregates
 elif [[ "${PUBLICATION_TARGETED:-false}" == "true" ]]; then
   node scripts/project-targeted-publication.mjs aggregates
+  if [[ "$MODE" == "--apply" ]]; then
+    node scripts/dedi27-publication.mjs --apply
+    if grep -q 'data-dedi27-release="1"' index.html; then
+      node scripts/audit-dedi27-release.mjs
+    fi
+  fi
 fi
 
 echo

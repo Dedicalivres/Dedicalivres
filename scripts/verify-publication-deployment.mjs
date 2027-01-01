@@ -85,11 +85,19 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const currentMap = JSON.parse(fs.readFileSync('docs/territoires/event-canonical-map.json'));
   const oldMap = JSON.parse(execFileSync('git', ['show', `${sha}^:docs/territoires/event-canonical-map.json`],
     {encoding:'utf8'}));
+  const {enabled,publication}=await import('./dedi27-publication.mjs');
+  const additional=enabled()?[...new Set([...(await publication('committed')),
+    'agenda-classique.html','salons-du-livre.html','dedicaces.html'])]:[];
   let proof;
   for (let attempt = 1; attempt <= 60; attempt++) {
     try {
       proof = await verifyDeployment({sha, jobs, oldMap, currentMap, depublishPaths,
         repository:process.env.GITHUB_REPOSITORY, token:process.env.GITHUB_TOKEN});
+      for(let i=0;i<additional.length;i+=250){
+        const group=await verifyPagesFiles({sha,paths:additional.slice(i,i+250),
+          repository:process.env.GITHUB_REPOSITORY,token:process.env.GITHUB_TOKEN});
+        if(group.pages_run_id!==proof.pages_run_id)fail('déploiement différent');
+      }
       break;
     } catch (error) {
       if (attempt === 60) throw error;

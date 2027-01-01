@@ -1,0 +1,87 @@
+{
+  "events": {
+    "2f02d8b2-0494-4309-921e-f9b26da550cb": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-12",
+      "description": "La librairie Galignani accueille Serge Gleizes et Maxime d'Angeac pour le lancement du livre Orient Express Corinthian, le palace des mers (Albin Michel), consacré au grand voilier et à sa conception.\n\nDate : 12/11/2026 ; horaire : 18 h 30 à 20 h 30.\nLieu : Librairie Galignani, 224 rue de Rivoli, 75001 Paris.\nIllustration : photographie d'ambiance (Caleb Woods, Unsplash), non fournie par l'organisateur.",
+      "end": "2026-11-12",
+      "id": "2f02d8b2-0494-4309-921e-f9b26da550cb",
+      "point": [
+        48.86502,
+        2.32855
+      ],
+      "registration": false,
+      "title": "Lancement du livre Orient Express Corinthian — Serge Gleizes et Maxime d'Angeac",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "2f19c7a2-a306-44f3-8436-7bb3ee539604": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-06",
+      "description": "Rencontre avec Boualem Sansal autour de La Possibilité d’un miracle, roman annoncé chez Grasset le 6 janvier 2027.\n\nLieu : Gibert Joseph, 1 rue de Pologne, 78100 Saint-Germain-en-Laye\n\nHoraire annoncé : 15:00",
+      "end": "2027-02-06",
+      "id": "2f19c7a2-a306-44f3-8436-7bb3ee539604",
+      "point": [
+        48.89678,
+        2.090633
+      ],
+      "registration": false,
+      "time": "15:00",
+      "title": "Rencontre avec Boualem Sansal – La possibilité d’un miracle",
+      "town": "Saint-Germain-en-Laye",
+      "type": "Autre",
+      "venue": "Gibert Joseph, 1 rue de Pologne, 78100 Saint-Germain-en-Laye"
+    },
+    "2f91a079-942f-4aa7-b44e-6ca3d4dacfbb": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-10-10",
+      "description": "Événement des bibliothèques de Marseille",
+      "end": "2026-10-10",
+      "id": "2f91a079-942f-4aa7-b44e-6ca3d4dacfbb",
+      "point": [
+        43.2803,
+        5.3806
+      ],
+      "registration": false,
+      "title": "Festival Quartier Livre",
+      "town": "Marseille",
+      "type": "Festival"
+    },
+    "2fd65e38-0fc8-4664-80a5-e0ee0d696523": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2027-01-30",
+      "description": "Week-end public du Festival du Livre de Jeunesse Occitanie, rencontres, dédicaces et ateliers au lycée Pierre-Paul Riquet les 30 et 31 janvier. Samedi 10 h–19 h, dimanche 10 h–18 h. Entrée libre et gratuite ; certains spectacles coûtent 6 € par adulte, gratuits jusqu’à 18 ans selon l’organisateur. Des animations existent aussi dans d’autres lieux.\n\nLieu : Lycée Pierre-Paul Riquet, 2 avenue du Lycée, 31650 Saint-Orens-de-Gameville\n\nHoraire annoncé : 10:00",
+      "end": "2027-01-31",
+      "id": "2fd65e38-0fc8-4664-80a5-e0ee0d696523",
+      "point": [
+        43.539842,
+        1.548711
+      ],
+      "practical": "Entrée gratuite ; certains spectacles 6 € adulte, gratuit jusqu’à 18 ans ; Entrée libre, modalités spécifiques spectacles à vérifier",
+      "registration": false,
+      "time": "10:00",
+      "title": "Festival du Livre de Jeunesse Occitanie – week-end public",
+      "town": "Saint-Orens-de-Gameville",
+      "type": "Festival",
+      "venue": "Lycée Pierre-Paul Riquet, 2 avenue du Lycée, 31650 Saint-Orens-de-Gameville"
+    },
+    "2fe9350c-f29b-4934-9e14-fc863b54ac21": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-06-11",
+      "description": "Le salon littéraire municipal revient du 11 au 13 juin 2027, avec rencontres et signatures. Les dates sont confirmées par le site de la manifestation et l’appel municipal à restauration. Programme, auteurs et horaires 2027 à paraître.\n\nLieu : Port de Vannes, implantation 2027 à préciser",
+      "end": "2027-06-13",
+      "id": "2fe9350c-f29b-4934-9e14-fc863b54ac21",
+      "registration": false,
+      "title": "Livr’à Vannes – salon littéraire",
+      "town": "Vannes",
+      "type": "Salon",
+      "venue": "Port de Vannes, implantation 2027 à préciser"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

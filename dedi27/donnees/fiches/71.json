@@ -1,0 +1,51 @@
+{
+  "events": {
+    "713c149e-4bab-4bc8-b8a6-0364be75d82e": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-06",
+      "description": "Vendredi 6 novembre 2026 de 19 h à 21 h, rencontre et dédicace avec Chedli Ben Hassine autour de « No exit for white men » (éditions Goutte d'Or) à Ici Librairie, 25 boulevard Poissonnière, 75002 Paris. Événement présenté au calendrier de la librairie.",
+      "end": "2026-11-06",
+      "id": "713c149e-4bab-4bc8-b8a6-0364be75d82e",
+      "point": [
+        48.8711917,
+        2.3438479
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Chedli Ben Hassine — No exit for white men",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "71f484f2-b078-4e80-8216-3526e6c53e70": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Présentation du nouveau roman De l'autre côté du lac (Minuit). Réservation gratuite et obligatoire, places limitées. Date : 05/11/2026, début annoncé à 19 h 30. Lieu : Librairie La Vie immédiate, 16 avenue Jean-Jaurès, 94220 Charenton-le-Pont. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "71f484f2-b078-4e80-8216-3526e6c53e70",
+      "point": [
+        48.822748,
+        2.4138482
+      ],
+      "registration": false,
+      "title": "Rencontre avec Sylvain Prudhomme — De l'autre côté du lac (Charenton)",
+      "town": "Charenton-le-Pont",
+      "type": "Rencontre"
+    },
+    "71d0970d-2211-436c-8d6e-2e9f1cffe777": {
+      "id": "71d0970d-2211-436c-8d6e-2e9f1cffe777",
+      "title": "Dédicace Mathieu Simonet — La pépite",
+      "type": "Dédicace",
+      "area": "Île-de-France",
+      "country": "FR",
+      "town": "Paris",
+      "date": "2027-01-12",
+      "end": "2027-01-12",
+      "description": "Entrée libre et gratuite ; discussion suivie d’une dédicace, au rez-de-chaussée. Horaire de fin non annoncé.\n\nLieu : Les Mots à la Bouche, 37 rue Saint-Ambroise, 75011 Paris\n\nHoraire annoncé : 19:00",
+      "registration": false,
+      "venue": "Les Mots à la Bouche, 37 rue Saint-Ambroise, 75011 Paris",
+      "time": "19:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

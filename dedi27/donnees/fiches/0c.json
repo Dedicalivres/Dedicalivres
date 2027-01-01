@@ -1,0 +1,149 @@
+{
+  "events": {
+    "0c09b15d-9d5f-4cf5-a457-98d1a1a08300": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-01-16",
+      "description": "Dédicace avec David Prudhomme. Horaire non annoncé.\n\nLieu : Librairie Expérience · 5 place Antonin Poncet",
+      "end": "2027-01-16",
+      "id": "0c09b15d-9d5f-4cf5-a457-98d1a1a08300",
+      "registration": false,
+      "title": "Dédicace de David Prudhomme",
+      "town": "Lyon",
+      "type": "Dédicace",
+      "venue": "Librairie Expérience · 5 place Antonin Poncet"
+    },
+    "0c0eabb7-8fdb-476b-9a17-5e92a77de1b4": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-05-30",
+      "description": "🌸✨ Le Salon du Livre arrive… et il promet d’être magique ! ✨🌸\n\nLes 30 et 31 mai, la salle des fêtes Bellevue à Pommier-de-Beaurepaire va vibrer au rythme des pages qui se tournent, des éclats de rire, des rencontres inattendues et des découvertes qui font briller les yeux…\n\nL’Encrier de Maple vous invite à vivre un week-end hors du temps. Un moment doux, chaleureux, vivant. Une sortie parfaite en famille, entre amis, ou même en solo pour s’offrir une bulle de bonheur littéraire 💛\n\nImaginez…\n📚 Flâner entre les stands, un livre à la main.\n✍️ Discuter avec des auteurs passionnés et repartir avec une dédicace personnalisée.\n🎨 Découvrir des créateurs talentueux et leurs univers uniques.\n📖 Retrouver la librairie Maple & Ink et ses trésors soigneusement sélectionnés.\n\nEt pour ajouter une touche de surprise à ce joli week-end…\n🎁 Une tombola à seulement 1€ le ticket avec de belles surprises à gagner !\n\nCe salon, c’est bien plus qu’un événement.\nC’est un moment de partage.\nC’est une parenthèse de joie.\nC’est l’occasion de soutenir les talents locaux et de célébrer ensemble l’amour des mots.\n\nAlors bloquez vos dates, invitez ceux que vous aimez, et venez créer avec nous des souvenirs remplis de rires, d’émotions et de belles découvertes.\n\nOn a tellement hâte de vous y retrouver 💫✨",
+      "end": "2026-05-31",
+      "id": "0c0eabb7-8fdb-476b-9a17-5e92a77de1b4",
+      "point": [
+        45.384668,
+        5.115578
+      ],
+      "registration": false,
+      "title": "Salon du libre Book'n'Roll",
+      "town": "Pommier-de-Beaurepaire",
+      "type": "Salon"
+    },
+    "0c17cd25-826f-46c5-866a-bd62f09ab118": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-12",
+      "description": "Rencontre et signature autour du roman.\n\nLieu : Librairie Delamain, 155 rue Saint-Honoré, 75001 Paris\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-12",
+      "id": "0c17cd25-826f-46c5-866a-bd62f09ab118",
+      "point": [
+        48.862935,
+        2.336038
+      ],
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre et dédicace avec Oriane Jeancourt Galignani – Qui a tué le canari blanc ?",
+      "town": "Paris",
+      "type": "Dédicace",
+      "venue": "Librairie Delamain, 155 rue Saint-Honoré, 75001 Paris"
+    },
+    "0c543c6d-4756-4bcd-9efa-388146642a10": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-22",
+      "description": "Venez rencontrer  et échanger  avec Laure Manel dans l'espace culturel  de Quimperlé le Mercredi 22Juillet  a 17h30",
+      "end": "2026-07-22",
+      "id": "0c543c6d-4756-4bcd-9efa-388146642a10",
+      "point": [
+        47.861737,
+        -3.559902
+      ],
+      "registration": false,
+      "title": "Rencontre avec Laure Manel",
+      "town": "Quimperlé",
+      "type": "Dédicace"
+    },
+    "0c9484b9-09da-408c-ae9b-6d3f9ddfd682": {
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "date": "2027-01-27",
+      "description": "Rencontre avec Tom Newlands autour de son premier roman Ici, maintenant.\n\nLieu : Librairie Tropismes, 11 galerie des Princes, 1000 Bruxelles",
+      "end": "2027-01-27",
+      "id": "0c9484b9-09da-408c-ae9b-6d3f9ddfd682",
+      "point": [
+        50.8480937976879,
+        4.35491926785502
+      ],
+      "registration": false,
+      "title": "Rencontre avec Tom Newlands – Ici, maintenant",
+      "town": "Bruxelles",
+      "type": "Autre",
+      "venue": "Librairie Tropismes, 11 galerie des Princes, 1000 Bruxelles"
+    },
+    "0ca8d320-f4f6-4a44-a0e2-3ad6282828b7": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-10-02",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-02",
+      "id": "0ca8d320-f4f6-4a44-a0e2-3ad6282828b7",
+      "point": [
+        48.8503,
+        2.4736
+      ],
+      "registration": false,
+      "title": "Une histoire de sorcières ! Vente-dédicace : Les sortilèges de Zora",
+      "town": "Fontenay-sous-Bois",
+      "type": "Dédicace"
+    },
+    "0cf31a46-574b-44d6-8efb-46e070444ba4": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-06-06",
+      "description": "Samedi 6 juin, la librairie Récréation aura le plaisir d'accueillir Thierry BOURCY pour un moment d'échange autour de son dernier ouvrage, Le Secret de l'étang, roman à suspense dans lequel nous suivons Cyril Boyer, jeune étudiant vannetais, à la recherche de la vérité sur la mort de son père, retrouvé assassiné dans un étang près de Josselin. Entre secrets de famille  et non-dit, il découvrira un père qu'il ne connaissait peut-être pas.\nVous pourrez également retrouver les romans de la série des Célestin Louise, soldat enquêteur de la Grand Guerre, dont Thierry Bourcy est aussi l'auteur.\n\nLibrairie Récréation \n6 rue Beaumanoir \n56120 JOSSELIN \n09.88.34.83.97\ncontact@librairierecreation.fr",
+      "end": "2026-06-06",
+      "id": "0cf31a46-574b-44d6-8efb-46e070444ba4",
+      "point": [
+        47.95471,
+        -2.547028
+      ],
+      "registration": false,
+      "title": "Rencontre-Dédicaces Thierry Bourcy",
+      "town": "Josselin",
+      "type": "Dédicace"
+    },
+    "0cf3889e-5c87-4fa2-9efa-4883dca9d2cb": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-13",
+      "description": "Rencontre avec Elie During et Frédéric Neyrat. La page Librest propose une inscription via un compte vérifié.\n\nLieu : Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris\n\nHoraire annoncé : 19:30–22:00",
+      "end": "2027-01-13",
+      "id": "0cf3889e-5c87-4fa2-9efa-4883dca9d2cb",
+      "point": [
+        48.874199,
+        2.389644
+      ],
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre avec Elie During et Frédéric Neyrat",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris"
+    },
+    "0c699df8-e975-4be1-b997-c0174bec6de7": {
+      "id": "0c699df8-e975-4be1-b997-c0174bec6de7",
+      "title": "Rencontre et dédicace Danielle Pénicaud — Chemins de terre, de mer et de ciel",
+      "type": "Dédicace",
+      "area": "Provence-Alpes-Côte d'Azur",
+      "country": "FR",
+      "town": "Sanary-sur-Mer",
+      "date": "2027-01-23",
+      "end": "2027-01-23",
+      "description": "Café littéraire autour d’un récit de voyages et de création musicale, puis signature. Dès 15h30, gratuit, lien de réservation proposé ; fin non annoncée.\n\nLieu : Médiathèque Jacques Duhamel, rue Robert Schuman, 83110 Sanary-sur-Mer\n\nHoraire annoncé : 15:30",
+      "registration": false,
+      "venue": "Médiathèque Jacques Duhamel, rue Robert Schuman, 83110 Sanary-sur-Mer",
+      "time": "15:30"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

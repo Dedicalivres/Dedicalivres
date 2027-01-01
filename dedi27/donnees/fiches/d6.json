@@ -1,0 +1,180 @@
+{
+  "events": {
+    "d615eba6-abf5-4231-97d4-66c99dcc4815": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "3e édition de Festi'Livre, samedi 14 novembre 2026, de 10 h à 18 h, Raimbeaucourt (59283). Affiche annonçant des animations, dédicaces et ateliers autour de la lecture et du livre, au 247 rue Joliot-Curie. Entrée gratuite. La date et la 3e édition sont également annoncées par la Ville de Raimbeaucourt le 25 septembre 2026. Sources : affiche transmise le 30 octobre 2026 et communication de la mairie. Coordonnées du centre de la commune.",
+      "end": "2026-11-14",
+      "id": "d615eba6-abf5-4231-97d4-66c99dcc4815",
+      "point": [
+        50.43466,
+        3.09333
+      ],
+      "registration": false,
+      "title": "Festi'Livre Raimbeaucourt — 3e édition",
+      "town": "Raimbeaucourt",
+      "type": "Salon"
+    },
+    "d6203a77-16fc-4ccb-8b84-851034c79963": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Le Salon de l'Auto-Édition de Toulon est un événement consacré aux auteurs et aux éditeurs indépendants. Il met en lumière les écrivains qui ont choisi de publier leurs ouvrages en toute autonomie ou par l'intermédiaire de maisons d'édition indépendantes, offrant ainsi au public l'occasion de découvrir des œuvres originales et des parcours éditoriaux variés.\n\nTout au long de la journée, les visiteurs peuvent rencontrer les auteurs, assister à des séances de dédicaces et échanger sur les différentes étapes de la création et de la publication d'un livre. Romans, polars, science-fiction, fantasy, littérature jeunesse, témoignages, essais ou biographies : de nombreux genres littéraires sont représentés afin de satisfaire tous les lecteurs.\n\nAccessible gratuitement, le Salon de l'Auto-Édition de Toulon favorise les échanges directs entre auteurs et lecteurs dans une ambiance conviviale. C'est également une belle opportunité de découvrir de nouvelles plumes et de soutenir l'édition indépendante.\n\nSur cette page, retrouvez les dates de la prochaine édition, le lieu, les horaires, la liste des auteurs participants lorsqu'elle est disponible, ainsi que toutes les informations pratiques pour organiser votre visite. Les informations sont régulièrement mises à jour afin de vous tenir informé des dernières annonces concernant cet événement littéraire.",
+      "end": "2026-09-26",
+      "id": "d6203a77-16fc-4ccb-8b84-851034c79963",
+      "point": [
+        43.1364,
+        5.9334
+      ],
+      "registration": false,
+      "title": "Salon de l'Auto-Édition de Toulon",
+      "town": "Toulon",
+      "type": "Salon"
+    },
+    "d6354508-0961-40c2-b558-8ccd2e06ebb5": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-06-20",
+      "description": "Rencontre et dédicace avec Linda Percheron et Laetitia Percheron\n\nLa librairie Jardin des Bulles à Vannes a le plaisir d’accueillir Linda Percheron, auteure du roman jeunesse Le Colosse de l’Île-aux-Moines, ainsi que Laetitia Percheron, illustratrice de l’ouvrage, pour un après-midi de rencontres et de dédicaces.\n\nPartez à la découverte de Lande de légende, une saga jeunesse mêlant aventure, mystères et légendes bretonnes. Suivez Thomas et Malou dans une enquête captivante au cœur de l’Île-aux-Moines, entre mégalithes, secrets oubliés et phénomènes inexpliqués.\n\nLes deux créatrices seront présentes pour échanger avec les lecteurs, partager les coulisses de la création du livre et dédicacer les exemplaires.\n\n📅 Samedi 20 juin\n🕑 De 14h à 18h\n📍 Librairie Jardin des Bulles – Vannes\n\nEntrée libre. Nous vous attendons nombreux pour ce moment de partage autour de la littérature jeunesse et des légendes de Bretagne !",
+      "end": "2026-06-20",
+      "id": "d6354508-0961-40c2-b558-8ccd2e06ebb5",
+      "point": [
+        47.6577,
+        -2.7485
+      ],
+      "registration": false,
+      "title": "Rencontre et Dédicace",
+      "town": "Vannes",
+      "type": "Dédicace"
+    },
+    "d63a8fe6-9941-4efc-b781-63f45d465744": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-06-13",
+      "end": "2026-06-13",
+      "id": "d63a8fe6-9941-4efc-b781-63f45d465744",
+      "point": [
+        44.3527,
+        -1.0879
+      ],
+      "registration": false,
+      "title": "Salon du livre",
+      "town": "Parentis-en-Born",
+      "type": "Salon"
+    },
+    "d6644218-1307-40d7-bc34-eced6c51a6c7": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "À l’occasion de cette rencontre exceptionnelle qui aura lieu le samedi 14 novembre 2026 à 15 h, l’écrivain évoquera son parcours, son œuvre et son rapport à Marcel Proust, avant d’échanger avec le public.\n\nA 16 h, Pierre Lemaitre participera à une séance de dédicaces dans l’orangerie du jardin, en accès libre.",
+      "end": "2026-11-14",
+      "id": "d6644218-1307-40d7-bc34-eced6c51a6c7",
+      "point": [
+        48.3018,
+        1.2132
+      ],
+      "registration": false,
+      "title": "Rencontre avec Pierre Lemaitre",
+      "town": "Illiers-Combray",
+      "type": "Dédicace"
+    },
+    "d69a1d3d-dc87-4ace-9e41-4d561b270a94": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Salon Romance",
+      "end": "2026-09-27",
+      "id": "d69a1d3d-dc87-4ace-9e41-4d561b270a94",
+      "point": [
+        43.0843,
+        5.8079
+      ],
+      "registration": false,
+      "title": "Romance les Plages",
+      "town": "Six-Fours-les-Plages",
+      "type": "Salon"
+    },
+    "d6a26b59-1e6d-45ad-9501-a6750e2f875f": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-10-16",
+      "description": "Un grand rendez-vous annuel célébrant la littérature, la création et l’échange entre auteurs, lecteurs et acteurs du livre. Angoulême met les mots à l’honneur dans un événement convivial et tourné vers les littératures d’aujourd’hui et de demain.\n\nPendant trois jours, le centre-ville d’Angoulême et ses lieux emblématiques (médiathèques, librairies, musées, cafés littéraires…) accueilleront des rencontres avec des auteurs, des ateliers d’écriture, des lectures musicales, des spectacles, des expositions et un salon du livre mettant à l’honneur la richesse éditoriale régionale et nationale.",
+      "end": "2026-10-18",
+      "id": "d6a26b59-1e6d-45ad-9501-a6750e2f875f",
+      "point": [
+        45.6458,
+        0.145
+      ],
+      "registration": false,
+      "title": "Angoulême se livre 2026 à Angoulême - Angoulême Tourisme",
+      "town": "Angoulême",
+      "type": "Festival"
+    },
+    "d6bdcdfc-02b9-4151-a253-0be1fc3cc6dc": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-09-18",
+      "description": "Rencontre avec Jean-Pierre Balza de l’association Histoire de Sérignan, à l’occasion de la sortie du livre Il était une fois Sérignan : Recueil d’histoires, d’anecdotes et d’insolites.",
+      "end": "2026-09-18",
+      "id": "d6bdcdfc-02b9-4151-a253-0be1fc3cc6dc",
+      "point": [
+        43.271,
+        3.3011
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace « Il était une fois Sérignan »",
+      "town": "Sérignan",
+      "type": "Dédicace"
+    },
+    "d6bfcd0a-cb72-4cc9-806e-7cd6abdcb68d": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2027-01-28",
+      "description": "Dédicace de Bernard Vrancken et Tristan Roulot pour 27 cercueils, tome 1, de 17 h à 19 h.\n\nLieu : Fnac Bordeaux, 50 rue Sainte-Catherine, 33000 Bordeaux\n\nHoraire annoncé : 17:00",
+      "end": "2027-01-28",
+      "id": "d6bfcd0a-cb72-4cc9-806e-7cd6abdcb68d",
+      "point": [
+        44.839877,
+        -0.574114
+      ],
+      "registration": false,
+      "time": "17:00",
+      "title": "Dédicace de Bernard Vrancken et Tristan Roulot – 27 cercueils",
+      "town": "Bordeaux",
+      "type": "Dédicace",
+      "venue": "Fnac Bordeaux, 50 rue Sainte-Catherine, 33000 Bordeaux"
+    },
+    "d6c5c6f1-f428-48ed-90f7-e8bf4d2c12bc": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-10-31",
+      "description": "Rendez-vous Samedi 31 octobre, de 10h à 13h à la Librairie Entre les Lignes (Place Duroc 54700 Pont-à-Mousson).\n\nLa librairie Entre Les Lignes reçoit en dédicace Camille Chardonnier, autrice de L’araignée dans la baignoire. Un album jeunesse dans lequel le monstre n’est pas celui que l’on pense…\nA l’occasion de sa venue, Camille Chardonnier proposera aux plus jeunes de construire leur propre araignée. De quoi parfaire votre déco d’Halloween 🕷\nAUCUNE INSCRIPTION N'EST REQUISE : venez à l’improviste",
+      "end": "2026-10-31",
+      "id": "d6c5c6f1-f428-48ed-90f7-e8bf4d2c12bc",
+      "point": [
+        48.9222,
+        6.047
+      ],
+      "registration": false,
+      "title": "Dédicace et atelier",
+      "town": "Pont-à-Mousson",
+      "type": "Dédicace"
+    },
+    "d6166a40-c972-43c1-90a1-c3bf0224bac6": {
+      "id": "d6166a40-c972-43c1-90a1-c3bf0224bac6",
+      "title": "Café littéraire avec Floriane Joseph",
+      "type": "Autre",
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "town": "Arras",
+      "date": "2027-01-18",
+      "end": "2027-01-18",
+      "description": "Rencontre tout public avec la poétesse et romancière Floriane Joseph, dans le cycle Escales des lettres. Réservation auprès de l’organisateur. Fin, tarif et dédicace non annoncés.\n\nLieu : CDI site Carnot, cité scolaire Gambetta-Carnot, square Benoît Frachon, 62000 Arras\n\nHoraire annoncé : 18:30",
+      "registration": false,
+      "venue": "CDI site Carnot, cité scolaire Gambetta-Carnot, square Benoît Frachon, 62000 Arras",
+      "time": "18:30"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

@@ -1,0 +1,68 @@
+{
+  "events": {
+    "b7073477-fbf3-428f-8476-113732426ac2": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "b7073477-fbf3-428f-8476-113732426ac2",
+      "point": [
+        45.5822,
+        5.9064
+      ],
+      "registration": false,
+      "title": "Rencontre avec l'autrice illustratrice Mademoiselle Caroline",
+      "town": "Chambéry",
+      "type": "Dédicace"
+    },
+    "b783fae9-3fba-4c20-ae48-0f11402f0778": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2027-02-06",
+      "description": "Deux journées de rencontres avec des écrivains, présentations d’ouvrages et dédicaces, dans le cadre de la saison littéraire départementale Chapitre28. De 10 h à 18 h, entrée gratuite, tout public.\n\nLieu : Salle Maurice Leblond, rue René et Jean Lefèvre, 28130 Pierres\n\nHoraire annoncé : 10:00",
+      "end": "2027-02-07",
+      "id": "b783fae9-3fba-4c20-ae48-0f11402f0778",
+      "practical": "Gratuit",
+      "registration": false,
+      "time": "10:00",
+      "title": "Livrencontres à Pierres",
+      "town": "Pierres",
+      "type": "Salon",
+      "venue": "Salle Maurice Leblond, rue René et Jean Lefèvre, 28130 Pierres"
+    },
+    "b7ecf556-edcf-4b1e-9f12-28a46c799f9b": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-16",
+      "description": "Rencontre avec Agathe Saint-Maur. Rendez-vous à la librairie Nouvel Équipage.\n\nLieu : Librairie Nouvel Équipage, 104 rue Alexandre Dumas, Paris 20e\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-16",
+      "id": "b7ecf556-edcf-4b1e-9f12-28a46c799f9b",
+      "point": [
+        48.855284,
+        2.39962
+      ],
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre avec Agathe Saint-Maur",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris"
+    },
+    "b76134c8-2207-4a22-a643-09d6016ab485": {
+      "id": "b76134c8-2207-4a22-a643-09d6016ab485",
+      "title": "Rencontre Françoise Vergès — L’économie de la mort",
+      "type": "Autre",
+      "area": "Île-de-France",
+      "country": "FR",
+      "town": "Paris",
+      "date": "2027-01-27",
+      "end": "2027-01-27",
+      "description": "Rencontre autour de l’ouvrage L’économie de la mort (La Fabrique). Début 19h00. Fin, conditions d’accès et séance de signature non précisées.\n\nLieu : Librairie L’Usage du Monde, 32 rue de la Jonquière, 75017 Paris\n\nHoraire annoncé : 19:00",
+      "registration": false,
+      "venue": "Librairie L’Usage du Monde, 32 rue de la Jonquière, 75017 Paris",
+      "time": "19:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

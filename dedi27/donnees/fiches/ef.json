@@ -1,0 +1,96 @@
+{
+  "events": {
+    "ef24f0a5-1625-4ae0-b8ec-6bb14bc898a1": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2027-03-03",
+      "description": "Rencontre et dédicace avec Anne Godard autour de Nous aussi. Début 18:30 ; fin annoncée 20:30.\n\nLieu : Librairie des Deux Places · 12 boulevard Alphonse Daudet\n\nHoraire annoncé : 18:30",
+      "end": "2027-03-03",
+      "id": "ef24f0a5-1625-4ae0-b8ec-6bb14bc898a1",
+      "registration": false,
+      "time": "18:30",
+      "title": "Rencontre et dédicace avec Anne Godard – Nous aussi",
+      "town": "Nîmes",
+      "type": "Autre",
+      "venue": "Librairie des Deux Places · 12 boulevard Alphonse Daudet"
+    },
+    "ef279c1c-ff4c-431c-ba92-10132cad8680": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-12",
+      "description": "Rencontre croisée de Virginie Poitrasson et Marielle Macé à l’occasion de la sortie du Livre des débords (Éditions de l’Attente). Échange sur la poésie, le langage et l’ouverture à l’autre.\n\nLieu : Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris\n\nHoraire annoncé : 19:30–22:00",
+      "end": "2027-01-12",
+      "id": "ef279c1c-ff4c-431c-ba92-10132cad8680",
+      "point": [
+        48.874199,
+        2.389644
+      ],
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre croisée avec Virginie Poitrasson et Marielle Macé",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris"
+    },
+    "ef2d37b4-fb16-45ec-abd8-121a4bc44b7f": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-07-25",
+      "description": "BANQUET DU LIVRE D’ÉTÉ   4 Rive Gauche  Lagrasse Aude    2026-07-31  2026-07-31\n\nAuteurs annoncés : BANQUET DU LIVRE D’ÉTÉ  Lagrasse",
+      "end": "2026-07-31",
+      "id": "ef2d37b4-fb16-45ec-abd8-121a4bc44b7f",
+      "point": [
+        43.1048,
+        2.5914
+      ],
+      "registration": false,
+      "title": "Le Banquet du livre d'été : festival de littérature à Lagrasse",
+      "town": "Lagrasse",
+      "type": "Festival"
+    },
+    "ef357285-94c9-480c-ab36-e2c1420c6d2c": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-07-29",
+      "description": "Festival de l’oralité sur le thème du feu, avec contes pour les familles, matinées jeunesse, rencontres d’artistes, expositions et librairie. Les lieux et séances détaillés restent à préciser.\n\nLieu : Salle des fêtes Pierry Belle, route de Crest, Bourdeaux",
+      "end": "2027-08-07",
+      "id": "ef357285-94c9-480c-ab36-e2c1420c6d2c",
+      "registration": false,
+      "title": "Nouvelles du conte",
+      "town": "Bourdeaux",
+      "type": "Festival",
+      "venue": "Salle des fêtes Pierry Belle, route de Crest, Bourdeaux"
+    },
+    "ef596387-3c0c-4ebc-a699-67c8172a4b00": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Présentation de la BD Devenir falaise (Atrabile) suivie d'une séance de dédicaces. Date : 05/11/2026, début annoncé à 19 h 00. Lieu : Librairie Nordest, 34 bis rue de Dunkerque, 75010 Paris. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "ef596387-3c0c-4ebc-a699-67c8172a4b00",
+      "point": [
+        48.8809767,
+        2.3504989
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace BD avec Juliette Mancini — Devenir falaise",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "efe24a07-aa7a-48ce-bf57-760b7f94364f": {
+      "id": "efe24a07-aa7a-48ce-bf57-760b7f94364f",
+      "title": "Dédicace d’Éric Lemasson — La Madone",
+      "type": "Dédicace",
+      "area": "Île-de-France",
+      "country": "FR",
+      "town": "Paris",
+      "date": "2027-01-15",
+      "end": "2027-01-15",
+      "description": "Séance de dédicace annoncée. De 19 h 00 à 21 h 00. Inscription proposée.\n\nLieu : Ici Librairie, 25 boulevard Poissonnière, 75002 Paris\n\nHoraire annoncé : 19:00",
+      "registration": false,
+      "venue": "Ici Librairie, 25 boulevard Poissonnière, 75002 Paris",
+      "time": "19:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

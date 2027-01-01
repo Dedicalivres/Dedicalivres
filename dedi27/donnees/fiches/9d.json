@@ -1,0 +1,126 @@
+{
+  "events": {
+    "9d0400ad-dccb-46e1-bb8d-a13109d93932": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-01-14",
+      "description": "Présentation de Résistances affectives et discussion avec l’autrice. Horaire à confirmer auprès de la librairie.\n\nLieu : Librairie Les Modernes, 6 rue Lakanal, 38000 Grenoble",
+      "end": "2027-01-14",
+      "id": "9d0400ad-dccb-46e1-bb8d-a13109d93932",
+      "point": [
+        45.186642,
+        5.723645
+      ],
+      "registration": false,
+      "title": "Rencontre avec Chowra Makaremi – Résistances affectives",
+      "town": "Grenoble",
+      "type": "Autre",
+      "venue": "Librairie Les Modernes, 6 rue Lakanal, 38000 Grenoble"
+    },
+    "9d7b8549-b0cb-4b63-b832-679c101d11fe": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2027-03-14",
+      "description": "Troisième salon du livre à Auffay : découverte d’auteurs et de livres pour tous les âges. Entrée gratuite ; horaires, participants et modalités de dédicace non détaillés dans l’annonce touristique.\n\nLieu : Salle des fêtes d’Auffay, rue Georges Pompidou, 76720 Val-de-Scie",
+      "end": "2027-03-14",
+      "id": "9d7b8549-b0cb-4b63-b832-679c101d11fe",
+      "practical": "Gratuit",
+      "registration": false,
+      "title": "Salon du livre à Auffay – 3e édition",
+      "town": "Val-de-Scie",
+      "type": "Salon",
+      "venue": "Salle des fêtes d’Auffay, rue Georges Pompidou, 76720 Val-de-Scie"
+    },
+    "9d94d0c4-0066-4e4f-b33f-ed1c9c9242ea": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-01-26",
+      "description": "Salon jeunesse organisé par le Centre d’Animation Pédagogique du Pays du Roi Morvan. Entrée libre. Ouvert au public les 26 et 29 janvier et le 2 février de 17 h à 19 h ; les 27, 30 et 31 janvier et le 3 février de 10 h à 12 h 30 et de 14 h à 18 h. Inauguration le 26 janvier à 18 h. Les 30 et 31 janvier, dédicaces de Jean Leroy, Jérôme Camil, Héloïse Solt et Jeanne Macaigne de 14 h à 17 h, spectacles à 15 h et 16 h 45 et atelier BD. Les autres créneaux scolaires sont réservés.\n\nLieu : Salle des fêtes Jean-Moëc, rue Jean Feuillet, 56160 Guémené-sur-Scorff",
+      "end": "2027-02-03",
+      "id": "9d94d0c4-0066-4e4f-b33f-ed1c9c9242ea",
+      "practical": "Gratuit",
+      "registration": false,
+      "title": "Salon du livre jeunesse du Pays du Roi Morvan – étape de Guémené-sur-Scorff",
+      "town": "Guémené-sur-Scorff",
+      "type": "Salon",
+      "venue": "Salle des fêtes Jean-Moëc, rue Jean Feuillet, 56160 Guémené-sur-Scorff"
+    },
+    "9d989c8c-a4f1-41bc-a5cc-0df16ed759d7": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Signature autour du premier tome de la série Post mortem. Date : 04/11/2026, début annoncé à 11 h 00. Lieu : Librairie Paroles, 74 avenue du Général-de-Gaulle, 94160 Saint-Mandé. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "9d989c8c-a4f1-41bc-a5cc-0df16ed759d7",
+      "point": [
+        48.84066,
+        2.41746
+      ],
+      "registration": false,
+      "title": "Dédicace avec Bruno Wennagel — Post mortem",
+      "town": "Saint-Mandé",
+      "type": "Dédicace"
+    },
+    "9dcbdaed-1ba7-4e36-8b6e-1c96cdf358c4": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-19",
+      "description": "Lieu : Face allée des alignements\n6 Boulevard de la Plage. Présence d'auteurs annoncée.",
+      "end": "2026-07-21",
+      "id": "9dcbdaed-1ba7-4e36-8b6e-1c96cdf358c4",
+      "point": [
+        47.6034,
+        -3.0664
+      ],
+      "registration": false,
+      "title": "Le Camion qui Livre",
+      "town": "Carnac",
+      "type": "Festival"
+    },
+    "9dcce65a-6674-45df-bbe9-bf73f976da47": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-15",
+      "description": "La 38ème édition du salon du livre de Riantec se tiendra dimanche de 10h30 à 18h, à la salle Henri Queffelec, mais aussi à la salle audiovisuelle l'Odyssée. 77 auteurs ou éditeurs partageront leur passion de la littérature. Des animations sont également proposées avec le palmarès du concours de nouvelles dès 11h, et l'après midi 2 conférences sont proposées à la salle audiovisuelle: à 14h15 : du profilage au thriller par Anne de la Rochefordière et à 15h35 l'histoire du lac de Guerledan par Gilles Du Pontavice. A 17h15 seront annoncés les résultats du concours de poésie des écoles.",
+      "end": "2026-11-15",
+      "id": "9dcce65a-6674-45df-bbe9-bf73f976da47",
+      "point": [
+        47.7208,
+        -3.3029
+      ],
+      "registration": false,
+      "title": "Salon du livre de Riantec",
+      "town": "Riantec",
+      "type": "Salon"
+    },
+    "9deae6ae-b8a7-4bd3-8db6-3cf5b3b6d671": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-03-02",
+      "description": "Rencontre et dédicace avec Anne Godard autour de Nous aussi. Début 18:30 ; fin annoncée 20:30.\n\nLieu : Librairie Actes Sud · 47 rue du Dr Fanton\n\nHoraire annoncé : 18:30",
+      "end": "2027-03-02",
+      "id": "9deae6ae-b8a7-4bd3-8db6-3cf5b3b6d671",
+      "registration": false,
+      "time": "18:30",
+      "title": "Rencontre et dédicace avec Anne Godard – Nous aussi",
+      "town": "Arles",
+      "type": "Autre",
+      "venue": "Librairie Actes Sud · 47 rue du Dr Fanton"
+    },
+    "9dbe5aa3-1e21-4cf2-aed7-2138c2d626e1": {
+      "id": "9dbe5aa3-1e21-4cf2-aed7-2138c2d626e1",
+      "title": "Rencontre Rima Hassan — Palestine errante",
+      "type": "Autre",
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "town": "Bayonne",
+      "date": "2027-01-29",
+      "end": "2027-01-29",
+      "description": "Rencontre autour de l’ouvrage Palestine errante (La Fabrique). Début 19h00. Fin, conditions d’accès et séance de signature non précisées.\n\nLieu : Librairie Chez Simone, 12 boulevard Alsace Lorraine, 64100 Bayonne\n\nHoraire annoncé : 19:00",
+      "registration": false,
+      "venue": "Librairie Chez Simone, 12 boulevard Alsace Lorraine, 64100 Bayonne",
+      "time": "19:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

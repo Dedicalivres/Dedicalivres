@@ -1,0 +1,106 @@
+{
+  "events": {
+    "5704b7aa-59f1-45e6-9f40-9360b60844c9": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-30",
+      "description": "14e salon du livre et des lecteurs, organisé par Sous les Couvertures sur le thème Aventuriers et voyageurs immobiles. Rencontres, dédicaces, débats, lectures, projections et ateliers pour tous les publics les 30 et 31 janvier. Entrée libre et gratuite.\n\nLieu : Lycée Julie-Victoire Daubié, 9 rue Louis Massignon, 95100 Argenteuil",
+      "end": "2027-01-31",
+      "id": "5704b7aa-59f1-45e6-9f40-9360b60844c9",
+      "point": [
+        48.952686,
+        2.234743
+      ],
+      "practical": "Entrée libre et gratuite",
+      "registration": false,
+      "title": "Salon du livre et des lecteurs – 14e édition",
+      "town": "Argenteuil",
+      "type": "Salon",
+      "venue": "Lycée Julie-Victoire Daubié, 9 rue Louis Massignon, 95100 Argenteuil"
+    },
+    "5735f3dc-d83e-4649-ada8-fe7c0e7a1bda": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2027-05-12",
+      "description": "Lecture de poèmes de Noir volcan et Retrouver la douceur, suivie d’un échange animé par Guénaël Boutouillet.\n\nTarif : Entrée libre\n\nAccessibilité : Accès PMR au 2 rue de la Biscuiterie\n\nLieu : Le Lieu Unique, quai Ferdinand-Favre, Nantes (accès PMR : 2 rue de la Biscuiterie)\n\nHoraire annoncé : 19:30",
+      "end": "2027-05-12",
+      "id": "5735f3dc-d83e-4649-ada8-fe7c0e7a1bda",
+      "point": [
+        47.2153,
+        -1.544966
+      ],
+      "practical": "Entrée libre · Accès PMR au 2 rue de la Biscuiterie",
+      "registration": false,
+      "time": "19:30",
+      "title": "Retrouver la douceur – Cécile Coulon",
+      "town": "Nantes",
+      "type": "Autre",
+      "venue": "Le Lieu Unique, quai Ferdinand-Favre, Nantes (accès PMR : 2 rue de la Biscuiterie)"
+    },
+    "5744d5fb-bb22-4a36-b746-1eeda8af3a90": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-05-29",
+      "description": "Quatrième rendez-vous littéraire sur la place de France, avec programmation en cours de préparation. La médiathèque municipale publie aussi son calendrier d’activités pour cette journée. Horaires : 10:00–18:00.\n\nLieu : Place de France, centre-ville, Mandelieu-la-Napoule\n\nHoraire annoncé : 10:00",
+      "end": "2027-05-29",
+      "id": "5744d5fb-bb22-4a36-b746-1eeda8af3a90",
+      "registration": false,
+      "time": "10:00",
+      "title": "La Grande Journée du Livre – 4e édition",
+      "town": "Mandelieu-la-Napoule",
+      "type": "Salon",
+      "venue": "Place de France, centre-ville, Mandelieu-la-Napoule"
+    },
+    "5759c525-0ec0-4416-bfac-8b80cc1c3371": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-13",
+      "description": "Le salon du livre de Sérilhac réunit auteurs et passionnés de lecture dans une ambiance conviviale. L'événement propose une exposition de livres, des rencontres avec les écrivains, des animations autour de la lecture et des moments de partage littéraire. Un espace restauration et buvette est disponible sur place",
+      "end": "2026-09-13",
+      "id": "5759c525-0ec0-4416-bfac-8b80cc1c3371",
+      "point": [
+        45.096,
+        1.7365
+      ],
+      "registration": false,
+      "title": "Salon du livre à Sérilhac : Nid de plumes",
+      "town": "Sérilhac",
+      "type": "Salon"
+    },
+    "57b95e19-6fa1-4fae-83d9-2e41eb38960f": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-10-22",
+      "description": "Un roman haletant et vif, porté par de fascinants personnages dignes des grands romans d’espionnage. Discussion et signature avec Jean-Philippe Toussaint.",
+      "end": "2026-10-22",
+      "id": "57b95e19-6fa1-4fae-83d9-2e41eb38960f",
+      "point": [
+        48.8589,
+        2.347
+      ],
+      "registration": false,
+      "title": "Jean-Philippe Toussaint présente son roman « La Hantise »",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "57d339fc-0d0b-49fe-96e5-9dc932804028": {
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "date": "2027-02-04",
+      "description": "Rencontre Meet the Writer avec Marie Darrieussecq autour de Cracher dans l’océan (P.O.L), récit consacré à son père. Entretien avec Ysaline Parisis, de 19 h 30 à 21 h.\n\nLieu : Bozar, rue Ravenstein 23, 1000 Bruxelles\n\nHoraire annoncé : 19:30",
+      "end": "2027-02-04",
+      "id": "57d339fc-0d0b-49fe-96e5-9dc932804028",
+      "point": [
+        50.84422136,
+        4.35950593
+      ],
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre avec Marie Darrieussecq – Cracher dans l’océan",
+      "town": "Bruxelles",
+      "type": "Autre",
+      "venue": "Bozar, rue Ravenstein 23, 1000 Bruxelles"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

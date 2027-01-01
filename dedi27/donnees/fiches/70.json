@@ -1,0 +1,119 @@
+{
+  "events": {
+    "700317ed-80d0-4c53-b96f-03af34ae13c3": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-28",
+      "description": "Rencontre autour de son livre jeunesse \"Team fantôme et beurre salé\".\n\nJo, 12 ans, est envoyée en colonie de vacances en Bretagne pour une semaine. Renfrognée et solitaire, elle compte bien passer ses journées casque sur les oreilles et nez plongé dans ses mangas. Se faire des copines ou rire aux blagues des anim’ ? Très peu pour elle. Mais c’était compter sans Yaren, une fille maladroite mais brillante et touchante, qui s’attache immédiatement à Jo.\nMalheureusement, Yaren devient vite la cible de Léana, la « reine » de la colo, et de sa bande de filles populaires…\n\nEntre plages bretonnes, nuits d’orage et secrets de famille enfouis, ces vacances en colo ne seront pas de tout repos !",
+      "end": "2026-07-28",
+      "id": "700317ed-80d0-4c53-b96f-03af34ae13c3",
+      "point": [
+        48.6743,
+        -3.989
+      ],
+      "registration": false,
+      "title": "Dédicace de Aurélie C. Moulin",
+      "town": "Saint-Pol-de-Léon",
+      "type": "Dédicace"
+    },
+    "703b5b5b-9201-4232-9586-a9c990e58ac2": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-01-16",
+      "description": "Dédicace de Jean-Paul Kermarrec autour du troisième tome de Brest, ma vie, ce combat, qui revient sur les années 1982 et 1983. Tout public, gratuit. Début à 15 h, heure de fin non confirmée.\n\nLieu : Librairie Dialogues, forum Roull, 29200 Brest\n\nHoraire annoncé : 15:00",
+      "end": "2027-01-16",
+      "id": "703b5b5b-9201-4232-9586-a9c990e58ac2",
+      "point": [
+        48.38753,
+        -4.49038
+      ],
+      "practical": "Gratuit",
+      "registration": false,
+      "time": "15:00",
+      "title": "Dédicace de Jean-Paul Kermarrec – Brest, ma vie, ce combat – tome 3",
+      "town": "Brest",
+      "type": "Dédicace",
+      "venue": "Librairie Dialogues, 3 square Monseigneur Roull, 29200 Brest"
+    },
+    "703e978e-19cc-406b-ae65-a39e1d285a40": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-29",
+      "description": "Rencontre avec Hervé Hamon autour de Trajectoire de l’électron libre, à la librairie Le A. Horaire à confirmer.\n\nLieu : Librairie Le A, 88 avenue Charles de Gaulle, 92350 Le Plessis-Robinson",
+      "end": "2027-01-29",
+      "id": "703e978e-19cc-406b-ae65-a39e1d285a40",
+      "point": [
+        48.776726,
+        2.256927
+      ],
+      "registration": false,
+      "title": "Rencontre avec Hervé Hamon – Trajectoire de l’électron libre",
+      "town": "Le Plessis-Robinson",
+      "type": "Autre",
+      "venue": "Librairie Le A, 88 avenue Charles de Gaulle, 92350 Le Plessis-Robinson"
+    },
+    "704779eb-a231-4b45-ab9b-d6415aad73d3": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-22",
+      "description": "Le Salon du Livre Féminin mettra à l'honneur 30 autrices bretonnes !\n\nRDV à la salle de l'Amicale Laïque de Lesconil,  2 rue du Port, de 10h à 18h. \n\nOrganisé par l'association L'Esquisse et le mot. Entrée gratuite",
+      "end": "2026-11-22",
+      "id": "704779eb-a231-4b45-ab9b-d6415aad73d3",
+      "point": [
+        47.8209,
+        -4.2282
+      ],
+      "registration": false,
+      "title": "Salon du Livre Féminin",
+      "town": "Plobannalec-Lesconil",
+      "type": "Salon"
+    },
+    "708d7fdf-97f6-4e1b-932f-45bf3d784884": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-05-28",
+      "description": "Rendez-vous consacré au roman policier et au thriller, avec une vingtaine d'écrivains attendus. Débats, jeux d'enquête, ateliers, lecture musicale et présentation du travail de la gendarmerie scientifique. Plages horaires annoncées : 10 h–12 h 30 et 14 h–18 h.\n\nLieu : Place de la Fontaine, quartier de La Favière, 83230 Bormes-les-Mimosas\n\nHoraire annoncé : 10:00",
+      "end": "2027-05-30",
+      "id": "708d7fdf-97f6-4e1b-932f-45bf3d784884",
+      "registration": false,
+      "time": "10:00",
+      "title": "Salon du polar 83 – 14e édition",
+      "town": "Bormes-les-Mimosas",
+      "type": "Salon",
+      "venue": "Place de la Fontaine, quartier de La Favière, 83230 Bormes-les-Mimosas"
+    },
+    "70e011da-09ff-4d65-a5da-02c51d07f80b": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-10-30",
+      "description": "&lt;p&gt;Dans le cadre du festival Samhain Bernay, le nouveau rendez-vous fantastique de l’automne en Normandie, est organisé le Salon des Autres Mondes. Un nouvel espace dédié à la littérature et aux arts visuels qui s’installe dans la Médiathèque de la&lt;/p&gt;\\n",
+      "end": "2026-11-01",
+      "id": "70e011da-09ff-4d65-a5da-02c51d07f80b",
+      "point": [
+        49.0912,
+        0.5978
+      ],
+      "registration": false,
+      "title": "Festival Samhain Bernay &#8211; Salon des Autres Mondes",
+      "town": "Bernay",
+      "type": "Festival"
+    },
+    "70ff8f6c-3a5d-4f4a-b73e-193d0f900939": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-12",
+      "description": "Jeudi 12 novembre 2026 de 18 h à 20 h, rencontre-dédicace avec Michel Jean autour de son roman « Nishim », à la librairie Au Vent des Mots, 7 rue du Port, 56100 Lorient. Dédicace en accès libre de 18 h à 19 h, puis rencontre de 19 h à 20 h sur inscription obligatoire via la librairie. Les deux créneaux ont des modalités différentes.",
+      "end": "2026-11-12",
+      "id": "70ff8f6c-3a5d-4f4a-b73e-193d0f900939",
+      "point": [
+        47.7479934,
+        -3.3628449
+      ],
+      "registration": false,
+      "title": "Rencontre avec Michel Jean — Nishim",
+      "town": "Lorient",
+      "type": "Rencontre"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

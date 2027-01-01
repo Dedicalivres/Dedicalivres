@@ -1,0 +1,23 @@
+{
+  "events": [
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-03-07",
+      "description": "Première édition du festival consacré à l’auto-édition, au Pôle culturel du Roudour, de 10 h à 18 h. Rencontres avec les auteurs indépendants, dédicaces, ateliers et échanges avec les professionnels du livre.",
+      "end": "2026-03-07",
+      "id": "7f6d4b92-ee7c-46aa-b4dd-e576cab3dfbd",
+      "point": [
+        48.574,
+        -3.844
+      ],
+      "registration": false,
+      "title": "Festival À la page ! – Rendez-vous des artisans de l’auto-édition",
+      "town": "Saint-Martin-des-Champs",
+      "type": "Festival"
+    }
+  ],
+  "next": null,
+  "period": "2026-03",
+  "schema": "dedi27.archives/1"
+}

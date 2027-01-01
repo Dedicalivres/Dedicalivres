@@ -1,0 +1,110 @@
+{
+  "events": {
+    "a70360f9-c811-4c7b-8ec9-bae4684fd9d0": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2027-03-20",
+      "description": "Deuxième édition consacrée aux littératures de l’imaginaire, avec auteurs, éditeurs, dédicaces et prix littéraire. L’organisateur confirme les 20 et 21 mars 2027 et indique que les inscriptions 2027 sont closes. Le lieu précis et les horaires de cette édition restent à confirmer.\n\nLieu : Sézanne, lieu précis 2027 à confirmer (Le Prétoire pour l’édition 2026).",
+      "end": "2027-03-21",
+      "id": "a70360f9-c811-4c7b-8ec9-bae4684fd9d0",
+      "practical": "Inscriptions 2027 closes selon organisateur",
+      "registration": false,
+      "title": "Litté’Marnia – salon du livre et de l’imaginaire",
+      "town": "Sézanne",
+      "type": "Salon",
+      "venue": "Sézanne, lieu précis 2027 à confirmer (Le Prétoire pour l’édition 2026)."
+    },
+    "a746ba59-411a-415a-96e4-e5decaa9e664": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2027-03-04",
+      "description": "Festival pluridisciplinaire autour de la création féminine, avec notamment littérature et BD, du 4 au 6 mars. Les rendez-vous se répartissent dans plusieurs lieux de Reims ; consulter le programme du festival et sa billetterie pour les horaires et tarifs de chaque séance.\n\nLieu : Reims, plusieurs lieux culturels dont Le Cellier, rue de Mars",
+      "end": "2027-03-06",
+      "id": "a746ba59-411a-415a-96e4-e5decaa9e664",
+      "registration": false,
+      "title": "Pop Women Festival – 6e édition",
+      "town": "Reims",
+      "type": "Festival",
+      "venue": "Reims, plusieurs lieux culturels dont Le Cellier, rue de Mars"
+    },
+    "a766cfc0-46e1-4f91-a9b3-43492f76dcc2": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-10-14",
+      "description": "Max Ducos est peintre et auteur de livres pour la jeunesse. Intelligence des cadrages et du récit, perception fine du monde de l’enfance sont parmi ses atouts, qui lui ont valu de nombreux prix.\n14h30 pour enfants dès 6 ans : découverte de l’album Le Vieil Homme et la Mare, lecture et atelier (Durée : 1h30 – Sur inscription)\n18h pour adultes : table ronde avec l’auteur pour découvrir son univers (inscription souhaité)\nDans le cadre du festival du livre Jeunesse FRISSONS à Bordères les 17 et 18 octobre",
+      "end": "2026-10-14",
+      "id": "a766cfc0-46e1-4f91-a9b3-43492f76dcc2",
+      "point": [
+        43.1766,
+        -0.2624
+      ],
+      "registration": false,
+      "title": "Rencontres avec l’auteur Max Ducos",
+      "town": "Nay",
+      "type": "Dédicace"
+    },
+    "a7a75926-f877-4ff3-bc57-381d25c2843e": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2027-05-08",
+      "description": "Salon du polar avec tables rondes, rencontres et conférences ; remise de prix aux lecteurs. Les horaires du salon restent à confirmer.\n\nTarif : Entrée gratuite\n\nInscription : Candidatures annoncées ouvertes par la mairie, renseignements service Culture\n\nLieu : Kursaal, rue des Lyons / avenue du Général-de-Gaulle, Berck-sur-Mer",
+      "end": "2027-05-09",
+      "id": "a7a75926-f877-4ff3-bc57-381d25c2843e",
+      "practical": "Entrée gratuite · Candidatures annoncées ouvertes par la mairie, renseignements service Culture",
+      "registration": false,
+      "title": "Du sang sur la plage – 6e salon du polar en Côte d’Opale",
+      "town": "Berck-sur-Mer",
+      "type": "Salon",
+      "venue": "Kursaal, rue des Lyons / avenue du Général-de-Gaulle, Berck-sur-Mer"
+    },
+    "a7b98e1e-3709-4466-a9ba-a6baccd742cb": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-22",
+      "description": "Rencontre littéraire de Johana Gustawsson et Thomas Enger, animée par Gérard Meudal, autour de leur roman à l’occasion du festival Les Boréales, dimanche 22 novembre 2026 à 15 h 15. Auditorium du musée des Beaux-Arts, Château de Caen (entrée café Mancel), 14000 Caen. L’agenda municipal classe la séance parmi les rencontres/dédicaces, sans confirmer une signature individuelle.",
+      "end": "2026-11-22",
+      "id": "a7b98e1e-3709-4466-a9ba-a6baccd742cb",
+      "point": [
+        49.1846,
+        -0.3722
+      ],
+      "registration": false,
+      "title": "Rencontre avec Johana Gustawsson et Thomas Enger – Les Boréales",
+      "town": "Caen",
+      "type": "Autre"
+    },
+    "a7e69c08-e866-435d-8475-e890bd8067f4": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-11-21",
+      "description": "19e Salon international de la bande dessinée de Valenciennes, à la Cité des Congrès Valenciennes, 1 esplanade des Rives Créatives de l’Escaut, 59410 Anzin, les 21 et 22 novembre 2026. Samedi 10h30-19h, dimanche 10h-18h. Rencontres et dédicaces de dessinateurs, auteurs de BD, comics et mangas, expositions et conférences. Organisateur : Val en Bulles. Entrée : 6 € au tarif normal, 3 € pour les étudiants et gratuit pour les moins de 12 ans accompagnés.",
+      "end": "2026-11-22",
+      "id": "a7e69c08-e866-435d-8475-e890bd8067f4",
+      "point": [
+        50.375949,
+        3.511127
+      ],
+      "registration": false,
+      "title": "19e Salon international de la BD de Valenciennes — Anzin",
+      "town": "Anzin",
+      "type": "Salon"
+    },
+    "a7f00a2f-4f49-46eb-91ed-f204b7edb286": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-07-24",
+      "description": "Après son premier roman Recoudre la nuit, éditions L’Oiseau Parleur, 2023, Myriam Frégonèse nous revient avec un deuxième opus Les Attentes silencieuses, éditions L’oiseau Parleur, 2026.  Elle sera accompagnée pour une lecture musicale par Bettina Martinez, pianiste jazz du Conservatoire National, récemment recrutée par l’Orchestre National de jazz des Jeunes, et régulièrement sur la scène Rue des Lombards à Paris avec son trio, le Bettina Martinez Trio.  Entrée libre sur réservation.",
+      "end": "2026-07-24",
+      "id": "a7f00a2f-4f49-46eb-91ed-f204b7edb286",
+      "point": [
+        49.286375,
+        0.186162
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Myriam Frégonèse.",
+      "town": "Pont-l'Évêque",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

@@ -1,0 +1,146 @@
+{
+  "events": {
+    "d908ae14-dcc1-42a8-b033-465eab3a243e": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-07-29",
+      "description": "Rencontre avec Eva Binamé.\n\nVenez découvrir le 4ème roman de notre romancière belge préférée...\nQuand la nuit s’éclaire : deux femmes, deux trajectoires opposées. Deux destins qui rappellent que la vie n’obéit ni aux certitudes, ni aux rêves.\n\nAu programme : échanges, anecdotes d’écriture, dédicaces ...",
+      "end": "2026-07-29",
+      "id": "d908ae14-dcc1-42a8-b033-465eab3a243e",
+      "point": [
+        43.8377,
+        4.9192
+      ],
+      "registration": false,
+      "title": "Rencontre avec Eva Binamé",
+      "town": "Verquières",
+      "type": "Dédicace"
+    },
+    "d96e8796-0bb3-4515-8744-9f8ded38c59a": {
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "date": "2027-02-20",
+      "description": "Benedikte Zitouni, sociologue et environnementaliste, échange avec le libraire Sami El-Hage autour de son essai paru aux éditions Météores, qui interroge les héritages des luttes passées. Rencontre à 16 h. Participation : 5 €.\n\nLieu : Maison CFC, 14 place des Martyrs, 1000 Bruxelles\n\nHoraire annoncé : 16:00",
+      "end": "2027-02-20",
+      "id": "d96e8796-0bb3-4515-8744-9f8ded38c59a",
+      "point": [
+        50.8514679170815,
+        4.35662341144954
+      ],
+      "registration": false,
+      "time": "16:00",
+      "title": "Rencontre avec Benedikte Zitouni – Résister dans des milieux ravagés",
+      "town": "Bruxelles",
+      "type": "Autre",
+      "venue": "Maison CFC, 14 place des Martyrs, 1000 Bruxelles"
+    },
+    "d9754448-c7de-4f7a-97bd-530945838be9": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-08",
+      "description": "Dédicace de la bande dessinée Expédition Antarctica par son illustrateur Cyrille Meyer. Entrée gratuite, selon les places disponibles.\n\nLieu : Fnac La Défense-CNIT, 2 place de La Défense, 92800 Puteaux\n\nHoraire annoncé : 17:00",
+      "end": "2027-01-08",
+      "id": "d9754448-c7de-4f7a-97bd-530945838be9",
+      "point": [
+        48.891775,
+        2.241034
+      ],
+      "registration": false,
+      "time": "17:00",
+      "title": "Dédicace de Cyrille Meyer – Expédition Antarctica",
+      "town": "Puteaux",
+      "type": "Dédicace",
+      "venue": "Fnac La Défense-CNIT, 2 place de La Défense, 92800 Puteaux"
+    },
+    "d9816534-9779-4cbe-a743-79807b3e5685": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "d9816534-9779-4cbe-a743-79807b3e5685",
+      "point": [
+        47.1505,
+        0.5773
+      ],
+      "registration": false,
+      "title": "Rencontre, lectures et dédicaces",
+      "town": "Saint-Épain",
+      "type": "Dédicace"
+    },
+    "d992513a-c0a6-4ad8-9f0e-1a6bf5b4775b": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2027-03-26",
+      "description": "11e Salon du Livre s’anime, annoncé les 26 et 27 mars. Livres Hebdo indique Jean-Luc Menet comme parrain. Les horaires et l’entrée gratuite sont annoncés sur OpaleBD ; le programme de l’organisation reste à confirmer.\n\nLieu : Espace Isabelle de Hainaut, rue de Saint-Quentin, 62450 Bapaume\n\nHoraire annoncé : Vendredi 16 h–18 h ; samedi 10 h–12 h 30 puis 13 h 30–18 h (OpaleBD)",
+      "end": "2027-03-27",
+      "id": "d992513a-c0a6-4ad8-9f0e-1a6bf5b4775b",
+      "practical": "Gratuit selon OpaleBD",
+      "registration": false,
+      "time": "Vendredi 16 h–18 h ; samedi 10 h–12 h 30 puis 13 h 30–18 h (OpaleBD)",
+      "title": "Le Livre s’anime – 11e salon du livre",
+      "town": "Bapaume",
+      "type": "Salon",
+      "venue": "Espace Isabelle de Hainaut, rue de Saint-Quentin, 62450 Bapaume"
+    },
+    "d9a94b8e-5150-4bfa-b4a2-7e8d80c16bec": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-07-23",
+      "description": "Échanges avec des écrivains et maisons d’édition autour de l’histoire, du témoignage, du roman, de la jeunesse et de la bande dessinée. Programme détaillé à venir.\n\nLieu : Académie militaire de Saint-Cyr Coëtquidan, Guer (modalités visiteurs à préciser)\n\nEntrée gratuite annoncée par l’organisateur.",
+      "end": "2027-07-24",
+      "id": "d9a94b8e-5150-4bfa-b4a2-7e8d80c16bec",
+      "practical": "Entrée gratuite annoncée par l’organisateur.",
+      "registration": false,
+      "title": "Festival international du livre militaire – 17e édition",
+      "town": "Guer",
+      "type": "Festival",
+      "venue": "Académie militaire de Saint-Cyr Coëtquidan, Guer (modalités visiteurs à préciser)"
+    },
+    "d9d20fe1-5323-4600-bc7f-a6687c8e4b3f": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-07-25",
+      "description": "Retrouvez Fanny Valeix en dédicaces le samedi 25 juillet de 10h à 12h30. Elle vous présentera son univers noir et échangera volontiers avec vous.\nVous venez ?\n\nInfos pratiques :\n- Entrée libre ;\n- Livres vendus sur place",
+      "end": "2026-07-25",
+      "id": "d9d20fe1-5323-4600-bc7f-a6687c8e4b3f",
+      "point": [
+        45.3939,
+        2.4849
+      ],
+      "registration": false,
+      "title": "Fanny Valeix en dédicaces",
+      "town": "Bort-les-Orgues",
+      "type": "Dédicace"
+    },
+    "d9777994-04d9-4591-a6bc-3608446dc225": {
+      "id": "d9777994-04d9-4591-a6bc-3608446dc225",
+      "title": "Dédicace Anita Rigins",
+      "type": "Dédicace",
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "town": "Bordeaux",
+      "date": "2027-01-13",
+      "end": "2027-01-13",
+      "description": "Dédicace annoncée de 14 h 30 à 17 h 30. Réservation proposée. Livre à dédicacer, conditions et tarif non précisés sur l'annonce de Bordeaux.\n\nLieu : Librairie Book Lovers, 21 rue Saint-James, 33000 Bordeaux\n\nHoraire annoncé : 14:30",
+      "registration": false,
+      "venue": "Librairie Book Lovers, 21 rue Saint-James, 33000 Bordeaux",
+      "time": "14:30"
+    },
+    "d9ed56b9-ac4c-444c-a399-8aef19bdbc01": {
+      "id": "d9ed56b9-ac4c-444c-a399-8aef19bdbc01",
+      "title": "Rencontre et dédicace Maria Jalibert",
+      "type": "Dédicace",
+      "area": "Occitanie",
+      "country": "FR",
+      "town": "Saint-Orens-de-Gameville",
+      "date": "2027-01-29",
+      "end": "2027-01-29",
+      "description": "Séance de dédicace annoncée. Début annoncé à 17 h 00. Gratuit sans réservation dans la limite des places disponibles.\n\nLieu : Librairie Des livres et vous, 48 avenue de Gameville, 31650 Saint-Orens-de-Gameville\n\nHoraire annoncé : 17:00",
+      "registration": false,
+      "venue": "Librairie Des livres et vous, 48 avenue de Gameville, 31650 Saint-Orens-de-Gameville",
+      "time": "17:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

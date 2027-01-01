@@ -1,0 +1,56 @@
+{
+  "events": {
+    "4b20accd-869d-452c-937c-dc3fc12bb765": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-05-23",
+      "description": "Les 23 et 24 mai 2026, Digne-les-Bains accueille la 4ᵉ édition de son Salon du Livre.\nPendant deux jours, auteurs, lecteurs et curieux se retrouvent pour échanger autour de la littérature sous toutes ses formes.\nDans la continuité des précédentes éditions, le salon propose des rencontres, des dédicaces, des débats et des animations accessibles à tous.\nUne trentaine d’auteurs seront présents, avec une attention particulière portée à la diversité des parcours et des écritures.",
+      "end": "2026-05-24",
+      "id": "4b20accd-869d-452c-937c-dc3fc12bb765",
+      "point": [
+        44.089301,
+        6.242722
+      ],
+      "registration": false,
+      "title": "Salon du Livre",
+      "town": "Digne-les-Bains",
+      "type": "Salon"
+    },
+    "4b76d421-312f-414d-8f76-bb3e1f582a15": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-03",
+      "description": "Présentation de l'ouvrage Écrire le roman de sa famille, publié chez Denoël. Date : 03/11/2026, début annoncé à 19 h 00. Lieu : Librairie Les Traversées, 2 rue Édouard-Quénu, 75005 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-03",
+      "id": "4b76d421-312f-414d-8f76-bb3e1f582a15",
+      "point": [
+        48.8393586,
+        2.3496781
+      ],
+      "registration": false,
+      "title": "Rencontre avec Colombe Schneck — Écrire le roman de sa famille",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "4b9ec7ed-720e-4e15-9b17-47ca70036679": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-16",
+      "description": "Entretien avec Hervé Mazurel mené par Jean-Marie Durand et lecture musicale avec Amina Damerdji, Mocke et l’auteur, autour de Rimbaud, l’odyssée silencieuse. 12 €, adhérents 7 € ; réservation proposée sur la page officielle.\n\nLieu : Maison de la Poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-16",
+      "id": "4b9ec7ed-720e-4e15-9b17-47ca70036679",
+      "point": [
+        48.86218,
+        2.351844
+      ],
+      "practical": "12 € ; adhérent 7 € · Billetterie proposée",
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre et lecture avec Hervé Mazurel – Rimbaud, l’odyssée silencieuse",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Maison de la Poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

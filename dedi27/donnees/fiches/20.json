@@ -1,0 +1,76 @@
+{
+  "events": {
+    "2017faf1-f521-4150-973c-29492d87e819": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-02-13",
+      "description": "Rendez-vous littéraire Le Monde sensible de Ramona Bădescu, proposé par la compagnie sous X lors du samedi festif de Lecture par Nature à la médiathèque René Char.\n\nLieu : Médiathèque métropolitaine René Char, CEC Les Heures Claires, 13800 Istres\n\nHoraire annoncé : 10:45",
+      "end": "2027-02-13",
+      "id": "2017faf1-f521-4150-973c-29492d87e819",
+      "registration": false,
+      "time": "10:45",
+      "title": "Le Monde sensible de Ramona Bădescu",
+      "town": "Istres",
+      "type": "Autre",
+      "venue": "Médiathèque métropolitaine René Char, CEC Les Heures Claires, 13800 Istres"
+    },
+    "208eebc1-4e61-416d-9225-8982a9e6abdb": {
+      "area": "Wallonie",
+      "country": "BE",
+      "date": "2027-03-13",
+      "description": "Rencontre avec Marc Hardy pendant une visite de l’exposition Pierre Tombal, suivie d’une dédicace. Une seule bande dessinée signée par personne. Dès 12 ans, 3 € ; réservation obligatoire sur la billetterie officielle.\n\nLieu : Maison de la Laïcité, 124 rue Arthur Warocqué, 7100 La Louvière\n\nHoraire annoncé : 14 h–17 h",
+      "end": "2027-03-13",
+      "id": "208eebc1-4e61-416d-9225-8982a9e6abdb",
+      "practical": "3 € ; Obligatoire : https://www.billetweb.fr/mortels-dialogues-avec-marc-hardy",
+      "registration": false,
+      "time": "14 h–17 h",
+      "title": "Marc Hardy – visite et dédicace, Mortels Dialogues",
+      "town": "La Louvière",
+      "type": "Dédicace",
+      "venue": "Maison de la Laïcité, 124 rue Arthur Warocqué, 7100 La Louvière"
+    },
+    "20add376-f45a-41d9-bc3c-e83b4cff4806": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-06-03",
+      "description": "C’est un festival de petit format qui accueille une douzaine d’écrivains de renommée nationale voire internationale, écrivains dont on entend parler au moment des prix littéraires. Ces rencontres prennent diverses formes. Il y a les groupes de lecteurs autour d’un livre, les cafés littéraires autour d’un auteur ou d’une autrice et les tables rondes autour d’un thème (l’an dernier par exemple la biographie romanesque).",
+      "end": "2026-06-07",
+      "id": "20add376-f45a-41d9-bc3c-e83b4cff4806",
+      "point": [
+        48.66701,
+        -3.91459
+      ],
+      "registration": false,
+      "title": "Les Rencontres de la Baie",
+      "town": "Carantec",
+      "type": "Festival"
+    },
+    "20d28e3e-2a97-4228-acfa-c012c9b3c93c": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-08",
+      "description": "Exposition «Le laboratoire de Bande dessinée» à la médiathèque, Dédicaces avec les auteurs Mathieu Reynès, Joël Callède, Christian Hung, Steven Lejeune et Hideyo Kaneko.\nSamedi 8 :\n10h à 13h Stand «votre portrait en manga» et dédicaces avec la librairie Loun Presse\nDimanche 9 :\n10h à 13h Stand «votre portrait en manga» et dédicaces avec la librairie Loun Presse \n16h à 17h30 Film «In waves» \n17h30 à 19h Ciné atelier (dès 12 ans)\nLundi 10 :\n10h à 17h Atelier BD avec Joël Callède (dès 9 ans)\nInscriptions aux ateliers mediatheque@leon.fr",
+      "end": "2026-08-10",
+      "id": "20d28e3e-2a97-4228-acfa-c012c9b3c93c",
+      "registration": false,
+      "title": "Festival BD & Manga",
+      "town": "Léon",
+      "type": "Festival"
+    },
+    "20f3cd7e-c39e-42fc-88f5-ceba79526be1": {
+      "id": "20f3cd7e-c39e-42fc-88f5-ceba79526be1",
+      "title": "Rencontre avec Camille de Peretti",
+      "type": "Autre",
+      "area": "Normandie",
+      "country": "FR",
+      "town": "Rouen",
+      "date": "2027-02-23",
+      "end": "2027-02-23",
+      "description": "Rencontre littéraire annoncée. De 18 h 00 à 19 h 00.\n\nLieu : L’Armitière, 66 rue Jeanne d’Arc 76000 Rouen\n\nHoraire annoncé : 18:00",
+      "registration": false,
+      "venue": "L’Armitière, 66 rue Jeanne d’Arc 76000 Rouen",
+      "time": "18:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

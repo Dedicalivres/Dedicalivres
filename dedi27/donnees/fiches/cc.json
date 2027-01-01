@@ -1,0 +1,73 @@
+{
+  "events": {
+    "cc7fe75a-2dd7-4fbd-a121-8d798ef514f6": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Les romans ont leurs secrets… Venez les découvrir avec Camille Lemaire !\n\nC'est avec un plaisir tout particulier que l'auteur nordiste Camille Lemaire vous donne rendez-vous à la médiathèque de Fretin, le samedi 14 novembre 2026, de 14 h 30 à 17 h, pour une rencontre littéraire suivie d'une séance de dédicaces.\n\nOriginaire de Fretin, commune à laquelle il reste profondément attaché, l'auteur viendra partager sa passion pour l'histoire, les mystères et les intrigues qui donnent naissance à ses romans.\n\nIl présentera notamment son cinquième ouvrage, Montségur : le testament secret, un thriller historique et ésotérique où se croisent enquête policière, secrets anciens et personnages énigmatiques.\n\nLes lecteurs pourront également retrouver les aventures médiévales de Philibert de Wissocq, dont le dernier volet, La Guerre des Sorcières, plonge au cœur de la Pévèle et du Mélantois au XIIIe siècle.\n\nUne belle occasion de se retrouver, d'échanger autour de l'écriture, de l'histoire de notre région et, bien entendu, de repartir avec un roman dédicacé.\n\nLieu : Médiathèque de Fretin – 59273 Fretin.\n\nDate : Samedi 14 novembre 2026.\n\nHoraires : De 14 h 30 à 17 h.",
+      "end": "2026-11-14",
+      "id": "cc7fe75a-2dd7-4fbd-a121-8d798ef514f6",
+      "point": [
+        50.5676,
+        3.1306
+      ],
+      "registration": false,
+      "title": "Rencontre littéraire et dédicaces avec Camille Lemaire",
+      "town": "Fretin",
+      "type": "Dédicace"
+    },
+    "cc861d08-445e-4203-bd6c-c326d19b7606": {
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "date": "2027-01-28",
+      "description": "Rencontre littéraire avec Isabelle Collet autour de Toi, te taire, récit consacré à l’emprise et à la reconstruction. De 19 h à 21 h. Billet gratuit à réserver sur la page de la librairie.\n\nLieu : Librairie SchaerBook, 91 avenue Léon Mahillon, 1030 Schaerbeek\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-28",
+      "id": "cc861d08-445e-4203-bd6c-c326d19b7606",
+      "point": [
+        50.8516841274804,
+        4.39365687942881
+      ],
+      "practical": "Billet gratuit sur page organisatrice",
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre avec Isabelle Collet – Toi, te taire",
+      "town": "Schaerbeek",
+      "type": "Autre",
+      "venue": "Librairie SchaerBook, 91 avenue Léon Mahillon, 1030 Schaerbeek"
+    },
+    "ccc68738-c1a2-4235-92b6-1625f07553d2": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-21",
+      "description": "Samedi 21 novembre 2026, de 10 h à 13 h. Dédicace avec Océane Pesnel autour de sa romance automnale « Amour, citrouilles et chocolats chauds » (Happily Ever After Éditions, septembre 2026 ; ISBN 9782488791151). Après un épuisement professionnel, Mira s'installe à la campagne et rencontre un voisin qui bouleverse ses projets.\n\nLibrairie Ryst, 16–22 rue Grande Rue, 50100 Cherbourg-en-Cotentin (Manche).\nOrganisateur : librairie Ryst. Tél. 02 33 53 48 57.",
+      "end": "2026-11-21",
+      "id": "ccc68738-c1a2-4235-92b6-1625f07553d2",
+      "point": [
+        49.639823,
+        -1.623566
+      ],
+      "registration": false,
+      "title": "Dédicace d’Océane Pesnel — Amour, citrouilles et chocolats chauds",
+      "town": "Cherbourg-en-Cotentin",
+      "type": "Dédicace"
+    },
+    "ccf41780-3c3b-40f5-9af9-c5d3ba102629": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-04-06",
+      "description": "29e édition du festival de littérature jeunesse Histoire de lire. Programme 2027 en préparation.\n\nLieu : Médiathèque, 137 boulevard Georges Pompidou, 05000 Gap (lieu annoncé)",
+      "end": "2027-04-10",
+      "id": "ccf41780-3c3b-40f5-9af9-c5d3ba102629",
+      "point": [
+        44.555545,
+        6.078166
+      ],
+      "registration": false,
+      "title": "Histoire de lire – 29e édition",
+      "town": "Gap",
+      "type": "Festival",
+      "venue": "Médiathèque, 137 boulevard Georges Pompidou, 05000 Gap (lieu annoncé)"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

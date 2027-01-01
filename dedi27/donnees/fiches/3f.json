@@ -1,0 +1,96 @@
+{
+  "events": {
+    "3f50c40b-7893-49ef-a08f-b3a211caaee0": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "3f50c40b-7893-49ef-a08f-b3a211caaee0",
+      "point": [
+        43.61,
+        3.8742
+      ],
+      "registration": false,
+      "title": "Rencontre : On mange quoi : des idées pour mieux se nourrir demain",
+      "town": "Montpellier",
+      "type": "Dédicace"
+    },
+    "3f5beb2e-1ed0-4eef-be85-553e5a291025": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-06-07",
+      "description": "Rencontre d’auteurs et moments festifs. Ateliers et petite restauration pour un salon du livre en toute convivialité, pour tous les âges.",
+      "end": "2026-06-07",
+      "id": "3f5beb2e-1ed0-4eef-be85-553e5a291025",
+      "point": [
+        48.579682,
+        7.687513
+      ],
+      "registration": false,
+      "title": "3e Printemps du livre d'Eckbolsheim",
+      "town": "Eckbolsheim",
+      "type": "Salon"
+    },
+    "3f6d56e9-ab19-433b-99aa-3e877dbac1f3": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-10-04",
+      "description": "Salon du livre à Longuyon.\n25 auteurs et plus de 200 livres en tous genres.\nDémonstration de calligraphie\nAnimation pour les petits à 15h00",
+      "end": "2026-10-04",
+      "id": "3f6d56e9-ab19-433b-99aa-3e877dbac1f3",
+      "point": [
+        49.4625,
+        5.5887
+      ],
+      "registration": false,
+      "title": "Salon du livre",
+      "town": "Longuyon",
+      "type": "Salon"
+    },
+    "3f7af3f2-6080-4c36-bdd8-2b44a5ed178c": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-07-08",
+      "description": "Live interractif sur tiktok, sur la chaine de la librairie de l'eden deslivres pour une dédicace avec Elésia JLM",
+      "end": "2026-07-08",
+      "id": "3f7af3f2-6080-4c36-bdd8-2b44a5ed178c",
+      "point": [
+        46.8162,
+        0.551
+      ],
+      "registration": false,
+      "title": "Live dédicace Elésia JLM",
+      "town": "Châtellerault",
+      "type": "Dédicace"
+    },
+    "3ff74635-dc6e-44d9-891e-aa3488470fc1": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-09-13",
+      "description": "Le dernier salon avant la fin du monde souhaite mettre en valeur la littérature fantastique indépendante.\n\nPour cette première édition, 35 autrices et auteurs seront présents pour présenter leurs romans, rencontrer leur lectorat et expliquer leur choix d’auto-éditer leurs œuvres.\n\nScience-fiction, fantasy, fantastique, tous les genres de l’imaginaire seront représentés et tous les publics pourront s’y retrouver, de la littérature jeunesse à la science-fiction ou la fantasy la plus exigeante.\n\nUn",
+      "end": "2026-09-13",
+      "id": "3ff74635-dc6e-44d9-891e-aa3488470fc1",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "Dernier salon avant la fin du monde",
+      "town": "Marseille 2e Arrondissement",
+      "type": "Salon"
+    },
+    "3ff8cebd-d335-4740-b2ed-5f5c493f8ff6": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-01-15",
+      "description": "Rencontre autour du roman.\n\nLieu : Librairie Ravy, 10–12 rue de la Providence, 29000 Quimper\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-15",
+      "id": "3ff8cebd-d335-4740-b2ed-5f5c493f8ff6",
+      "registration": false,
+      "time": "18:00",
+      "title": "Rencontre avec Véronique Ovaldé – Vivre sans bonheur et n’en point dépérir",
+      "town": "Quimper",
+      "type": "Autre",
+      "venue": "Librairie Ravy, 10–12 rue de la Providence, 29000 Quimper"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

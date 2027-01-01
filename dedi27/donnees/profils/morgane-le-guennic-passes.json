@@ -1,0 +1,74 @@
+{
+  "events": [
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-21",
+      "description": "Après cinq romans policiers ancrés en Bretagne, Morgane Le Guennic vous invite à découvrir son premier roman feel-good, Le Temps du Lotus, une histoire lumineuse qui nous rappelle qu'il est toujours possible de refleurir, même après les périodes les plus difficiles.\n\nÀ l'occasion de cette rencontre, l'autrice vous réserve une parenthèse placée sous le signe de la douceur et du partage, avec trois animations : un atelier origami pour créer votre propre lotus, un jeu de lettres à résoudre et un arbre à pensées positives à faire grandir ensemble.\n\n\nVenez rencontrer l'autrice, échanger autour de ses livres et partager un joli moment de créativité et de convivialité !",
+      "end": "2026-11-21",
+      "id": "5f2ca13a-8fb2-410d-bf57-f748d75c5378",
+      "point": [
+        47.7686,
+        -3.326
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "LE TEMPS DU LOTUS",
+      "town": "Lanester",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-24",
+      "description": "Je présenterai mon nouveau roman, un feel good Le Temps du Lotus à l'espace culturel Leclerc de Quimperlé de 10h à 18h",
+      "end": "2026-10-24",
+      "id": "b03e2e01-4904-4e6f-8d9a-5b63e8d7f994",
+      "point": [
+        47.8558,
+        -3.5586
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Dédicace du Temps du Lotus",
+      "town": "Quimperlé",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-06-27",
+      "description": "Et si vous deveniez enquêteur le temps d'une journée ?\nÀ l'occasion d'une séance de dédicace de son roman Amnésie Funèbre, l'auteure Morgane Le Guennic propose une animation originale mêlant littérature, jeu d'enquête et immersion. Les visiteurs pourront participer librement à une murder party inédite intitulée :\n« Disparition à Quéven : menez l'enquête ! »\n",
+      "end": "2026-06-27",
+      "id": "a67e395b-6020-495b-9e74-9e0024d7815f",
+      "point": [
+        47.788456,
+        -3.41623
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Dédicaces et murder party",
+      "town": "Quéven",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-06-14",
+      "description": "📚✨ Le Salon du Livre de Kervignac revient ! ✨📚\nL’association 56 Boulevard du Livre a le plaisir de vous inviter au Salon du Livre de Kervignac, le dimanche 14 juin.\nAu programme :\n✍️ 35 auteurs présents (c'est complet) pour échanger, dédicacer et partager leur passion des livres\n🎨 Une exposition des créations des élèves de Kervignac autour du thème de la biodiversité\n🌿 Un moment culturel et convivial à partager en famille ou entre amis\nNous vous attendons nombreux pour célébrer la lecture, la créativité et la nature !",
+      "end": "2026-06-14",
+      "id": "f646f365-dc45-4ca5-ba69-00a22e7e3c7b",
+      "point": [
+        47.774982,
+        -3.25472
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Salon du livre de Kervignac",
+      "town": "Kervignac",
+      "type": "Salon"
+    }
+  ],
+  "period": "passes",
+  "schema": "dedi27.profil/1"
+}

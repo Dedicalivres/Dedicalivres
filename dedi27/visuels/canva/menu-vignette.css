@@ -1,0 +1,57 @@
+/* Menu DEDI27 : lavis Canva, grain fin et fondu radial, sans changement des liens. */
+.mast.menu-canva{
+ position:relative;isolation:isolate;
+ --menu-base:#f3e7ed;--menu-ink:#341c39;--menu-pill:#fff7ee;--menu-line:#94739e;
+ --menu-active:#4b2d53;--menu-active-ink:#fff8ee;--menu-leaf:#b05b2d;--menu-wash:.38;--menu-paper:.24;
+ background:var(--menu-base);color:var(--menu-ink);
+}
+html[data-tone="night"] .mast.menu-canva{
+ --menu-base:#2f2237;--menu-ink:#fff5ee;--menu-pill:#3a2846;--menu-line:#bca2cb;
+ --menu-active:#f2e3f7;--menu-active-ink:#321e3c;--menu-leaf:#c87a49;--menu-wash:.35;--menu-paper:.23;
+}
+.mast.menu-canva::before,.mast.menu-canva::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1}
+.mast.menu-canva::before{
+ background:url(/dedi27/visuels/canva/texture-d13123d5243e.png) left 21% / clamp(145px,27vw,350px) auto no-repeat,url(/dedi27/visuels/canva/texture-d13123d5243e.png) right 76% / clamp(145px,27vw,350px) auto no-repeat;
+ opacity:var(--menu-wash);
+ -webkit-mask-image:radial-gradient(ellipse 42% 160% at 0% 27%,#000 0%,#000a 29%,#0004 54%,transparent 84%),radial-gradient(ellipse 42% 160% at 100% 72%,#000 0%,#000a 29%,#0004 54%,transparent 84%);
+ mask-image:radial-gradient(ellipse 42% 160% at 0% 27%,#000 0%,#000a 29%,#0004 54%,transparent 84%),radial-gradient(ellipse 42% 160% at 100% 72%,#000 0%,#000a 29%,#0004 54%,transparent 84%);
+}
+.mast.menu-canva::after{
+ background:url(/dedi27/visuels/canva/texture-5ec22ca853e1.svg) 0 0 / 160px 160px repeat;mix-blend-mode:soft-light;opacity:var(--menu-paper);
+ -webkit-mask-image:radial-gradient(ellipse 85% 140% at 50% 50%,#000 0%,#000c 52%,#0008 100%);
+ mask-image:radial-gradient(ellipse 85% 140% at 50% 50%,#000 0%,#000c 52%,#0008 100%);
+}
+.mast.menu-canva .mast-in{min-height:74px;padding-block:9px;gap:clamp(10px,2vw,24px)}
+.mast.menu-canva .mast-in nav{display:grid;grid-template-columns:repeat(6,auto);gap:clamp(5px,.8vw,10px);min-width:0;align-items:stretch}
+.mast.menu-canva .mast-in nav > :is(a,button){
+ display:flex;align-items:center;justify-content:center;min-height:44px;min-width:0;
+ padding:6px clamp(8px,1vw,13px);border:1px solid var(--menu-line);border-radius:8px;
+ background:var(--menu-pill);color:var(--menu-ink);text-align:center;text-decoration:none;
+ font:700 clamp(.82rem,1.21vw,.96rem)/1.13 var(--sans);white-space:normal;box-shadow:none;
+}
+.mast.menu-canva .mast-in nav > :is(a,button):hover{background:var(--menu-pill);box-shadow:inset 0 0 0 1px var(--menu-line)}
+.mast.menu-canva .mast-in nav > a[aria-current="page"]{color:var(--menu-active-ink);background:var(--menu-active);border-color:var(--menu-active);box-shadow:inset 0 -3px 0 var(--menu-leaf)}
+.mast.menu-canva .mast-in nav > :is(a,button):focus-visible{outline:2px solid var(--menu-ink);outline-offset:3px}
+.mast.menu-canva .discover-mobile a[href="#autrices-auteurs"],.mast.menu-canva .discover-mobile a[href="#partenaires"]{display:none}
+@media(max-width:955px){
+ .mast.menu-canva .mast-in{display:grid;grid-template-columns:minmax(0,1fr);gap:9px}
+ .mast.menu-canva .mast-in nav{grid-template-columns:repeat(6,minmax(0,1fr));justify-content:stretch}
+}
+@media(max-width:560px){
+ .mast.menu-canva .mast-in nav{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .mast.menu-canva .mast-in nav > :is(a,button){padding-inline:4px}
+ .mast.menu-canva::before{
+  background:url(/dedi27/visuels/canva/texture-d13123d5243e.png) right 24% / clamp(120px,46vw,205px) auto no-repeat;
+  -webkit-mask-image:radial-gradient(ellipse 65% 62% at 99% 0%,#000 0%,#0009 34%,#0003 57%,transparent 83%);
+  mask-image:radial-gradient(ellipse 65% 62% at 99% 0%,#000 0%,#0009 34%,#0003 57%,transparent 83%);
+ }
+}
+html[data-contrast="1"] .mast.menu-canva{
+ --menu-base:var(--white);--menu-ink:var(--ink);--menu-pill:var(--white);--menu-line:var(--accent-border);
+ --menu-active:var(--cream);--menu-active-ink:var(--ink);--menu-leaf:var(--focus);
+}
+html[data-contrast="1"] .mast.menu-canva::before,html[data-contrast="1"] .mast.menu-canva::after{display:none}
+@media(forced-colors:active){
+ .mast.menu-canva::before,.mast.menu-canva::after{display:none}
+ .mast.menu-canva .mast-in nav > a[aria-current="page"]{outline:2px solid Highlight;outline-offset:-3px}
+}

@@ -1,0 +1,134 @@
+{
+  "events": {
+    "0740986d-7532-4019-a98f-27ae05413199": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-12",
+      "description": "Laëtitia Faure présente son premier roman « Possédés », publié aux éditions du Seuil dans la collection XXIe siècle. Seule l'heure de début est communiquée par la librairie.\n\nDate : 12/11/2026 ; horaire : à 19 h 30 (fin non communiquée).\nLieu : L'Îlot Pages, 66 avenue Pierre-Larousse, 92240 Malakoff.\nVisuel : photographie d'ambiance NON officielle, sous licence Unsplash.",
+      "end": "2026-11-12",
+      "id": "0740986d-7532-4019-a98f-27ae05413199",
+      "point": [
+        48.821113,
+        2.304631
+      ],
+      "registration": false,
+      "title": "Rencontre avec Laëtitia Faure — Possédés",
+      "town": "Malakoff",
+      "type": "Rencontre"
+    },
+    "07427b96-dcda-488c-9ba4-b2eb7b49d703": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-06-06",
+      "description": "Salon du livre « Les Rencontres autour du livre », 20e édition",
+      "end": "2026-06-06",
+      "id": "07427b96-dcda-488c-9ba4-b2eb7b49d703",
+      "point": [
+        46.325859,
+        4.810979
+      ],
+      "registration": false,
+      "title": "« Les Rencontres autour du livre »",
+      "town": "Mâcon",
+      "type": "Salon"
+    },
+    "076053cd-b387-4a94-a61d-0e8f0b5b9784": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-22",
+      "description": "Salon des artistes et écrivains à Jugon-les-Lacs en présence des auteurs français et anglais avec leurs livres et également une exposition du travail des artistes. Diver livres d’occasion à vendre. Thé, Café, Boissons, Gâteaux au profit du Charity Shop, Hospice Africa France. Le dimanche 22 novembre 2026  Lieu : Foyer Rural de Jugon-les-Lacs 10.00 à 17.00 heures",
+      "end": "2026-11-22",
+      "id": "076053cd-b387-4a94-a61d-0e8f0b5b9784",
+      "point": [
+        48.401104,
+        -2.327358
+      ],
+      "registration": false,
+      "title": "Salon des artistes et écrivains ",
+      "town": "Jugon-les-Lacs",
+      "type": "Salon"
+    },
+    "0783ebc1-2532-4866-bfbe-6edf3f69d880": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-28",
+      "description": "Salon du livre de Survilliers, samedi 28 novembre 2026 de 10 h à 16 h. Salle des fêtes, place André-Dhuicque (face à l’église Saint-Martin), 95470 Survilliers. Rencontre d’auteurs et d’autrices, découverte d’ouvrages et dédicaces. Entrée libre et gratuite. Organisé par la Ville de Survilliers. Sources : affiche du 30 octobre 2026 et agenda officiel de la commune. Coordonnées du centre de la commune.",
+      "end": "2026-11-28",
+      "id": "0783ebc1-2532-4866-bfbe-6edf3f69d880",
+      "point": [
+        49.097,
+        2.543
+      ],
+      "registration": false,
+      "title": "Salon du livre de Survilliers 2026",
+      "town": "Survilliers",
+      "type": "Salon"
+    },
+    "078f1ecf-a587-40c8-88bc-a4fe0c75a0af": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-03-31",
+      "description": "Rencontre avec Gérard Mordillat dans le cadre de la tournée de Fortissimo, roman historique autour de la pianiste et compositrice Hélène de Montgeroult et de Saint-Just, sur fond de Révolution française. L’éditeur annonce Clermont-Ferrand le 31 mars 2027 sans heure précise : consulter la librairie avant déplacement.\n\nLieu : Librairie Les Volcans, 80 boulevard François-Mitterrand, 63000 Clermont-Ferrand",
+      "end": "2027-03-31",
+      "id": "078f1ecf-a587-40c8-88bc-a4fe0c75a0af",
+      "point": [
+        45.771263,
+        3.084361
+      ],
+      "registration": false,
+      "title": "Dédicace de Gérard Mordillat – Fortissimo",
+      "town": "Clermont-Ferrand",
+      "type": "Dédicace",
+      "venue": "Librairie Les Volcans, 80 boulevard François-Mitterrand, 63000 Clermont-Ferrand"
+    },
+    "078f9c92-82a2-4437-aa84-6b04f11df054": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-06-07",
+      "description": "\"Le dimanche 07 juin 2026, la passion des mots s’empare de notre beau village de Presles !\nQue vous soyez un grand dévoreur de romans, un amateur de polars frissonnants ou simplement curieux de belles rencontres, le Salon du Livre de Presles vous ouvre ses portes pour une journée placée sous le signe de l'évasion et du partage.\nInfos Pratiques :\n📅 Date : Dimanche 07 juin 2026\n📍 Lieu : Salles annexes du CSL\n⏰ Horaires : de 10h à 18h\n🎟️ Entrée : Libre et gratuite\nPlongez dans l'imaginaire, soutenez la culture locale et laissez-vous transporter par la magie du livre !\"",
+      "end": "2026-06-07",
+      "id": "078f9c92-82a2-4437-aa84-6b04f11df054",
+      "point": [
+        49.112925,
+        2.286244
+      ],
+      "registration": false,
+      "title": "Salon du livre à Presles",
+      "town": "Presles",
+      "type": "Salon"
+    },
+    "07a7c603-3435-4804-8ee3-251d9b6920e4": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-15",
+      "description": "Rencontre avec Fanny Gallot et Clyde Plumauzille autour de Au jour le jour, sur l’histoire du quotidien des classes populaires. Horaire non annoncé.\n\nLieu : La Parallèle, café-cantine de La Venelle, 159 rue Étienne Marcel, 93100 Montreuil (également accessible depuis le 198 rue de Paris)",
+      "end": "2027-01-15",
+      "id": "07a7c603-3435-4804-8ee3-251d9b6920e4",
+      "point": [
+        48.856958,
+        2.421552
+      ],
+      "registration": false,
+      "title": "Rencontre avec Fanny Gallot et Clyde Plumauzille – Au jour le jour",
+      "town": "Montreuil",
+      "type": "Autre",
+      "venue": "La Parallèle, café-cantine de La Venelle, 159 rue Étienne Marcel, 93100 Montreuil (accès aussi 198 rue de Paris)"
+    },
+    "07de1b69-452a-440d-827f-2d24919f37ea": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-09-27",
+      "end": "2026-09-27",
+      "id": "07de1b69-452a-440d-827f-2d24919f37ea",
+      "point": [
+        47.9188,
+        -2.4861
+      ],
+      "registration": false,
+      "title": "Généraliste Salon du livre de Josselin 27 septembre 2026 Guillac (56)",
+      "town": "Guillac",
+      "type": "Salon"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

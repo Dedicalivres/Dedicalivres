@@ -1,0 +1,67 @@
+{
+  "events": {
+    "811e91ae-7e92-46b2-9513-63f0fd4fdc47": {
+      "area": "Wallonie",
+      "country": "BE",
+      "date": "2027-04-24",
+      "description": "Découverte de l’album Cric ! Crac ! Les taupes passent à l’attaque (CotCotCot) avec son illustratrice Nina Neuray, puis création d’une illustration en relief. Atelier pour enfants de 6 à 8 ans avec un adulte, de 14h30 à 16h.\n\nTarif : 8 € par personne, 16 € par duo\n\nInscription : Réservation auprès de la librairie\n\nLieu : Librairie Papyrus, 16 rue Bas de la Place, Namur\n\nHoraire annoncé : 14:30",
+      "end": "2027-04-24",
+      "id": "811e91ae-7e92-46b2-9513-63f0fd4fdc47",
+      "practical": "8 € par personne, 16 € par duo · Réservation auprès de la librairie",
+      "registration": false,
+      "time": "14:30",
+      "title": "Atelier littéraire avec Nina Neuray – Cric ! Crac ! Les taupes passent à l’attaque",
+      "town": "Namur",
+      "type": "Autre",
+      "venue": "Librairie Papyrus, 16 rue Bas de la Place, Namur"
+    },
+    "817ab65d-5c12-4da7-a4bf-9bd87ec6a1d1": {
+      "area": "Genève",
+      "country": "CH",
+      "date": "2027-01-23",
+      "description": "Présentation du roman Hamlet sous un autre ciel avec Harry Koumrouyan et la musicienne Lorianne Cherpillod.\n\nLieu : Librairie Culture & saveurs, rue de Lausanne 55, 1202 Genève\n\nHoraire annoncé : 16:00",
+      "end": "2027-01-23",
+      "id": "817ab65d-5c12-4da7-a4bf-9bd87ec6a1d1",
+      "point": [
+        46.2147445678711,
+        6.14633512496948
+      ],
+      "registration": false,
+      "time": "16:00",
+      "title": "Rencontre littéraire et musicale avec Harry Koumrouyan",
+      "town": "Genève",
+      "type": "Autre",
+      "venue": "Librairie Culture & saveurs, rue de Lausanne 55, 1202 Genève"
+    },
+    "818bd5d0-6198-43bc-a61b-dff2e4dc395d": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-04-03",
+      "description": "Festival des littératures vagabondes : rencontres, lectures, débats, dédicaces et ateliers. Le vendredi 2 avril 2027 est destiné aux scolaires ; le public est attendu les 3 et 4 avril. Le programme définitif et les horaires détaillés sont à vérifier auprès de l’organisateur.\n\nLieu : Salle de l’Estran, avenue du Général de Gaulle, et autres lieux, 22520 Binic-Étables-sur-Mer\n\nHoraires relayés : Samedi 14 h–19 h ; dimanche 10 h–12 h et 13 h 30–17 h (OpaleBD, à confirmer).",
+      "end": "2027-04-04",
+      "id": "818bd5d0-6198-43bc-a61b-dff2e4dc395d",
+      "registration": false,
+      "title": "Les Escales de Binic – 16e édition",
+      "town": "Binic-Étables-sur-Mer",
+      "type": "Festival",
+      "venue": "Salle de l’Estran, avenue du Général de Gaulle, et autres lieux, 22520 Binic-Étables-sur-Mer"
+    },
+    "81c50ba7-0051-4789-9c8e-b2b69e996ef8": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-10-17",
+      "description": "Frissons à Bordères est une fête autour de la littérature jeunesse. Des auteurs, des illustrateurs jeunesse et des éditeurs viennent présenter leurs livres, leurs rêves, leurs passions… Des spectacles pour les petits et les grands, des ateliers ludiques et de nombreuses rencontres.",
+      "end": "2026-10-17",
+      "id": "81c50ba7-0051-4789-9c8e-b2b69e996ef8",
+      "point": [
+        43.2041,
+        -0.2137
+      ],
+      "registration": false,
+      "title": "Salon du livre jeunesse Frissons à Bordères",
+      "town": "Bordères",
+      "type": "Salon"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

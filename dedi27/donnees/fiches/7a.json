@@ -1,0 +1,96 @@
+{
+  "events": {
+    "7a0e9389-b84d-4e45-b1bb-209ed35ff4af": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Samedi 14 novembre 2026, de 10 h à 13 h. Dédicace de David Bonneau pour « Hélène et Paul Morand : un couple sulfureux », biographie parue chez Plon en mars 2026 (ISBN 9782259321235). L'ouvrage retrace le parcours du couple et sa place dans les milieux littéraires du XXe siècle.\n\nLibrairie Ryst, 16–22 rue Grande Rue, 50100 Cherbourg-en-Cotentin (Manche).\nOrganisateur : librairie Ryst. Tél. 02 33 53 48 57.",
+      "end": "2026-11-14",
+      "id": "7a0e9389-b84d-4e45-b1bb-209ed35ff4af",
+      "point": [
+        49.639823,
+        -1.623566
+      ],
+      "registration": false,
+      "title": "Dédicace de David Bonneau — Hélène et Paul Morand",
+      "town": "Cherbourg-en-Cotentin",
+      "type": "Dédicace"
+    },
+    "7a7826c4-2f01-438a-b1ef-4d0345f8fee3": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Samedi 14 novembre 2026 à 19 h, rencontre-dédicace avec Michel Pastoureau à la librairie Le Divan, 203 rue de la Convention, 75015 Paris. L'horaire est celui de l'agenda officiel de la librairie (19 h), différent de celui figurant sur la capture de l'éditeur (16 h 30). Réservation proposée sur Eventbrite depuis l'agenda officiel.",
+      "end": "2026-11-14",
+      "id": "7a7826c4-2f01-438a-b1ef-4d0345f8fee3",
+      "point": [
+        48.836589,
+        2.298742
+      ],
+      "registration": false,
+      "title": "Rencontre avec Michel Pastoureau — La Couleur dans la peinture",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "7a953da7-7636-4320-a50f-a93880d7a4f8": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "7a953da7-7636-4320-a50f-a93880d7a4f8",
+      "point": [
+        49.3748,
+        6.2382
+      ],
+      "registration": false,
+      "title": "Rencontre auteurs",
+      "town": "Basse-Ham",
+      "type": "Dédicace"
+    },
+    "7abcd185-e5c0-4170-bda7-01189e145202": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Noir en Perche revient cette année avec une nouvelle sélection !  Pour celles et ceux qui ne connaissent pas, il s'agit d'un festival dédié au roman policier et au thriller, organisé pour la troisième édition, par l'équipe du Moulin Blanchard à Perche en Nocé.  Empruntez dans les  médiathèques de Nocé ou Préaux-du-Perche, lisez cet été et votez pour votre favori avant le 20 septembre.  Les 26 et 27 septembre vous pourrez rencontrer les auteurs et assister à la remise de prix au Moulin Blanchard.",
+      "end": "2026-09-27",
+      "id": "7abcd185-e5c0-4170-bda7-01189e145202",
+      "point": [
+        48.3585,
+        0.6958
+      ],
+      "registration": false,
+      "title": "Festival polar \"Noir en Perche\" 03",
+      "town": "PERCHE EN NOCE",
+      "type": "Festival"
+    },
+    "7ada3769-5aea-4f76-b60c-219fbad9b0ee": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-24",
+      "description": "Huitième édition du festival de littérature contemporaine de la Bpi, consacré aux liens entre réalité et fiction. Le festival associe la Gaîté Lyrique à plusieurs lieux partenaires, dont la Maison de la poésie et le Centre Wallonie-Bruxelles. Un atelier d’écriture participatif est annoncé le 24 février dans le cadre du Dictionnaire d’Effractions.\n\nLieu : Gaîté Lyrique, 3 bis rue Papin, Paris 3e, et autres lieux partenaires",
+      "end": "2027-02-28",
+      "id": "7ada3769-5aea-4f76-b60c-219fbad9b0ee",
+      "registration": false,
+      "title": "Festival Effractions – 8e édition",
+      "town": "Paris",
+      "type": "Festival",
+      "venue": "Gaîté Lyrique, 3 bis rue Papin, Paris 3e, et autres lieux partenaires"
+    },
+    "7af7090a-d924-4b0a-8cb3-c03e50e992b6": {
+      "id": "7af7090a-d924-4b0a-8cb3-c03e50e992b6",
+      "title": "Salon du livre de Bousse — 5e édition",
+      "type": "Salon",
+      "area": "Grand Est",
+      "country": "FR",
+      "town": "Bousse",
+      "date": "2027-01-24",
+      "end": "2027-01-24",
+      "description": "Salon du livre, annoncé de 10 h à 17 h par la médiathèque, avec quatorze auteurs locaux et des animations pour tous les publics. Entrée gratuite. Pauline Oltmanns annonce sa participation.\n\nLieu : Médiathèque La Boussole, 2 place des Fêtes, 57310 Bousse\n\nHoraire annoncé : 10:00",
+      "registration": false,
+      "venue": "Médiathèque La Boussole, 2 place des Fêtes, 57310 Bousse",
+      "time": "10:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

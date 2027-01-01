@@ -1,0 +1,134 @@
+{
+  "events": {
+    "84005bcf-b564-40b8-8c66-efcc978e8560": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-28",
+      "description": "Rencontre avec Georges Vigarello à 20 h.\n\nLieu : Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris\n\nHoraire annoncé : 20:00",
+      "end": "2027-01-28",
+      "id": "84005bcf-b564-40b8-8c66-efcc978e8560",
+      "point": [
+        48.855284,
+        2.39962
+      ],
+      "registration": false,
+      "time": "20:00",
+      "title": "Rencontre avec Georges Vigarello",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris"
+    },
+    "841ee3f9-6457-4a04-8110-b7619cfaad8a": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-12",
+      "description": "Fleur Meuron dédicace son thriller « Jusqu’à la rupture » le samedi 12 décembre, de 10 h à 18 h, à l’Espace culturel E.Leclerc, 4 boulevard Charles-de-Gaulle, 29480 Le Relecq-Kerhuon.",
+      "end": "2026-12-12",
+      "id": "841ee3f9-6457-4a04-8110-b7619cfaad8a",
+      "point": [
+        48.399742,
+        -4.406599
+      ],
+      "registration": false,
+      "title": "Dédicace de Fleur Meuron",
+      "town": "Le Relecq-Kerhuon",
+      "type": "Dédicace"
+    },
+    "84385dbe-9a58-42e4-b695-aa8224ddff2f": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-01-21",
+      "description": "Deuxième édition du festival, quatre jours de rencontres, dédicaces, ateliers et projections, notamment avec Marc Levy, David Foenkinos, Jean-Baptiste Andrea et C.S. Quill. Accès gratuit à la plupart des rencontres ; certaines expériences avec restauration sont payantes. Les places gratuites réservées non occupées dix minutes avant la séance sont remises à disposition. Horaires, lieux et inscriptions selon le programme officiel.\n\nLieu : Plusieurs lieux à Cannes, notamment espace Miramar, médiathèques Noailles et Ranguin, hôtels de la Croisette et cinémas",
+      "end": "2027-01-24",
+      "id": "84385dbe-9a58-42e4-b695-aa8224ddff2f",
+      "practical": "Gratuit sauf certaines expériences payantes ; Selon séance ; places gratuites réservées libérées dix minutes avant",
+      "registration": false,
+      "title": "Festival littéraire de Cannes – 2e édition",
+      "town": "Cannes",
+      "type": "Festival",
+      "venue": "Plusieurs lieux : Miramar, médiathèques Noailles et Ranguin, Carlton, Majestic, Martinez, cinémas"
+    },
+    "8458110b-9f5a-4457-9b48-cec62558d57b": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-10-07",
+      "description": "Dans le cadre du Festival Toulouse Polars du Sud.",
+      "end": "2026-10-07",
+      "id": "8458110b-9f5a-4457-9b48-cec62558d57b",
+      "point": [
+        43.6007,
+        1.4328
+      ],
+      "registration": false,
+      "title": "Rencontre avec Manu Causse",
+      "town": "Toulouse",
+      "type": "Dédicace"
+    },
+    "849a1c29-46f3-425c-8d05-60b93670adc5": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-06",
+      "description": "Vendredi 6 novembre 2026 à 19 h, rencontre en librairie avec Erik Orsenna autour de son ouvrage « Les Derniers Rois de la République » (Robert Laffont, paru le 5 novembre 2026), à La Petite Lumière, 14 rue Boulard, 75014 Paris. L'essai revient sur les six présidents de la République côtoyés par l'auteur. La rencontre est annoncée par Paris Librairies (référence 207348) et par l'agenda culturel Oazis. La possibilité de dédicace et les modalités d'inscription n'ont pas été confirmées.",
+      "end": "2026-11-06",
+      "id": "849a1c29-46f3-425c-8d05-60b93670adc5",
+      "point": [
+        48.8343383,
+        2.3291606
+      ],
+      "registration": false,
+      "title": "Rencontre avec Erik Orsenna — Les Derniers Rois de la République",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "84cb3714-5549-47e6-b9a9-2760b9064cf2": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "84cb3714-5549-47e6-b9a9-2760b9064cf2",
+      "point": [
+        47.0579,
+        -1.5312
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Maxime Mainguet",
+      "town": "Geneston",
+      "type": "Dédicace"
+    },
+    "84da2355-b623-4da6-b2e4-4f1d883a9f61": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-02-17",
+      "description": "Rencontre autour de la parution du roman Cracher dans l’océan de Marie Darrieussecq, annoncée par son éditeur.\n\nLieu : Librairie Le Square, 2 place du Docteur Léon Martin, 38000 Grenoble\n\nHoraire annoncé : 19:00",
+      "end": "2027-02-17",
+      "id": "84da2355-b623-4da6-b2e4-4f1d883a9f61",
+      "point": [
+        45.188307,
+        5.727323
+      ],
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre avec Marie Darrieussecq – Cracher dans l’océan",
+      "town": "Grenoble",
+      "type": "Autre",
+      "venue": "Librairie Le Square, 2 place du Docteur Léon Martin, 38000 Grenoble"
+    },
+    "84f8e08a-0ee9-481e-8474-37a5221120ef": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-19",
+      "end": "2026-11-22",
+      "id": "84f8e08a-0ee9-481e-8474-37a5221120ef",
+      "point": [
+        48.3512,
+        -1.1953
+      ],
+      "registration": false,
+      "title": "Jeunesse Salon du livre de Fougères 19 novembre 2026 au 22 novembre 2026 Fougères (35)",
+      "town": "Fougères",
+      "type": "Salon"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

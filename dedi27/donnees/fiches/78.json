@@ -1,0 +1,120 @@
+{
+  "events": {
+    "785a77fc-a308-471b-b05c-e723cdf59aaa": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-10-24",
+      "description": "Le jeune auteur écrivain et essayiste de l'Yonne, Cédric Leroux, sera en séance de dédicace ce samedi 24 octobre à la l'Espace culturel E.Leclerc de Saint Denis les Sens (89).\n\nIl vous y présentera son roman saga de science-fiction-fantasy : Les Portes Cristallines au-delà des Monts. Trois tomes sont publiés sur cinq, donc le dernier tome 3 en février 2026. Il présentera également un essai qui développe plusieurs sciences autour des mécaniques de notre vie et de nos sentiments en tant qu'essayiste.\n\nIl sera ravi de vous rencontrer et de partager avec vous lors de cette séance.\n\nBien à vous !",
+      "end": "2026-10-24",
+      "id": "785a77fc-a308-471b-b05c-e723cdf59aaa",
+      "point": [
+        48.21851,
+        3.27711
+      ],
+      "registration": false,
+      "title": "Séance de dédicace - Espace culture E.Leclerc Saint Denis les Sens (89)",
+      "town": "Saint-Denis-lès-Sens",
+      "type": "Dédicace"
+    },
+    "787a4808-bd06-417d-b528-0c08a1ba8718": {
+      "area": "Jura",
+      "country": "CH",
+      "date": "2027-01-09",
+      "description": "Rencontre autour du roman La Maison des vies non vécues, puis dédicaces. De 10 h à 12 h 30.\n\nLieu : Café-librairie L’Infusion des mots, rue du Moulin 20, 2740 Moutier\n\nHoraire annoncé : 10:00",
+      "end": "2027-01-09",
+      "id": "787a4808-bd06-417d-b528-0c08a1ba8718",
+      "point": [
+        47.2780265808105,
+        7.36896371841431
+      ],
+      "registration": false,
+      "time": "10:00",
+      "title": "Rencontre et dédicaces de Colin Noverraz",
+      "town": "Moutier",
+      "type": "Dédicace",
+      "venue": "Café-librairie L’Infusion des mots, rue du Moulin 20, 2740 Moutier"
+    },
+    "78947cc2-e76d-43a3-bafc-aab29969dd32": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-11-13",
+      "description": "Séance de dédicaces de Sylvain Bordesoules, autour notamment de « Nycthémère », vendredi 13 novembre 2026 de 16 h à 19 h. Librairie La Bande Dessinée (LaBD), 50 Grande Rue de la Croix-Rousse, 69004 Lyon.\n\nCrédit photographique : Gérald Garitan — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), source originale : https://commons.wikimedia.org/wiki/File:Sylvain_bordesoules_LSlaP_1508268.jpg. Photographie d'auteur d'archive, ne représente pas la dédicace annoncée. Fichier non recadré ni modifié.",
+      "end": "2026-11-13",
+      "id": "78947cc2-e76d-43a3-bafc-aab29969dd32",
+      "point": [
+        45.778844,
+        4.832427
+      ],
+      "registration": false,
+      "title": "Dédicace de Sylvain Bordesoules – La Bande Dessinée",
+      "town": "Lyon",
+      "type": "Dédicace"
+    },
+    "789e580f-c00f-4446-9bc4-bba829447574": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-02-21",
+      "description": "Cinquième festival de BD avec rencontres, signatures, ateliers et échanges sur la création de bandes dessinées. Exposition annoncée la semaine précédente. Buvette et petite restauration. Dimanche 10 h–18 h, accès libre.\n\nLieu : Salle des fêtes, 63 place de la Mairie, 38380 Saint-Pierre-de-Chartreuse\n\nHoraire annoncé : 10:00",
+      "end": "2027-02-21",
+      "id": "789e580f-c00f-4446-9bc4-bba829447574",
+      "point": [
+        45.341335,
+        5.815314
+      ],
+      "registration": false,
+      "time": "10:00",
+      "title": "Bulles et flocons – Rencontres BD",
+      "town": "Saint-Pierre-de-Chartreuse",
+      "type": "Festival",
+      "venue": "Salle des fêtes, 63 place de la Mairie, 38380 Saint-Pierre-de-Chartreuse"
+    },
+    "78df6aa7-d611-4a85-ab9a-b47ede4de7f0": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-04-10",
+      "description": "Salon pluridisciplinaire du livre, annoncé avec près de 200 auteurs, éditeurs et professionnels. Invitée d’honneur Marie-Paule Benoît-Basset ; tables rondes et conférences, ateliers enfants dès 6 ans. Samedi 10h–18h.\n\nTarif : Entrée gratuite\n\nInscription : Inscription exposants via formulaire officiel ; liste d’attente sans paiement si complet\n\nAccessibilité : Événement annoncé entièrement accessible PMR\n\nLieu : Palais des Congrès–Opéra, Vichy (complexe du Grand Casino)\n\nHoraire annoncé : 10:00",
+      "end": "2027-04-10",
+      "id": "78df6aa7-d611-4a85-ab9a-b47ede4de7f0",
+      "point": [
+        46.123288,
+        3.42034
+      ],
+      "practical": "Entrée gratuite · Inscription exposants via formulaire officiel ; liste d’attente sans paiement si complet · Événement annoncé entièrement accessible PMR",
+      "registration": false,
+      "time": "10:00",
+      "title": "Salon du livre de Vichy – 17e édition",
+      "town": "Vichy",
+      "type": "Salon",
+      "venue": "Palais des Congrès–Opéra, Vichy (complexe du Grand Casino)"
+    },
+    "782c130f-468c-47d4-9cdd-17991d87cac1": {
+      "id": "782c130f-468c-47d4-9cdd-17991d87cac1",
+      "title": "Rencontre Ilan Pappé — La chute d’Israël",
+      "type": "Autre",
+      "area": "Île-de-France",
+      "country": "FR",
+      "town": "Paris",
+      "date": "2027-01-27",
+      "end": "2027-01-27",
+      "description": "Rencontre autour de l’ouvrage La chute d’Israël (La Fabrique). Début 19h30. Fin, conditions d’accès et séance de signature non précisées.\n\nLieu : Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris\n\nHoraire annoncé : 19:30",
+      "registration": false,
+      "venue": "Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris",
+      "time": "19:30"
+    },
+    "78956241-3250-4a5f-b389-d9147e9b8cc6": {
+      "id": "78956241-3250-4a5f-b389-d9147e9b8cc6",
+      "title": "Sortie de résidence d’écriture MAAD — Guy-Régis Junior et Aude-Laurence Biwer",
+      "type": "Autre",
+      "area": "Luxembourg",
+      "country": "LU",
+      "town": "Esch-sur-Alzette",
+      "date": "2027-03-05",
+      "end": "2027-03-05",
+      "description": "À 17 h, présentation publique de textes développés dans le cadre de la Maison des Auteurs et Autrices Dramatiques. Une sortie de résidence ouverte au public ; fin, tarif et réservation non annoncés.\n\nLieu : Ratelach, Kulturfabrik, 116 rue de Luxembourg, L-4221 Esch-sur-Alzette\n\nHoraire annoncé : 17:00",
+      "registration": false,
+      "venue": "Ratelach, Kulturfabrik, 116 rue de Luxembourg, L-4221 Esch-sur-Alzette",
+      "time": "17:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

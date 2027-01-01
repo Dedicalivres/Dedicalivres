@@ -1,0 +1,33 @@
+@font-face{font-family:"DEDI Garamond";src:url(./polices/EBGaramond.woff) format("woff");font-weight:400 800;font-display:swap}
+@font-face{font-family:"DEDI Atkinson";src:url(./polices/Atkinson-Regular.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:"DEDI Atkinson";src:url(./polices/Atkinson-Bold.woff) format("woff");font-weight:600 900;font-display:swap}
+:root{--ded-serif:"DEDI Garamond",Georgia,serif;--ded-sans:"DEDI Atkinson",system-ui,sans-serif}
+html:not([data-reading="1"]){--serif:var(--ded-serif);--sans:var(--ded-sans)}
+html:not([data-tone="night"]):not([data-contrast="1"]){--paper:#f8f6f9;--white:#fff;--ink:#22182b;--muted:#53465e;--wine:#532c75;--wine2:#3e2158;--line:#cfc2d9}
+html:not([data-contrast="1"]){--editorial:#361a4e;--editorial-ink:#fff8ff;--editorial-muted:#e8d9f3;--ed-count:#dbefdf;--ed-count-text:#193c2a;--ed-date:#eddff6;--ed-date-text:#391c50}
+html[data-tone="night"]:not([data-contrast="1"]){--editorial:#321c43;--editorial-ink:#fff8ff;--editorial-muted:#eddef6;--ed-count:#afdcbf;--ed-count-text:#102d1e;--ed-date:#493259;--ed-date-text:#f9eaff;--line:#736581}
+html:not([data-contrast="1"]) .hero.dedi-banner{background:var(--editorial);border-color:var(--editorial);border-radius:8px;margin-block:.6rem 1.15rem}
+html:not([data-contrast="1"]) .hero.dedi-banner h1{color:var(--editorial-ink)}
+html:not([data-contrast="1"]) .hero.dedi-banner :is(.lead,.kicker){color:var(--editorial-muted)}
+.hero.dedi-banner .hero-copy{padding:clamp(1.35rem,3.8vw,3rem)}
+.hero.dedi-banner h1{font-size:clamp(2.35rem,5.25vw,4.35rem);font-weight:600;letter-spacing:-.036em;line-height:1;max-width:23ch}
+.hero.dedi-banner .lead{font-size:clamp(1rem,2vw,1.18rem);max-width:53ch;margin-top:1rem}
+.hero .kicker{font-size:.88rem;letter-spacing:.11em}
+.mast .brand span{font-weight:700;letter-spacing:-.035em}
+#contenu :is(.board-top h2,.page-head h1,.information h2,.card h3){letter-spacing:-.025em}
+#contenu .card{border-radius:8px}
+#contenu .card h3{font-size:clamp(1.4rem,2.4vw,1.82rem);line-height:1.04}
+#contenu .card p:not(.kind){font-size:1rem}
+#contenu .card .kind{font-size:.86rem;letter-spacing:.055em}
+#contenu .datebox{height:auto;min-height:60px;padding:.3rem .16rem;font-size:.81rem}
+#contenu .datebox b{font-size:clamp(1.72rem,2.75vw,2.3rem);line-height:.9;font-variant-numeric:lining-nums tabular-nums}
+html:not([data-contrast="1"]) #contenu .datebox{background:var(--ed-date);color:var(--ed-date-text)}
+html:not([data-contrast="1"]) .board-top .count{display:inline-block;background:var(--ed-count);color:var(--ed-count-text);font-weight:700;border-radius:4px;padding:.2rem .48rem;font-size:.88rem}
+.finder .field{font-size:.9rem}.finder .row :is(input,select,button){min-height:44px}
+@media(max-width:650px){
+ .hero.dedi-banner .hero-copy{padding:1.25rem 1rem}
+ .hero.dedi-banner h1{font-size:clamp(2rem,8.5vw,3.25rem)}
+ #contenu .card h3{font-size:1.36rem}
+ #contenu .datebox{min-height:52px;font-size:.72rem}
+ #contenu .datebox b{font-size:1.65rem}
+}

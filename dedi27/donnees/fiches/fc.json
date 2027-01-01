@@ -1,0 +1,121 @@
+{
+  "events": {
+    "fc2e446c-0ec8-4e4f-a890-0166eef29542": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-08-18",
+      "description": "Adresse : 26-28 rue neuve",
+      "end": "2026-08-18",
+      "id": "fc2e446c-0ec8-4e4f-a890-0166eef29542",
+      "point": [
+        44.4253,
+        3.2583
+      ],
+      "registration": false,
+      "title": "SÉANCE DE DÉDICACE DE MYRIAM ANGILELLA-SCOT",
+      "town": "LA CANOURGUE",
+      "type": "Dédicace"
+    },
+    "fc784964-17c9-4ad8-8ea9-6a2747176a88": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-12",
+      "description": "Mise en voix d'extraits de l'essai Gestes de femmes de Sophie Coste (Philippe Rey), mise en scène par Nathalie Sevilla, avec les lectrices Lou Attias et Chantal Petillot, accompagnées au violon par Judith Grobla.\n\nDate : 12/11/2026 ; horaire annoncé : 19 h à 21 h.\nLieu : Librairie Les Caractères, 72 avenue des Gobelins, 75013 Paris.\nIllustration d'ambiance générique (pas une affiche officielle), photographie Elin Melaas, licence Unsplash.",
+      "end": "2026-11-12",
+      "id": "fc784964-17c9-4ad8-8ea9-6a2747176a88",
+      "point": [
+        48.8324463,
+        2.3545452
+      ],
+      "registration": false,
+      "title": "Lecture musicale — Gestes de femmes de Sophie Coste",
+      "town": "Paris",
+      "type": "Autre"
+    },
+    "fcaece29-8a33-49e7-b0b5-dae5a98ee765": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Seconde séance parisienne de dédicaces avec Agnès Desarthe et Juanjo Guarnido, distincte de celle de 11 h à la Librairie de Paris. Réservation proposée par la librairie : https://www.eventbrite.fr/e/billets-jeunesse-agnes-desarthe-et-juanjo-guarnido-2003655516587. Les photographies de l'affiche originale sont protégées et ne sont pas réutilisées.\n\nDate : 14/11/2026 ; horaire : 16 h à 18 h.\nLieu : Librairie Le Divan Perché, 226 rue de la Convention, 75015 Paris.\n\nCrédit visuel : Librairie Mollat — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Source : https://commons.wikimedia.org/wiki/File:Agn%C3%A8s_Desarthe_(2018)_mollat.jpg. Portrait d’Agnès Desarthe uniquement ; Juanjo Guarnido n’est pas représenté. Image extraite d’une rencontre de 2018. Portrait documentaire d’archive, ne représentant pas la séance annoncée. Miniature de 500 pixels fournie par Wikimedia ; aucun recadrage ni retouche par Dédicalivres.",
+      "end": "2026-11-14",
+      "id": "fcaece29-8a33-49e7-b0b5-dae5a98ee765",
+      "point": [
+        48.836265,
+        2.2991872
+      ],
+      "registration": false,
+      "title": "Dédicace jeunesse avec Agnès Desarthe et Juanjo Guarnido — Le Divan Perché",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "fcb1845d-07ba-4d9c-8880-e8d793c39fe2": {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-09",
+      "description": "Isabelle Guérin présente et dédicace « La Femme endettée » à la médiathèque Jean-Pierre Melville, 79 rue Nationale. De 19 h à 21 h, gratuit. Réservation conseillée ; renseignements : 01 53 82 76 76. Accès adapté aux personnes à mobilité réduite.\n\nSource : Que faire à Paris (Licence Ouverte 2.0). Visuel : Christel Martin.",
+      "end": "2026-12-09",
+      "id": "fcb1845d-07ba-4d9c-8880-e8d793c39fe2",
+      "point": [
+        48.826787,
+        2.36644
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Isabelle Guérin — La Femme endettée",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "fcd6d5ca-61e0-4fae-b36e-a9a560d5b736": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2027-05-22",
+      "description": "Salon de littérature indépendant, plus de 60 exposants annoncés, dédicaces et animations pour différents publics, créateurs et restauration. L’association annonce les candidatures ouvertes sur Estrade.\n\nTarif : Entrée gratuite\n\nInscription : Candidatures exposants via l’annonce Estrade.\n\nLieu : Salle polyvalente, Argeliers (près de la cave coopérative selon auteur)\n\nHoraire annoncé : 10 h–18 h",
+      "end": "2027-05-23",
+      "id": "fcd6d5ca-61e0-4fae-b36e-a9a560d5b736",
+      "point": [
+        43.309,
+        2.9137
+      ],
+      "practical": "Entrée gratuite · Candidatures exposants via l’annonce Estrade.",
+      "registration": true,
+      "registrationEnd": "2027-02-28",
+      "registrationOpen": "2026-12-07",
+      "time": "10 h–18 h",
+      "title": "les Plumes dans les vignes",
+      "town": "Argeliers",
+      "type": "Salon",
+      "venue": "Salle polyvalente, Argeliers (près de la cave coopérative selon auteur)"
+    },
+    "fce4b972-5676-4c64-92f9-81eeab5c3395": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2027-11-06",
+      "description": "Festival de BD porté par Lectures de proue. Deux auteurs sont annoncés à ce jour, Paul Gros et Sébastien Samson. Programme détaillé à venir.\n\nLieu : Salle des fêtes, place de Verdun, à côté du cinéma, Isigny-sur-Mer\n\nHoraires annoncés : Samedi et dimanche 10 h–12 h et 14 h–18 h\n\nTarif : Entrée gratuite",
+      "end": "2027-11-07",
+      "id": "fce4b972-5676-4c64-92f9-81eeab5c3395",
+      "practical": "Entrée gratuite",
+      "registration": false,
+      "time": "Samedi et dimanche 10 h–12 h et 14 h–18 h",
+      "title": "Festival de la BD d’Isigny-sur-Mer – 10e édition",
+      "town": "Isigny-sur-Mer",
+      "type": "Festival",
+      "venue": "Salle des fêtes, place de Verdun, à côté du cinéma, Isigny-sur-Mer"
+    },
+    "fceaee92-ad0a-4b63-b7ea-fa97b8a76d8e": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-11-03",
+      "description": "Mardi 3 novembre 2026 à 19 h, rencontre-dédicace avec Colin Niel autour du roman « Le Septième Siffleur » (Seuil), animée par Cécile Charonnat à la librairie Coiffard, magasin Tome 1, 7 rue de la Fosse, 44000 Nantes. Inscription conseillée par courriel auprès de la librairie. L’agenda Outgoing reprend cette annonce, mais une confirmation de l’organisateur reste souhaitable avant validation.",
+      "end": "2026-11-03",
+      "id": "fceaee92-ad0a-4b63-b7ea-fa97b8a76d8e",
+      "point": [
+        47.213799,
+        -1.558744
+      ],
+      "registration": false,
+      "title": "Rencontre avec Colin Niel — Le Septième Siffleur",
+      "town": "Nantes",
+      "type": "Rencontre"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

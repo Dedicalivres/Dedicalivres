@@ -1,0 +1,82 @@
+{
+  "events": {
+    "ec164c39-1855-41e0-8d9e-44cf8f206282": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2027-01-09",
+      "description": "Rencontre et dédicace avec Lise Pressac autour de Stop aux fake news, un échange ludique sur les fausses informations destiné aux adolescents et aux adultes. De 10 h à 12 h. Entrée gratuite.\n\nLieu : Ludo-médiathèque Jean-Christophe Rufin, 7 rue René Binet, 89100 Sens\n\nHoraire annoncé : 10:00",
+      "end": "2027-01-09",
+      "id": "ec164c39-1855-41e0-8d9e-44cf8f206282",
+      "point": [
+        48.194956,
+        3.290232
+      ],
+      "registration": false,
+      "time": "10:00",
+      "title": "Café culture : rencontre et dédicace avec Lise Pressac",
+      "town": "Sens",
+      "type": "Dédicace",
+      "venue": "Ludo-médiathèque Jean-Christophe Rufin, 7 rue René Binet, 89100 Sens"
+    },
+    "ec4b677c-bfd1-4063-bab1-d27d6aa7b041": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-07-17",
+      "description": "Vendredi 17 juillet à 17h, Fiamma Luzzati viendra échanger à la librairie autour de son roman graphique Dumas à Naples publié chez Actes Sud BD, une adaptation librement inspirée du Corricolo d'Alexandre Dumas.\n\nL'autrice sera présente jusqu'à 19h pour dédicacer son oeuvre à l'issue de la rencontre.\n\nInscription conseillée auprès de la librairie.",
+      "end": "2026-07-17",
+      "id": "ec4b677c-bfd1-4063-bab1-d27d6aa7b041",
+      "point": [
+        49.9199,
+        1.0838
+      ],
+      "registration": false,
+      "title": "[Rencontre & dédicace] Fiamma Luzzati",
+      "town": "Dieppe",
+      "type": "Dédicace"
+    },
+    "ec8ec360-b0c4-41ca-b400-87dd1ffde104": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-09-30",
+      "description": "Fort du succès de ses premières éditions, le Salon du livre de Senlis revient du 30 septembre au 4 octobre. Pensé comme un moment privilégié de rencontre entre auteurs et lecteurs, cet événement fait du livre une véritable fête et s'impose désormais comme un rendez-vous culturel incontournable de l'automne. Le Salon se déploie en deux temps. Du 30 septembre au 2 octobre, des ateliers seront proposés dans les établissements scolaires, de la maternelle au lycée, ainsi qu'une programmation en soiré",
+      "end": "2026-09-30",
+      "id": "ec8ec360-b0c4-41ca-b400-87dd1ffde104",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "Salon du Livre de Senlis 2026 - Chantilly Senlis Tourisme",
+      "town": "Senlis",
+      "type": "Salon"
+    },
+    "ecb9830f-9581-4c70-bd24-6c92317cb33e": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-23",
+      "description": "DÉDICACE À L’ESPACE CULTUREL D'HENNEBONT\n\nNous avons le plaisir de vous annoncer la venue de Hervé Coum à l’Espace Culturel pour une séance de dédicace autour de son livre \"Les Petits Enfants d’Olivier\" ! 📖\n\n🗓️ Samedi 24 octobre 2026\n🕙 De 10h à 18h\n\nVenez rencontrer l’auteur, échanger avec lui autour de son ouvrage et repartir avec votre exemplaire dédicacé ! ✍️\n\nL'histoire de \"Les Petits Enfants d’Olivier\" : Le roman entrelace des faits réels et de la fiction. Il suit Olivier, un grand-père qui a quitté sa femme vingt ans plus tôt, et qui fait la connaissance de Maïa, sa petite-fille âgée de quinze ans",
+      "end": "2026-10-24",
+      "id": "ecb9830f-9581-4c70-bd24-6c92317cb33e",
+      "point": [
+        47.8053,
+        -3.2694
+      ],
+      "registration": false,
+      "title": "Dédicace d'Hervé Coum",
+      "town": "Hennebont",
+      "type": "Dédicace"
+    },
+    "ec5109b0-97c2-4b87-b44a-de3850b75e44": {
+      "id": "ec5109b0-97c2-4b87-b44a-de3850b75e44",
+      "title": "Rencontre Carole Christen — La fin d’un monde, Mémoires de Constantinople (1908–1914)",
+      "type": "Autre",
+      "area": "Normandie",
+      "country": "FR",
+      "town": "Le Havre",
+      "date": "2027-02-11",
+      "end": "2027-02-11",
+      "description": "Rencontre littéraire annoncée. De 18 h 00 à 19 h 00. Présentation de l’ouvrage annoté par Carole Christen, entrée gratuite selon le programme.\n\nLieu : La Galerne, 148 rue Victor Hugo, 76600 Le Havre\n\nHoraire annoncé : 18:00",
+      "registration": false,
+      "venue": "La Galerne, 148 rue Victor Hugo, 76600 Le Havre",
+      "time": "18:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

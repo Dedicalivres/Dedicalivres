@@ -1,0 +1,127 @@
+{
+  "events": {
+    "af3fe496-1e90-455b-bbf9-cf3d50c05adb": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-07-19",
+      "description": "Le Salon du livre de Frontignan-de-Comminges est un rendez-vous littéraire de proximité qui réunit auteurs, lecteurs et passionnés de lecture dans une ambiance chaleureuse et authentique. Organisé dans cette commune de Haute-Garonne, l’événement met en avant la richesse de la création littéraire et favorise les échanges directs entre écrivains et public.\n\nTout au long de la journée, les visiteurs peuvent rencontrer des auteurs venus présenter leurs ouvrages et partager leur univers. Romans, récits de vie, littérature jeunesse, ouvrages régionaux ou encore poésie composent une offre variée, accessible à tous les publics.\n\nLe salon se distingue par son format à taille humaine, propice aux discussions et aux découvertes. Les séances de dédicaces permettent des échanges privilégiés, tandis que l’atmosphère conviviale invite à prendre le temps de flâner entre les stands.\n\nLe Salon du livre de Frontignan-de-Comminges s’inscrit ainsi comme un événement culturel local apprécié, mettant en valeur les auteurs et encourageant le goût de la lecture dans un cadre accueillant.",
+      "end": "2026-07-19",
+      "id": "af3fe496-1e90-455b-bbf9-cf3d50c05adb",
+      "point": [
+        42.969725,
+        0.658755
+      ],
+      "registration": false,
+      "title": "Salon du livre de Frontignan-de-Comminges",
+      "town": "Frontignan-de-Comminges",
+      "type": "Salon"
+    },
+    "af452e13-6b5d-4372-9c38-5caef088accb": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-10-30",
+      "description": "Venez découvrir Jules verne et l'univers policier de Céline Ghys.",
+      "end": "2026-10-30",
+      "id": "af452e13-6b5d-4372-9c38-5caef088accb",
+      "point": [
+        49.3833,
+        1.0909
+      ],
+      "registration": false,
+      "title": "Dédicace de Céline Ghys",
+      "town": "Saint-Étienne-du-Rouvray",
+      "type": "Dédicace"
+    },
+    "af78027d-c6f0-48db-9ca4-c1aa661b1266": {
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "date": "2027-03-18",
+      "description": "Foire francophone du livre, avec exposants, rencontres, débats et signatures. Les dates ouvertes au public annoncées par l’organisateur sont du 18 au 21 mars 2027. Le lieu affiche aussi le 17 mars : vérifier le programme définitif avant déplacement. Entrée gratuite sur inscription, selon les modalités de la Foire.\n\nLieu : Tour & Taxis, halls 1 et 2, halls bis et Gare Maritime, Bruxelles ; accès rue Picard et avenue du Port.",
+      "end": "2027-03-21",
+      "id": "af78027d-c6f0-48db-9ca4-c1aa661b1266",
+      "practical": "Entrée gratuite ; Inscription obligatoire annoncée ; modalités 2027 à confirmer ; Le site annonce des allées de plain-pied et une assistance Almagic.",
+      "registration": false,
+      "title": "Foire du Livre de Bruxelles – 56e édition",
+      "town": "Bruxelles",
+      "type": "Salon",
+      "venue": "Tour & Taxis, halls 1 et 2, halls bis et Gare Maritime, Bruxelles ; accès rue Picard et avenue du Port."
+    },
+    "af929e76-6c10-4963-b282-b3f2b3cae26b": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-06-13",
+      "description": "Salon du livre annoncé avec 25 auteurs de romans, polars, livres jeunesse et BD, ainsi qu'un libraire. Un atelier créatif est prévu l'après-midi pour les enfants.\n\nLieu : 170 route de la Garance, 84210 Althen-des-Paluds",
+      "end": "2027-06-13",
+      "id": "af929e76-6c10-4963-b282-b3f2b3cae26b",
+      "point": [
+        44.003533,
+        4.956259
+      ],
+      "registration": false,
+      "title": "Des auteurs à Althen – 5e édition",
+      "town": "Althen-des-Paluds",
+      "type": "Salon",
+      "venue": "170 route de la Garance, 84210 Althen-des-Paluds"
+    },
+    "af9b4911-f27d-43f8-bccb-f16bd2284c53": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-08-26",
+      "description": "Atlantic librairie,  13 Rue du Général de Gaulle, Saint-Gilles-Croix-de-Vie accueille Marie-France Lapeyre, autrice Vendéenne, à partir de 10h, mercredi 26 aout. \nElle dédicacera son roman La pièce manquante. \nUn roman inspiré par les balades en Vendée de l'autrice et par l'imaginaire des contes et légendes.",
+      "end": "2026-08-26",
+      "id": "af9b4911-f27d-43f8-bccb-f16bd2284c53",
+      "point": [
+        46.688,
+        -1.9207
+      ],
+      "registration": false,
+      "title": "Dédicace de Marie-France Lapeyre à St Gilles Croix-de-Vie",
+      "town": "Saint-Gilles-Croix-de-Vie",
+      "type": "Dédicace"
+    },
+    "afacad63-20c4-4e14-815a-26a1f89b3023": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-12",
+      "description": "Jeudi 12 novembre 2026 à 19 h. Rencontre suivie d'une dédicace avec Camille Zabka autour de son roman « Les agitées » (La Tribu, paru en août 2026 ; ISBN 9782487858954). Dans l'enceinte d'un hôpital psychiatrique, plusieurs destins de femmes s'entrecroisent après un drame.\n\nLibrairie Ryst, 16–22 rue Grande Rue, 50100 Cherbourg-en-Cotentin (Manche).\nOrganisateur : librairie Ryst. Tél. 02 33 53 48 57.",
+      "end": "2026-11-12",
+      "id": "afacad63-20c4-4e14-815a-26a1f89b3023",
+      "point": [
+        49.639823,
+        -1.623566
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Camille Zabka — Les agitées",
+      "town": "Cherbourg-en-Cotentin",
+      "type": "Rencontre"
+    },
+    "afba6092-a439-45f3-9683-5f198caf93eb": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2027-05-29",
+      "description": "Rencontres et signatures autour de la bande dessinée. L’éditeur Le Lombard annonce Gijé, Franck Biancarelli et Lucy Mazel pour les deux jours. Le programme des lieux et horaires n’est pas encore publié pour 2027.\n\nLieu : Centre-ville de La Roche-sur-Yon, sites détaillés à confirmer",
+      "end": "2027-05-30",
+      "id": "afba6092-a439-45f3-9683-5f198caf93eb",
+      "registration": false,
+      "title": "BDFEST – Festival de bande dessinée de La Roche-sur-Yon",
+      "town": "La Roche-sur-Yon",
+      "type": "Festival",
+      "venue": "Centre-ville de La Roche-sur-Yon, sites détaillés à confirmer"
+    },
+    "af811119-4e76-430e-bb9b-ab16831d079e": {
+      "id": "af811119-4e76-430e-bb9b-ab16831d079e",
+      "title": "Rencontre et dédicace Éric Pfaff — Le bataillon des enfants perdus",
+      "type": "Dédicace",
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "town": "Les Ormes",
+      "date": "2027-01-22",
+      "end": "2027-01-22",
+      "description": "Rencontre avec l’auteur de polar, lectures d’extraits sous forme de jeu de rôle et séance de dédicaces. De 18 h à 19 h 30 selon le relais de l’annonce ; gratuit, sur réservation auprès de la médiathèque.\n\nLieu : Médiathèque des Ormes, 4 rue de la Chevretterie, 86220 Les Ormes\n\nHoraire annoncé : 18:00",
+      "registration": false,
+      "venue": "Médiathèque des Ormes, 4 rue de la Chevretterie, 86220 Les Ormes",
+      "time": "18:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

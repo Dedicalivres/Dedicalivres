@@ -1,0 +1,112 @@
+{
+  "events": {
+    "d2086350-fa07-413a-92a9-dfef39115d90": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2027-01-23",
+      "description": "Troisième café littéraire de L’Atelier de Cerise avec Laurent Jeannas autour de six ouvrages, dont La Légende du marais. Horaire à confirmer.\n\nLieu : L’Atelier de Cerise, 116 bis avenue de la Libération, Aulnoy-lez-Valenciennes",
+      "end": "2027-01-23",
+      "id": "d2086350-fa07-413a-92a9-dfef39115d90",
+      "registration": false,
+      "title": "Rencontre avec Laurent Jeannas",
+      "town": "Aulnoy-lez-Valenciennes",
+      "type": "Autre",
+      "venue": "L’Atelier de Cerise, 116 bis avenue de la Libération, Aulnoy-lez-Valenciennes"
+    },
+    "d20a2a5c-277c-46f2-bc3f-28ee67a63365": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2027-01-23",
+      "description": "Salon du livre avec dédicaces, dont la présence annoncée de Rolande Moreau. Entrée libre. Horaire et pôle de la médiathèque à confirmer.\n\nLieu : Médiathèque Jacques Duquesne, Liévin (pôle à confirmer)",
+      "end": "2027-01-23",
+      "id": "d20a2a5c-277c-46f2-bc3f-28ee67a63365",
+      "practical": "Gratuit",
+      "registration": false,
+      "title": "Salon du livre à la médiathèque Duquesne",
+      "town": "Liévin",
+      "type": "Salon",
+      "venue": "Médiathèque Jacques Duquesne, Liévin (pôle à confirmer)"
+    },
+    "d25ca8c5-ce9f-4eed-b905-face716d1ee3": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-19",
+      "description": "Jeudi 19 novembre 2026 à 18 h. Dans le cadre du festival Les Boréales, rencontre et dédicace avec l'écrivain islandais Hallgrímur Helgason autour de son roman « Soixante kilos de coups durs » (Gallimard, janvier 2026 ; traduit de l'islandais par Éric Boury ; ISBN 9782072998737). Dans l'Islande de 1906, le jeune Gestur traverse une société transformée par la pêche au hareng.\n\nBibliothèque Jacques Prévert, Le Quasar, esplanade de la Laïcité, Cherbourg-en-Cotentin (Manche).\nRencontre annoncée dans le programme de la librairie Ryst.",
+      "end": "2026-11-19",
+      "id": "d25ca8c5-ce9f-4eed-b905-face716d1ee3",
+      "point": [
+        49.63713,
+        -1.62306
+      ],
+      "registration": false,
+      "title": "Festival Les Boréales : rencontre et dédicace avec Hallgrímur Helgason",
+      "town": "Cherbourg-en-Cotentin",
+      "type": "Rencontre"
+    },
+    "d26ed82a-4d0e-459e-8e33-d92998c8e02d": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Rencontre avec Jean-Marc Talpin, ouvrage précis à confirmer. Date : 04/11/2026, début annoncé à 20 h 00. Lieu : Librairie Compagnie, 58 rue des Écoles, 75005 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "d26ed82a-4d0e-459e-8e33-d92998c8e02d",
+      "point": [
+        48.8501,
+        2.34357
+      ],
+      "registration": false,
+      "title": "Rencontre avec Jean-Marc Talpin",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "d2d0c8b6-7d3b-4075-a364-bcbdd2238a4c": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-05-30",
+      "description": "ℰ́𝓋ℯ́𝓃ℯ𝓂ℯ𝓃𝓉 𝒹ℯ́𝒹𝒾𝒸𝒶𝒸ℯ 𝒶̀ 𝓁𝒶 𝓁𝒾𝒷𝓇𝒶𝒾𝓇𝒾ℯ/𝓈𝒶𝓁ℴ𝓃 𝒹ℯ 𝓉𝒽ℯ́ « ℒℯ 𝒱ℴ𝓁 𝒟𝓮𝓈 ℳℴ𝓉𝓈 » !\n\n🤎 La librairie/salon de thé Le Vol des Mots a le plaisir d’accueillir Elona Mitis, auteure chez HEA, pour la sortie de son roman The Milky Way.\n\n📚 Dans The Milky Way, Elona nous entraîne dans un monde où sport, passion et émotions s’entremêlent avec délicatesse et énergie.\n\n🖋️ Toujours ravie de rencontrer ses lecteurs, l’auteure sera présente pour échanger, partager les secrets de son écriture et dédicacer son livre.\n\n🫖 Ambiance cosy, thés parfumés et douceurs maison vous attendent pour un bel après-midi littéraire !\n\n📍 Rendez-vous le samedi 30 mai, de 14h00 à 17h00\n54 rue Paul Machy, 59240 Dunkerque\nENTRÉE LIBRE\n\n#dedicace #hautsdefrance #romancebooks #dunkerque #romancecontemporaine",
+      "end": "2026-05-30",
+      "id": "d2d0c8b6-7d3b-4075-a364-bcbdd2238a4c",
+      "point": [
+        51.028256,
+        2.346525
+      ],
+      "registration": false,
+      "title": "Dédicace Elona Mitis",
+      "town": "Dunkerque",
+      "type": "Dédicace"
+    },
+    "d2e1a4eb-838c-435d-a09d-b3f97689fac2": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2027-03-27",
+      "description": "Philippe Meisburger dédicace ses romans, dont La directive Jupiter, La fille de demain et L’inaccessible étoile.\n\nLieu : Hyper U, 12 rue du Capitaine Dreyfus, ZAC Hoell, 68510 Sierentz\n\nHoraire annoncé : 09:30–18:30",
+      "end": "2027-03-27",
+      "id": "d2e1a4eb-838c-435d-a09d-b3f97689fac2",
+      "point": [
+        47.666791,
+        7.440849
+      ],
+      "registration": false,
+      "time": "09:30",
+      "title": "Dédicace de Philippe Meisburger",
+      "town": "Sierentz",
+      "type": "Dédicace",
+      "venue": "Hyper U, 12 rue du Capitaine Dreyfus, ZAC Hoell, 68510 Sierentz"
+    },
+    "d2d7899b-bfe3-42c9-bc8a-4afdd99e1167": {
+      "id": "d2d7899b-bfe3-42c9-bc8a-4afdd99e1167",
+      "title": "Rencontre-dédicace Louisa Lesage",
+      "type": "Dédicace",
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "town": "Angoulême",
+      "date": "2027-01-09",
+      "end": "2027-01-09",
+      "description": "Rencontre dès 15 h 30 autour du premier album de l’auteure, suivie d’une dédicace avec la librairie de la Cité de la bande dessinée. Accès libre. Fin non précisée.\n\nLieu : Médiathèque L’Alpha, 1 rue Coulomb, 16000 Angoulême\n\nHoraire annoncé : 15:30",
+      "registration": false,
+      "venue": "Médiathèque L’Alpha, 1 rue Coulomb, 16000 Angoulême",
+      "time": "15:30"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

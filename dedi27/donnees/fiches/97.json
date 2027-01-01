@@ -1,0 +1,122 @@
+{
+  "events": {
+    "9710def0-3626-415a-ab6b-a16629a11440": {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-10",
+      "description": "Marianne Bouillon Baker présente son témoignage « Je suis la fille de Joséphine Baker » au musée départemental de la Résistance et de la Déportation, 52 allée des Demoiselles. De 18 h 30 à 20 h. Entrée libre dans la limite des places disponibles. Accès adapté aux personnes à mobilité réduite.\n\nSource : Département de la Haute-Garonne (Licence Ouverte 2.0). Visuel : Éditions Glyphe.",
+      "end": "2026-12-10",
+      "id": "9710def0-3626-415a-ab6b-a16629a11440",
+      "point": [
+        43.589067,
+        1.456827
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Marianne Bouillon Baker",
+      "town": "Toulouse",
+      "type": "Dédicace"
+    },
+    "972b1d4a-d1f1-42c2-b07f-9ff84267ac08": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-08-21",
+      "description": "De 9H à 12H30 sur le marché du Bleymard, présentation dédicace de l'ouvrage \"Quand l'activité minière animait nos territoires\" de Jean-Louis MAURIN\nDans ce territoire parcouru par de nombreuses failles, les dépôts minéraux ont été nombreux et variés (minerais de plomb, zinc, fer, manganèse ou cuivre, baryte, fluorine). A la recherche d'affleurements de galène, les habitants de certains secteurs (Allenc, Mont Lozère) se transformaient, en période hivernale, en exploitants d'alquifoux.",
+      "end": "2026-08-21",
+      "id": "972b1d4a-d1f1-42c2-b07f-9ff84267ac08",
+      "point": [
+        44.5099,
+        3.749
+      ],
+      "registration": false,
+      "title": "PRÉSENTATION OUVRAGE \"QUAND L'ACTIVITÉ MINIÈRE ANIMAIT NOS TERRITOIRES",
+      "town": "Mont Lozère et Goulet",
+      "type": "Dédicace"
+    },
+    "976b73ea-52f0-4f92-a147-407c3aefaa23": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Je serai présente pour la 2ème édition du salon de l'auto-édition le samedi 26 septembre 2026, de 10h à 19h, à la brasserie l'Orangerie, Place de la Liberté, Toulon (83). \nRetrouvez un panel d'auteurices prêts à vous faire découvrir leur univers dans un moment de partage, d'échange, de convivialité,en toute simplicité. ",
+      "end": "2026-09-26",
+      "id": "976b73ea-52f0-4f92-a147-407c3aefaa23",
+      "point": [
+        43.1364,
+        5.9334
+      ],
+      "registration": false,
+      "title": "Salon de l'auto-édition ",
+      "town": "Toulon",
+      "type": "Salon"
+    },
+    "976f870c-e369-4ac4-9a1d-f02f750dbaef": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2027-02-26",
+      "description": "Boualem Sansal est attendu pour une rencontre consacrée à son roman La Possibilité d’un miracle, publié chez Grasset. Début annoncé à 18 h 30. La médiathèque dispose de rampes et d’ascenseurs pour l’accès au bâtiment.\n\nLieu : Médiathèque André Malraux, 1 place du 14 juillet, 34500 Béziers\n\nHoraire annoncé : 18:30",
+      "end": "2027-02-26",
+      "id": "976f870c-e369-4ac4-9a1d-f02f750dbaef",
+      "point": [
+        43.347819,
+        3.223317
+      ],
+      "practical": "Bâtiment accessible PMR, rampes, ascenseurs, parking adapté ; conditions spécifiques à la rencontre non précisées",
+      "registration": false,
+      "time": "18:30",
+      "title": "Rencontre avec Boualem Sansal – La possibilité d’un miracle",
+      "town": "Béziers",
+      "type": "Autre",
+      "venue": "Médiathèque André Malraux, 1 place du 14 juillet, 34500 Béziers"
+    },
+    "97a19a08-95a4-4bd9-8fe2-b4131c5765ae": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-12-08",
+      "description": "Guillaume Sire présente et dédicace « Chante méchante » à la librairie Au bonheur des livres, 52 rue des Dames, à Paris.\n\nPhoto d’archive : Jibay3170, CC BY 4.0. Crédit et licence : https://commons.wikimedia.org/wiki/File:Guillaume_Sire.jpg",
+      "end": "2026-12-08",
+      "id": "97a19a08-95a4-4bd9-8fe2-b4131c5765ae",
+      "point": [
+        48.883883,
+        2.321506
+      ],
+      "registration": false,
+      "title": "Rencontre et signature de Guillaume Sire – Au bonheur des livres",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "97bd46fd-0cc4-473a-aa60-78e5e5686e76": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-10-21",
+      "description": "À l’occasion de sa venue à la médiathèque de Frouzins, venez découvrir son univers à travers une exposition, participer à un atelier créatif et échanger avec lui lors d’une séance de dédicaces.",
+      "end": "2026-10-21",
+      "id": "97bd46fd-0cc4-473a-aa60-78e5e5686e76",
+      "point": [
+        43.5218,
+        1.3125
+      ],
+      "registration": false,
+      "title": "Dédicace avec Sylvain Trabut, auteur et artiste plasticien spécialisé dans le land art miniature",
+      "town": "Frouzins",
+      "type": "Dédicace"
+    },
+    "97e6d8df-05eb-4259-b213-ffc7f763b566": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2027-01-13",
+      "description": "Lecture et entretien avec Claudine Galea et Christopher Alexander, animés par Christelle Capo-Chichi autour de l’écriture des relations amoureuses. Entrée libre et gratuite ; accessible aux personnes à mobilité réduite.\n\nLieu : Le Lieu Unique, quai Ferdinand-Favre, 44000 Nantes (accès PMR au 2 rue de la Biscuiterie)\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-13",
+      "id": "97e6d8df-05eb-4259-b213-ffc7f763b566",
+      "point": [
+        47.2153,
+        -1.544966
+      ],
+      "registration": false,
+      "time": "19:30",
+      "title": "Dérangement des genres – Claudine Galea et Christopher Alexander",
+      "town": "Nantes",
+      "type": "Autre",
+      "venue": "Le Lieu Unique, quai Ferdinand-Favre, 44000 Nantes (accès PMR au 2 rue de la Biscuiterie)"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

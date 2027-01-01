@@ -1,0 +1,98 @@
+{
+  "events": {
+    "7d2ca8a4-ac1b-4e22-ae41-623dc12d8bf9": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-01-28",
+      "description": "Rencontre et dédicace avec Anne Godard autour de Nous aussi. Début 19:00 ; fin annoncée 21:00.\n\nLieu : Librairie Le Grand Bain\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-28",
+      "id": "7d2ca8a4-ac1b-4e22-ae41-623dc12d8bf9",
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre et dédicace avec Anne Godard – Nous aussi",
+      "town": "Carantec",
+      "type": "Autre",
+      "venue": "Librairie Le Grand Bain"
+    },
+    "7d365a06-ec37-405a-a8a4-c4ada1ffda7f": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Salon du Roman Historique de Levallois-Perret, samedi 14 et dimanche 15 novembre 2026 à l’Hôtel de Ville, place de la République, 92300 Levallois-Perret. Entrée gratuite, rencontres et dédicaces avec quelque 140 auteurs et illustrateurs, entretiens, bande dessinée historique, ateliers jeunesse et deux coins lecture. La romancière Adélaïde de Clermont-Tonnerre préside cette édition. Parmi les séances du samedi figurent des rencontres avec Romain Slocombe et Patricia Tourancheau, selon le programme de l’organisateur. Le programme des rencontres débute samedi à 14h30 ; les horaires généraux d’ouverture restent à confirmer auprès de l’organisateur. Ateliers à places limitées : réservation recommandée. Programme : https://salonromanhistorique-levallois.fr/programme ; accès : https://salonromanhistorique-levallois.fr/infos",
+      "end": "2026-11-15",
+      "id": "7d365a06-ec37-405a-a8a4-c4ada1ffda7f",
+      "point": [
+        48.893217,
+        2.288793
+      ],
+      "registration": false,
+      "title": "Salon du Roman Historique de Levallois-Perret — 2026",
+      "town": "Levallois-Perret",
+      "type": "Salon"
+    },
+    "7da7140e-0a1b-4fb9-8353-a76afbd5895b": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-23",
+      "end": "2026-11-29",
+      "id": "7da7140e-0a1b-4fb9-8353-a76afbd5895b",
+      "point": [
+        47.967,
+        -4.1836
+      ],
+      "registration": false,
+      "title": "Jeunesse Festival du livre multilingue pour la jeunesse de Pluguffan 23 novembre 2026 au 29 novembre 2026 Pluguffan (29)",
+      "town": "Pluguffan",
+      "type": "Festival"
+    },
+    "7dcc1f6d-f855-4ccd-a647-dd021d9e6144": {
+      "area": "Genève",
+      "country": "CH",
+      "date": "2027-01-26",
+      "description": "Échange sur les métiers de l’édition avec Caroline Coutau et Ivan Slatkine, annoncé par les éditions Zoé à 18 h. Le bâtiment dispose d’un accès de plain-pied et d’un ascenseur.\n\nLieu : Maison Rousseau et Littérature, 40 Grand-Rue, 1204 Genève\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-26",
+      "id": "7dcc1f6d-f855-4ccd-a647-dd021d9e6144",
+      "point": [
+        46.2013511657715,
+        6.14663076400757
+      ],
+      "registration": false,
+      "time": "18:00",
+      "title": "Rencontre avec Caroline Coutau et Ivan Slatkine",
+      "town": "Genève",
+      "type": "Autre",
+      "venue": "Maison Rousseau et Littérature, 40 Grand-Rue, 1204 Genève"
+    },
+    "7dd4f6ba-9999-4b27-8222-962fa1f34d3a": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-15",
+      "description": "17e Salon du livre des Essarts-le-Roi le dimanche 15 novembre 2026, de 9 h 30 à 12 h 30 et de 14 h à 18 h, à la salle polyvalente de la mairie, 18 rue du 11-Novembre, 78690 Les Essarts-le-Roi. Salon généraliste réunissant 47 auteurs ; invitée d'honneur Dominique de Saint-Mars (Max et Lili). Rencontres, dédicaces et animations. Entrée gratuite. Le programme et la présentation sont publiés sur le site de l'association organisatrice, malgré un chemin d'URL mentionnant « 2025 ».",
+      "end": "2026-11-15",
+      "id": "7dd4f6ba-9999-4b27-8222-962fa1f34d3a",
+      "point": [
+        48.7172012329,
+        1.89388000965
+      ],
+      "registration": false,
+      "title": "Salon du livre 2026 des Essarts-le-Roi",
+      "town": "Les Essarts-le-Roi",
+      "type": "Salon"
+    },
+    "7df85996-a79c-4971-940c-24158ac88107": {
+      "id": "7df85996-a79c-4971-940c-24158ac88107",
+      "title": "Dédicace Lucie Brunellière",
+      "type": "Dédicace",
+      "area": "Occitanie",
+      "country": "FR",
+      "town": "Fonbeauzard",
+      "date": "2027-01-26",
+      "end": "2027-01-26",
+      "description": "Séance de dédicace annoncée. Début annoncé à 16 h 30. Séance de dédicaces ouverte à toutes et tous, après la rencontre scolaire ; accès par le groupe scolaire.\n\nLieu : Gymnase du groupe scolaire Buissonnière, rue Buissonnière, 31140 Fonbeauzard\n\nHoraire annoncé : 16:30",
+      "registration": false,
+      "venue": "Gymnase du groupe scolaire Buissonnière, rue Buissonnière, 31140 Fonbeauzard",
+      "time": "16:30"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

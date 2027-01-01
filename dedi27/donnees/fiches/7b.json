@@ -1,0 +1,245 @@
+{
+  "events": {
+    "7b18a333-c3b5-4834-a74e-042f0c9987d8": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2027-04-02",
+      "description": "Festival littéraire sur la rive droite de Bordeaux, avec rencontres et découvertes autour de la lecture, des échanges et de la création. ALCA annonce du 2 au 4 avril 2027 entre Darwin et Pola. Le programme 2027, les horaires et les conditions d’accès seront précisés par l’organisation.\n\nLieu : Darwin, 86 quai des Queyries, et La Fabrique Pola, 10 quai de Brazza, 33100 Bordeaux",
+      "end": "2027-04-04",
+      "id": "7b18a333-c3b5-4834-a74e-042f0c9987d8",
+      "registration": false,
+      "title": "Les Escales du livre",
+      "town": "Bordeaux",
+      "type": "Festival",
+      "venue": "Darwin, 86 quai des Queyries, et La Fabrique Pola, 10 quai de Brazza, 33100 Bordeaux"
+    },
+    "7b196948-1a8d-45d4-9553-8d50e1689404": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-23",
+      "description": "pour son nouveau roman Un Empire de sable",
+      "end": "2026-09-23",
+      "id": "7b196948-1a8d-45d4-9553-8d50e1689404",
+      "point": [
+        44.8624,
+        -0.5848
+      ],
+      "registration": false,
+      "title": "Rencontre / Dédicace avec Ruta Sepetys",
+      "town": "Bordeaux",
+      "type": "Dédicace"
+    },
+    "7b6d7180-ddf7-4716-a154-9c761fa81ec1": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-10-25",
+      "end": "2026-10-25",
+      "id": "7b6d7180-ddf7-4716-a154-9c761fa81ec1",
+      "point": [
+        48.927087,
+        3.1302275
+      ],
+      "registration": false,
+      "title": "Salon du livre de Jouarre ",
+      "town": "Jouarre",
+      "type": "Salon"
+    },
+    "7b74688e-4b6a-450e-a765-c44a27a07632": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-25",
+      "description": "Vladimir Safatle est annoncé pour une rencontre à la librairie Nouvel Équipage le jeudi 25 février à 20 h. Le titre du livre et les conditions pratiques restent à préciser.\n\nLieu : Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris\n\nHoraire annoncé : 20:00",
+      "end": "2027-02-25",
+      "id": "7b74688e-4b6a-450e-a765-c44a27a07632",
+      "point": [
+        48.855284,
+        2.39962
+      ],
+      "registration": false,
+      "time": "20:00",
+      "title": "Rencontre avec Vladimir Safatle",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris"
+    },
+    "7b7ba277-ae7c-45d8-9209-3fee453d120c": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2027-01-30",
+      "description": "Table ronde Peut-on tout écrire ? avec Yahia Belaskri, Sorj Chalandon et Carole Martinez, présidente du Prix littéraire du 2e roman, animée par Margot Doucet. Organisée par Lecture en Tête dans le cadre du lancement de la 16e édition du prix. À 15 h, entrée libre et gratuite.\n\nLieu : Théâtre de Laval, 34 rue de la Paix, 53000 Laval\n\nHoraire annoncé : 15:00",
+      "end": "2027-01-30",
+      "id": "7b7ba277-ae7c-45d8-9209-3fee453d120c",
+      "point": [
+        48.070911,
+        -0.767481
+      ],
+      "practical": "Gratuit ; Entrée libre",
+      "registration": false,
+      "time": "15:00",
+      "title": "Peut-on tout écrire ? – Yahia Belaskri, Sorj Chalandon et Carole Martinez",
+      "town": "Laval",
+      "type": "Autre",
+      "venue": "Théâtre de Laval, 34 rue de la Paix, 53000 Laval"
+    },
+    "7b7d0c33-bfd7-44c9-bcf8-f0ce15ab98a5": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-20",
+      "description": "Quatrième Salon du Livre d'Amour, vendredi 20 et samedi 21 novembre 2026 à la médiathèque Aragon à Choisy-le-Roi (94600). Vendredi : inauguration avec concert dessiné par le Paname Symphony Orchestra et Matthieu Méron ; samedi : rencontres, débats et dédicaces avec 16 auteurs autour de l'amour, de ses représentations et des relations. Organisé par la Ville de Choisy-le-Roi. Horaire précis et conditions d'entrée à vérifier dans le programme municipal. Source officielle : choisyleroi.fr, annonce publiée le 22/10/2026. Point carte indicatif à la commune.",
+      "end": "2026-11-21",
+      "id": "7b7d0c33-bfd7-44c9-bcf8-f0ce15ab98a5",
+      "point": [
+        48.764,
+        2.406
+      ],
+      "registration": false,
+      "title": "4e Salon du Livre d'Amour — Choisy-le-Roi",
+      "town": "Choisy-le-Roi",
+      "type": "Salon"
+    },
+    "7b9a5940-154b-4df0-ae5b-40b05f2761ab": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-24",
+      "description": "La librairie Nouvel Équipage annonce une rencontre avec Jean-Michel Vives le mercredi 24 février à 20 h. L’ouvrage et les modalités d’accès restent à préciser.\n\nLieu : Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris\n\nHoraire annoncé : 20:00",
+      "end": "2027-02-24",
+      "id": "7b9a5940-154b-4df0-ae5b-40b05f2761ab",
+      "point": [
+        48.855284,
+        2.39962
+      ],
+      "registration": false,
+      "time": "20:00",
+      "title": "Rencontre avec Jean-Michel Vives",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris"
+    },
+    "7b9f0373-108a-4e47-b012-ba5fae5bec42": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2027-01-21",
+      "description": "Lectures-performances gratuites et ouvertes à tous avec Khalid El Morabethi et Raphaël Sarlin-Joly, dans le cadre des Poètes n’hibernent pas #9. Restauration sur réservation auprès de La Factorie.\n\nLieu : La Factorie, Maison de Poésie de Normandie, Île du Roi, 27100 Val-de-Reuil\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-21",
+      "id": "7b9f0373-108a-4e47-b012-ba5fae5bec42",
+      "practical": "Gratuit ; Restauration sur réservation uniquement (conditions d’accès aux lectures non précisées)",
+      "registration": false,
+      "time": "19:30",
+      "title": "Lectures-performances – Les poètes n’hibernent pas",
+      "town": "Val-de-Reuil",
+      "type": "Autre",
+      "venue": "La Factorie, Maison de Poésie de Normandie, Île du Roi, 27100 Val-de-Reuil"
+    },
+    "7ba0cc2a-2ef5-4886-9f9d-26b1ec84d229": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-19",
+      "description": "Deux mystères, deux romans.",
+      "end": "2026-09-19",
+      "id": "7ba0cc2a-2ef5-4886-9f9d-26b1ec84d229",
+      "point": [
+        45.832,
+        -1.2226
+      ],
+      "registration": false,
+      "title": "Conférence « Carte blanche aux auteurs du salon du livre “Femmes en Livres” »",
+      "town": "Saint-Trojan-les-Bains",
+      "type": "Salon"
+    },
+    "7ba53215-a4e7-4651-b9bf-cb1a414a7760": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2027-05-15",
+      "description": "Séance de dédicaces et échanges avec l’auteur de 10 h à 19 h.\n\nLieu : Cultura, 6 rue des Laps, 51350 Cormontreuil\n\nHoraire annoncé : 10:00",
+      "end": "2027-05-15",
+      "id": "7ba53215-a4e7-4651-b9bf-cb1a414a7760",
+      "point": [
+        49.21516,
+        4.045924
+      ],
+      "registration": false,
+      "time": "10:00",
+      "title": "Dédicace de M. A. Graff",
+      "town": "Cormontreuil",
+      "type": "Dédicace",
+      "venue": "Cultura, 6 rue des Laps, 51350 Cormontreuil"
+    },
+    "7ba53cca-8d7f-40fd-a71e-1622cb0be96a": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-10-02",
+      "description": "Víctor del Árbol est né à Barcelone en 1968. Après des études d’histoire, il a travaillé dans les services de police de la communauté autonome de Catalogne. Il est l’un des auteurs espagnols les plus traduits et les plus primés.\nEn 2018, il a été nommé chevalier des Arts et Lettres de la République française.\nDédicaces avec la librairie La Rêverie.\nAdultes",
+      "end": "2026-10-02",
+      "id": "7ba53cca-8d7f-40fd-a71e-1622cb0be96a",
+      "point": [
+        43.6932,
+        -0.2561
+      ],
+      "registration": false,
+      "title": "Biblis en folie : rencontre avec Victor del Arbol",
+      "town": "Aire-sur-l'Adour",
+      "type": "Dédicace"
+    },
+    "7bab7493-e313-440c-bebb-3b024109e90b": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2027-03-25",
+      "description": "Rencontre et signature, 18 h–20 h.\n\nLieu : Librairie Kléber · 30 rue du 22 Novembre\n\nHoraire annoncé : 18:00",
+      "end": "2027-03-25",
+      "id": "7bab7493-e313-440c-bebb-3b024109e90b",
+      "registration": false,
+      "time": "18:00",
+      "title": "Rencontre et dédicace avec Anne Godard – Nous aussi",
+      "town": "Strasbourg",
+      "type": "Autre",
+      "venue": "Librairie Kléber · 30 rue du 22 Novembre"
+    },
+    "7bbc20eb-7a96-4a08-8d93-7679abd03efe": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-17",
+      "description": "Alice Maigné et Ludivine Labbé présenteront leurs romans publiés aux éditions Eyrolles. Entre cosy crime en Bretagne et émotions, quête de soi, venez les rencontrer dans votre Espace culturel E.Leclerc de Quimperlé le vendredi 17 juillet de 15h à 17h. ",
+      "end": "2026-07-17",
+      "id": "7bbc20eb-7a96-4a08-8d93-7679abd03efe",
+      "point": [
+        47.8558,
+        -3.5586
+      ],
+      "registration": false,
+      "title": "Dédicace \"Tournée des plages des éditions Eyrolles \"",
+      "town": "Quimperlé",
+      "type": "Dédicace"
+    },
+    "7bc1dea6-fe7a-414f-b6c0-6a8ec490ba3e": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-02",
+      "description": "Lundi 2 novembre 2026 à 19 h, rencontre-conférence « Ce que le capitalisme fait à notre santé » avec la médecin Amélie Cadier-Loriaud autour de son ouvrage « Nos corps politiques » (Seuil), au cinéma MK2 Beaubourg, 50 rue Rambuteau, 75003 Paris. Événement de la programmation MK2 Institut. Le cinéma propose une formule livre + conférence à 9,90 € ; le prix d'une entrée sans le livre n'est pas précisé. Accès selon billetterie MK2.",
+      "end": "2026-11-02",
+      "id": "7bc1dea6-fe7a-414f-b6c0-6a8ec490ba3e",
+      "point": [
+        48.8615957,
+        2.3522427
+      ],
+      "registration": false,
+      "title": "Rencontre avec Amélie Cadier-Loriaud — Nos corps politiques",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "7bcee205-500d-4f94-b56a-14f6120291cd": {
+      "id": "7bcee205-500d-4f94-b56a-14f6120291cd",
+      "title": "Dédicace Laura Sobral — Les entraves du pouvoir",
+      "type": "Dédicace",
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "town": "Valence",
+      "date": "2027-01-09",
+      "end": "2027-01-09",
+      "description": "Dédicace annoncée de 15 h 00 à 17 h 00. Réservation proposée par la librairie. Tarif, disponibilité des places et conditions de signature à vérifier.\n\nLieu : Romance Librairie Café, 4 rue Saunière, 26000 Valence\n\nHoraire annoncé : 15:00",
+      "registration": false,
+      "venue": "Romance Librairie Café, 4 rue Saunière, 26000 Valence",
+      "time": "15:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

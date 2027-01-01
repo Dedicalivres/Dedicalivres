@@ -1,0 +1,125 @@
+{
+  "events": {
+    "2703bc71-dde5-4551-b984-398bd2ab568e": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Mercredi 4 novembre 2026 à 18 h, rencontre et dédicace annoncées avec le photographe Guillaume Herbaut autour de l’Ukraine, suivies d’échanges avec Ariane Chemin, à la Librairie de l’Institut de France, quai de Conti à Paris 6e. Attention : la fiche événement mentionne le Pavillon Comtesse-de-Caen, 23 quai de Conti, tandis que les informations officielles de l’Institut situent la librairie au 25 bis quai de Conti et le Pavillon Comtesse-de-Caen au 27 quai de Conti. Le point précis de rendez-vous reste à confirmer auprès de la librairie.",
+      "end": "2026-11-04",
+      "id": "2703bc71-dde5-4551-b984-398bd2ab568e",
+      "registration": false,
+      "title": "Rencontre-dédicace avec Guillaume Herbaut — Ukraine, le mal qui reste",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "2730a765-6fe3-4c74-b765-134becddd5e8": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-06-14",
+      "end": "2026-06-14",
+      "id": "2730a765-6fe3-4c74-b765-134becddd5e8",
+      "point": [
+        47.161867,
+        1.152758
+      ],
+      "registration": false,
+      "title": "Salon du livre - La Chartreuse du Liget",
+      "town": "Chemillé-sur-Indrois",
+      "type": "Salon"
+    },
+    "27829bd7-0cf2-4694-8e9d-f642737bb2ba": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-02-18",
+      "description": "Julie Luong présente son livre La Manucure ; date et lieu annoncés par son éditeur. Horaire non précisé.\n\nLieu : Librairie Le Bal des Ardents, 7 rue Neuve, 69001 Lyon",
+      "end": "2027-02-18",
+      "id": "27829bd7-0cf2-4694-8e9d-f642737bb2ba",
+      "point": [
+        45.765243,
+        4.834978
+      ],
+      "registration": false,
+      "title": "Rencontre avec Julie Luong – La Manucure",
+      "town": "Lyon",
+      "type": "Autre",
+      "venue": "Librairie Le Bal des Ardents, 7 rue Neuve, 69001 Lyon"
+    },
+    "2784cc6c-4327-4df5-a543-4f82fe94bf34": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-08-08",
+      "description": "Rencontre avec Michel Charton, président de l'association Saint-Aubin patrimoine, qui vient de publier une version enrichie de ce livre consacré à l'histoire de Saint-Aubin-sur-mer.",
+      "end": "2026-08-08",
+      "id": "2784cc6c-4327-4df5-a543-4f82fe94bf34",
+      "point": [
+        49.3225,
+        -0.3914
+      ],
+      "registration": false,
+      "title": "Festival La Semaine Acadienne : vente dédicace par Michel Charton du livre \"Saint-Aubin-sur-mer, la reine de l'iode\"",
+      "town": "Saint-Aubin-sur-Mer",
+      "type": "Dédicace"
+    },
+    "27919690-bca4-49cd-bf7a-b4ed18560136": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-06-06",
+      "description": "Manifestation littéraire autour du roman noir, du polar et du thriller.\n\nAu programme : projections, théâtre, rencontres, conférences, dédicaces, expositions\n\nLe parrain en est cette année l’auteur du Rove Maurice Gouiran, qui sera donc présent parmi une quarantaine d’autres auteurs locaux, régionaux et nationaux.",
+      "end": "2026-06-07",
+      "id": "27919690-bca4-49cd-bf7a-b4ed18560136",
+      "point": [
+        43.282,
+        5.405
+      ],
+      "registration": false,
+      "title": "Printemps du Polar Marseille-L'Estaque",
+      "town": "Marseille",
+      "type": "Festival"
+    },
+    "27fd0092-dd7e-4b48-bec9-16225c5185ea": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-25",
+      "description": "Rencontre croisée autour des essais consacrés à l'extrême droite, notamment La Finance aux extrêmes de Marlène Benquet, avec Sylvain Bourmeau et Hugues Jallon. Date et heure affichées : 25/11/2026 à 19 h 30. Lieu annoncé : Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris. Horaire de fin et modalités d'inscription non confirmés sauf indication contraire.",
+      "end": "2026-11-25",
+      "id": "27fd0092-dd7e-4b48-bec9-16225c5185ea",
+      "point": [
+        48.8742788,
+        2.3896709
+      ],
+      "registration": false,
+      "title": "Rencontre avec Marlène Benquet, Sylvain Bourmeau et Hugues Jallon — Qui fait l’extrême droite ?",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "27132195-2344-47fd-846c-d76924a38363": {
+      "id": "27132195-2344-47fd-846c-d76924a38363",
+      "title": "Rencontre Françoise Vergès — L’économie de la mort",
+      "type": "Autre",
+      "area": "Provence-Alpes-Côte d'Azur",
+      "country": "FR",
+      "town": "Marseille",
+      "date": "2027-01-20",
+      "end": "2027-01-20",
+      "description": "Rencontre autour de l’ouvrage L’économie de la mort (La Fabrique). Début 17h00. Fin, conditions d’accès et séance de signature non précisées.\n\nLieu : Librairie Maupetit, 142 La Canebière, 13001 Marseille\n\nHoraire annoncé : 17:00",
+      "registration": false,
+      "venue": "Librairie Maupetit, 142 La Canebière, 13001 Marseille",
+      "time": "17:00"
+    },
+    "27ca32b5-5a8c-48da-bab8-91f25bd81d07": {
+      "id": "27ca32b5-5a8c-48da-bab8-91f25bd81d07",
+      "title": "Rencontre Gaëlle Josse — Tout est désordre, sauf ton nom",
+      "type": "Autre",
+      "area": "Normandie",
+      "country": "FR",
+      "town": "Le Havre",
+      "date": "2027-04-13",
+      "end": "2027-04-13",
+      "description": "Rencontre littéraire annoncée. De 18 h 00 à 19 h 00. Présentation du roman, entrée gratuite selon le programme.\n\nLieu : La Galerne, 148 rue Victor Hugo, 76600 Le Havre\n\nHoraire annoncé : 18:00",
+      "registration": false,
+      "venue": "La Galerne, 148 rue Victor Hugo, 76600 Le Havre",
+      "time": "18:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

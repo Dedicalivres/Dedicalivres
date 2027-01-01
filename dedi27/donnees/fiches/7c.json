@@ -1,0 +1,51 @@
+{
+  "events": {
+    "7c01936f-42f9-450c-a2b7-dfd678dfccbf": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-09-27",
+      "description": "Pour la 3e édition, La médiathèque de Cérences vous donne rendez-vous pour une belle journée placée sous le signe de la lecture et de la rencontre !\n\nVenez rencontrer des auteurs locaux, découvrir leurs ouvrages et échanger autour de la littérature.\n\nNous vous attendons nombreux le dimanche 27 septembre à la Maison des Services Publics.",
+      "end": "2026-09-27",
+      "id": "7c01936f-42f9-450c-a2b7-dfd678dfccbf",
+      "point": [
+        48.9075,
+        -1.4389
+      ],
+      "registration": false,
+      "title": "Salon du livre de Cérences",
+      "town": "Cérences",
+      "type": "Salon"
+    },
+    "7c14ea88-9b22-4cbc-9da1-f56e12f90425": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "La dédicace de notre auteur Pierre Jovanovic, qui se tiendra :\nSamedi 26 septembre 2026, de 14 h à 18 h\nEspace culturel E.Leclerc\n544, avenue André Ampère\nDammarie-les-Lys\nÀ cette occasion, Pierre Jovanovic présentera notamment son dernier ouvrage, « 2008 », paru en avril 2025.\nÉcrivain et journaliste, Pierre Jovanovic est l’auteur de quatorze ouvrages. Son premier livre, « Enquête sur l’existence des anges gardiens », est devenu un best-seller, traduit en sept langues et vendu à plus de 850 000 exemplaires.\nIl est également l’auteur de « Blythe Masters », traduit en Chine, consacré à la banquière de JPMorgan à l’origine du développement des Credit Default Swaps (CDS), dont le rôle dans la crise financière de 2008 a suscité de nombreux débats.\nPierre Jovanovic a également contribué au livre « Scandale De Litra », paru en février 2019, en y rédigeant un dossier consacré aux questions économiques.\nDepuis 2008, il anime par ailleurs un blog consacré à l’analyse de la situation financière internationale, qui rassemble plusieurs millions de visiteurs chaque année.\n",
+      "end": "2026-09-26",
+      "id": "7c14ea88-9b22-4cbc-9da1-f56e12f90425",
+      "point": [
+        48.5147,
+        2.6199
+      ],
+      "registration": false,
+      "title": "Dédicace de Pierre Jovanovic samedi 26 Septembre 2026 à l'Espace culturel Leclerc de Dammarie-Les-Lys",
+      "town": "Dammarie-les-Lys",
+      "type": "Dédicace"
+    },
+    "7c7bfcf2-ea3a-409b-a95e-28ac3c30b06b": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2027-02-08",
+      "description": "Présentation de l’ouvrage Ouvertures de Frédéric Lordon, organisée en partenariat avec la librairie Terra Nova, hors les murs à l’université.\n\nLieu : Université Toulouse Jean-Jaurès, Toulouse (campus et salle à confirmer)\n\nHoraire annoncé : 18:30",
+      "end": "2027-02-08",
+      "id": "7c7bfcf2-ea3a-409b-a95e-28ac3c30b06b",
+      "registration": false,
+      "time": "18:30",
+      "title": "Rencontre avec Frédéric Lordon – Ouvertures",
+      "town": "Toulouse",
+      "type": "Autre",
+      "venue": "Université Toulouse Jean-Jaurès, Toulouse (campus et salle à confirmer)"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

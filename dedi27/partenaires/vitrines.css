@@ -1,0 +1,17 @@
+.dedi-vitrine-cover-link{display:block;background:var(--cream)}
+.dedi-vitrine-cover-link img{display:block;width:100%;height:auto;max-height:300px;aspect-ratio:3/2;object-fit:contain}
+.dedi-vitrine-cta{display:inline-block;text-decoration:none;line-height:1.28;max-width:100%;margin-top:7px;overflow-wrap:anywhere}
+.dedi-vitrine{display:grid;gap:14px;margin:12px 0 25px}
+.dedi-vitrine-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(16px,3vw,40px);align-items:center;padding:clamp(16px,4vw,36px);border:1px solid var(--line);border-radius:16px;background:var(--white)}
+.dedi-vitrine-copy h1{font:500 clamp(2.2rem,4.6vw,4.25rem)/1.02 var(--serif);margin:.35em 0;overflow-wrap:anywhere}
+.dedi-vitrine-copy p{overflow-wrap:anywhere}
+.dedi-vitrine-hero figure{margin:0;min-width:0}
+.dedi-vitrine-hero figure img{display:block;width:100%;height:auto;max-height:570px;object-fit:contain;border-radius:10px}
+.dedi-vitrine-story p,.dedi-vitrine-author p{max-width:70ch}
+.dedi-vitrine-packs details{border-top:1px solid var(--line);padding:.75rem .4rem}
+.dedi-vitrine-packs details summary{cursor:pointer;font-weight:720}
+.dedi-vitrine-packs details img{display:block;margin:.75rem auto;width:min(100%,560px);max-height:530px;object-fit:contain;border-radius:8px}
+.dedi-vitrine-author{text-align:center}
+.dedi-vitrine-author img{margin:.65rem auto;display:block;width:min(170px,62%);height:auto;max-height:240px;object-fit:contain;border-radius:14px}
+.dedi-vitrine-author p{margin-inline:auto}
+@media(max-width:680px){.dedi-vitrine-hero{grid-template-columns:minmax(0,1fr);gap:13px}.dedi-vitrine-hero figure{grid-row:1}.dedi-vitrine-hero figure img{max-height:335px}}

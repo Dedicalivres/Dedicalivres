@@ -1,0 +1,90 @@
+{
+  "events": [
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-11-28",
+      "end": "2026-11-29",
+      "id": "abfb5793-4365-436c-a45f-e5e60ea585f1",
+      "point": [
+        45.3458,
+        2.4521
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Une mine de livre",
+      "town": "Ydes",
+      "type": "Salon"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-10-24",
+      "description": "Deuxième édition du salon consacré au roman policier et à la romance, avec rencontres et dédicaces, dans les salles Anne-Sylvestre et Maria-Estampe à Puygouzon, près d’Albi. Édition relatée par la presse locale après le salon.",
+      "end": "2026-10-25",
+      "id": "8c6c569e-00cb-4005-b73d-c2de2d266162",
+      "point": [
+        43.89216,
+        2.17008
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Passionnément Livres",
+      "town": "Puygouzon",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-17",
+      "description": "13e édition du festival littéraire et ludique de l’imaginaire. Rencontres avec les auteurs et illustrateurs, dédicaces et animations. Salle des Ursulines, 5 place des Patriotes. De 10 h à 18 h. Entrée gratuite en journée, nuit ludique payante.",
+      "end": "2026-10-18",
+      "id": "32620818-d027-454b-8a9d-303c47d0f887",
+      "point": [
+        48.73097,
+        -3.45512
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Festival SCORFEL 2026",
+      "town": "Lannion",
+      "type": "Festival"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Salon consacré à la romance et à ses sous-genres : dédicaces, rencontres et ateliers. Boulevard du 8 Mai 1945, salles Zaragosa, Tosi (médiathèque Alexandre Jardin) et Grégoire. Samedi 10 h–18 h ; dimanche 10 h–17 h.",
+      "end": "2026-10-04",
+      "id": "c5e7c9b7-0080-4f10-bee9-98315f8b2666",
+      "point": [
+        42.6545,
+        2.9539
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "L’Automne des romances",
+      "town": "Saleilles",
+      "type": "Salon"
+    },
+    {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Il réunira :\n📚 des auteurs de romance et tous ses sous-genres, d’imaginaire, de littérature contemporaine et de jeunesse\n🏷️ des maisons d’édition\n📖 une librairie partenaire\n🎨 des créateurs autour du livre\n🍰 une buvette & des food trucks",
+      "end": "2026-09-27",
+      "id": "6cf4584c-43d4-4228-847a-e12dc38aef21",
+      "point": [
+        43.244074,
+        6.144363
+      ],
+      "presenceVerified": true,
+      "registration": false,
+      "title": "Salon Entre Plumes et Pages",
+      "town": "Pierrefeu-du-Var",
+      "type": "Salon"
+    }
+  ],
+  "period": "passes",
+  "schema": "dedi27.profil/1"
+}

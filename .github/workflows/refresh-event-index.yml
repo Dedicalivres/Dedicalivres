@@ -87,6 +87,8 @@ jobs:
     permissions:
       contents: write
       pages: write
+    outputs:
+      main_sha: ${{ steps.main.outputs.sha }}
     env:
       GH_TOKEN: ${{ github.token }}
       EXPECTED_MAIN_SHA: ${{ needs.refresh-index.outputs.main_sha }}
@@ -113,6 +115,68 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'chore(agenda): actualiser les deux pages régionales pilotes'
+          git push origin HEAD:main
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$(git rev-parse HEAD)"
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq .status
+      - name: Record head after regional refresh
+        id: main
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  refresh-dedi27-temporal:
+    needs: [refresh-index, project-temporal, refresh-regional-pulse]
+    if: needs.refresh-regional-pulse.result == 'success' && needs.project-temporal.result == 'success' && github.event_name == 'schedule' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    permissions:
+      contents: write
+      pages: write
+    env:
+      EXPECTED_MAIN_SHA: ${{ needs.refresh-regional-pulse.outputs.main_sha }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Temporal rotation only when expressly enabled
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -n "$EXPECTED_MAIN_SHA"
+          test "$(git rev-parse HEAD)" = "$EXPECTED_MAIN_SHA"
+          test -z "$(git status --porcelain)"
+          if ! grep -q '<html[^>]*data-dedi27-release="1"[^>]*data-dedi27-auto-temporal="on"' index.html; then
+            echo "Rotation DEDI27 non activée : aucune écriture."
+            exit 0
+          fi
+          day="$(TZ=Europe/Paris date +%F)"
+          folder="$RUNNER_TEMP/dedi27-temporal-auto"
+          export GITHUB_OUTPUT="$RUNNER_TEMP/dedi27-temporal-auto-output"
+          python3 scripts/deliver-temporal-catalogues.py project --expected-base "$EXPECTED_MAIN_SHA" --day "$day" --folder "$folder"
+          fingerprint="$(sed -n 's/^fingerprint=//p' "$GITHUB_OUTPUT")"
+          [[ "$fingerprint" =~ ^[0-9a-f]{64}$ ]]
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$EXPECTED_MAIN_SHA"
+          python3 scripts/deliver-temporal-catalogues.py apply --expected-base "$EXPECTED_MAIN_SHA" --day "$day" --folder "$folder" --fingerprint "$fingerprint" --confirmation PUBLISH_TEMPORAL
+          python3 scripts/deliver-temporal-catalogues.py verify --expected-base "$EXPECTED_MAIN_SHA" --day "$day" --folder "$folder" --fingerprint "$fingerprint"
+          if [[ -z "$(git status --porcelain)" ]]; then exit 0; fi
+          python3 - "$folder/report.json" <<'PY'
+          import json, sys, subprocess
+          report=json.load(open(sys.argv[1]))
+          assert report["deleted"] == [] and report["event_pages_unchanged"] is True and report["canonical_map_unchanged"] is True and report["capturedAt_unchanged"] is True
+          subprocess.run(["git","add","--",*report["files"]],check=True)
+          PY
+          git diff --cached --check
+          git diff --quiet
+          test -z "$(git ls-files --others --exclude-standard)"
+          python3 scripts/deliver-temporal-catalogues.py verify --expected-base "$EXPECTED_MAIN_SHA" --day "$day" --folder "$folder" --fingerprint "$fingerprint"
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$EXPECTED_MAIN_SHA"
+          test "$(TZ=Europe/Paris date +%F)" = "$day"
+          gh api "repos/$GITHUB_REPOSITORY/pages" --jq '.build_type == "legacy" and .source.branch == "main" and .source.path == "/"' | grep -qx true
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore(dedi27): rotate validated temporal catalogues'
           git push origin HEAD:main
           test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$(git rev-parse HEAD)"
           gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq .status

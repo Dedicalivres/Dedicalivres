@@ -1,0 +1,103 @@
+{
+  "events": {
+    "5c1127e0-1891-4cd5-8e9b-ee2808bb0782": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-10-02",
+      "description": "Événement gratuit sur inscription via notre site internet, billetterie ci-dessus  Venez découvrir Opérer et espionner sous les bombes d'Adolphe Jung publié aux éditions La Nuée Bleue. Adol ...",
+      "end": "2026-10-02",
+      "id": "5c1127e0-1891-4cd5-8e9b-ee2808bb0782",
+      "point": [
+        48.5691,
+        7.7621
+      ],
+      "registration": false,
+      "title": "Rencontre avec Frank Jung et Marie-Christine Jung",
+      "town": "Strasbourg",
+      "type": "Dédicace"
+    },
+    "5c6307de-1822-4442-8d3b-973ccec7ca46": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-08",
+      "description": "le samedi  8 Aout \nVenez rencontrer a l'espace culturel de Quimperlé \nl'excellent auteur  Christopher Bouix avec ses romans SF;\nAlfie, tout sous contrôle, un mensonge suffit .\nAvec son nouveau livre policier  Sf désopilant et violent  ,  Tuez les tous !\n",
+      "end": "2026-08-08",
+      "id": "5c6307de-1822-4442-8d3b-973ccec7ca46",
+      "point": [
+        47.8558,
+        -3.5586
+      ],
+      "registration": false,
+      "title": "Dédicace Chistopher Bouix",
+      "town": "Quimperlé",
+      "type": "Dédicace"
+    },
+    "5c99c9ed-1c7a-43d7-929b-4f5bf0545f85": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-01-28",
+      "description": "Rencontre avec le philosophe Jean-Claude Monod autour du dossier Dans les ruines de la nature de la revue Esprit, de 19 h à 20 h 30. Entrée libre sans réservation, dans la limite des places disponibles ; arriver tôt.\n\nLieu : Librairie L’Odeur du temps, 35 rue Pavillon, 13001 Marseille\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-28",
+      "id": "5c99c9ed-1c7a-43d7-929b-4f5bf0545f85",
+      "point": [
+        43.295127,
+        5.376351
+      ],
+      "practical": "Sans réservation, jauge limitée",
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre Jean-Claude Monod – Dans les ruines de la Nature",
+      "town": "Marseille",
+      "type": "Autre",
+      "venue": "Librairie L’Odeur du temps, 35 rue Pavillon, 13001 Marseille"
+    },
+    "5cad6a55-921f-4d15-83f5-554e7690fabe": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-27",
+      "description": "Béatrice Forestier-Thériez rencontre les lecteurs autour de La Geste de l’Eau, de 15 h à 17 h. Rendez-vous annoncé par son éditeur et organisé par la médiathèque.\n\nLieu : Médiathèque René-Cassin, 10 avenue du Consul Général Nordling, 93190 Livry-Gargan\n\nHoraire annoncé : 15:00",
+      "end": "2027-02-27",
+      "id": "5cad6a55-921f-4d15-83f5-554e7690fabe",
+      "point": [
+        48.918641,
+        2.536304
+      ],
+      "registration": false,
+      "time": "15:00",
+      "title": "Rencontre avec Béatrice Forestier-Thériez – La Geste de l’Eau",
+      "town": "Livry-Gargan",
+      "type": "Autre",
+      "venue": "Médiathèque René-Cassin, 10 avenue du Consul Général Nordling, 93190 Livry-Gargan"
+    },
+    "5cb89bd5-5c2a-4053-9b6e-b7d252b0a98c": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2027-02-27",
+      "description": "Neuvième salon du livre, avec rencontres et signatures, ouvert de 10 h à 18 h. L’office de tourisme annonce une entrée gratuite au centre culturel du Val-aux-Grès. L'adresse précise d’accès au salon reste à clarifier : l’annonce indique le 102 route de Mirville, tandis que des pages de la mairie indiquent d’autres numéros pour le complexe.\n\nLieu : Centre culturel du Val-aux-Grès, 102 route de Mirville (adresse de l’annonce à reconfirmer), 76210 Bolbec\n\nHoraire annoncé : 10:00",
+      "end": "2027-02-27",
+      "id": "5cb89bd5-5c2a-4053-9b6e-b7d252b0a98c",
+      "practical": "Tarif annoncé : Gratuit.",
+      "registration": false,
+      "time": "10:00",
+      "title": "9e Salon du livre de Bolbec",
+      "town": "Bolbec",
+      "type": "Salon",
+      "venue": "Centre culturel du Val-aux-Grès, 102 route de Mirville (adresse de l’annonce à reconfirmer), 76210 Bolbec"
+    },
+    "5c06c35b-6d1f-4e4d-85a6-5ff68bb99869": {
+      "id": "5c06c35b-6d1f-4e4d-85a6-5ff68bb99869",
+      "title": "Rencontre et dédicace Marie-Aude Murail et Constance Robert-Murail",
+      "type": "Dédicace",
+      "area": "Occitanie",
+      "country": "FR",
+      "town": "Saint-Jean",
+      "date": "2027-01-28",
+      "end": "2027-01-28",
+      "description": "Séance de dédicace annoncée. Début annoncé à 17 h 30. Gratuit sans réservation dans la limite des places disponibles.\n\nLieu : Médiathèque Les Granges, 33 ter route d’Albi, 31240 Saint-Jean\n\nHoraire annoncé : 17:30",
+      "registration": false,
+      "venue": "Médiathèque Les Granges, 33 ter route d’Albi, 31240 Saint-Jean",
+      "time": "17:30"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

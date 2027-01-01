@@ -1,0 +1,85 @@
+{
+  "events": {
+    "ed0b78af-10cf-4d20-91b9-722e25e2d3bf": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-01-30",
+      "description": "Dédicace de Sandrine Rossaut autour de Mon thème astral, mon coach de vie (Le Lotus et l’Éléphant). La librairie annonce le créneau 15 h–17 h 30, gratuit et tout public ; l’éditeur confirme 15 h, la ville indique 15 h 30. Vérifier l’horaire de début auprès de la librairie avant de venir.\n\nLieu : Librairie Dialogues, Forum Roull, 3 square Monseigneur Roull, 29200 Brest",
+      "end": "2027-01-30",
+      "id": "ed0b78af-10cf-4d20-91b9-722e25e2d3bf",
+      "point": [
+        48.38753,
+        -4.49038
+      ],
+      "practical": "Gratuit",
+      "registration": false,
+      "title": "Dédicace de Sandrine Rossaut – Mon thème astral, mon coach de vie",
+      "town": "Brest",
+      "type": "Dédicace",
+      "venue": "Librairie Dialogues, Forum Roull, 3 square Monseigneur Roull, 29200 Brest"
+    },
+    "ed9aefda-9a3a-4a48-8fb1-a85a83d4a330": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-11-03",
+      "description": "Mardi 3 novembre 2026 de 18 h 15 à 20 h 15, rencontre avec Claire Hédon autour de son ouvrage « La République des droits » (Seuil), dans le cadre de Citéphilo 2026, à Sciences Po Lille, amphithéâtre A / Hannah Arendt, 9 rue Angellier, 59000 Lille. Modération : Jacques Lemière, chercheur associé CLERSE-CNRS. Entrée gratuite, sur inscription obligatoire via https://sciencespo-lille.eu/evenements/la-republique-des-droits/ .",
+      "end": "2026-11-03",
+      "id": "ed9aefda-9a3a-4a48-8fb1-a85a83d4a330",
+      "point": [
+        50.62816,
+        3.06594
+      ],
+      "registration": false,
+      "title": "Rencontre avec Claire Hédon — La République des droits",
+      "town": "Lille",
+      "type": "Rencontre"
+    },
+    "edaf34d6-dec7-48a4-b28b-172c115bc491": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-06-27",
+      "description": "100% artisanal. Avec une cinquantaine d’exposants, ambiance musicale, tombola.",
+      "end": "2026-06-27",
+      "id": "edaf34d6-dec7-48a4-b28b-172c115bc491",
+      "point": [
+        48.792443,
+        6.999563
+      ],
+      "registration": false,
+      "title": "Dédicace collection Âme soeur",
+      "town": "Gosselming",
+      "type": "Dédicace"
+    },
+    "edde7d68-9dfb-4546-adf9-512263325079": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Rencontre autour du livre Technofascisme, animée par Thamy Ayouch. Date : 05/11/2026, début annoncé à 20 h 00. Lieu : Librairie Le Nouvel Équipage, 104 rue Alexandre-Dumas, 75020 Paris. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "edde7d68-9dfb-4546-adf9-512263325079",
+      "point": [
+        48.855284,
+        2.39962
+      ],
+      "registration": false,
+      "title": "Rencontre avec Norman Ajari — Technofascisme",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "edd3c065-7cf8-412f-8d8b-f8592bdf0df5": {
+      "id": "edd3c065-7cf8-412f-8d8b-f8592bdf0df5",
+      "title": "Dédicace Mélody L. Janvoie — Jeu de vilains",
+      "type": "Dédicace",
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "town": "Valence",
+      "date": "2027-01-21",
+      "end": "2027-01-21",
+      "description": "Dédicace annoncée de 17 h 00 à 18 h 30. Réservation proposée, disponibilité et tarif à vérifier.\n\nLieu : Romance Librairie Café, 4 rue Saunière, 26000 Valence\n\nHoraire annoncé : 17:00",
+      "registration": false,
+      "venue": "Romance Librairie Café, 4 rue Saunière, 26000 Valence",
+      "time": "17:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

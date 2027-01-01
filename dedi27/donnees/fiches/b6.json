@@ -1,0 +1,101 @@
+{
+  "events": {
+    "b613ad88-8ebb-4df4-96a4-98d4f1bb0204": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-05-16",
+      "description": "Salon littéraire Diamonds and Books \n\nVentes et dédicaces de romans \nRestauration sur place \nTombola zéro perdant \n\nEntrée gratuite \nSamedi de 10h à 18h30\nDimanche de 10h à 17h",
+      "end": "2026-05-17",
+      "id": "b613ad88-8ebb-4df4-96a4-98d4f1bb0204",
+      "point": [
+        50.565423,
+        2.483877
+      ],
+      "registration": false,
+      "title": "Diamonds and Books",
+      "town": "Lillers",
+      "type": "Salon"
+    },
+    "b63e177c-5d2f-47a0-8d0d-3ab95cf70314": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-09-27",
+      "description": "La 9e édition du Salon et Foire aux Livres de Fameck invite les amoureux de la lecture à partir sur les traces de Jean de La Fontaine. Plus de 50 auteurs représentant différents genres littéraires seront présents pour rencontrer le public et partager de beaux moments d’échange et de découverte.\n\nUne foire aux livres viendra compléter ce rendez-vous consacré à la littérature. Cette nouvelle édition se déroulera en présence de Sylvain Kastendeuch, invité d’honneur, et de Céline Claire, marraine de l’événement.",
+      "end": "2026-09-27",
+      "id": "b63e177c-5d2f-47a0-8d0d-3ab95cf70314",
+      "point": [
+        49.2978,
+        6.1059
+      ],
+      "registration": false,
+      "title": "Salon et Foire aux Livres",
+      "town": "Fameck",
+      "type": "Salon"
+    },
+    "b64325b3-742b-49b4-b310-88593fb850d8": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2027-04-04",
+      "description": "Salon du livre avec dédicaces. Rolande Moreau annonce sa présence le dimanche 4 avril 2027 et une entrée libre. Horaire et programme général non communiqués dans les sources consultées.\n\nTarif : Entrée libre (agenda de l’autrice)\n\nLieu : Espace François Mitterrand, 1 rue François Mitterrand, Billy-Berclau",
+      "end": "2027-04-04",
+      "id": "b64325b3-742b-49b4-b310-88593fb850d8",
+      "point": [
+        50.522693,
+        2.869045
+      ],
+      "practical": "Entrée libre (agenda de l’autrice)",
+      "registration": false,
+      "title": "Salon du livre de Billy-Berclau",
+      "town": "Billy-Berclau",
+      "type": "Salon",
+      "venue": "Espace François Mitterrand, 1 rue François Mitterrand, Billy-Berclau"
+    },
+    "b68e69cd-22b5-411d-a198-3e21175fc1fa": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-10",
+      "description": "Rencontre et dédicace avec Tamara Klink autour de Bonjour hiver. Une réservation est proposée via Eventbrite : https://www.eventbrite.fr/e/rencontre-et-dedicace-avec-tamara-klink-tickets-2003618487833\n\nLe 10/11/2026 de 19 h à 21 h.\nLieu : Ici Librairie, 25 boulevard Poissonnière, 75002 Paris.\n\nCrédit visuel : Willemarcel — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Source : https://commons.wikimedia.org/wiki/File:Tamara-Klink.jpg. Photographie prise lors d’un lancement de livre à Salvador le 21 janvier 2022. Portrait documentaire d’archive, ne représentant pas la séance annoncée. Miniature de 500 pixels fournie par Wikimedia ; aucun recadrage ni retouche par Dédicalivres.",
+      "end": "2026-11-10",
+      "id": "b68e69cd-22b5-411d-a198-3e21175fc1fa",
+      "point": [
+        48.8711917,
+        2.3438479
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Tamara Klink — Bonjour hiver",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "b6d423e5-465c-4273-b3f6-4c0af9bb0aa2": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-12-08",
+      "description": "Pierre Lemaitre présente et dédicace « Les Belles Promesses » à la librairie Bookstore, 27 place Georges-Clemenceau, à Biarritz. Pour les modalités d’inscription, renseignez-vous auprès de la librairie.\n\nPhoto d’archive : ManoSolo13241324, CC0 1.0.",
+      "end": "2026-12-08",
+      "id": "b6d423e5-465c-4273-b3f6-4c0af9bb0aa2",
+      "point": [
+        43.482161,
+        -1.559247
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace de Pierre Lemaitre – Bookstore Biarritz",
+      "town": "Biarritz",
+      "type": "Dédicace"
+    },
+    "b6900fca-22d4-4bf5-a17b-6b7dcb435db1": {
+      "id": "b6900fca-22d4-4bf5-a17b-6b7dcb435db1",
+      "title": "Rencontre Marie-Claire Lacombe — Rafael et ses guerres",
+      "type": "Autre",
+      "area": "Occitanie",
+      "country": "FR",
+      "town": "Varilhes",
+      "date": "2027-01-20",
+      "end": "2027-01-20",
+      "description": "Rencontre de 19 h à 20 h autour du roman, animée par Le Relais de poche. Gratuite ; réservation recommandée, non obligatoire. Lieu annoncé accessible et prestations adaptées à la déficience visuelle.\n\nLieu : Médiathèque de l’Agglo, 18 avenue des Pyrénées, 09120 Varilhes\n\nHoraire annoncé : 19:00",
+      "registration": false,
+      "venue": "Médiathèque de l’Agglo, 18 avenue des Pyrénées, 09120 Varilhes",
+      "time": "19:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

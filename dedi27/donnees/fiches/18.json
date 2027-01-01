@@ -1,0 +1,101 @@
+{
+  "events": {
+    "18156b5d-2f83-4b85-8cfd-87683c075a66": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-09-04",
+      "description": "12ème édition organisé par l'Espace Culturel Leclerc de Plougastel-Daoulas.\nEntrée gratuite.",
+      "end": "2026-09-05",
+      "id": "18156b5d-2f83-4b85-8cfd-87683c075a66",
+      "point": [
+        48.366023,
+        -4.393423
+      ],
+      "registration": false,
+      "title": "Salon Plougabulles",
+      "town": "Plougastel-Daoulas",
+      "type": "Salon"
+    },
+    "181f8958-ddf6-479d-b502-5bf5c848e6aa": {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-12",
+      "description": "Sophie Fontanel présente « Shéhérazade et la 602e nuit » au Théâtre du Nord, place du Général-de-Gaulle à Lille. De 15 h à 16 h 30. Gratuit sur réservation auprès de l’Institut du monde arabe-Tourcoing : accueil@ima-tourcoing.fr.\n\nSource : Institut du monde arabe-Tourcoing (Licence Ouverte 2.0). Visuel : Éditions Seghers.",
+      "end": "2026-12-12",
+      "id": "181f8958-ddf6-479d-b502-5bf5c848e6aa",
+      "point": [
+        50.636383,
+        3.063835
+      ],
+      "registration": false,
+      "title": "Rencontre avec Sophie Fontanel — Shéhérazade et la 602e nuit",
+      "town": "Lille",
+      "type": "Autre"
+    },
+    "18417bb1-f3df-4dc2-a0ae-ac67b454b1d9": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-15",
+      "description": "Première édition du Salon du Livre du Havre, dimanche 15 novembre 2026 de 10 h à 18 h, Salle François 1er, 175 boulevard François 1er, 76600 Le Havre. Environ 30 auteurs et autrices havrais et normands, maisons d'édition indépendantes, rencontres et dédicaces. Coorganisateurs : Compagnie du Suroît et Bernard Lavigne éditions. Entrée libre. Sources : affiche transmise le 30 octobre 2026, Office de tourisme Le Havre Étretat et Normandie Livre & Lecture. Localisation : coordonnées géographiques de l'événement signalées par Quoi qu'on fait.",
+      "end": "2026-11-15",
+      "id": "18417bb1-f3df-4dc2-a0ae-ac67b454b1d9",
+      "point": [
+        49.491982,
+        0.099186
+      ],
+      "registration": false,
+      "title": "Salon du Livre du Havre — 1re édition",
+      "town": "Le Havre",
+      "type": "Salon"
+    },
+    "18a26cb3-ee56-47b5-9519-ef530ce3faf6": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-06-20",
+      "description": "Manifestation organisée par Françoise Houvenaghel avec une exposition de tableaux de J-M Boisseau et la participation de \"Lueurs d'histoire\"\nManifestation organisée par Françoise Houvenaghel avec une exposition de tableaux de J-M Boisseau et la participation de \"Lueurs d'histoire\"",
+      "end": "2026-06-21",
+      "id": "18a26cb3-ee56-47b5-9519-ef530ce3faf6",
+      "point": [
+        47.1,
+        0.2166667
+      ],
+      "registration": false,
+      "title": "Salon du Livre",
+      "town": "Marçay",
+      "type": "Salon"
+    },
+    "18af2d5f-0b2c-41ea-8b5e-178101412919": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-13",
+      "description": "Rencontre-dédicace avec Isabelle Backouche et Boris Bove à la Librairie Compagnie. L'ouvrage abordé n'est pas détaillé dans l'annonce. L'heure de fin 23 h 59 affichée par certains agendas est technique et n'est pas confirmée.\n\nDate : 13/11/2026 ; horaire annoncé : 19 h (fin non annoncée).\nLieu : Librairie Compagnie, 58 rue des Écoles, 75005 Paris.\nIllustration d'ambiance générique (pas une affiche officielle), photographie Caleb Woods, licence Unsplash.",
+      "end": "2026-11-13",
+      "id": "18af2d5f-0b2c-41ea-8b5e-178101412919",
+      "point": [
+        48.8501,
+        2.34357
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Isabelle Backouche et Boris Bove",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "18fad1be-073c-4c18-b856-569e44c784df": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-03",
+      "description": "Librairie Le Genre urbain, 60 rue de Belleville, 75020 Paris. Rencontre consacrée aux BD Les Nouveaux venus (Aurélie Castex) et Le Silence de Juju (Armandine Penna et Diane Morel), avec les éditions du Faubourg. Najat Vallaud-Belkacem annoncée comme participante. Le 03/11/2026 à 20 h 00. Informations d'inscription, de gratuité et horaires de fin non renseignées.",
+      "end": "2026-11-03",
+      "id": "18fad1be-073c-4c18-b856-569e44c784df",
+      "point": [
+        48.873305,
+        2.382452
+      ],
+      "registration": false,
+      "title": "Rencontre BD engagées — Aurélie Castex, Armandine Penna et Diane Morel",
+      "town": "Paris",
+      "type": "Rencontre"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

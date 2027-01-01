@@ -1,0 +1,140 @@
+{
+  "events": {
+    "ca052f7d-c89a-47bf-a3d6-63290a6593f9": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Séance de dédicace jeunesse avec Sanoé, annoncée pour les enfants dès 3 ans. Réservation proposée par l'organisateur : https://www.eventbrite.fr/e/billets-jeunesse-sanoe-2003655224714.\n\nDate : 14/11/2026, 11 h à 13 h.\nLieu : Librairie Le Divan Perché, 226 rue de la Convention, 75015 Paris.\nIllustration d'ambiance sous licence Unsplash, non officielle et non représentative de l'événement.",
+      "end": "2026-11-14",
+      "id": "ca052f7d-c89a-47bf-a3d6-63290a6593f9",
+      "point": [
+        48.836265,
+        2.2991872
+      ],
+      "registration": false,
+      "title": "Dédicace jeunesse avec Sanoé",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "ca159dd9-9b9f-4808-a3d6-14fc372ac7f2": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2027-01-11",
+      "description": "Tribune-débat inaugurale avec Frédéric Lordon et Barbara Métais-Chastanier autour des alternatives à la crise et du livre Ouvertures, en partenariat avec la librairie Préférences. Entrée gratuite sur réservation.\n\nLieu : Théâtre de Tulle, 8 quai de la République, 19000 Tulle\n\nHoraire annoncé : 18:30",
+      "end": "2027-01-11",
+      "id": "ca159dd9-9b9f-4808-a3d6-14fc372ac7f2",
+      "point": [
+        45.266757,
+        1.771037
+      ],
+      "registration": false,
+      "time": "18:30",
+      "title": "Rencontre avec Frédéric Lordon – Ouvertures",
+      "town": "Tulle",
+      "type": "Autre",
+      "venue": "Théâtre de Tulle, 8 quai de la République, 19000 Tulle"
+    },
+    "ca731304-b3f6-4bfe-b06b-4e7c9fd70b50": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-08-30",
+      "description": "Rencontres et dédicaces avec des auteurs locaux. \n25 auteurs et écrivains vosgiens seront présents.\nPetits moments lecture pour enfants et adultes par les auteurs.\nEntrée libre.",
+      "end": "2026-08-30",
+      "id": "ca731304-b3f6-4bfe-b06b-4e7c9fd70b50",
+      "point": [
+        48.18,
+        6.6691
+      ],
+      "registration": false,
+      "title": "Volo'Lire",
+      "town": "Lépanges-sur-Vologne",
+      "type": "Salon"
+    },
+    "ca7536e2-00b9-44d7-8faa-da6a876a88db": {
+      "area": "Luxembourg",
+      "country": "LU",
+      "date": "2027-02-17",
+      "description": "Lecture et échange en français avec la romancière Caroline Lamarche et le poète Tom Nisse autour de l’inspiration, de la poésie et de la création littéraire. Tarifs : 15 € plein, 8 € pour les moins de 26 ans, 1,50 € Kulturpass ; 10 € par personne pour un groupe d’au moins dix. Billetterie sur le site de l’organisateur.\n\nLieu : neimënster, salle José Ensch, 28 rue Münster, L-2160 Luxembourg-Grund\n\nHoraire annoncé : 19:00",
+      "end": "2027-02-17",
+      "id": "ca7536e2-00b9-44d7-8faa-da6a876a88db",
+      "point": [
+        49.6099529,
+        6.1360378
+      ],
+      "registration": false,
+      "time": "19:00",
+      "title": "L’envol discret des lettres belges – Caroline Lamarche",
+      "town": "Luxembourg",
+      "type": "Autre",
+      "venue": "neimënster, salle José Ensch, 28 rue Münster, L-2160 Luxembourg-Grund"
+    },
+    "ca8e9df4-75f4-464f-9006-b421bd614327": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-10-02",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-02",
+      "id": "ca8e9df4-75f4-464f-9006-b421bd614327",
+      "point": [
+        46.6671,
+        -1.2833
+      ],
+      "registration": false,
+      "title": "Rencontre d'auteur",
+      "town": "La Chaize-le-Vicomte",
+      "type": "Dédicace"
+    },
+    "cab86d8f-7e1b-4000-91e9-3d388a863ba1": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-06-06",
+      "description": "Bonjour\n\nLe salon du livre et de la création revient en 2027, le 6 juin, place du château, Lyon 3ème, ouvert à tous les auteurs et les créateurs autour du livre, de 9h à 19 h. \nAvec cette année, des surprises.\n\nCordialement",
+      "end": "2027-06-06",
+      "id": "cab86d8f-7e1b-4000-91e9-3d388a863ba1",
+      "point": [
+        45.749848,
+        4.88764
+      ],
+      "registration": true,
+      "registrationEnd": "2026-12-31",
+      "registrationOpen": "2026-01-01",
+      "title": "Salon du livre: Montchat- Lit",
+      "town": "Lyon 69003",
+      "type": "Salon",
+      "venue": "Place du Château, 69003 Lyon"
+    },
+    "cac0ff51-85c3-4302-8474-32e967ae171b": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-05-24",
+      "description": "Salon du livre normand qui regroupe différentes catégories d'auteurs comme la jeunesse ou la fantaisie.",
+      "end": "2026-05-24",
+      "id": "cac0ff51-85c3-4302-8474-32e967ae171b",
+      "point": [
+        50.052962,
+        1.375323
+      ],
+      "registration": false,
+      "title": "Salon du livre du Tréport",
+      "town": "Le Tréport",
+      "type": "Salon"
+    },
+    "cac315d3-e10a-4923-af89-377d3ab372e4": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-05",
+      "description": "Premier Salon du livre jeunesse de Roscoff à l’Abri du Canot de Sauvetage. L’occasion de rencontrer les autrices et auteurs de romans, de bandes dessinées et d’albums, avec Rosk’Home et Le Chant de la Marée.",
+      "end": "2026-12-06",
+      "id": "cac315d3-e10a-4923-af89-377d3ab372e4",
+      "point": [
+        48.723025,
+        -3.981476
+      ],
+      "registration": false,
+      "title": "Salon du livre jeunesse",
+      "town": "Roscoff",
+      "type": "Salon"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

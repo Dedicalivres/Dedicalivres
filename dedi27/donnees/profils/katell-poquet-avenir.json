@@ -1,0 +1,132 @@
+{
+  "events": [
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2027-01-09",
+      "description": "Stars Books, 2e édition. Les 9 et 10 janvier 2027, Feline et Aurore donnent rendez-vous au public pour deux jours de rencontres littéraires. La billetterie officielle indique une ouverture le samedi à 9 h et une fin le dimanche à 17 h. Réserver son entrée : https://www.billetweb.fr/salon-stars-books-2eme-edition.\n\nLieu : CO’Met, 1 rue du Président Robert Schuman, 45100 Orléans (hall exact à confirmer).",
+      "end": "2027-01-10",
+      "id": "ae50c535-922b-4022-b798-7d0fe1c1fa62",
+      "practical": "Hall exact à confirmer auprès de l’organisateur.",
+      "registration": false,
+      "title": "Stars Books — 2e édition",
+      "town": "Orléans",
+      "type": "Salon",
+      "point": [
+        47.871842,
+        1.913896
+      ],
+      "venue": "CO’Met, 1 rue du Président Robert Schuman, 45100 Orléans (hall exact à confirmer).",
+      "presenceVerified": false
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-02-13",
+      "end": "2027-02-14",
+      "id": "1ebc51fb-3934-4103-839d-1dc9cb4f6ab5",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Breizh Romance",
+      "town": "Noyal-Pontivy",
+      "type": "Salon"
+    },
+    {
+      "area": "Wallonie",
+      "country": "BE",
+      "date": "2027-02-20",
+      "description": "Cinquième édition du salon de romance, avec plus de 300 auteurs et autrices, 20 maisons d'édition et 15 invités d'honneur annoncés. Dédicaces, conférences et ateliers. 10 h–17 h chaque jour. Entrée gratuite sur réservation ; dédicaces des invités d'honneur sur réservation distincte. Un livre personnel autorisé par visiteur et invité d'honneur.\n\nLieu : Palais des Congrès de Mons, avenue Mélina Mercouri 9, 7000 Mons\n\nHoraire annoncé : 10:00",
+      "end": "2027-02-21",
+      "id": "09bb249d-9e74-447f-b26b-8700c538a3ec",
+      "point": [
+        50.45699,
+        3.94145
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "time": "10:00",
+      "title": "Love Story 2027 – Salon de la Romance",
+      "town": "Mons",
+      "type": "Salon",
+      "venue": "Palais des Congrès de Mons, avenue Mélina Mercouri 9, 7000 Mons"
+    },
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2027-04-03",
+      "description": "Le Berry books Love and Tales est LE rendez-vous annuel des passionnés de lecture. Que vous aimiez la romance sous toutes ces formes, le fantastique ou le fantasy, ce salon est fait pour vous !",
+      "end": "2027-04-04",
+      "id": "08ee50b4-6fac-4e18-94f2-ffb500615b49",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Berry Books Love and Tales",
+      "town": "Saint-Germain-du-Puy",
+      "type": "Salon"
+    },
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2027-05-15",
+      "description": "Salon consacré à la romance autoéditée et aux métiers de l’édition au château des Planches à Saint-Maur. Rencontres avec des autrices, auteurs et professionnels du livre. Entrée gratuite ; réservation conseillée.",
+      "end": "2027-05-16",
+      "id": "0493f323-28fa-4f54-b687-69047550b8d4",
+      "point": [
+        46.80364,
+        1.63007
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Salon du livre de la romance auto-éditée et des métiers de l’édition de Saint-Maur",
+      "town": "Saint-Maur",
+      "type": "Salon"
+    },
+    {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2027-06-05",
+      "description": "Oyez, oyez, bonnes gens !Les 5 et 6 du mois de juin de l’an de grâce 2027, se tiendra en nos terres un grand rassemblement dédié aux songes d’encre et de magie : le Salon de la Romance et de la Fantasy !En ce lieu enchanté se croiseront moult merveilles : de 80 à 100 exposants, parmi lesquels aut...",
+      "end": "2027-06-07",
+      "id": "5e807a54-e70d-4ccb-88a6-7ccbc1ade64a",
+      "point": [
+        47.4819,
+        -0.5629
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Salon Coeurs & Couronnes",
+      "town": "angers",
+      "type": "Salon"
+    },
+    {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2027-09-18",
+      "description": "Un salon littéraire spécial romance jusqu'à 90 stands entre auteurs, créateurs et prestataires à la salle Les Pléïades de Louverné !\nDes animations seront prévues tout au long du week-end, dont certaines avec des lots à gagner ✨️",
+      "end": "2027-09-19",
+      "id": "433a1069-e745-4de8-bfc5-94ddbddb5b65",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Salon du livre Thornslove : Romance sous tous ses genres",
+      "town": "Louverné",
+      "type": "Salon"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-10-30",
+      "end": "2027-10-31",
+      "id": "b2bf907d-6b39-4c86-a38d-70cc73531da3",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "presenceVerified": false,
+      "registration": false,
+      "title": "MYTH & LOVE",
+      "town": "Moulins",
+      "type": "Salon"
+    }
+  ],
+  "period": "avenir",
+  "schema": "dedi27.profil/1"
+}

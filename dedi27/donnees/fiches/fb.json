@@ -1,0 +1,245 @@
+{
+  "events": {
+    "fb14cb05-69ce-4475-86ed-b0d8e42761da": {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-12",
+      "description": "Anne-Lise Boutin et Fabienne Muet présentent et dédicacent le conte musical « Fille Tempête » à la BFM de Limoges. Deux créneaux : de 10 h à 12 h 30 et de 13 h 30 à 15 h.\n\nSource : BFM de Limoges (Licence Ouverte 2.0). Visuel : Anne-Lise Boutin.",
+      "end": "2026-12-12",
+      "id": "fb14cb05-69ce-4475-86ed-b0d8e42761da",
+      "point": [
+        45.826614,
+        1.259146
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Anne-Lise Boutin et Fabienne Muet — Fille Tempête",
+      "town": "Limoges",
+      "type": "Dédicace"
+    },
+    "fb25849e-4ae2-49e5-a1d9-626d56cbde7b": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-06-20",
+      "description": "Vous pourrez rencontrer Love Sand dans la librairie L'atelier des Romances à La Rochelle, 36 rue Albert 1er.\nL'autrice sera présente avec ses romances :\nLa Mécanique des cœurs brisés : plongez dans une romance estivale nostalgique qui vous fera regretter vos vacances d'été d'adolescence.\nLe Second Souffle : revenir aux sources ne vous aura jamais semblé aussi délicieusement piquant.\nLa Brûlure du Péché : quand une nouvelle créature débarque, il faudra plus qu'une brigade d'anciens combattants pour cette traque intense.",
+      "end": "2026-06-20",
+      "id": "fb25849e-4ae2-49e5-a1d9-626d56cbde7b",
+      "point": [
+        46.157457,
+        -1.170642
+      ],
+      "registration": false,
+      "title": "Séance de dédicaces Love Sand",
+      "town": "La Rochelle",
+      "type": "Dédicace"
+    },
+    "fb26413b-00b6-4372-8c23-f405d6c6c828": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-06-06",
+      "description": "Et si on se rencontrait ?\n\nJe vous donne rendez-vous le 6 juin 2026 à la librairie Le Vol des Mots (54 Rue Paul Machy, 59240 Dunkerque) de 11h à 18h pour une journée pleine d’échanges et de belles histoires ✨\n\nQue vous soyez de Dunkerque, Rosendaël, Malo-les-Bains ou des environs, venez papoter de mes derniers romans et repartir avec une dédicace personnalisée 🖋️\n\nJ’ai tellement hâte de vous rencontrer !",
+      "end": "2026-06-06",
+      "id": "fb26413b-00b6-4372-8c23-f405d6c6c828",
+      "point": [
+        51.028256,
+        2.346525
+      ],
+      "registration": false,
+      "title": "Rencontre Lily Lefébure",
+      "town": "Dunkerque",
+      "type": "Dédicace"
+    },
+    "fb268b2c-ed18-4052-9e09-fe366957b183": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-09-25",
+      "description": "Fête du livre associant rencontres avec des écrivains et échanges autour d'ouvrages de différents genres, avec une dimension solidaire. Programme de la journée à venir.\n\nLieu : Halle aux Grains, Issoire",
+      "end": "2027-09-25",
+      "id": "fb268b2c-ed18-4052-9e09-fe366957b183",
+      "registration": false,
+      "title": "Fête du livre d’Issoire",
+      "town": "Issoire",
+      "type": "Salon",
+      "venue": "Halle aux Grains, Issoire"
+    },
+    "fb2d8279-2215-4300-90de-469911699d1d": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-03",
+      "description": "Rencontre poétique avec Rachel Adalbald autour de son recueil publié aux éditions JOU. Date et heure affichées : 03/11/2026 à 19 h 30. Lieu annoncé : Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris. Horaire de fin et modalités d'inscription non confirmés sauf indication contraire.",
+      "end": "2026-11-03",
+      "id": "fb2d8279-2215-4300-90de-469911699d1d",
+      "point": [
+        48.8742788,
+        2.3896709
+      ],
+      "registration": false,
+      "title": "Rencontre avec Rachel Adalbald — Car du vide de ma bouche est née une épée",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "fb3c5a14-6e1d-46f0-b9b8-9beb1ae983f9": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Fans des Légendaires, ne manquez pas ce rendez-vous exceptionnel ! \n\nPatrick Sobral, auteur de la célèbre série de bandes dessinées Les Légendaires, vous donne rendez-vous à la Maison de la Presse d’Aubigny-sur-Nère pour une séance de dédicaces le samedi 26 septembre. Venez partager un moment privilégié avec l’auteur et faire dédicacer vos albums préférés !\n\nLes dédicaces se dérouleront de 10h à 12h, puis de 14h à 16h45. L’entrée est libre, mais les tickets pour les dédicaces sont en nombre limité. Ils seront distribués sur place à partir de 9h45. Une belle occasion de rencontrer l’auteur d’un univers incontournable de la bande dessinée jeunesse !",
+      "end": "2026-09-26",
+      "id": "fb3c5a14-6e1d-46f0-b9b8-9beb1ae983f9",
+      "point": [
+        47.4857,
+        2.4209
+      ],
+      "registration": false,
+      "title": "Dédicace de Patrick Sobral - Les Légendaires",
+      "town": "Aubigny-sur-Nère",
+      "type": "Dédicace"
+    },
+    "fb5d6fd6-695d-49c5-96fb-791d3525962c": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2027-02-09",
+      "description": "Alexandre Jardin présente son roman La Nuit des héros à la librairie Hisler, à partir de 17 h.\n\nLieu : Librairie Hisler, 1 rue Ambroise Thomas, 57000 Metz\n\nHoraire annoncé : 17:00",
+      "end": "2027-02-09",
+      "id": "fb5d6fd6-695d-49c5-96fb-791d3525962c",
+      "point": [
+        49.119182,
+        6.174248
+      ],
+      "registration": false,
+      "time": "17:00",
+      "title": "Rencontre avec Alexandre Jardin – La Nuit des héros",
+      "town": "Metz",
+      "type": "Autre",
+      "venue": "Librairie Hisler, 1 rue Ambroise Thomas, 57000 Metz"
+    },
+    "fb8356c3-fe1d-43ee-9c5b-6fa1a34756b9": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-05-30",
+      "description": "Venez découvrir ou redécouvrir Katell Poquet et sa saga Il fut un temps, l’Atlantide.\nPrésente de 10h à 18h à la FNAC de PONTIVY !",
+      "end": "2026-05-30",
+      "id": "fb8356c3-fe1d-43ee-9c5b-6fa1a34756b9",
+      "point": [
+        48.065625,
+        -2.975174
+      ],
+      "registration": false,
+      "title": "Katell POQUET",
+      "town": "Pontivy",
+      "type": "Dédicace"
+    },
+    "fba72bc3-6735-4e1d-ac3c-a8378503f97e": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-08-09",
+      "description": "Le Jardin de Boisbelle à Henrichemont accueille Thierry Monicault pour une rencontre-dédicace autour de son roman Mystère de Famille en Sancerrois. À travers l’histoire d’un carnet et d’une malle retrouvés dans une cave, l’auteur invite les lecteurs à suivre une enquête familiale au cœur du Sancerrois. Un rendez-vous littéraire convivial pour échanger avec l’auteur, découvrir un roman régionaliste captivant et repartir avec un exemplaire dédicacé, disponible sur place. Profitez également de votre venue pour découvrir les aquarelles de Claude Gordet et flâner dans le jardin. Rencontre les samedi 25 juillet et dimanche 9 août, de 10h à 12h et de 15h à 18h.",
+      "end": "2026-08-09",
+      "id": "fba72bc3-6735-4e1d-ac3c-a8378503f97e",
+      "point": [
+        47.3,
+        2.5376
+      ],
+      "registration": false,
+      "title": "Rencontre Dédicace Jardin de Boisbelle",
+      "town": "Henrichemont",
+      "type": "Dédicace"
+    },
+    "fba92533-458d-4a18-a86b-a383a2ead09a": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-18",
+      "description": "Rencontre et lecture autour du roman De beaux draps, avec un entretien animé par Raphaëlle Leyris. Entrée 10 €, adhérents 5 €.\n\nLieu : Maison de la Poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris\n\nHoraire annoncé : 19:00\nRéservation proposée sur la page officielle.",
+      "end": "2027-01-18",
+      "id": "fba92533-458d-4a18-a86b-a383a2ead09a",
+      "point": [
+        48.86218,
+        2.351844
+      ],
+      "practical": "10 € ; adhérent 5 € · Billetterie proposée",
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre avec Maria Pourchet – De beaux draps",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Maison de la Poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris"
+    },
+    "fbcb60d0-9fc6-405c-8fef-6c8180626cbe": {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-04",
+      "description": "Rencontre-dédicace avec Giuliano da Empoli autour de son roman Le Fondateur (Gallimard), à la librairie Gallimard, 15 boulevard Raspail, Paris. Début à 19 h, fin non précisée. Réservation : https://www.eventbrite.fr/e/billets-giuliano-da-empoli-presente-le-fondateur-2005374812046. Photographie : © Francesca Mantovani.",
+      "end": "2026-12-04",
+      "id": "fbcb60d0-9fc6-405c-8fef-6c8180626cbe",
+      "point": [
+        48.854434,
+        2.326215
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Giuliano da Empoli — Le Fondateur",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "fbe64b8b-974b-4500-809d-4776d30d19ff": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-04",
+      "description": "Lieu : Salon du Livre | Uzel | Côtes d'Armor. Adresse : Salle Kastell d'Ô<br>Place du champ de foire<br>22460 Uzel",
+      "end": "2026-10-04",
+      "id": "fbe64b8b-974b-4500-809d-4776d30d19ff",
+      "point": [
+        48.2794,
+        -2.8487
+      ],
+      "registration": false,
+      "title": "Salon du Livre | Uzel | Côtes d'Armor",
+      "town": "Uzel",
+      "type": "Salon"
+    },
+    "fbefb41b-dfc7-4fc6-a464-87bbc52a7d6b": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-10-10",
+      "description": "Le festival du livre jeunesse revient pour une 12e édition.",
+      "end": "2026-10-11",
+      "id": "fbefb41b-dfc7-4fc6-a464-87bbc52a7d6b",
+      "point": [
+        44.3591,
+        2.5699
+      ],
+      "registration": false,
+      "title": "12e Festival du livre jeunesse de Sainte Radegonde",
+      "town": "Rodez",
+      "type": "Festival"
+    },
+    "fbf00ac5-031c-470e-81ac-abd94fd02911": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-06-04",
+      "description": "Festival des imaginaires et de la science-fiction, mêlant littérature, cinéma, BD, illustration et microédition. Thème annoncé par l’annuaire régional : la guerre. Le programme des invités, lieux détaillés et horaires de 2027 reste à paraître.\n\nAccessibilité : Salle La Rayonne accessible en fauteuil roulant selon l’office de tourisme ; modalités des autres espaces à confirmer\n\nLieu : La Rayonne (7 rue Henri Legay) et L’Autre Soie, Villeurbanne",
+      "end": "2027-06-06",
+      "id": "fbf00ac5-031c-470e-81ac-abd94fd02911",
+      "practical": "Salle La Rayonne accessible en fauteuil roulant selon l’office de tourisme ; modalités des autres espaces à confirmer",
+      "registration": false,
+      "title": "Festival Les Intergalactiques",
+      "town": "Villeurbanne",
+      "type": "Festival",
+      "venue": "La Rayonne (7 rue Henri Legay) et L’Autre Soie, Villeurbanne"
+    },
+    "fbf1d1eb-5301-4654-910d-a9a206c7f60d": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-08-29",
+      "description": "Margareth Chatelain nous rejoins pour une séance de dédicaces de ses livres de haïkus “Quelques mots” et le recueille de nouvelles “La commedia è finita”, parmi d'autres de ses productions.\n\nA la boutique l’office de tourisme le samedi 29/08 de 9h à 12h30 et de 13h30 à 17h.",
+      "end": "2026-08-29",
+      "id": "fbf1d1eb-5301-4654-910d-a9a206c7f60d",
+      "point": [
+        47.1,
+        6.1534
+      ],
+      "registration": false,
+      "title": "Dédicaces Margareth Chatelain",
+      "town": "Ornans",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

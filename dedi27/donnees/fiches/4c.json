@@ -1,0 +1,199 @@
+{
+  "events": {
+    "4c284dc5-5cd4-4c0e-8385-512d3a779839": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-09-19",
+      "description": "Lieu : Lisle-sur-Tarn",
+      "end": "2026-09-20",
+      "id": "4c284dc5-5cd4-4c0e-8385-512d3a779839",
+      "point": [
+        43.8897,
+        1.7775
+      ],
+      "registration": false,
+      "title": "Lisle Noir, le festival du Polar dans le Tarn",
+      "town": "Lisle-sur-Tarn",
+      "type": "Festival"
+    },
+    "4c291070-eb2e-418d-8ed0-24b9f3bfb11b": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-13",
+      "description": "Première édition des Plumes du Ponant à La PAM, 56 rue d’Aiguillon à Brest. Rencontres et dédicaces avec des autrices et auteurs du territoire, lectures et ateliers. De 11 h à 18 h.",
+      "end": "2026-12-13",
+      "id": "4c291070-eb2e-418d-8ed0-24b9f3bfb11b",
+      "point": [
+        48.4085,
+        -4.4996
+      ],
+      "registration": false,
+      "title": "Salon \"Le Plumes du Ponant\"",
+      "town": "Brest",
+      "type": "Salon"
+    },
+    "4c30de8f-0119-4e25-a38b-6a8fc57e4730": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-27",
+      "description": "Premier salon du livre de l'association Page à l'Avance.\nUne vingtaine d'auteurs seront présents pour dédicacer leur ouvrage. \nLecture à voix haute, table ronde et de nombreuses animations.\nEntrée et parking gratuits.",
+      "end": "2026-09-27",
+      "id": "4c30de8f-0119-4e25-a38b-6a8fc57e4730",
+      "point": [
+        44.3103,
+        0.0894
+      ],
+      "registration": false,
+      "title": "Salon du livre",
+      "town": "Casteljaloux",
+      "type": "Salon"
+    },
+    "4c499a71-0435-4c1a-9372-409bc838f1d8": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-02-02",
+      "description": "Rencontre avec Hervé Hamon à l’occasion de la parution de son roman Trajectoire de l’électron libre (Métailié), à 18 h. Conditions d’accès et fin non précisées.\n\nLieu : Librairie Dialogues, 9 rue d’Aiguillon, 29600 Morlaix\n\nHoraire annoncé : 18:00",
+      "end": "2027-02-02",
+      "id": "4c499a71-0435-4c1a-9372-409bc838f1d8",
+      "point": [
+        48.576396,
+        -3.825278
+      ],
+      "registration": false,
+      "time": "18:00",
+      "title": "Rencontre avec Hervé Hamon – Trajectoire de l’électron libre",
+      "town": "Morlaix",
+      "type": "Autre",
+      "venue": "Librairie Dialogues, 9 rue d’Aiguillon, 29600 Morlaix"
+    },
+    "4c70bd06-1a69-4dfb-ba60-e9376f444777": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-10-31",
+      "description": "Séance de dédicaces de Sam BlackSmith, le samedi 31 octobre 2026 de 10 h à 18 h, au Cultura Caen Mondeville, centre commercial Mondevillage, rue Joseph Jacquard, 14120 Mondeville. Plusieurs recueils de contes fantastiques sont représentés sur l'affiche. Source de la date et de l'horaire : affiche fournie à Dédicalivres le 30 octobre 2026. Adresse vérifiée auprès de Cultura et de l'annuaire d'entreprises. Tarif et conditions d'accès non précisés sur l'affiche.",
+      "end": "2026-10-31",
+      "id": "4c70bd06-1a69-4dfb-ba60-e9376f444777",
+      "point": [
+        49.161783,
+        -0.301409
+      ],
+      "registration": false,
+      "title": "Dédicace de Sam BlackSmith – Cultura Mondeville",
+      "town": "Mondeville",
+      "type": "Dédicace"
+    },
+    "4c826d25-f035-45db-b0a2-ca64e1babbb8": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Soirée de lancement du livre Schnock chez soi en présence d'Alister. Date : 04/11/2026, début annoncé à 19 h 00. Lieu : Librairie Delamain, 155 rue Saint-Honoré, 75001 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "4c826d25-f035-45db-b0a2-ca64e1babbb8",
+      "point": [
+        48.862935,
+        2.336038
+      ],
+      "registration": false,
+      "title": "Lancement de Schnock chez soi avec Alister",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "4c8eb9e4-d09c-4aa1-b399-78c681dc8933": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "4c8eb9e4-d09c-4aa1-b399-78c681dc8933",
+      "point": [
+        50.8766,
+        2.5311
+      ],
+      "registration": false,
+      "title": "Rencontre dédicace auteur",
+      "town": "Herzeele",
+      "type": "Dédicace"
+    },
+    "4c9aa6d1-7564-41f9-87a9-484e474c7b78": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-10",
+      "description": "Javier Santiso présente Toro Bravo en présence de Camille Pech de Laclause. L'ouvrage est un monologue animal inspiré notamment par Simone Weil.\n\nDate : 10/11/2026 ; horaire annoncé : 19 h.\nLieu : Librairie Gallimard, 15 boulevard Raspail, 75007 Paris.\nIllustration d'ambiance générique (pas une affiche officielle), photographie Caleb Woods, licence Unsplash.",
+      "end": "2026-11-10",
+      "id": "4c9aa6d1-7564-41f9-87a9-484e474c7b78",
+      "point": [
+        48.85437,
+        2.32628
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Javier Santiso — Toro Bravo",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "4c9cc8b7-1d9c-4564-a5c7-98675aa7b928": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-31",
+      "description": "Espace Culturel - E. Leclerc, St Pierre d'Oléron\n11h00-18h00",
+      "end": "2026-08-31",
+      "id": "4c9cc8b7-1d9c-4564-a5c7-98675aa7b928",
+      "point": [
+        45.9354,
+        -1.3008
+      ],
+      "registration": false,
+      "title": "Dédicaces St Pierre d'Oléron",
+      "town": "Saint-Pierre-d'Oléron",
+      "type": "Dédicace"
+    },
+    "4cac582e-69ab-4f27-b26b-9d7ccd2571f4": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Séance de dédicace avec Marie Vareille autour de Nous qui avons connu Solange, jusqu'à 20 h. Date : 05/11/2026, début annoncé à 17 h 30. Lieu : Librairie L'Antre de Pages, 27-29 rue de Paris, 94340 Joinville-le-Pont. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "4cac582e-69ab-4f27-b26b-9d7ccd2571f4",
+      "point": [
+        48.81782,
+        2.466805
+      ],
+      "registration": false,
+      "title": "Dédicace avec Marie Vareille — Nous qui avons connu Solange",
+      "town": "Joinville-le-Pont",
+      "type": "Dédicace"
+    },
+    "4cb79ea5-6c39-4a0c-a61b-94f3f9c58371": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-02",
+      "description": "Lundi 2 novembre 2026 à 19 h, dédicace du journaliste Éric Rohde autour de son essai « Les Ruses de l'image », à la Librairie Compagnie, 58 rue des Écoles, 75005 Paris. Une réservation est proposée par l'organisateur via Eventbrite. L'heure de fin 23 h 59 affichée par OpenAgenda correspond à une heure technique et n'est pas présentée comme l'heure réelle de fin de la séance.",
+      "end": "2026-11-02",
+      "id": "4cb79ea5-6c39-4a0c-a61b-94f3f9c58371",
+      "point": [
+        48.8501,
+        2.34357
+      ],
+      "registration": false,
+      "title": "Dédicace d'Éric Rohde — Les Ruses de l'image",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "4cd02dd2-a2d6-46c9-b478-b8f209cbd4e3": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-07-21",
+      "description": "Cette rencontre littéraire avec l'auteur et le naturaliste amateur Pascal Dessaint est animée par Hamed Berkane.",
+      "end": "2026-07-21",
+      "id": "4cd02dd2-a2d6-46c9-b478-b8f209cbd4e3",
+      "point": [
+        49.267,
+        -0.1999
+      ],
+      "registration": false,
+      "title": "Rencontre avec Pascal Dessaint",
+      "town": "Merville-Franceville-Plage",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

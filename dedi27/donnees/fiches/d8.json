@@ -1,0 +1,73 @@
+{
+  "events": {
+    "d85c430d-a704-4f82-a7df-dc7806cb0f33": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-13",
+      "description": "L’auteur viendra nous parler de son dernier livre : Le vieux a tué cette nuit-là, paru aux éditions du Sonneur au printemps dernier. Dans ce récit à la lisière du roman noir, Alain Emery mène l’enquête et remonte le fil de l’histoire cabossée d’un père et de son fils. Un texte entre désillusion et élan, dont la langue donne une force implacable à l’interrogation fondamentale qui le traverse : l’heure de la réconciliation peut-elle sonner ?",
+      "end": "2026-08-13",
+      "id": "d85c430d-a704-4f82-a7df-dc7806cb0f33",
+      "point": [
+        48.618,
+        -2.4571
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicaces avec Alain Emery",
+      "town": "Erquy",
+      "type": "Dédicace"
+    },
+    "d8983945-c640-45bf-a784-279709654226": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-01-23",
+      "description": "Rencontre avec Alexandre Jardin autour de La Nuit des héros (Grasset), à partir de 19 h.\n\nLieu : Librairie Cordelia, 75 rue Jean Moulin, 69300 Caluire-et-Cuire\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-23",
+      "id": "d8983945-c640-45bf-a784-279709654226",
+      "point": [
+        45.801218,
+        4.849223
+      ],
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre avec Alexandre Jardin – La Nuit des héros",
+      "town": "Caluire-et-Cuire",
+      "type": "Autre",
+      "venue": "Librairie Cordelia, 75 rue Jean Moulin, 69300 Caluire-et-Cuire"
+    },
+    "d8a232ea-d1ac-46a8-98d2-cc07627ba8ba": {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-05",
+      "description": "Patricia Abadie présente notamment son roman sentimental Il a suffi d’une rencontre (Les 3 Colonnes). De 10 h à 12 h 30. Gratuit. Contact et modalités : mediatheque@checy.fr, 02 45 48 18 02. Public annoncé : dès 12 ans ; accessibilité moteur.\nLieu : La Canopée, Rue de la Herpinière, 45430 Chécy.\nSource : Agenda de Chécy, relayé par Orléans Métropole — https://openagenda.com/fr/orleans-metropole/events/rencontre-dedicace-avec-patricia-abadie — mise à jour le 21 septembre 2026 — Licence Ouverte 2.0 (Etalab).\nAttribution du visuel : CHÉCY.\nVisuel officiel référencé pour validation humaine ; vérifier le crédit et les éventuels droits tiers avant diffusion.\nFiche candidate issue de la veille Dédicalivres.\nSource à vérifier : https://openagenda.com/fr/orleans-metropole/events/rencontre-dedicace-avec-patricia-abadie\nÀ compléter et relire avant validation.",
+      "end": "2026-12-05",
+      "id": "d8a232ea-d1ac-46a8-98d2-cc07627ba8ba",
+      "point": [
+        47.891765,
+        2.029105
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Patricia Abadie",
+      "town": "Chécy",
+      "type": "Dédicace"
+    },
+    "d8eed3e5-e34e-436c-9426-dfefdca1ac38": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-12",
+      "description": "Rencontre avec Paul Sévérac autour de Fernand Deligny. Rendez-vous à la librairie Nouvel Équipage.\n\nLieu : Librairie Nouvel Équipage, 104 rue Alexandre Dumas, Paris 20e\n\nHoraire annoncé : 20:00",
+      "end": "2027-01-12",
+      "id": "d8eed3e5-e34e-436c-9426-dfefdca1ac38",
+      "point": [
+        48.855284,
+        2.39962
+      ],
+      "registration": false,
+      "time": "20:00",
+      "title": "Rencontre avec Paul Sévérac autour de Fernand Deligny",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Nouvel Équipage, 104 rue Alexandre Dumas, Paris 20e"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

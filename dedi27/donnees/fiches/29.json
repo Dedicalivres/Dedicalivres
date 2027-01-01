@@ -1,0 +1,135 @@
+{
+  "events": {
+    "290aa44a-184e-4520-b98d-62b686a89f3c": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-10-15",
+      "description": "Rencontre littéraire avec l’auteur Didier Le Fur, à l’occasion de la sortie de son ouvrage « Charles IX le roi désobéi » (sortie aout 2026). Cette rencontre sera l’occasion d’une soirée exceptionnelle car il s’agira de la 250eme rencontre littéraire pour l’auberge de la Treille !\nINFORMATIONS PRATIQUES\n\nQuand ? 15 octobre 2026 au château royal d’Amboise\n\nHoraires ? Accès de 18h45 à 19h15, début de la conférence à 19h15, suivie d’un cocktail\n\nSur réservation auprès de l’Auberge de la Treille :\n\nPar téléphone : 02.47.50.67.17\nPar mail : contact@auberge-de-la-treille.com",
+      "end": "2026-10-15",
+      "id": "290aa44a-184e-4520-b98d-62b686a89f3c",
+      "point": [
+        47.3967,
+        0.9989
+      ],
+      "registration": false,
+      "title": "Rencontre littéraire avec Didier Le Fur",
+      "town": "Amboise",
+      "type": "Dédicace"
+    },
+    "291779d8-69d1-4a77-bf6a-66ba3d44ddce": {
+      "area": "Wallonie",
+      "country": "BE",
+      "date": "2027-02-12",
+      "description": "Lauren Malka présente son essai Mangeuses dans le cadre du festival Montée de sève, consacré cette année au rapport au corps. Rencontre gratuite, tout public ; réservation auprès de la librairie.\n\nLieu : Librairie Papyrus, 16 rue Bas de la Place, 5000 Namur\n\nHoraire annoncé : 18:30–20:00",
+      "end": "2027-02-12",
+      "id": "291779d8-69d1-4a77-bf6a-66ba3d44ddce",
+      "registration": false,
+      "time": "18:30",
+      "title": "Rencontre avec Lauren Malka – Montée de sève",
+      "town": "Namur",
+      "type": "Autre",
+      "venue": "Librairie Papyrus, 16 rue Bas de la Place, 5000 Namur"
+    },
+    "2927c99b-067f-4077-b6b0-4a2d9820420a": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-09-19",
+      "description": "20 ème édition du Festival littéraire Place Aux Nouvelles 2026\n\nFestival littéraire en présence d'une vingtaine d'auteurs de nouvelles et de textes courts + éditeurs :\n- Dédicaces\n- Lectures\n- Ateliers d'écriture\n- Débats\n\nLe festival aura lieu cette année le même week-end que les Journées du Patrimoine.\n\nCette année, Dominique Fabre pour invité d'honneur",
+      "end": "2026-09-20",
+      "id": "2927c99b-067f-4077-b6b0-4a2d9820420a",
+      "point": [
+        44.264,
+        1.1231
+      ],
+      "registration": false,
+      "title": "20 ème édition du Festival littéraire Place Aux Nouvelles 2026 à Lauzerte - samedi 19 au dimanche 20 septembre 2026 - Guide Tarn Aveyron",
+      "town": "Lauzerte",
+      "type": "Festival"
+    },
+    "299a7f83-323b-4b87-96bd-1a83cac6cf51": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-20",
+      "description": "Rencontre avec Yann Diener. Rendez-vous à la librairie Nouvel Équipage.\n\nLieu : Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris\n\nHoraire annoncé : 20:00",
+      "end": "2027-01-20",
+      "id": "299a7f83-323b-4b87-96bd-1a83cac6cf51",
+      "point": [
+        48.855284,
+        2.39962
+      ],
+      "registration": false,
+      "time": "20:00",
+      "title": "Rencontre avec Yann Diener",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris"
+    },
+    "29a1a532-bcea-4aea-92b6-880b6ca34179": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2027-02-20",
+      "description": "Salon organisé par la Maison de la Presse de Dieppe et Au Fil des Lignes. Samedi 14 h–19 h ; dimanche 10 h–12 h 30 et 14 h 30–18 h. Entrée gratuite ; accès PMR confirmé. L'organisateur conseille une réservation pour les activités et demande de limiter les livres apportés à deux par jour.\n\nLieu : Casino de Dieppe, accès côté théâtre, 3 boulevard de Verdun, 76200 Dieppe\n\nHoraire annoncé : 14:00",
+      "end": "2027-02-21",
+      "id": "29a1a532-bcea-4aea-92b6-880b6ca34179",
+      "point": [
+        49.92588,
+        1.072545
+      ],
+      "registration": false,
+      "time": "14:00",
+      "title": "Salon du livre de Dieppe",
+      "town": "Dieppe",
+      "type": "Salon",
+      "venue": "Casino de Dieppe, accès côté théâtre, 3 boulevard de Verdun, 76200 Dieppe"
+    },
+    "29b84d05-479a-41f9-aa02-67778d3663d3": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-05-23",
+      "description": "Retrouvons nous à l'espace culturel leclerc de Lannion ! J'ai une fourchette de 10H et 18H là bas pour vous présenter une équipe improvisée d'astronautes pas comme les autres, dans un futur aussi fascinant, drôle qu'effrayant mais surtout délirant !",
+      "end": "2026-05-23",
+      "id": "29b84d05-479a-41f9-aa02-67778d3663d3",
+      "point": [
+        48.748795,
+        -3.469365
+      ],
+      "registration": false,
+      "title": "Imagine machine",
+      "town": "Lannion",
+      "type": "Dédicace"
+    },
+    "29d01d26-96aa-4da0-9898-025c489a45e3": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-11-28",
+      "description": "Salon du livre de Janville-en-Beauce, samedi 28 et dimanche 29 novembre 2026 de 9 h 30 à 18 h, à l’Espace Thierry-la-Fronde, 11 avenue Jules Viollette, 28310 Janville-en-Beauce. Entrée libre. Au programme : rencontres et dédicaces d’auteurs, vente de livres, ateliers créatifs pour tous les âges, lectures, expositions d’artisanat et travaux réalisés avec les écoles. Le dimanche à 17 h 30 : remise du Prix du Manuscrit de la Beauce et du Dunois. Affiche officielle de l’édition 2026 publiée par la mairie. Sources : https://www.janville-en-beauce.fr/article_popup_312_1_salon-du-livre_fr.html et https://www.intensite.net/janville-salon-du-livre ; adresse de la salle : https://www.janville-en-beauce.fr/espace-thierry-la-fronde-janville-28 . Coordonnées GPS existantes indicatives à la commune, non géocodage exact de la salle.",
+      "end": "2026-11-29",
+      "id": "29d01d26-96aa-4da0-9898-025c489a45e3",
+      "point": [
+        48.202,
+        1.881
+      ],
+      "registration": false,
+      "title": "Salon du livre de Janville-en-Beauce — 2026",
+      "town": "Janville-en-Beauce",
+      "type": "Salon"
+    },
+    "29f8b71d-f0a3-464b-8cfd-51c683f1eec6": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-06-27",
+      "description": "ℰ́𝓋ℯ́𝓃ℯ𝓂ℯ𝓃𝓉 𝒹ℯ́𝒹𝒾𝒸𝒶𝒸ℯ 𝒶̀ 𝓁𝒶 𝓁𝒾𝒃𝓇𝒶𝒾𝓇𝒾ℯ/𝓈𝒶𝓁ℴ𝓃 𝒹ℯ 𝓉𝒽ℯ́ « ℒℯ 𝒱ℴ𝓁 𝒟𝓮𝓈 ℳℴ𝓉𝓈 » !\n\n🤎 La librairie/salon de thé « Le Vol des Mots » a le plaisir d’accueillir K.R. Hopeking, à l’occasion de la sortie de son roman « L’Emprise », publié chez Contre Dires.\n\n📚 Avec L’Emprise, K.R. Hopeking nous plonge dans un univers sombre et captivant où secrets, pouvoir et émotions intenses s’entremêlent. Ce roman séduit par son atmosphère envoûtante, ses personnages complexes et sa tension addictive. \nSa série « Shadow Of Ghost » sera également disponible sur place !\n\n🖋️ Authentique, passionnée et toujours ravie d’échanger avec ses lecteurs, K.R. Hopeking sera présente pour partager les coulisses de son écriture, discuter de ses univers et dédicacer ses ouvrages.\n\n🫖 Thés parfumés, douceurs maison et ambiance chaleureuse : tout est réuni pour une bel après-midi littéraire placée sous le signe de l’émotion, de la littérature et des belles rencontres.\n\n📍 Rendez-vous le samedi 27 juin, de 14h00 à 18h00\n54 rue Paul Machy, 59240 Dunkerque\n\nENTRÉE LIBRE\n\n#dedicace #hautsdefrance #thriller #romancebooks #dunkerque ",
+      "end": "2026-06-27",
+      "id": "29f8b71d-f0a3-464b-8cfd-51c683f1eec6",
+      "point": [
+        51.0183,
+        2.3431
+      ],
+      "registration": false,
+      "title": "Dédicace avec K.R. Hopeking",
+      "town": "Dunkerque",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

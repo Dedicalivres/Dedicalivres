@@ -1,0 +1,81 @@
+{
+  "events": {
+    "d42cc6c4-d5b0-4748-a0b4-fcbe2f7384ca": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Laurent Mauvignier, Prix Goncourt 2025 pour \"La Maison vide\" (éditions de Minuit), viendra présenter son oeuvre à la Maison de Tante Léonie. S'ensuivra une séance de dédicace, à 16h, en accès libre dans l'Orangerie.",
+      "end": "2026-10-03",
+      "id": "d42cc6c4-d5b0-4748-a0b4-fcbe2f7384ca",
+      "point": [
+        48.3018,
+        1.2132
+      ],
+      "registration": false,
+      "title": "Rencontre - Dédicace : Laurent Mauvignier",
+      "town": "Illiers-Combray",
+      "type": "Dédicace"
+    },
+    "d4629243-3614-4bc7-a95f-67bec0830f6b": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-05-23",
+      "description": "Deuxième édition de Sueurs Froides mais cette fois-ci dans la métropole lilloise organisé par les éditions Faute de Frappe et la librairie Sang Pages. Une trentaine d'auteurs, des illustrateurs, des artisans et des jeux de société, tous réunis autour de l'horreur.",
+      "end": "2026-05-24",
+      "id": "d4629243-3614-4bc7-a95f-67bec0830f6b",
+      "point": [
+        50.67305,
+        3.129497
+      ],
+      "registration": false,
+      "title": "Sueurs Froides",
+      "town": "Wasquehal",
+      "type": "Salon"
+    },
+    "d46981f9-d1ef-4080-89d9-854c6a6953f1": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Jeudi 5 novembre 2026, rencontre croisée avec Marion Brunet et Marion Fritsch dans le cadre du cycle After Pages. Les annonces disponibles ne concordent pas sur le lieu ni sur l’horaire : la fiche Paris Librairies indique la Librairie La Terrasse de Gutenberg, 9 rue Emilio-Castelar, Paris 12e, à 19 h ; les fiches de l’éditeur Albin Michel annoncent la Librairie Le Delta, 1 rue Cassette, Paris 6e, avec un début affiché à 18 h pour Marion Fritsch et 19 h pour Marion Brunet. Le lieu et l’horaire doivent être confirmés auprès des organisateurs avant tout déplacement.",
+      "end": "2026-11-05",
+      "id": "d46981f9-d1ef-4080-89d9-854c6a6953f1",
+      "registration": false,
+      "title": "After Pages — rencontre avec Marion Brunet et Marion Fritsch",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "d48325f9-cce8-4837-b069-b8907298714d": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Le Festival Littéraire Lire en Bastides revient pour sa 10ème édition, un événement incontournable pour les passionnés de littérature. Les visiteurs auront l'opportunité de rencontrer des auteurs renommés et de participer à des ateliers, des conférences et des séances de dédicaces.\n\nNe manquez pas cette occasion unique de plonger dans l'univers des livres et de partager des moments conviviaux autour de la littérature.\n\nAu programme : ateliers, tables rondes, conférences et cette année, le festival fait son salon !",
+      "end": "2026-09-26",
+      "id": "d48325f9-cce8-4837-b069-b8907298714d",
+      "point": [
+        44.858,
+        0.7442
+      ],
+      "registration": false,
+      "title": "Festival littéraire | Lire en Bastides 2026 -  Lalinde : dates, programmation, billetterie",
+      "town": "Lalinde",
+      "type": "Festival"
+    },
+    "d4d21f8f-b7ad-42bd-a18b-10d6acc3f2ec": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-07-07",
+      "description": "Présentation du livre \"Au cœur du trafic d’œuvres d’art\" de Mazé Torquato Chotil, avec la participation de la comédienne Gabriella Scheer et de la peintre Liz Luz.\n\nUn roman qui raconte un trafic international de tableaux d’exception entre le Paraguay, le Brésil et la France. Envoyée en France, Marta, agente de la Police fédérale brésilienne spécialisée dans la protection du patrimoine, mène, avec Interpol, une enquête haletante afin de démanteler un réseau où l’art devient une marchandise et où chaque œuvre volée dissimule un secret à découvrir.",
+      "end": "2026-07-07",
+      "id": "d4d21f8f-b7ad-42bd-a18b-10d6acc3f2ec",
+      "point": [
+        48.8589,
+        2.347
+      ],
+      "registration": false,
+      "title": "Au cœur du trafic d’œuvres d’art",
+      "town": "Paris",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

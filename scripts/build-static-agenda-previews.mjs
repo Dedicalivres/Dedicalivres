@@ -1,6 +1,8 @@
-import fs from "node:fs";
+import disk from "node:fs";
+import {pathToFileURL} from "node:url";
 import { classify } from "./territorial-catalog.mjs";
 
+export function buildPreviews(fs, referenceDate, homesOnly=false) {
 const snapshot = JSON.parse(
   fs.readFileSync(
     "docs/territoires/catalogue-public.json",
@@ -34,7 +36,7 @@ if (
   );
 }
 
-const today = process.env.PUBLICATION_REFERENCE_DATE || new Intl.DateTimeFormat(
+const today = referenceDate || new Intl.DateTimeFormat(
   "sv-SE",
   { timeZone: "Europe/Paris" }
 ).format(new Date());
@@ -265,13 +267,18 @@ const currentRows = events.filter(event => upcoming(event) && clean(event.start_
   .sort((a, b) => Number(b.start_date === today) - Number(a.start_date === today)
     || clean(a.start_date).localeCompare(clean(b.start_date)) || clean(a.id).localeCompare(clean(b.id)))
   .slice(0, 4);
-let home = fs.readFileSync("index.html", "utf8");
+const isDedi27 = fs.readFileSync("index.html", "utf8").includes('data-dedi27-release="1"');
+const homeFiles = isDedi27 ? ["index.html", "agenda-classique.html"] : ["index.html"];
+for (const homeFile of homeFiles) {
+let home = fs.readFileSync(homeFile, "utf8");
 const currentPattern = /<div id="current-events-grid"[^>]*>[\s\S]*?<\/div>(?=\s*<\/section>)/;
 if (!currentPattern.test(home)) throw new Error("Grille actuelle introuvable");
 home = home.replace(currentPattern, `<div id="current-events-grid" class="events-grid" aria-live="polite">${currentRows.length ? currentRows.map(card).join("\n") : '<p>Aucun événement annoncé aujourd’hui. <a href="#events-grid">Voir les prochains événements</a>.</p>'}</div>`);
-fs.writeFileSync("index.html", home);
+fs.writeFileSync(homeFile, home);
+}
 
 const targets = [
+  ...(isDedi27 ? [{key:"home",file:"agenda-classique.html",countId:"results-count",gridId:"events-grid",tag:"section",types:null}] : []),
   {
     key: "home",
     file: "index.html",
@@ -299,6 +306,7 @@ const targets = [
 ];
 
 for (const target of targets) {
+  if (homesOnly && target.key !== "home") continue;
   const rows = selectEvents(target.types);
 
   if (!rows.length) {
@@ -379,6 +387,7 @@ ${end}`;
   );
 }
 
+if (homesOnly) return;
 const cityPages = fs.readdirSync(".")
   .filter(
     file =>
@@ -449,3 +458,7 @@ ${end}`;
     `PASS ${page.file} : ${allRows.length} public(s), ${selected.rows.length} carte(s), mode ${selected.mode}`
   );
 }
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href)
+  buildPreviews(disk, process.env.PUBLICATION_REFERENCE_DATE);

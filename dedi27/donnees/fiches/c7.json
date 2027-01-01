@@ -1,0 +1,79 @@
+{
+  "events": {
+    "c7355f67-1cd1-4082-8862-40987bf245ba": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-03-13",
+      "description": "Cinquième édition du salon généraliste, avec plus de 60 auteurs déjà annoncés par la ville. Rencontres et dédicaces les deux jours ; entrée gratuite. Les candidatures des auteurs indépendants sont closes pour 2027 ; celles de 2028 sont attendues à partir de septembre 2027.\n\nLieu : Salle des fêtes Jean-Lurçat, avenue de Bonnevaux, 91150 Étampes\n\nHoraire annoncé : 10 h–18 h chaque jour",
+      "end": "2027-03-14",
+      "id": "c7355f67-1cd1-4082-8862-40987bf245ba",
+      "practical": "Gratuit ; Candidatures indépendantes 2027 closes",
+      "registration": false,
+      "time": "10 h–18 h chaque jour",
+      "title": "Salon du livre d’Étampes – 5e édition",
+      "town": "Étampes",
+      "type": "Salon",
+      "venue": "Salle des fêtes Jean-Lurçat, avenue de Bonnevaux, 91150 Étampes"
+    },
+    "c73dffe0-55a9-4ed0-acee-9be5bdd29a6c": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-03-30",
+      "description": "Festival « Littérature et adolescences » du 30 mars au 4 avril 2027. Rencontres, lectures, tables rondes et formes artistiques diverses autour des écritures de l’adolescence. La Sofia publie un programme comprenant notamment Jean-Claude Mourlevat, Antoine Ronzon et Nathalie Azoulai. Consulter les horaires et lieux par séance.\n\nLieu : Maison de la culture de Clermont-Ferrand et lieux partenaires, notamment KAP Learning Center et Maison Marie-Marvingt",
+      "end": "2027-04-04",
+      "id": "c73dffe0-55a9-4ed0-acee-9be5bdd29a6c",
+      "registration": false,
+      "title": "Littérature au centre",
+      "town": "Clermont-Ferrand",
+      "type": "Festival",
+      "venue": "Maison de la culture de Clermont-Ferrand et lieux partenaires, notamment KAP Learning Center et Maison Marie-Marvingt"
+    },
+    "c7477c54-63d6-498f-8285-d4f0f05fe5b9": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-09-12",
+      "description": "Pour sa septième édition, le festival de bande dessinée la Halle Aux Bulles vous propose un voyage vers des mondes imaginaires !\n\nLe samedi 12 septembre prochain, la ville de Bresles, avec le soutien de la communauté d’agglomération du Beauvaisis et du SMABT, vous emmène aux confins de la fantasy, du fantastique, et du merveilleux !\n\nVenez rencontrer les 19 auteurs invités lors de séances de dédicaces, d’ateliers créatifs et artistiques (François Gomes, Vaiana Hinault, Ismaël Legrand, Bastien Quignon, et Martin Robic), de séances de dessins en live (Clémence Collignon, Jérémie Gasparutto, Timothée Leman, Vanyda), ou encore lors d’une battle de dessins (Sti et Nicolas Demare) animée par Loïc Dauvillier. Venez entendre Aurélien Morinière (illustrateur de l’affiche de cette 7e édition) Anne M",
+      "end": "2026-09-12",
+      "id": "c7477c54-63d6-498f-8285-d4f0f05fe5b9",
+      "point": [
+        49.4124,
+        2.2463
+      ],
+      "registration": false,
+      "title": "Festival Halle Aux Bulles - 7e édition",
+      "town": "Bresles",
+      "type": "Festival"
+    },
+    "c789b145-920c-4ae8-a947-792318e64567": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2027-02-25",
+      "description": "Première édition à l’occasion du 225e anniversaire de la naissance de Victor Hugo. L’association Besançon j’aime ma ville propose une trentaine d’activités, mêlant littérature, théâtre, conférences, rencontres d’auteurs et concerts. Certaines activités sont gratuites, d’autres payantes ; horaires et réservations par rendez-vous dans le programme officiel.\n\nLieu : Plusieurs lieux de Besançon (programme détaillé par rendez-vous)",
+      "end": "2027-02-28",
+      "id": "c789b145-920c-4ae8-a947-792318e64567",
+      "practical": "Tarif annoncé : Variable selon rendez-vous. Selon activité, consulter le programme",
+      "registration": false,
+      "title": "Festival international Victor Hugo – première édition",
+      "town": "Besançon",
+      "type": "Festival",
+      "venue": "Plusieurs lieux de Besançon (programme détaillé par rendez-vous)"
+    },
+    "c7ac6adf-af34-47d8-b37a-db786a5ae35d": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-12-04",
+      "description": "Dédicace de Sylvain Bordesoules autour de « Nycthémère », vendredi 4 décembre 2026 de 16 h 30 à 19 h 30 à la librairie La Rubrique à Bulles, 110 boulevard Richard-Lenoir, 75011 Paris.\n\nCrédit photographique : Gérald Garitan — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), source originale : https://commons.wikimedia.org/wiki/File:Sylvain_bordesoules_LSlaP_1508268.jpg. Photographie d'auteur d'archive, ne représente pas la dédicace annoncée. Fichier non recadré ni modifié.",
+      "end": "2026-12-04",
+      "id": "c7ac6adf-af34-47d8-b37a-db786a5ae35d",
+      "point": [
+        48.8640932,
+        2.3713739
+      ],
+      "registration": false,
+      "title": "Dédicace de Sylvain Bordesoules – La Rubrique à Bulles",
+      "town": "Paris",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

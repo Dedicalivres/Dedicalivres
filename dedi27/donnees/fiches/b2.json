@@ -1,0 +1,101 @@
+{
+  "events": {
+    "b257b95c-cd5c-4494-ae34-654fdf52bb2d": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-04-09",
+      "description": "Festival de BD avec rencontres, dédicaces, ateliers et projections de films d’animation. Du vendredi 9 au dimanche 11 avril 2027, de 14 h à 20 h. Entrée libre, accès en poussette et fauteuil roulant autonome annoncé.\n\nTarif : Accès libre\n\nAccessibilité : Poussettes et fauteuil roulant autonome annoncés\n\nLieu : Salle des Grandes Rousses, 206 avenue de Brandes, Alpe d’Huez\n\nHoraire annoncé : 14:00",
+      "end": "2027-04-11",
+      "id": "b257b95c-cd5c-4494-ae34-654fdf52bb2d",
+      "point": [
+        45.090061,
+        6.071253
+      ],
+      "practical": "Accès libre · Poussettes et fauteuil roulant autonome annoncés",
+      "registration": false,
+      "time": "14:00",
+      "title": "Festival BD de l’Alpe d’Huez",
+      "town": "Alpe d’Huez",
+      "type": "Festival",
+      "venue": "Salle des Grandes Rousses, 206 avenue de Brandes, Alpe d’Huez"
+    },
+    "b25f3c28-c41c-477b-83a0-52ebd137e823": {
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "date": "2027-02-17",
+      "description": "Soirée littéraire de l’Association des Écrivains belges, entretien avec Hélène Zoler autour de son roman La nuit des cochons, animé par Éric Brucher.\n\nLieu : Association des Écrivains belges, chaussée de Wavre 150, 1050 Ixelles\n\nHoraire annoncé : 18:00",
+      "end": "2027-02-17",
+      "id": "b25f3c28-c41c-477b-83a0-52ebd137e823",
+      "registration": false,
+      "time": "18:00",
+      "title": "Rencontre avec Hélène Zoler – La nuit des cochons",
+      "town": "Ixelles",
+      "type": "Autre",
+      "venue": "Association des Écrivains belges, chaussée de Wavre 150, 1050 Ixelles"
+    },
+    "b26c1e61-7b95-4ed9-afa0-e95e6cb8be97": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-09-10",
+      "description": "À l’occasion de la rentrée littéraire, nous vous proposons de découvrir le deuxième roman de l’autrice Laura Tinard À l'été 1997, tandis que...",
+      "end": "2026-09-10",
+      "id": "b26c1e61-7b95-4ed9-afa0-e95e6cb8be97",
+      "point": [
+        48.8589,
+        2.347
+      ],
+      "registration": false,
+      "title": "Rencontre avec Laura Tinard autour de son roman «Lady Diana, ma mère et moi» (Éditions du Seuil) | Objectif plumes",
+      "town": "Paris",
+      "type": "Autre"
+    },
+    "b2bf907d-6b39-4c86-a38d-70cc73531da3": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-10-30",
+      "end": "2027-10-31",
+      "id": "b2bf907d-6b39-4c86-a38d-70cc73531da3",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "MYTH & LOVE",
+      "town": "Moulins",
+      "type": "Salon"
+    },
+    "b2f10a25-e53b-4874-bbc7-c6fef3010d19": {
+      "area": "Wallonie",
+      "country": "BE",
+      "date": "2027-02-06",
+      "description": "Quatrième édition du salon Sleip’Livre, organisé par la librairie Sleipnir et le Comité des Fêtes de Vierset. Rencontres autour du livre et dédicaces ; programme détaillé à venir. Entrée gratuite annoncée.\n\nLieu : Hall omnisports André Malherbe, 4 avenue de la Croix-Rouge, 4500 Huy, Belgique\n\nHoraire annoncé : 10 h–18 h les deux jours",
+      "end": "2027-02-07",
+      "id": "b2f10a25-e53b-4874-bbc7-c6fef3010d19",
+      "point": [
+        50.5294284,
+        5.2512938
+      ],
+      "practical": "Gratuit",
+      "registration": false,
+      "time": "10:00",
+      "title": "Sleip'livre",
+      "town": "Huy",
+      "type": "Salon",
+      "venue": "Hall omnisports André Malherbe, 4 avenue de la Croix-Rouge, 4500 Huy, Belgique"
+    },
+    "b2f22fc3-3d2c-40c6-a665-725b9ea17a90": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-18",
+      "description": "Rencontre avec Colin Niel autour de son roman « Le Septième Siffleur », mercredi 18 novembre 2026 de 18 h à 19 h, à la librairie La Galerne, 148 rue Victor-Hugo, 76600 Le Havre. Séance publiée directement par La Galerne sur sa billetterie Eventbrite. Modalités de réservation disponibles sur cette page ; tarif non communiqué dans les éléments contrôlés.",
+      "end": "2026-11-18",
+      "id": "b2f22fc3-3d2c-40c6-a665-725b9ea17a90",
+      "point": [
+        49.4915782,
+        0.1087628
+      ],
+      "registration": false,
+      "title": "Rencontre avec Colin Niel — Le Septième Siffleur",
+      "town": "Le Havre",
+      "type": "Rencontre"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

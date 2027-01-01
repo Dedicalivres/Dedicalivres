@@ -1,0 +1,103 @@
+{
+  "events": {
+    "3313aee7-9cc1-4190-84db-be2a40be51c7": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-10-02",
+      "description": "Photographe © Stephan Gladieu",
+      "end": "2026-10-02",
+      "id": "3313aee7-9cc1-4190-84db-be2a40be51c7",
+      "point": [
+        48.8589,
+        2.347
+      ],
+      "registration": false,
+      "title": "Laurence Joseph et Charlotte Casiraghi pour le lancement de la collection « Un pas de c&#244;té »",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "333a6fcc-da1b-4f7d-9d3c-d8b1af4b8712": {
+      "area": "Genève",
+      "country": "CH",
+      "date": "2027-06-05",
+      "description": "Édition consacrée à la transmission, présidée par Pierre Assouline, avec Éric-Emmanuel Schmitt en invité d’honneur. Samedi 10 h–19 h ; dimanche 10 h–18 h 30. Programme détaillé à venir. Une rencontre distincte est prévue le 7 juin au Théâtre de l’Espérance à Genève.\n\nTarif : Entrée, conférences, rencontres, ateliers et parking gratuits\n\nLieu : Ferme de Saint-Maurice, chemin de la Dame 67, 1222 Collonge-Bellerive (Vésenaz)\n\nHoraire annoncé : 10:00",
+      "end": "2027-06-06",
+      "id": "333a6fcc-da1b-4f7d-9d3c-d8b1af4b8712",
+      "point": [
+        46.2519683837891,
+        6.21573400497437
+      ],
+      "practical": "Entrée, conférences, rencontres, ateliers et parking gratuits",
+      "registration": false,
+      "time": "10:00",
+      "title": "Festival du LÀC – 6e édition",
+      "town": "Collonge-Bellerive",
+      "type": "Festival",
+      "venue": "Ferme de Saint-Maurice, chemin de la Dame 67, 1222 Collonge-Bellerive (Vésenaz)"
+    },
+    "334ab5f7-2200-4b45-aead-3999e92c7d2a": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Rencontre autour de la traduction de The Power Broker (Le Cherche Midi), avec les éditeurs et les traductrices. Date : 04/11/2026, début annoncé à 18 h 30. Lieu : Librairie Galignani, 224 rue de Rivoli, 75001 Paris. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "334ab5f7-2200-4b45-aead-3999e92c7d2a",
+      "point": [
+        48.86502,
+        2.32855
+      ],
+      "registration": false,
+      "title": "Lancement de The Power Broker — Jean Le Gall, Jean-Pierre Montal, Peggy Sastre et Bérengère Viennot",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "339468da-ac1f-4933-b5ee-2a10ef538316": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2027-03-21",
+      "description": "Festival de bande dessinée et jeunesse autour du sport. Une quarantaine d’auteurs et illustrateurs attendus ; Jean-Luc Garréra est annoncé comme parrain. Entrée gratuite. Pour les dédicaces, chaque BD achetée à la librairie du festival donne deux tickets. Les horaires officiels diffèrent du relais touristique : privilégier ceux de l’organisateur.\n\nLieu : Lanta, groupe scolaire annoncé par OpaleBD ; adresse exacte à confirmer par l’organisateur\n\nHoraire annoncé : 10 h–12 h et 14 h 30–18 h (organisateur)",
+      "end": "2027-03-21",
+      "id": "339468da-ac1f-4933-b5ee-2a10ef538316",
+      "practical": "Entrée gratuite ; Dédicaces avec tickets selon règlement du festival.",
+      "registration": false,
+      "time": "10 h–12 h et 14 h 30–18 h (organisateur)",
+      "title": "Lantabulles – Festival BD et Jeunesse de Lanta",
+      "town": "Lanta",
+      "type": "Festival",
+      "venue": "Lanta, groupe scolaire annoncé par OpaleBD ; adresse exacte à confirmer par l’organisateur"
+    },
+    "33c6615f-a424-4479-86d5-86ae8573fcb5": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-10-28",
+      "description": "La suite du Journal de Samuel : Bérénice raconte sur son blog son été en Corse, entre vacances et séparation. Discussion, dédicace et verre amical avec Émilie Tronche.",
+      "end": "2026-10-28",
+      "id": "33c6615f-a424-4479-86d5-86ae8573fcb5",
+      "point": [
+        48.8589,
+        2.347
+      ],
+      "registration": false,
+      "title": "L'illustratrice Émilie Tronche présente son roman graphique « L'Été de Bérénice »",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "33cfcde5-4e90-4029-b9c5-ef72af369b85": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-08-17",
+      "description": "Il n&rsquo;y a pas de place pour la mort et autres textes r&eacute;cents de Pascal Quignard par&nbsp;Danielle M&eacute;rope-Gardenier et Bernard Bellacicco : la litt&eacute;rature au sommet.",
+      "end": "2026-08-17",
+      "id": "33cfcde5-4e90-4029-b9c5-ef72af369b85",
+      "point": [
+        44.0244,
+        5.6496
+      ],
+      "registration": false,
+      "title": "Sieste littéraire du Bleuet ",
+      "town": "Banon",
+      "type": "Autre"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

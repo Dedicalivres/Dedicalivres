@@ -1,0 +1,143 @@
+{
+  "events": {
+    "6b1a8e39-1a38-4b84-9991-41a82d27be4d": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2027-02-20",
+      "description": "Aurore Kopec vient signer La grande ménagerie de Paris, selon l'agenda de son éditeur Bookmark. Plage initialement annoncée de 14 h à 18 h, à reconfirmer auprès de la librairie avant déplacement.\n\nLieu : Librairie Les Contemplations, 12 rue Gambetta, 54700 Pont-à-Mousson\n\nHoraire annoncé : 14:00",
+      "end": "2027-02-20",
+      "id": "6b1a8e39-1a38-4b84-9991-41a82d27be4d",
+      "point": [
+        48.905223,
+        6.059062
+      ],
+      "registration": false,
+      "time": "14:00",
+      "title": "Dédicace d’Aurore Kopec – La grande ménagerie de Paris",
+      "town": "Pont-à-Mousson",
+      "type": "Dédicace",
+      "venue": "Librairie Les Contemplations, 12 rue Gambetta, 54700 Pont-à-Mousson"
+    },
+    "6b2e0378-3675-4217-982e-a98bb665ad19": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2027-03-11",
+      "description": "Quinzième festival des littératures du monde, sous la direction artistique d’Alain Mabanckou. Plus de cinquante invités représentant 28 nationalités sont annoncés. Rencontres au Lieu Unique et dans différents lieux nantais ; consulter le programme pour les séances.\n\nLieu : Le Lieu Unique et plusieurs lieux dans Nantes",
+      "end": "2027-03-14",
+      "id": "6b2e0378-3675-4217-982e-a98bb665ad19",
+      "registration": false,
+      "title": "Atlantide, les mots du monde à Nantes",
+      "town": "Nantes",
+      "type": "Festival",
+      "venue": "Le Lieu Unique et plusieurs lieux dans Nantes"
+    },
+    "6b5dc485-6a03-468e-8499-8113172322f1": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-05-30",
+      "description": "Séance de dédicace à l'espace culturel de Leclerc à Yvetot,  une occasion en or de rencontrer une personne investit dans l'univers littéraire et notamment dans l'auto edition. une échange qui s'annonce riche, avec une personne adorable.",
+      "end": "2026-05-30",
+      "id": "6b5dc485-6a03-468e-8499-8113172322f1",
+      "point": [
+        49.61982,
+        0.764902
+      ],
+      "registration": false,
+      "title": "Séance de dédicace Lil'lusion",
+      "town": "Yvetot",
+      "type": "Dédicace"
+    },
+    "6b610697-d5c5-48ed-9e59-d1e3012b8183": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-07",
+      "description": "Samedi 7 novembre 2026 à 11 h, dédicace et atelier de dessin sur vitrine avec François Goupil autour de son album jeunesse « Artémis et les 10 royaumes » (Sarbacane) à la librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris. Atelier accessible dès 4 ans, inscription en librairie, par téléphone ou courriel. La fiche détaillée du réseau Librest confirme cette boutique précise.",
+      "end": "2026-11-07",
+      "id": "6b610697-d5c5-48ed-9e59-d1e3012b8183",
+      "point": [
+        48.8742788,
+        2.3896709
+      ],
+      "registration": false,
+      "title": "Dédicace et atelier avec François Goupil — Artémis et les 10 royaumes",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "6b6389a0-78de-48b4-944e-054b4e7d5f96": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-16",
+      "description": "Conférence de Philippe Hoffmann, membre de l'Académie des inscriptions et belles-lettres, dans le cycle proposé par Jean-Pierre Mahé : de Pythagore à Proclus. Inscription proposée par l'organisateur sur Eventbrite.\n\nDate : 16/11/2026 ; horaire : 18 h à 19 h 15.\nLieu : Auditorium André et Liliane Bettencourt — Librairie de l'Institut, 3 rue Mazarine, 75006 Paris.\nVisuel : photographie d'ambiance sous licence Unsplash, NON officielle et sans lien avec l'affiche de l'événement.",
+      "end": "2026-11-16",
+      "id": "6b6389a0-78de-48b4-944e-054b4e7d5f96",
+      "point": [
+        48.856052,
+        2.337517
+      ],
+      "registration": false,
+      "title": "Conférence avec Philippe Hoffmann — L'harmonie des sphères selon les Anciens",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "6b9c46b2-e959-42df-b636-86c32e90f582": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-10-02",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-02",
+      "id": "6b9c46b2-e959-42df-b636-86c32e90f582",
+      "point": [
+        47.7199,
+        -1.3912
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicaces avec l’auteur Romain Potocki",
+      "town": "Châteaubriant",
+      "type": "Dédicace"
+    },
+    "6bb5b22c-e0e7-4fea-9a2a-205c10ef1e8a": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-08-02",
+      "description": "Une quarantaine d'auteurs, des bouquinistes, la librairie Le Goût des mots, un relieur et des animations pour petits et grands mettront en valeur l'écrit, la communication, l'imagination et le partage. De nombreuses associations d'Anost et partenaires du magazine \"Vents du Morvan\" seront présents.\nTables rondes avec des auteurs, animations à la maison du patrimoine oral de Bourgogne (MPOB), buvette et restauration sur place.",
+      "end": "2026-08-02",
+      "id": "6bb5b22c-e0e7-4fea-9a2a-205c10ef1e8a",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "Fête du livre et des médias : Salon, foire à Anost",
+      "town": "Vic-sur-Cère",
+      "type": "Salon"
+    },
+    "6bc89da1-9b3c-46e6-863c-1ed763041220": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Jeudi 5 novembre 2026 à 19 h, rencontre et signature avec Blanche Leridon autour de « Nos inachèvements » (Seuil) : « Comment mieux vivre avec l'incertitude ? ». Rendez-vous cinéma au MK2 Odéon côté Saint-Michel, 7 rue Hautefeuille, 75006 Paris, proposé par la Librairie Compagnie. Inscription ou réservation par la billetterie de l'organisateur ; tarif non précisé dans l'annonce. Livre en vente sur place.",
+      "end": "2026-11-05",
+      "id": "6bc89da1-9b3c-46e6-863c-1ed763041220",
+      "point": [
+        48.85219,
+        2.34288
+      ],
+      "registration": false,
+      "title": "Rencontre avec Blanche Leridon — Nos inachèvements",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "6b859a85-f15f-4a1b-bd0f-008b4b99af6b": {
+      "id": "6b859a85-f15f-4a1b-bd0f-008b4b99af6b",
+      "title": "Rencontre Lisa Gardner — Comment te dire adieu",
+      "type": "Autre",
+      "area": "Normandie",
+      "country": "FR",
+      "town": "Le Havre",
+      "date": "2027-01-06",
+      "end": "2027-01-06",
+      "description": "Rencontre littéraire annoncée de 18 h à 19 h selon la billetterie, autour du thriller Comment te dire adieu. Entrée gratuite, réservation obligatoire. Signature non annoncée.\n\nLieu : La Galerne, 148 rue Victor Hugo, 76600 Le Havre\n\nHoraire annoncé : 18:00",
+      "registration": false,
+      "venue": "La Galerne, 148 rue Victor Hugo, 76600 Le Havre",
+      "time": "18:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

@@ -1,0 +1,168 @@
+{
+  "events": {
+    "89104bb9-3807-4f27-801f-ebf6f1bd3441": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-11-13",
+      "description": "Salon du livre du Touquet-Paris-Plage, du 13 au 15 novembre 2026. Salle des Quatre Saisons, avenue de l'Hippodrome, 62520 Le Touquet-Paris-Plage. Parrain : Pierre Assouline ; invité d'honneur : Boualem Sansal. Vendredi 13 novembre : 9h-19h ; samedi 14 : 10h-19h ; dimanche 15 : 10h-18h. Source : affiche transmise à Dédicalivres le 30 octobre 2026 ; horaires et prix précisés sur le site officiel.",
+      "end": "2026-11-15",
+      "id": "89104bb9-3807-4f27-801f-ebf6f1bd3441",
+      "point": [
+        50.52037,
+        1.59737
+      ],
+      "registration": false,
+      "title": "Salon du livre du Touquet-Paris-Plage 2026",
+      "town": "Le Touquet-Paris-Plage",
+      "type": "Salon"
+    },
+    "8936bfb2-b7c0-44bb-b486-b70e5cf0b547": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-15",
+      "description": "Séance de dédicace jeunesse avec Bruno Wennagel, annoncée pour les enfants dès 7 ans. Réservation proposée par l'organisateur : https://www.eventbrite.fr/e/billets-jeunesse-bruno-wennagel-2001363260387.\n\nDate : 15/11/2026, 11 h à 13 h.\nLieu : Librairie Le Divan Perché, 226 rue de la Convention, 75015 Paris.\nIllustration d'ambiance sous licence Unsplash, non officielle et non représentative de l'événement.",
+      "end": "2026-11-15",
+      "id": "8936bfb2-b7c0-44bb-b486-b70e5cf0b547",
+      "point": [
+        48.836265,
+        2.2991872
+      ],
+      "registration": false,
+      "title": "Dédicace jeunesse avec Bruno Wennagel",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "8940bec8-4499-4af0-9b7a-947ba69d26b8": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-29",
+      "description": "8e Salon du livre de Montville, dimanche 29 novembre 2026 de 10 h à 17 h 30, à l'Espace Jean-Loup Chrétien, 76710 Montville. Quarante auteurs annoncés ; rencontres, séances de dédicaces et conférences. Tombola au profit du Téléthon. Entrée libre. Organisateur : Ville de Montville. Source : affiche transmise le 30 octobre 2026 et site officiel de la Ville de Montville. Géolocalisation de l'Espace Jean-Loup Chrétien.",
+      "end": "2026-11-29",
+      "id": "8940bec8-4499-4af0-9b7a-947ba69d26b8",
+      "point": [
+        49.548303,
+        1.071123
+      ],
+      "registration": false,
+      "title": "8e Salon du livre de Montville",
+      "town": "Montville",
+      "type": "Salon"
+    },
+    "896b94d1-7061-4aa6-8ba7-ba43c4b7989a": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2027-01-30",
+      "description": "Dédicace et échanges avec M. A. Graff à l’Espace Culturel E.Leclerc de Vernon le 30 janvier, de 10 h à 19 h, annoncés par son éditeur.\n\nLieu : Espace Culturel E.Leclerc, boulevard Jean Jaurès, ZI du Virolet, 27200 Vernon\n\nHoraire annoncé : 10:00",
+      "end": "2027-01-30",
+      "id": "896b94d1-7061-4aa6-8ba7-ba43c4b7989a",
+      "practical": "Stationnement adapté signalé par Acceslibre ; autres informations non confirmées",
+      "registration": false,
+      "time": "10:00",
+      "title": "Dédicace de M. A. Graff",
+      "town": "Vernon",
+      "type": "Dédicace",
+      "venue": "Espace Culturel E.Leclerc, boulevard Jean Jaurès, ZI du Virolet, 27200 Vernon"
+    },
+    "896c0b1b-2be3-4c63-b925-b925a29a5f93": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-03",
+      "description": "Mardi 3 novembre 2026 à partir de 18 h, rencontre avec le sociologue Michel Wieviorka autour de « Métamorphose de l'antisémitisme » (Seuil), à la librairie Les Cahiers de Colette, Paris. La librairie confirme le rendez-vous dans son propre agenda. Adresse précise et conditions de réservation à vérifier auprès de la librairie.",
+      "end": "2026-11-03",
+      "id": "896c0b1b-2be3-4c63-b925-b925a29a5f93",
+      "point": [
+        48.86078,
+        2.354549
+      ],
+      "registration": false,
+      "title": "Rencontre avec Michel Wieviorka — Métamorphose de l’antisémitisme",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "8984e89d-ad41-4007-ab2d-c2e0cb6f0239": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-02-20",
+      "description": "19e salon consacré aux mangas et à la culture pop, avec des illustrateurs, créateurs, boutiques et animations, notamment dessin, jeux, cosplay et concerts. Organisé par Fans-Corps avec la ville. Ouverture chaque jour 10 h–19 h. Tarif : 6 € la journée, 8 € le week-end, gratuit moins de 10 ans.\n\nLieu : Yzeurespace, route de Montbeugny, 03400 Yzeure\n\nHoraire annoncé : 10:00",
+      "end": "2027-02-21",
+      "id": "8984e89d-ad41-4007-ab2d-c2e0cb6f0239",
+      "registration": false,
+      "time": "10:00",
+      "title": "Fana Manga",
+      "town": "Yzeure",
+      "type": "Festival",
+      "venue": "Yzeurespace, route de Montbeugny, 03400 Yzeure"
+    },
+    "898d9aa5-7c9b-419f-aa95-390376ab4c61": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-01-16",
+      "description": "Dédicace de Franck Gicquiaud autour d’Iroise sauvage, consacré à la biodiversité de la pointe du Finistère. Tout public, gratuit. Début à 15 h, heure de fin non confirmée.\n\nLieu : Librairie Dialogues, forum Roull, 29200 Brest\n\nHoraire annoncé : 15:00",
+      "end": "2027-01-16",
+      "id": "898d9aa5-7c9b-419f-aa95-390376ab4c61",
+      "point": [
+        48.38753,
+        -4.49038
+      ],
+      "practical": "Gratuit",
+      "registration": false,
+      "time": "15:00",
+      "title": "Dédicace de Franck Gicquiaud – Iroise sauvage",
+      "town": "Brest",
+      "type": "Dédicace",
+      "venue": "Librairie Dialogues, 3 square Monseigneur Roull, 29200 Brest"
+    },
+    "89a10ad5-522b-4613-ab0a-ad7e2916c618": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-06-11",
+      "description": "Deux journées autour de l’œuvre de James Joyce, avec un thème annoncé : Joyce en musique. Le programme et les horaires de l’édition 2027 restent à préciser.\n\nAccessibilité : Musée accessible aux personnes à mobilité réduite (informations permanentes du lieu).\n\nLieu : Musée James Joyce, 1 rue Maurice Dupont",
+      "end": "2027-06-12",
+      "id": "89a10ad5-522b-4613-ab0a-ad7e2916c618",
+      "point": [
+        46.258663,
+        3.511763
+      ],
+      "practical": "Musée accessible aux personnes à mobilité réduite (informations permanentes du lieu).",
+      "registration": false,
+      "title": "Jour d’Ulysse",
+      "town": "Saint-Gérand-le-Puy",
+      "type": "Festival",
+      "venue": "Musée James Joyce, 1 rue Maurice Dupont"
+    },
+    "89d71e4e-2b57-47a4-92e2-c6afbed2cd60": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-01-22",
+      "description": "Rencontre et dédicace annoncée par l’éditeur : Emma Férey et Francesca Marinelli – Stefan le varan. Horaire à confirmer.\n\nLieu : Librairie Expérience, 5 place Antonin Poncet, 69002 Lyon",
+      "end": "2027-01-22",
+      "id": "89d71e4e-2b57-47a4-92e2-c6afbed2cd60",
+      "point": [
+        45.756527,
+        4.834857
+      ],
+      "registration": false,
+      "title": "Dédicace de Emma Férey et Francesca Marinelli – Stefan le varan",
+      "town": "Lyon",
+      "type": "Dédicace",
+      "venue": "Librairie Expérience, 5 place Antonin Poncet, 69002 Lyon"
+    },
+    "89e33b43-aa09-4f03-a035-c6f63c43c80a": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "La 11e édition du Salon de la BD et du Manga de Marines approche ! Rendez-vous les samedi 14 et dimanche 15 novembre 2026, à la Salle Georges Pompidou.\nLes 14 et 15 novembre, Masoumeh Raouf sera présente au Salon de la BD de Marines pour vous présenter Un Petit Prince au pays des mollahs.\n\nÀ travers cette bande dessinée, Masoumeh Raouf raconte l’histoire de son petit frère Ahmad, exécuté à l’âge de 24 ans lors du massacre des prisonniers politiques de 1988 en Iran.\n\nMais ce livre raconte aussi le destin d’une génération qui a refusé de renoncer à ses convictions et à son rêve de liberté.\n\nMasoumeh Raouf sera heureuse de vous rencontrer et d’échanger avec vous autour de cette histoire et de sa mémoire.\n\nLes 14 et 15 novembre, à #Marines.",
+      "end": "2026-11-15",
+      "id": "89e33b43-aa09-4f03-a035-c6f63c43c80a",
+      "point": [
+        49.1451519,
+        1.9831777
+      ],
+      "registration": false,
+      "title": "Salon de la BD de Marines",
+      "town": "Marines",
+      "type": "Salon"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

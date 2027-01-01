@@ -1,0 +1,121 @@
+{
+  "events": {
+    "96183c81-ed0b-489e-8e00-fa83df47bca1": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-11-19",
+      "description": "Dans le cadre du partenariat avec Lettres du monde,  autour de son livre \"Finalement tout s'est bien passé\" éditions Liana Levi.\nEn quittant la Guadeloupe, Henri découvre le quartier animé de Belleville des années 1960, où il tombe dans le monde de la nuit grâce à Steve, le compagnon béninois de sa soeur Edna.\n\nPublic adulte\nAccès gratuit sur inscription au 05 56 03 93 93",
+      "end": "2026-11-19",
+      "id": "96183c81-ed0b-489e-8e00-fa83df47bca1",
+      "point": [
+        44.7529,
+        -1.082
+      ],
+      "registration": false,
+      "title": "Rencontre littéraire avec Estelle-Sarah Bulle",
+      "town": "Andernos-les-Bains",
+      "type": "Dédicace"
+    },
+    "9633c565-ef43-4259-9d3d-d5bceb16ce4a": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-07",
+      "description": "Samedi 7 novembre 2026, de 14 h à 18 h : rencontre et dédicaces avec Alain Decker autour de son roman « Les Fantômes de San Diego » (Plon, 2026). Un débat est annoncé à 14 h. Lieu : Espace culturel E.Leclerc, centre commercial de la Mare aux Daims, avenue de la Mare aux Daims, ZAC du Madrillet, 76800 Saint-Étienne-du-Rouvray (Seine-Maritime). Téléphone du magasin : 02 35 64 36 49. Accès et tarif non précisés sur l’affiche. Géolocalisation au bâtiment du centre commercial, sans précision de l’entrée de la librairie.",
+      "end": "2026-11-07",
+      "id": "9633c565-ef43-4259-9d3d-d5bceb16ce4a",
+      "point": [
+        49.3866,
+        1.07504
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Alain Decker — Les Fantômes de San Diego",
+      "town": "Saint-Étienne-du-Rouvray",
+      "type": "Dédicace"
+    },
+    "96551b66-53db-49a2-b10c-a0ce9ea10fdc": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Rencontre-dédicace annoncée ; ouvrage non détaillé dans le PDF. Date : 05/11/2026, début annoncé à 19 h 00. Lieu : Librairie Delamain, 155 rue Saint-Honoré, 75001 Paris. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "96551b66-53db-49a2-b10c-a0ce9ea10fdc",
+      "point": [
+        48.862935,
+        2.336038
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Philippe Nicolas",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "969f471d-9c43-4337-9c9a-4fd2967baa8a": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-03-26",
+      "description": "Rencontre avec Julien Jeusette autour de Claustropolis (La Fabrique), essai examinant les espaces clos modernes, l’isolement vis-à-vis du dehors et leurs liens avec la crise écologique. Le rendez-vous est annoncé par l’éditeur ; conditions d’accès à confirmer auprès de la librairie.\n\nLieu : Librairie Atout Livre, 203 bis avenue Daumesnil, 75012 Paris\n\nHoraire annoncé : 19 h 30",
+      "end": "2027-03-26",
+      "id": "969f471d-9c43-4337-9c9a-4fd2967baa8a",
+      "point": [
+        48.838987,
+        2.397827
+      ],
+      "registration": false,
+      "time": "19 h 30",
+      "title": "Rencontre avec Julien Jeusette – Claustropolis",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Atout Livre, 203 bis avenue Daumesnil, 75012 Paris"
+    },
+    "96a6d870-0db6-4da0-88d8-886ee607a8cb": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-01-11",
+      "description": "Rencontre et dédicaces organisées par la librairie Le Failler. Sur inscription selon les modalités indiquées par la librairie. Fin annoncée à 20h30.\n\nLieu : Espace Ouest-France, 38 rue du Pré Botté\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-11",
+      "id": "96a6d870-0db6-4da0-88d8-886ee607a8cb",
+      "registration": false,
+      "time": "18:00",
+      "title": "Rencontre et dédicace avec Gilles Finchelstein – La démocratie à l’état gazeux",
+      "town": "Rennes",
+      "type": "Dédicace",
+      "venue": "Espace Ouest-France, 38 rue du Pré Botté"
+    },
+    "96d468ca-0105-4ba6-a8eb-a32bbd280139": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-03-19",
+      "description": "Salon consacré à l’édition indépendante, organisé pendant Magnifique Printemps. Découverte de catalogues et échanges avec des éditeurs dans différents genres. Les préinscriptions des exposants sont closes depuis octobre 2026 ; programme des visiteurs à venir.\n\nLieu : Chapelle de la Trinité, rue de la Bourse, 69002 Lyon (accès du lieu : 29–31 rue de la Bourse)",
+      "end": "2027-03-21",
+      "id": "96d468ca-0105-4ba6-a8eb-a32bbd280139",
+      "point": [
+        45.765283,
+        4.837004
+      ],
+      "practical": "Préinscriptions exposants closes le 27 octobre 2026.",
+      "registration": false,
+      "title": "Magnifique Livre – salon de l’édition indépendante",
+      "town": "Lyon",
+      "type": "Salon",
+      "venue": "Chapelle de la Trinité, rue de la Bourse, 69002 Lyon (accès du lieu : 29–31 rue de la Bourse)"
+    },
+    "96e831e4-89c3-4771-a96e-73d88cda3a5a": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2027-01-23",
+      "description": "Jean-Philippe Peyraud et Philippe Berthet dédicacent Deux sœurs et un fusil (Glénat). Tickets distribués le jour même ; nombre de signatures selon les auteurs.\n\nLieu : Espace Bis, 18 rue Saint-Martin, 72000 Le Mans\n\nHoraires annoncés : 11:00–12:30 et 14:00–16:00",
+      "end": "2027-01-23",
+      "id": "96e831e4-89c3-4771-a96e-73d88cda3a5a",
+      "point": [
+        48.005364,
+        0.197105
+      ],
+      "registration": false,
+      "time": "11:00",
+      "title": "Dédicace de Jean-Philippe Peyraud et Philippe Berthet · Deux sœurs et un fusil",
+      "town": "Le Mans",
+      "type": "Dédicace",
+      "venue": "Espace Bis, 18 rue Saint-Martin, 72000 Le Mans"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

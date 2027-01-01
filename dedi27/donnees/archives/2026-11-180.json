@@ -1,0 +1,967 @@
+{
+  "events": [
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-12",
+      "description": "Présentation de la maison d'édition Les Aurores et de sa ligne éditoriale, qui propose des ouvrages pour comprendre les débats et les grands enjeux contemporains.\n\nLe 12/11/2026 de 18 h 30 à 20 h 30.\nLieu : Librairie Gallimard, 15 boulevard Raspail, 75007 Paris.\nVisuel : photographie d'ambiance sous licence Unsplash, non fournie par l'organisateur.",
+      "end": "2026-11-12",
+      "id": "423d036f-a715-4487-b43e-0e1a52410638",
+      "point": [
+        48.85437,
+        2.32628
+      ],
+      "registration": false,
+      "title": "Lancement des éditions Les Aurores",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-12",
+      "description": "Rencontre avec Nathalie Calvet et l'illustratrice Clara Panetier autour de Zodiaque chinois, un ouvrage illustré comprenant trente planches détachables sur les signes et les éléments de l'astrologie chinoise.\n\nDate : 12/11/2026 ; horaire annoncé : 19 h 30 à 20 h.\nLieu : Librairie Albin Michel, 137 boulevard Raspail, 75006 Paris.\nIllustration d'ambiance générique (pas une affiche officielle), photographie Caleb Woods, licence Unsplash.",
+      "end": "2026-11-12",
+      "id": "40b4d75c-5ea3-4185-9d2b-7f63ba564587",
+      "point": [
+        48.8433835,
+        2.3293856
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Nathalie Calvet et Clara Panetier — Zodiaque chinois",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-12",
+      "description": "Lancement du récit « Tout pour être heureux ? » de Jérôme Adam, écrit avec Marine Lamoureux (éditions Favre), suivi d'une rencontre animée par Marine Lamoureux.\n\nDate : 12/11/2026 ; horaire : 18 h à 21 h 30.\nLieu : Librairie K — Kiléma Le Lieu, 24 avenue de la Porte-de-Clichy, 75017 Paris.\nVisuel : photographie d'ambiance sous licence Unsplash, NON officielle et sans lien avec l'affiche de l'événement.",
+      "end": "2026-11-12",
+      "id": "347c1ec7-8215-4aea-93f5-ee418d124219",
+      "point": [
+        48.895076,
+        2.312644
+      ],
+      "registration": false,
+      "title": "Lancement et dédicace avec Jérôme Adam — Tout pour être heureux ?",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-12",
+      "description": "La librairie Galignani accueille Serge Gleizes et Maxime d'Angeac pour le lancement du livre Orient Express Corinthian, le palace des mers (Albin Michel), consacré au grand voilier et à sa conception.\n\nDate : 12/11/2026 ; horaire : 18 h 30 à 20 h 30.\nLieu : Librairie Galignani, 224 rue de Rivoli, 75001 Paris.\nIllustration : photographie d'ambiance (Caleb Woods, Unsplash), non fournie par l'organisateur.",
+      "end": "2026-11-12",
+      "id": "2f02d8b2-0494-4309-921e-f9b26da550cb",
+      "point": [
+        48.86502,
+        2.32855
+      ],
+      "registration": false,
+      "title": "Lancement du livre Orient Express Corinthian — Serge Gleizes et Maxime d'Angeac",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-12",
+      "description": "Christelle Bakima Poundza présente son essai Aya pour l'exemple : Portrait d'une France aux rêves illimités, paru aux éditions du Seuil. Rencontre suivie d'une dédicace.\n\nLe 12/11/2026 de 19 h à 21 h.\nLieu : Librairie Calypso, 32 rue Gassendi, 75014 Paris.\nVisuel : photographie d'ambiance sous licence Unsplash, non fournie par l'organisateur.",
+      "end": "2026-11-12",
+      "id": "2dbc246a-223a-4d6a-a1b1-dde4fe5e6d87",
+      "point": [
+        48.8343202466303,
+        2.32626631074056
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Christelle Bakima Poundza — Aya pour l'exemple",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-12",
+      "description": "Club de lecture du Colectivo Argentina en Lucha Paris autour du roman « Las aventuras de la China Iron » de Gabriela Cabezón Cámara. Échanges en espagnol, ouverts au public.\n\nDate : 12/11/2026 ; horaire : 19 h à 21 h.\nLieu : SMD Books, 1 rue Nicolas-Roret, 75013 Paris.\nVisuel : photographie d'ambiance sous licence Unsplash, NON officielle et sans lien avec l'affiche de l'événement.",
+      "end": "2026-11-12",
+      "id": "0e8ef4fc-0c8f-46e0-b0c2-510d03f31c89",
+      "point": [
+        48.83617,
+        2.353453
+      ],
+      "registration": false,
+      "title": "Club de lecture en espagnol — Las aventuras de la China Iron",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-12",
+      "description": "Laëtitia Faure présente son premier roman « Possédés », publié aux éditions du Seuil dans la collection XXIe siècle. Seule l'heure de début est communiquée par la librairie.\n\nDate : 12/11/2026 ; horaire : à 19 h 30 (fin non communiquée).\nLieu : L'Îlot Pages, 66 avenue Pierre-Larousse, 92240 Malakoff.\nVisuel : photographie d'ambiance NON officielle, sous licence Unsplash.",
+      "end": "2026-11-12",
+      "id": "0740986d-7532-4019-a98f-27ae05413199",
+      "point": [
+        48.821113,
+        2.304631
+      ],
+      "registration": false,
+      "title": "Rencontre avec Laëtitia Faure — Possédés",
+      "town": "Malakoff",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-11-11",
+      "description": "📚SALON INTERNATIONAL DU LIVRE DE GRENOBLE – ALPES\n\nAuteurs, autrices, maisons d’édition : inscrivez-vous !\n\nVous êtes auteur, autrice ou professionnel de l’édition ?\nVenez présenter vos ouvrages, rencontrer les lecteurs et participer à une journée entièrement consacrée au livre.\n\n👉 Et pour le grand public : venez nombreux !\nUne belle occasion de découvrir de nouveaux auteurs, échanger avec eux, feuilleter leurs livres et repartir avec vos coups de cœur.\n\n📔 Mercredi 11 novembre 2026\n⏰ 10h – 18h\n📍La Midinette\n43 avenue de la Mogne\n38400 Saint-Martin-d’Hères\n\n💶 Entrée libre\n\n⭐️Auteurs, autrices, éditeurs : les inscriptions sont ouvertes.\n\nEmail : contact@salondulivredegrenoble.com\nSite : \nhttps://salondulivredegrenoble.com\n\n📕 Lecteurs, passionnés de littérature et curieux : rendez-vous le 11 novembre !\n\nLe Salon International du Livre de Grenoble – Alpes : un rendez-vous pour ceux qui écrivent, ceux qui éditent et ceux qui aiment lire.",
+      "end": "2026-11-11",
+      "id": "e380c538-2bc7-4ad4-b53e-22b601fb6381",
+      "point": [
+        45.1787,
+        5.76281
+      ],
+      "registration": false,
+      "title": "Salon International du Livre de Grenoble-Alpes",
+      "town": "Saint-Martin-d'Hères",
+      "type": "Salon"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-11",
+      "description": "Hugo Clément présente l'album Forêts : Le Dernier rempart (Dargaud), coécrit avec Vincent Ravalec et illustré par Dominique Mermoux. Discussion, signature et verre amical annoncés. Entrée libre, livre en vente sur place. Réservation proposée : https://www.eventbrite.fr/e/billets-bande-dessinee-hugo-clement-2003654492524.\n\nDate : 11/11/2026, 19 h (heure de fin non communiquée).\nLieu : Librairie de Paris, 7–11 place de Clichy, 75017 Paris.\nIllustration d'ambiance sous licence Unsplash, non officielle et non représentative de l'événement.",
+      "end": "2026-11-11",
+      "id": "e2b70509-7967-4498-ad6b-aad561b01290",
+      "point": [
+        48.883799,
+        2.326878
+      ],
+      "registration": false,
+      "title": "Rencontre BD avec Hugo Clément — Forêts : Le Dernier rempart",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-10",
+      "description": "Didier Meïr Long dédicace « Nos métamorphoses », paru aux éditions La Sirène aux yeux Verts. Seule l'heure de début est communiquée par la librairie.\n\nDate : 10/11/2026 ; horaire : à 18 h (fin non communiquée).\nLieu : Librairie Lamartine, 118 rue de la Pompe, 75016 Paris.\n\nCrédit visuel : Didier Long — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Wikimedia Commons : https://commons.wikimedia.org/wiki/File:Didier_Me%C3%AFr_LONG.jpg. Portrait de l'auteur, non photographie de la séance du 10/11/2026. Aucun recadrage ni modification.",
+      "end": "2026-11-10",
+      "id": "f9b86216-b30f-4e5b-8cdb-f246aac3f493",
+      "point": [
+        48.866649,
+        2.280313
+      ],
+      "registration": false,
+      "title": "Dédicace avec Didier Meïr Long — Nos métamorphoses",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-10",
+      "description": "Douglas Kennedy rencontre les lecteurs à l'occasion de la parution de son roman « L'homme qui n'avait pas assez d'une vie ». Inscription demandée sur l'annonce de la librairie.\n\nDate : 10/11/2026 ; horaire : 19 h à 21 h.\nLieu : Au bonheur des livres, 52 rue des Dames, 75017 Paris.\nVisuel : photographie d'ambiance sous licence Unsplash, NON officielle et sans lien avec l'affiche de l'événement.",
+      "end": "2026-11-10",
+      "id": "f776bbe5-4a98-45aa-9811-95ad788c617b",
+      "point": [
+        48.883883,
+        2.321506
+      ],
+      "registration": false,
+      "title": "Rencontre avec Douglas Kennedy — L'homme qui n'avait pas assez d'une vie",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-10",
+      "description": "Rencontre autour de l'essai de Ludivine Bantigny « On sait pas, on n'a pas essayé : #extremedroite. Une mise au point préventive » (éditions La Meute), consacré à l'analyse historique et politique de l'extrême droite.\n\nDate : 10/11/2026 ; horaire : 19 h à 20 h 30.\nLieu : L'Esprit et la Plume, 47 rue de Clichy, 75009 Paris.\nVisuel : photographie d'ambiance NON officielle, sous licence Unsplash.",
+      "end": "2026-11-10",
+      "id": "c07bb5b9-37c2-492d-a3db-14055cdecef7",
+      "point": [
+        48.8803,
+        2.328828
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Ludivine Bantigny — On sait pas, on n'a pas essayé",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-10",
+      "description": "Rencontre et dédicace avec Tamara Klink autour de Bonjour hiver. Une réservation est proposée via Eventbrite : https://www.eventbrite.fr/e/rencontre-et-dedicace-avec-tamara-klink-tickets-2003618487833\n\nLe 10/11/2026 de 19 h à 21 h.\nLieu : Ici Librairie, 25 boulevard Poissonnière, 75002 Paris.\n\nCrédit visuel : Willemarcel — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Source : https://commons.wikimedia.org/wiki/File:Tamara-Klink.jpg. Photographie prise lors d’un lancement de livre à Salvador le 21 janvier 2022. Portrait documentaire d’archive, ne représentant pas la séance annoncée. Miniature de 500 pixels fournie par Wikimedia ; aucun recadrage ni retouche par Dédicalivres.",
+      "end": "2026-11-10",
+      "id": "b68e69cd-22b5-411d-a198-3e21175fc1fa",
+      "point": [
+        48.8711917,
+        2.3438479
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Tamara Klink — Bonjour hiver",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-10",
+      "description": "Rencontre avec Rafik Chekkat autour de son premier livre La Palestine en procès. Les modalités d'accès ne sont pas précisées par la librairie.\n\nDate : 10/11/2026 ; horaire : 19 h 30 (fin non annoncée).\nLieu : Librairie Le Nouvel Équipage, 104 rue Alexandre-Dumas, 75020 Paris.\nIllustration : photographie d'ambiance (Elin Melaas, Unsplash), non fournie par l'organisateur.",
+      "end": "2026-11-10",
+      "id": "b355720a-46b5-428f-8255-9dc29f361c89",
+      "point": [
+        48.855284,
+        2.39962
+      ],
+      "registration": false,
+      "title": "Rencontre avec Rafik Chekkat — La Palestine en procès",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-10",
+      "description": "La Librairie de Paris accueille Emma Roubertie et Jean Gautier pour une rencontre-dédicace. Le livre présenté n'est pas précisé dans l'annonce.\n\nDate : 10/11/2026 ; horaire annoncé : 19 h.\nLieu : Librairie de Paris, 7–11 place de Clichy, 75017 Paris.\n\nCrédit visuel : L'agenda littéraire de la Librairie de Paris, Place de Clichy — Licence Ouverte 2.0 (https://www.data.gouv.fr/pages/legal/licences/etalab-2.0/). Source : https://openagenda.com/lagenda-litteraire-de-la-librairie-de-paris-place-de-clichy/events/25793154_emma-roubertie-et-jean-gautier. Affiche de la rencontre du 10 novembre 2026 à 19 h, publiée par l’organisateur. Fichier de 1080 pixels diffusé par OpenAgenda ; aucune retouche ni recadrage par Dédicalivres.",
+      "end": "2026-11-10",
+      "id": "a31376fa-bee3-4ac7-8e33-61dde8ed28bf",
+      "point": [
+        48.883799,
+        2.326878
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Emma Roubertie et Jean Gautier",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-10",
+      "description": "Rencontre et dédicace avec Élodie Broussard. Réservation proposée par la librairie : https://www.eventbrite.fr/e/billets-elodie-broussard-2003654448392.\n\nDate : 10/11/2026, 19 h (heure de fin non communiquée).\nLieu : Librairie Le Divan, 203 rue de la Convention, 75015 Paris.\nIllustration d'ambiance sous licence Unsplash, non officielle et non représentative de l'événement.",
+      "end": "2026-11-10",
+      "id": "9911e73f-5a56-4f00-841e-7440a146fbb4",
+      "point": [
+        48.836589,
+        2.298742
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Élodie Broussard",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-10",
+      "description": "Emmanuelle Loyer présente son ouvrage « Françoise Dolto » (Gallimard) à la Librairie Compagnie. Mardi 10 novembre 2026 à 19 h ; heure de fin non communiquée. Librairie Compagnie, 58 rue des Écoles, 75005 Paris. La date, le début à 19 h et le lieu sont confirmés par l'agenda de l'éditeur Gallimard. Tarif et modalités d'accès non précisés. Visuel documentaire : photographie d'Emmanuelle Loyer au Prix Femina 2015, prise par ActuaLitté ; ce n'est pas une photographie de la rencontre annoncée. Licence Creative Commons CC BY-SA 2.0 : https://creativecommons.org/licenses/by-sa/2.0/ ; source : https://commons.wikimedia.org/wiki/File:Emmanuelle_Loyer_Prix_Femina_2015_-_22765243182.jpg ; image non modifiée.",
+      "end": "2026-11-10",
+      "id": "9382e8b8-ec9e-4dc6-bd32-c9aabe964722",
+      "point": [
+        48.850092,
+        2.343529
+      ],
+      "registration": false,
+      "title": "Rencontre avec Emmanuelle Loyer — Françoise Dolto",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-10",
+      "description": "La Librairie de l’Institut accueille Laurent Petitgirard, Pascal Ory et Bertrand Dermoncourt pour une rencontre autour des écrits de Vladimir Jankélévitch consacrés à la musique, réunis dans « La musique ou le mystère de l’instant » (collection Bouquins). Discussion annoncée avec les trois intervenants.\\n\\nMardi 10 novembre 2026, de 18 h à 19 h 30. Librairie de l’Institut, 23 quai de Conti, 75006 Paris. Inscription proposée par la librairie : https://www.eventbrite.fr/e/billets-la-musique-ou-le-mystere-de-linstant-de-vladimir-jankelevitch-2004059100718\\n\\nVisuel : portrait documentaire de Pascal Ory pris en 2014, l’un des trois intervenants, et non photographie de cette rencontre. © Julien Morvan, licence Creative Commons CC BY-SA 4.0 : https://creativecommons.org/licenses/by-sa/4.0/ ; source : https://commons.wikimedia.org/wiki/File:Pascal_Ory_2014.jpg. Photographie non modifiée.",
+      "end": "2026-11-10",
+      "id": "9236187a-c92e-4406-ae90-9eda15e5f3d5",
+      "point": [
+        48.85729,
+        2.337355
+      ],
+      "registration": false,
+      "title": "Rencontre autour de Vladimir Jankélévitch — Pascal Ory, Laurent Petitgirard et Bertrand Dermoncourt",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-10",
+      "description": "François Sureau présente son nouveau roman L'Heure française (Gallimard) dans le cadre des Idylles de L'Écume. L'échange animé par Marine B.D. débute à 19 h et précède une séance de dédicaces.\n\nDate : 10/11/2026 ; horaire : 19 h (fin non annoncée).\nLieu : Librairie L'Écume des Pages, 174 boulevard Saint-Germain, 75006 Paris.\n\nCrédit visuel : Francesca Montovani (crédit de la source), Les Champs Libres / Rennes Métropole — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Source : https://www.leschampslibres.fr/le-mag/f-sureau-academicien-et-ecrivain-dans-un-monde-traverse-de-conflits-il-est-non-seulement-possible-mais-essentiel-dexercer-sa-liberte. Portrait documentaire de François Sureau publié en 2024, distinct de la séance annoncée ; fichier non retouché, non recadré par Dédicalivres.",
+      "end": "2026-11-10",
+      "id": "751881f1-ac07-494a-a944-c24f8c757de6",
+      "point": [
+        48.85419,
+        2.33234
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec François Sureau — L'Heure française",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-10",
+      "description": "Javier Santiso présente Toro Bravo en présence de Camille Pech de Laclause. L'ouvrage est un monologue animal inspiré notamment par Simone Weil.\n\nDate : 10/11/2026 ; horaire annoncé : 19 h.\nLieu : Librairie Gallimard, 15 boulevard Raspail, 75007 Paris.\nIllustration d'ambiance générique (pas une affiche officielle), photographie Caleb Woods, licence Unsplash.",
+      "end": "2026-11-10",
+      "id": "4c9aa6d1-7564-41f9-87a9-484e474c7b78",
+      "point": [
+        48.85437,
+        2.32628
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Javier Santiso — Toro Bravo",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-10",
+      "description": "Rencontre autour de l'ouvrage Armer la non-violence de Nathalie Achard. L'autrice y interroge la place de la non-violence dans les mouvements sociaux et les stratégies de mobilisation.\n\nDate : 10/11/2026 ; horaire : 19 h (fin non annoncée).\nLieu : Librairie Le Delta, 1 rue Cassette, 75006 Paris.\nIllustration : photographie d'ambiance (Elin Melaas, Unsplash), non fournie par l'organisateur.",
+      "end": "2026-11-10",
+      "id": "2373a077-a04e-48be-ac77-8118454fed3b",
+      "point": [
+        48.8509255,
+        2.3308125
+      ],
+      "registration": false,
+      "title": "Rencontre avec Nathalie Achard — Armer la non-violence",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-10",
+      "description": "Les autrices Flora Baumlin et Marie Gariazzo présentent leur essai « Libérées, délivrées ? Le féminisme à l'épreuve du quotidien » (éditions de l'Aube). Échange avec le public suivi d'une dédicace.\n\nDate : 10/11/2026 ; horaire : 19 h à 20 h 30.\nLieu : Les Guetteurs de Vent, 108 avenue Parmentier, 75011 Paris.\nVisuel : photographie d'ambiance NON officielle, sous licence Unsplash.",
+      "end": "2026-11-10",
+      "id": "2105c82f-c011-493f-b693-72c3a96e5e62",
+      "point": [
+        48.867069,
+        2.373389
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Flora Baumlin et Marie Gariazzo — Libérées, délivrées ?",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-09",
+      "description": "Rencontre et dédicace fantasy de l'Avent avec Victor Dixen autour de « Le Maître de Noël », le 09/11/2026 de 17 h à 19 h. Librairie indépendante Le Grand Cercle, centre commercial Art de Vivre, 1 rue du Bas Noyer, 95610 Éragny. Source : programme visuel « Événements du mois — Novembre » de la librairie transmis par l'utilisateur le 30/10/2026. Horaires et présence annoncés sur l'affiche ; pas de confirmation individuelle indépendante ni de prix précisé. Localisation GPS indicative de la librairie.\n\nCrédit visuel : MIB-AJ — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source : https://commons.wikimedia.org/wiki/File:Victor_Dixen_(2024).jpg. Portrait de Victor Dixen photographié en 2024 ; photographie d'archive, différente de la séance du 09/11/2026. Aucun recadrage ni modification du fichier source.",
+      "end": "2026-11-09",
+      "id": "f5a1cfa3-a553-46c8-82ec-4278991b4923",
+      "point": [
+        49.0322632,
+        2.1015867
+      ],
+      "registration": false,
+      "title": "Dédicace de Victor Dixen — Le Grand Cercle",
+      "town": "Éragny-sur-Oise",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-09",
+      "description": "Rencontre autour des parutions Money ! / Études !, Points de rupture et Poser problème, avec Françoise Bloch, Adeline Rosenstein, Olivier Neveux et Olivier Saccomano (éditions Théâtrales). Date et heure affichées : 09/11/2026 à 19 h 30. Lieu annoncé : Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris. Horaire de fin et modalités d'inscription non confirmés sauf indication contraire.",
+      "end": "2026-11-09",
+      "id": "ba03a197-c6d7-424a-a486-221149fac501",
+      "point": [
+        48.8742788,
+        2.3896709
+      ],
+      "registration": false,
+      "title": "Rencontre autour des éditions Théâtrales — Françoise Bloch, Adeline Rosenstein, Olivier Neveux et Olivier Saccomano",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-09",
+      "description": "Rencontre et dédicace avec le photoreporter Patrick Chauvel autour de son livre Éclats de guerre (Calmann-Lévy). Réservation proposée par l'organisateur via Eventbrite : https://www.eventbrite.fr/e/rencontre-et-dedicace-avec-patrick-chauvel-tickets-2003618486830\n\nLe 09/11/2026 de 19 h à 21 h.\nLieu : Ici Librairie, 25 boulevard Poissonnière, 75002 Paris.\n\nCrédit image : Ji-Elle — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Page de description : https://commons.wikimedia.org/wiki/File:Patrick_Chauvel-Salon_du_livre_en_Bretagne_2012.jpg. Portrait de Patrick Chauvel au Salon du livre en Bretagne en 2012, non photographie de l'événement parisien de 2026. Image source non modifiée.",
+      "end": "2026-11-09",
+      "id": "ad1d981e-85d0-4cff-b928-2b9f6b69024b",
+      "point": [
+        48.8711917,
+        2.3438479
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Patrick Chauvel — Éclats de guerre",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-09",
+      "description": "Anne Lehoërff présente son essai Les Celtes : Histoire d'une civilisation (Tallandier). Discussion et signature annoncées ; entrée libre, livre en vente sur place. Réservation proposée par la librairie : https://www.eventbrite.fr/e/billets-anne-lehoerff-2003654036159.\n\nDate : 09/11/2026, début à 19 h ; heure de fin non communiquée.\nLieu : Librairie Compagnie, 58 rue des Écoles, 75005 Paris.\nIllustration d'ambiance sous licence Unsplash, non officielle et non représentative de l'événement.",
+      "end": "2026-11-09",
+      "id": "6d2abc18-5791-4ed8-876b-28b749b2bc6f",
+      "point": [
+        48.8501,
+        2.34357
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Anne Lehoërff — Les Celtes",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-09",
+      "description": "Saverio Ansaldi et Giorgio Passerone présentent « Leopardi, un intempestif » (éditions Kimé), lors d'une rencontre consacrée à la pensée philosophique de Giacomo Leopardi.\n\nDate : 09/11/2026 ; horaire : 19 h à 20 h 30.\nLieu : La Libreria, 89 rue du Faubourg-Poissonnière, 75009 Paris.\nVisuel : photographie d'ambiance NON officielle, sous licence Unsplash.",
+      "end": "2026-11-09",
+      "id": "2e68dffe-b390-47ec-884a-b08c47da367f",
+      "point": [
+        48.876771,
+        2.348633
+      ],
+      "registration": false,
+      "title": "Rencontre avec Saverio Ansaldi et Giorgio Passerone — Leopardi, un intempestif",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-08",
+      "description": "Rencontres littéraires de 7 à 77 ans, dimanche 8 novembre 2026 de 10h à 18h. Le Prisme, 2 allée du Théâtre, quartier des Sept Mares, 78990 Élancourt. Présidence de Pierre Meige. Rencontres, échanges, conférences, démonstrations de reliure et espace jeunesse. Salon organisé par les Amis du Passé d'Élancourt, avec la librairie Le Pavé dans la Mare. Source : affiche transmise à Dédicalivres le 30 octobre 2026 et agenda officiel municipal.",
+      "end": "2026-11-08",
+      "id": "f4e39693-b4e8-44a3-bc68-50de71735cd8",
+      "point": [
+        48.76681,
+        1.94813
+      ],
+      "registration": false,
+      "title": "Salon du livre d'Élancourt 2026",
+      "town": "Élancourt",
+      "type": "Salon"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-08",
+      "description": "5e édition du Salon du livre normand, dimanche 8 novembre 2026, de 10h à 12h et de 14h à 18h. Centre culturel Le Casino, avenue Numa Servin, 76240 Bonsecours. Invitée d'honneur : Annie Pétrel-Mathieu, autrice de mangas, de romans et de livres pour enfants. Atelier dessin manga de 15h à 16h30 pour les 7-10 ans. Salon organisé par la Ville de Bonsecours, entrée gratuite. Source : affiche transmise à Dédicalivres le 30 octobre 2026 et règlement officiel municipal.",
+      "end": "2026-11-08",
+      "id": "e22800cd-fcb1-4a7f-b25d-9632f32907f2",
+      "point": [
+        49.423097,
+        1.121076
+      ],
+      "registration": false,
+      "title": "Salon du livre normand de Bonsecours 2026",
+      "town": "Bonsecours",
+      "type": "Salon"
+    },
+    {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-11-08",
+      "description": "L’association Arts, Culture et Loisirs (AACL) organise la 26e Foire aux livres, disques musicaux et jeux de société le dimanche 8 novembre 2026, de 9 h 30 à 17 h, à l’espace Joseph-Pessard, 1 square de l’Europe, 49250 La Ménitré. Entrée libre. Environ trente exposants particuliers proposeront livres neufs ou d’occasion, disques et jeux de société. Huit auteurs et autrices sont annoncés, avec rencontres, ventes de livres et dédicaces. Parmi les noms cités dans un article de presse locale : Margot Bezy, Marie Ardhuin, Frédérique Maître, René Perrisseau, Isabelle Piquelin, Jean-François Carrés et Jean-Luc Néau. Cette liste est partielle et reste susceptible d’être complétée par l’organisateur.",
+      "end": "2026-11-08",
+      "id": "776b2744-b2f1-4deb-9d13-a90d06124013",
+      "point": [
+        47.402276,
+        -0.271243
+      ],
+      "registration": false,
+      "title": "26e Foire aux livres, disques musicaux et jeux de société — La Ménitré",
+      "town": "La Ménitré",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-08",
+      "description": "Le 30ᵉ Salon du livre de Plestin-les-Grèves se tiendra le dimanche 8 novembre 2026, de 10 h à 18 h, à l'espace culturel An Dour Meur, dans les Côtes-d'Armor.\n\nOrganisé par l'association Dañs Treger, ce rendez-vous littéraire réunira une cinquantaine d'auteurs et d'exposants, invitant les visiteurs à découvrir des ouvrages, à échanger avec leurs auteurs et à partager leur passion de la lecture.\n\nCette édition proposera également plusieurs conférences, notamment avec François de Beaulieu, autour de la place de la lande dans la culture bretonne, ainsi qu'avec Frédéric Veny et Stéphane Druais, qui présenteront la géologie du Yaudet.\n\nDes animations consacrées aux métiers du livre viendront enrichir cette journée, avec notamment la présence de Sylvie Tarralle, relieuse d'art, qui fera découvrir son savoir-faire autour de la restauration des ouvrages.\n\nUn rendez-vous culturel et convivial, ouvert à tous les amoureux des livres, mettant à l'honneur la littérature, le patrimoine et la culture bretonne.\n\n",
+      "end": "2026-11-08",
+      "id": "485aa840-7256-42c1-8353-92a58df20877",
+      "point": [
+        48.6508,
+        -3.6197
+      ],
+      "registration": false,
+      "title": "30e Salon du livre",
+      "town": "Plestin-les-Grèves",
+      "type": "Salon"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-11-07",
+      "description": "Une journée pour la littérature qui ose\nChaque année, Oasis Littéraire réunit le temps d'une journée les autrices et auteurs autoédités, les petites maisons d'édition indépendantes et les artistes qui font vivre une littérature libre et foisonnante. Rencontres, dédicaces, échanges : le salon est un lieu où les lecteurs croisent celles et ceux qui écrivent, illustrent et publient en dehors des grandes maisons d'éditions.\n\nQue vous soyez curieux, grand lecteur ou simplement de passage, venez découvrir des univers que vous ne trouverez nulle part ailleurs.\n\n\nLe salon en quelques mots\nUn rendez-vous pour l’édition indépendante\n\nChaque année, Oasis Littéraire réunit le temps d'une journée celles et ceux qui font vivre la littérature indépendante :\n• Auteur.es autoédité·es ;\n• Illustrateurs et illustratrices ;\n• Collectifs littéraires ;\n• maisons d’édition indépendantes ou hybrides.\n\nCe salon invite les amoureux des livres à explorer des univers variés, à rencontrer celles et ceux qui les imaginent, et à découvrir des ouvrages singuliers, souvent loin des circuits habituels.\nÀ la Salle de l’Oustal, à Escalquens, le salon crée un moment simple et direct entre les créateurs et leurs lecteurs. On y vient pour découvrir des univers, discuter avec les exposants, feuilleter, choisir, repartir avec des livres que l'on ne croise pas toujours en librairie.\n\n\n\n\nInformations pratiques\n\n\n\n\nHoraires : de 10h00 à 18h00​\n\n\n\nLieu : Salle de l'Oustal, Escalquens (31750)​\n\n\n\nEntrée : gratuite​\n\n\nEn famille : les enfants sont les bienvenus\n\n\nAnimaux : non admis, sauf les chiens guides\n\nPour les visiteurs \nVenez rencontrer des auteurs, autrices, illustrateurs et éditeurs indépendants. Que vous soyez lecteur passionné, flâneur de librairie ou curieux des voix nouvelles, le salon est l'occasion de pousser la porte d'un univers littéraire foisonnant. Au fil des stands, vous pourrez échanger avec celles et ceux qui écrivent, illustrent et éditent autrement, découvrir des univers singuliers, feuilleter des ouvrages choisis avec soin et repartir avec des livres trouvés au détour d’une conversation\n\nPour les exposants (préinscription)\nPrésentez votre travail au public et aux autres acteurs de l’édition indépendante.\n\nLe salon offre aux créateurs de l'édition indépendante un espace privilégié pour rencontrer leur public, vendre leurs ouvrages et échanger avec d'autres acteurs du milieu. En rejoignant Oasis Littéraire, vous présentez vos publications dans un cadre à taille humaine, pensé pour favoriser les échanges de qualité, les découvertes éditoriales et les rencontres entre professionnels engagés dans une autre manière de faire vivre le livre.",
+      "end": "2026-11-07",
+      "id": "e319b179-8986-4543-9ace-215839fbe46e",
+      "point": [
+        43.5201,
+        1.5528
+      ],
+      "registration": false,
+      "title": "Oasis Littéraire - Salon de la culture littéraire indépendante",
+      "town": "Escalquens",
+      "type": "Salon"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-07",
+      "description": "Samedi 7 novembre 2026 de 17 h 30 à 19 h 30, séance de dédicace avec Marine Le Breton autour de « Cartes marines Outre-mer : poésie du littoral de la France d'outre-mer » (Éditions E/P/A), à la librairie Les Nouveautés, 45 bis rue du Faubourg-du-Temple, 75010 Paris. Après « Cartes marines : poésie du littoral français en 130 cartes », l'autrice présente ses nouvelles cartographies dessinées à la main des territoires ultramarins. Modalités de réservation et tarif d'accès à confirmer.",
+      "end": "2026-11-07",
+      "id": "dc47dbec-d0b2-4494-89f4-90b66a4fadee",
+      "point": [
+        48.869458,
+        2.369158
+      ],
+      "registration": false,
+      "title": "Dédicace avec Marine Le Breton — Cartes marines Outre-mer",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-07",
+      "description": "5e Salon du livre policier de Douarnenez, organisé par le collectif L’Assassin Habite Dans Le 29 (LAHDL29), avec la Maison de la Presse et Douarnenez Commerces. Rendez-vous samedi 7 et dimanche 8 novembre 2026, de 10 h à 18 h, à la salle des fêtes, 10 rue Eugène-Kérivel, 29100 Douarnenez. Entrée gratuite. Rencontres avec des auteurs et autrices de romans policiers, polars bretons, thrillers et autres littératures de l’imaginaire, avec dédicaces et échanges.\n\nAuteurs présents les deux jours (samedi et dimanche) : Hervé Cozic, Youenn Kergoat, François Lange, Gilles Le Mené, Françoise Le Mer, Bruno L’Her, Renaud Marhic, Pierre Martin, Jean-François Masson, Fleur Meuron, Patrick Moor, Pierre-Yves Nédélec, Pierre Pouchairet, Frédéric Sarboni Sanchez, Hervé Torchet, Yann Ber Kemener.\n\nAuteurs annoncés le samedi seulement : Hélène Du Gouezou, Laurence Dumur-Droux, Yannick Gloaguen, Marie Murski, Vincent Puymoyen, Laurence Tonnel, Jean Pencalet.\n\nAuteurs annoncés le dimanche seulement : Jean-Michel Arnaud, Jean Autret, Neff.\n\nListe annoncée le 19 octobre 2026 par l’organisateur LAHDL29 ; les présences restent susceptibles d’évoluer.",
+      "end": "2026-11-08",
+      "id": "cd7a5343-e7a5-4119-bb5e-b33dfbe4d925",
+      "point": [
+        48.0793,
+        -4.3243
+      ],
+      "registration": false,
+      "title": "5e Salon du livre policier de Douarnenez",
+      "town": "Douarnenez",
+      "type": "Salon"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-07",
+      "description": "12e édition de la Y/CON, convention des homo-fictions, les samedi 7 et dimanche 8 novembre 2026, de 9 h 30 à 18 h, Paris Montreuil Expo, 128 rue de Paris, 93100 Montreuil. Romans, BD, mangas et œuvres de fiction queer, rencontres d'auteurs, interviews, dédicaces, tables rondes et stands d'édition. Payant : billets nominatifs et contrôle d'identité, interdit aux moins de 14 ans (conditions d'accès spécifiques pour les mineurs de 14 à 17 ans). En vente sur place sous réserve de disponibilité : samedi 20 €, dimanche 18 €. Source : y-con-france.com (horaires et billetterie). Point carte du même centre d'exposition que le SLPJ.\n\nDédicaces sur le stand Spark Publishing : retrouvez Thomas Andrew et Sebastian Bernadotte, coauteurs du roman « Le mystère du mangeur d’âmes » (Les Mystères fantastiques de Paris), au stand n° 10, allée du Panjecteur. Leur présence est annoncée les 7 et 8 novembre 2026. Les visuels communiqués mentionnent des créneaux de 11 h à 12 h et de 14 h à 15 h pour l’un des auteurs ; les jours et l’attribution précise de ces créneaux restent à confirmer.",
+      "end": "2026-11-08",
+      "id": "c940fddc-2605-4591-9839-39efa9599918",
+      "point": [
+        48.856422,
+        2.425843
+      ],
+      "registration": false,
+      "title": "Y/CON 12 — Salon des homo-fictions",
+      "town": "Montreuil",
+      "type": "Salon"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-11-07",
+      "description": "Cinquième salon du polar « Noires Sœurs », samedi 7 novembre 2026, de 10 h à 12 h 30 puis de 14 h à 18 h, à la salle des sports, place Kensington, 62153 Souchez. Entrée gratuite. Vingt-quatre auteurs de romans noirs, polars, thrillers, BD et jeunesse annoncés, dont Jess Kaan, Céline Bréant, Audrey Brière et Yomgui Dumont (parrain). Une ancienne liste d’annuaire indiquait le 8 novembre, mais l’agenda de la communauté d’agglomération et plusieurs éditeurs confirment le samedi 7 novembre.",
+      "end": "2026-11-07",
+      "id": "c686d2bd-5b95-4d8c-b028-06ce5b073587",
+      "point": [
+        50.39094,
+        2.741048
+      ],
+      "registration": false,
+      "title": "Salon du polar « Noires Sœurs » — Souchez",
+      "town": "Souchez",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-07",
+      "description": "Retrouvez Louis Gildas, auteur aux Éditions du Palémon, pour une séance de dédicace le samedi 7 novembre, de 9h à 12h30, à l’Espace Culturel E.Leclerc Scaër.\n\nUne belle occasion de rencontrer l’auteur et de faire dédicacer vos ouvrages !",
+      "end": "2026-11-07",
+      "id": "c65f27f2-7d36-4b31-9466-f3457fd2fae0",
+      "point": [
+        48.0268,
+        -3.7267
+      ],
+      "registration": false,
+      "title": "Dédicace Louis Gildas - Espace Culturel E.Leclerc Scaër",
+      "town": "Scaër",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-11-07",
+      "description": "Coucou les amateurs de viande saignante! \nEncore une fois, votre P'tite Boutique vous propose une rencontre auteur hautement qualitative.\nCe samedi 7 novembre dès 14h, vous pourrez échanger avec Christelle Colpaert Soufflet , autrice fort appréciée par ici dont vous avez forcément entendu parler si vous trainez régulièrement à la boutique.\nFun fact: elle est la première autrice à s'être prêtée au jeu de la dédicace quand la boutique a ouvert. C'est donc avec un plaisir non dissimulé qu'elle revient discuter avec ses lecteurs (promis Christelle Colpaert Soufflet , je libère ta famille après la dédicace...)\nUne occasion idéale de compléter votre collection ou découvrir certaines des meilleures ventes du magasin (je lirai MonsterCon, un jour. Si si!!)",
+      "end": "2026-11-07",
+      "id": "b34a2490-1e89-4a15-8cef-d6d8752c4c61",
+      "point": [
+        50.379896,
+        3.094897
+      ],
+      "registration": false,
+      "title": "Rencontre/dédicace Chris C.S",
+      "town": "Douai",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-11-07",
+      "description": "Samedi 7 novembre 2026, de 10 h à 18 h, l’Hôtel de Ville de Clermont (Oise) accueille « Les Merveilles du Livre 2026 », sur le thème de la Joie de la Diversité. Au programme : rencontres et dédicaces, lectures, expositions, danses et ateliers, restauration et tombola au profit de l’église Saint-Samson. Entrée gratuite. Annonce publiée par la Ville de Clermont le 16 octobre 2026.",
+      "end": "2026-11-07",
+      "id": "a8e2a5f6-b1cf-4fb0-9f55-cdc326f64ada",
+      "point": [
+        49.3780921,
+        2.4141907
+      ],
+      "registration": false,
+      "title": "Les Merveilles du Livre",
+      "town": "Clermont",
+      "type": "Salon"
+    },
+    {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-11-07",
+      "description": "Le jeune auteur écrivain et essayiste de l'Yonne, Cédric Leroux, sera en séance de dédicace ce samedi 7 novembre au Cultura d'Auxerre (89).\n\nIl vous y présentera son roman saga de science-fiction-fantasy : Les Portes Cristallines au-delà des Monts. Trois tomes sont publiés sur cinq, donc le dernier tome 3 en février 2026. Il présentera également un essai qui développe plusieurs sciences autour des mécaniques de notre vie et de nos sentiments en tant qu'essayiste.\n\nIl sera ravi de vous rencontrer et de partager avec vous lors de cette séance.\n\nBien à vous !",
+      "end": "2026-11-07",
+      "id": "a5988d56-85e0-4ccf-af66-92b22b314190",
+      "point": [
+        47.7939,
+        3.5821
+      ],
+      "registration": false,
+      "title": "Séance de dédicace au Cultura d'Auxerre",
+      "town": "Auxerre",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-07",
+      "description": "Samedi 7 novembre 2026, de 14 h à 18 h : rencontre et dédicaces avec Alain Decker autour de son roman « Les Fantômes de San Diego » (Plon, 2026). Un débat est annoncé à 14 h. Lieu : Espace culturel E.Leclerc, centre commercial de la Mare aux Daims, avenue de la Mare aux Daims, ZAC du Madrillet, 76800 Saint-Étienne-du-Rouvray (Seine-Maritime). Téléphone du magasin : 02 35 64 36 49. Accès et tarif non précisés sur l’affiche. Géolocalisation au bâtiment du centre commercial, sans précision de l’entrée de la librairie.",
+      "end": "2026-11-07",
+      "id": "9633c565-ef43-4259-9d3d-d5bceb16ce4a",
+      "point": [
+        49.3866,
+        1.07504
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Alain Decker — Les Fantômes de San Diego",
+      "town": "Saint-Étienne-du-Rouvray",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-07",
+      "description": "Samedi 7 novembre 2026, à la médiathèque de La Bouëxière : atelier « Le pays des rêves » avec l’autrice-illustratrice Rosalinde Bonnet, de 10 h 30 à 11 h 30, sur inscription et à partir de 4 ans, suivi d’une vente-dédicace de 11 h 30 à 12 h 30. Organisé dans le cadre des Rencontres Auteurs et Illustrateurs du réseau des médiathèques de Liffré-Cormier Communauté. Réservation de l’atelier auprès de la médiathèque : 02 99 62 67 43. Source : programme officiel 2026 du réseau.",
+      "end": "2026-11-07",
+      "id": "8ce07ec0-9746-4df3-997b-67242ea45bf6",
+      "point": [
+        48.18475,
+        -1.439743
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Rosalinde Bonnet — La Bouëxière",
+      "town": "La Bouëxière",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-07",
+      "description": "Samedi 7 novembre 2026 à 11 h, dédicace et atelier de dessin sur vitrine avec François Goupil autour de son album jeunesse « Artémis et les 10 royaumes » (Sarbacane) à la librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris. Atelier accessible dès 4 ans, inscription en librairie, par téléphone ou courriel. La fiche détaillée du réseau Librest confirme cette boutique précise.",
+      "end": "2026-11-07",
+      "id": "6b610697-d5c5-48ed-9e59-d1e3012b8183",
+      "point": [
+        48.8742788,
+        2.3896709
+      ],
+      "registration": false,
+      "title": "Dédicace et atelier avec François Goupil — Artémis et les 10 royaumes",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Wallonie",
+      "country": "BE",
+      "date": "2026-11-07",
+      "description": "Rencontre avec six auteurs dinantais et apparentés : présentation des livres, séances de questions-réponses et dédicaces.\nBibliothèque communale de Dinant\n3e étage, rue Léopold 3, 5500 Dinant\n\nGratuit, mais réservation obligatoire\n\nRéservation : bibliotheque.communale@dinant.be · 082 40 48 55\n",
+      "end": "2026-11-07",
+      "id": "014fc00b-4de0-4d93-b5ec-7f54cde63993",
+      "point": [
+        50.2591813,
+        4.9130588
+      ],
+      "registration": false,
+      "title": "Salon des auteurs Dinantais",
+      "town": "Dinant",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-06",
+      "description": "Rencontre tout public avec l’autrice-illustratrice Rosalinde Bonnet à la médiathèque de Liffré, de 18 h 30 à 19 h 30, suivie d’une vente-dédicace de 19 h 30 à 20 h 30. Organisé dans le cadre des Rencontres Auteurs et Illustrateurs du réseau des médiathèques de Liffré-Cormier Communauté.",
+      "end": "2026-11-06",
+      "id": "f39a345b-7840-4e32-b0b0-e14c3f638fd5",
+      "point": [
+        48.212197,
+        -1.506491
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Rosalinde Bonnet — Liffré",
+      "town": "Liffré",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-06",
+      "description": "Cinquième salon du livre féministe « Délivrées ! », du vendredi 6 au dimanche 8 novembre 2026, de 12 h à 19 h, à la Halle des Blancs-Manteaux, 48 rue Vieille-du-Temple, 75004 Paris. Trois journées de rencontres d'autrices et auteurs, réflexions et échanges, projections, expositions et dédicaces autour des droits des femmes et du féminisme. Entrée gratuite.",
+      "end": "2026-11-08",
+      "id": "dc57786f-19c9-4feb-856b-5dc9b42d4a4d",
+      "point": [
+        48.85813,
+        2.3586
+      ],
+      "registration": false,
+      "title": "5e Salon du livre féministe « Délivrées ! »",
+      "town": "Paris",
+      "type": "Salon"
+    },
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-11-06",
+      "description": "Vendredi 6 novembre 2026 à 20 h, rencontre avec l’historien et écrivain Hervé Mazurel autour de son ouvrage « Rimbaud, l’odyssée silencieuse. L’histoire à la nuit tombée » (Seuil), à la librairie Le Livre, 24 place du Grand Marché, 37000 Tours. Date, heure, auteur, ouvrage et adresse annoncés directement dans les actualités de la librairie. Conditions d’accès et éventuelles réservations non précisées.",
+      "end": "2026-11-06",
+      "id": "c069b305-57b2-4f26-a3a2-04407a11e2ea",
+      "point": [
+        47.393514,
+        0.680742
+      ],
+      "registration": false,
+      "title": "Rencontre avec Hervé Mazurel — Rimbaud, l’odyssée silencieuse",
+      "town": "Tours",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-11-06",
+      "description": "L'auteur ondrais Jean-Michel Brunel nous invite à découvrir son roman historique, \"Il faut sauver Bayonne\". A travers, une intrigue mêlant aventure, histoire et fiction, il nous transporte au XVIIe siècle et fait revivre Bayonne et ses environs à l'époque du Roi-Soleil.\n\nUne soirée pour découvrir l'univers de son roman et échanger avec l'auteur, suivie d'une séance de dédicaces.\n\nAccès libre. Adultes.",
+      "end": "2026-11-06",
+      "id": "b0f916ad-e5f9-493b-80e9-7f05e7e7d55c",
+      "point": [
+        43.5624,
+        -1.4581
+      ],
+      "registration": false,
+      "title": "Présentation du livre \"Il faut sauver Bayonne \"",
+      "town": "Ondres",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-06",
+      "description": "Vendredi 6 novembre 2026 à 19 h, rencontre en librairie avec Erik Orsenna autour de son ouvrage « Les Derniers Rois de la République » (Robert Laffont, paru le 5 novembre 2026), à La Petite Lumière, 14 rue Boulard, 75014 Paris. L'essai revient sur les six présidents de la République côtoyés par l'auteur. La rencontre est annoncée par Paris Librairies (référence 207348) et par l'agenda culturel Oazis. La possibilité de dédicace et les modalités d'inscription n'ont pas été confirmées.",
+      "end": "2026-11-06",
+      "id": "849a1c29-46f3-425c-8d05-60b93670adc5",
+      "point": [
+        48.8343383,
+        2.3291606
+      ],
+      "registration": false,
+      "title": "Rencontre avec Erik Orsenna — Les Derniers Rois de la République",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-11-06",
+      "description": "La 44e Foire du livre de Brive se tiendra du 6 au 8 novembre 2026 sous la présidence de l’autrice et Académicienne française Dominique Bona.\n\nLa littérature sera à l’honneur dans une halle Brassens reconfigurée. Elle sera augmentée de 1 000 m2, gage de confort et plaisir retrouvés des visiteurs. La BD et la littérature jeunesse/ado seront déployées comme l’an dernier à proximité de l’espace des 3 Provinces.\n\nGrand rendez-vous de la vie littéraire en France, la Foire du livre de Brive se déroule à quelques jours de la proclamation des grands Prix d’automne. Chaque année, la manifestation reçoit 500 auteurs et autrices, illustrateurs et illustratrices et propose des dédicaces ainsi qu’un programme riche de rencontres, conférences et lectures.\n\nLa Foire du livre de Brive est organisée par la Ville de Brive avec le concours de libraires partenaires, l’accompagnement de fidèles partenaires privés, le soutien du Centre national du livre (Ministère de la Culture et de la Communication), de la Région Nouvelle Aquitaine, du Département de la Corrèze et de nombreux médias.",
+      "end": "2026-11-08",
+      "id": "83270534-e551-4562-8805-f10240a6007c",
+      "point": [
+        45.1627097,
+        1.5343164
+      ],
+      "registration": false,
+      "title": "44 eme foire du livre de Brive",
+      "town": "Brive-la-Gaillarde",
+      "type": "Salon"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-06",
+      "description": "Vendredi 6 novembre 2026 à 19 h, rencontre avec Selim Derkaoui autour de son ouvrage « L’Arabe du samedi soir » (Seuil), à la librairie El Ghorba mon amour, 148 boulevard des Provinces-Françaises, 92000 Nanterre. Rencontre annoncée par l’Agenda militant indépendant et reprise dans le programme culturel local Oazis. Conditions d’accès et inscription non précisées.",
+      "end": "2026-11-06",
+      "id": "794dcc56-7323-4ff5-b5aa-9044948cf97a",
+      "point": [
+        48.900065,
+        2.214433
+      ],
+      "registration": false,
+      "title": "Rencontre avec Selim Derkaoui — L’Arabe du samedi soir",
+      "town": "Nanterre",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-06",
+      "description": "Vendredi 6 novembre 2026 de 19 h à 21 h, rencontre et dédicace avec Chedli Ben Hassine autour de « No exit for white men » (éditions Goutte d'Or) à Ici Librairie, 25 boulevard Poissonnière, 75002 Paris. Événement présenté au calendrier de la librairie.",
+      "end": "2026-11-06",
+      "id": "713c149e-4bab-4bc8-b8a6-0364be75d82e",
+      "point": [
+        48.8711917,
+        2.3438479
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Chedli Ben Hassine — No exit for white men",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-06",
+      "description": "Rencontre avec Sylvain Prudhomme autour de son roman De l'autre côté du lac (éditions de Minuit). Date et heure affichées : 06/11/2026 à 19 h 30. Lieu annoncé : Librairie Atout Livre, 203 bis avenue Daumesnil, 75012 Paris. Horaire de fin et modalités d'inscription non confirmés sauf indication contraire.",
+      "end": "2026-11-06",
+      "id": "6d4af94c-3513-4c86-84f9-197e8b1a7579",
+      "point": [
+        48.838987,
+        2.397827
+      ],
+      "registration": false,
+      "title": "Rencontre avec Sylvain Prudhomme — De l’autre côté du lac",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Provence-Alpes-Côte d'Azur",
+      "country": "FR",
+      "date": "2026-11-06",
+      "description": "Vendredi 6 novembre 2026 à 19 h, rencontre publique avec Pierre Rosanvallon autour de « La Tyrannie du présent » (Seuil), organisée par l’association Coudes à Coudes à La Cômerie, 174 rue Breteuil, 13006 Marseille. Le programme est annoncé par l’Institut régional du travail de Marseille sur son compte institutionnel. Modalités de réservation et gratuité non précisées.",
+      "end": "2026-11-06",
+      "id": "63b5a8c3-9957-450b-bdc2-bdb0bcfcdc99",
+      "point": [
+        43.286407,
+        5.377326
+      ],
+      "registration": false,
+      "title": "Rencontre avec Pierre Rosanvallon — La Tyrannie du présent",
+      "town": "Marseille",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-06",
+      "description": "Rencontre avec Jean Mattern, ouvrage non détaillé dans le PDF. Date : 06/11/2026, début annoncé à 19 h 00. Lieu : Librairie Compagnie, 58 rue des Écoles, 75005 Paris. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-06",
+      "id": "54368463-4cae-4412-82b5-f10fe97c7f93",
+      "point": [
+        48.8501,
+        2.34357
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Jean Mattern",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-06",
+      "description": "Dédicace de la nouvelle BD Nous sommes ici tous réunis (Soleil). Inscription gratuite obligatoire, de 17 h à 19 h. Date : 06/11/2026, début annoncé à 17 h 00. Lieu : Librairie Millepages Jeunesse BD, 174 rue de Fontenay, 94300 Vincennes. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-06",
+      "id": "495e1ab7-c100-4360-89bb-7c6a342ef528",
+      "point": [
+        48.848586,
+        2.434251
+      ],
+      "registration": false,
+      "title": "Dédicace BD avec Sophie Ruffieux — Nous sommes ici tous réunis",
+      "town": "Vincennes",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-06",
+      "description": "Rencontre avec l'historien David Colon, livre à confirmer auprès de la librairie. Date : 06/11/2026, début annoncé à 19 h 00. Lieu : Librairie Le Divan, 203 rue de la Convention, 75015 Paris. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-06",
+      "id": "1f4ca818-233e-4110-b519-c3a6f5efaa06",
+      "point": [
+        48.836589,
+        2.298742
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec David Colon",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Jeudi 5 novembre 2026 de 18 h à 19 h, Eva Taulois dédicace sa monographie « Paravents », parue chez Tombolo Presses, à la librairie-boutique du Musée d’arts de Nantes, 10 rue Georges-Clemenceau, 44000 Nantes. Rencontre et séance de signatures ouvertes au public, annoncées gratuitement par Nantes Métropole. À ne pas confondre avec une autre rencontre prévue le même soir à 19 h 15 au musée.",
+      "end": "2026-11-05",
+      "id": "ff35f76f-c574-42b8-88ae-7b79ef29f315",
+      "point": [
+        47.219277,
+        -1.547096
+      ],
+      "registration": false,
+      "title": "Dédicace d'Eva Taulois",
+      "town": "Nantes",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Présentation du premier roman Vital (Le Soir Venu), autour de l'univers des psychologues. Date : 05/11/2026, début annoncé à 19 h 30. Lieu : Librairie Libralire, 116 rue Saint-Maur, 75011 Paris. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "fefa7e41-21c5-4a64-a55f-e03fc21f051e",
+      "point": [
+        48.867062,
+        2.37623
+      ],
+      "registration": false,
+      "title": "Rencontre avec Adeline Vanek — Vital",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Jeudi 5 novembre 2026 à 19 h, rencontre et dédicace avec l’historienne de l’art Lucienne Peiry à la librairie Tschann, 125 boulevard du Montparnasse, 75006 Paris, autour de « Parures et vêtements d’Art Brut » (Seuil). Présentation du livre, lectures de textes par Dominique Reymond et Alain Fromager, échanges, dédicaces et verre offert. Conditions d’accès et éventuelle réservation non précisées dans l’annonce de l’autrice.",
+      "end": "2026-11-05",
+      "id": "fe351c7c-84dc-41ce-a778-0a6ab133f783",
+      "point": [
+        48.841697,
+        2.331142
+      ],
+      "registration": false,
+      "title": "Rencontre avec Lucienne Peiry — Parures et vêtements d’art brut",
+      "town": "Paris",
+      "type": "Rencontre"
+    }
+  ],
+  "next": 240,
+  "period": "2026-11",
+  "schema": "dedi27.archives/1"
+}

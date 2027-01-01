@@ -1,0 +1,81 @@
+{
+  "events": {
+    "cd2f04b3-1458-4e87-81c3-9d6c2a563819": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-06-05",
+      "description": "Par l'association L.E.C.T.E.U.R.",
+      "end": "2026-06-07",
+      "id": "cd2f04b3-1458-4e87-81c3-9d6c2a563819",
+      "point": [
+        49.847398,
+        3.28745
+      ],
+      "registration": false,
+      "title": "Festival du livre de St Quentin",
+      "town": "Saint-Quentin",
+      "type": "Salon"
+    },
+    "cd7a5343-e7a5-4119-bb5e-b33dfbe4d925": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-07",
+      "description": "5e Salon du livre policier de Douarnenez, organisé par le collectif L’Assassin Habite Dans Le 29 (LAHDL29), avec la Maison de la Presse et Douarnenez Commerces. Rendez-vous samedi 7 et dimanche 8 novembre 2026, de 10 h à 18 h, à la salle des fêtes, 10 rue Eugène-Kérivel, 29100 Douarnenez. Entrée gratuite. Rencontres avec des auteurs et autrices de romans policiers, polars bretons, thrillers et autres littératures de l’imaginaire, avec dédicaces et échanges.\n\nAuteurs présents les deux jours (samedi et dimanche) : Hervé Cozic, Youenn Kergoat, François Lange, Gilles Le Mené, Françoise Le Mer, Bruno L’Her, Renaud Marhic, Pierre Martin, Jean-François Masson, Fleur Meuron, Patrick Moor, Pierre-Yves Nédélec, Pierre Pouchairet, Frédéric Sarboni Sanchez, Hervé Torchet, Yann Ber Kemener.\n\nAuteurs annoncés le samedi seulement : Hélène Du Gouezou, Laurence Dumur-Droux, Yannick Gloaguen, Marie Murski, Vincent Puymoyen, Laurence Tonnel, Jean Pencalet.\n\nAuteurs annoncés le dimanche seulement : Jean-Michel Arnaud, Jean Autret, Neff.\n\nListe annoncée le 19 octobre 2026 par l’organisateur LAHDL29 ; les présences restent susceptibles d’évoluer.",
+      "end": "2026-11-08",
+      "id": "cd7a5343-e7a5-4119-bb5e-b33dfbe4d925",
+      "point": [
+        48.0793,
+        -4.3243
+      ],
+      "registration": false,
+      "title": "5e Salon du livre policier de Douarnenez",
+      "town": "Douarnenez",
+      "type": "Salon"
+    },
+    "cd98fb6a-12e2-4fd9-934d-28371f0e24a7": {
+      "area": "",
+      "country": "BE",
+      "date": "2026-12-11",
+      "description": "Justine Cunha dédicace « Fleur Bleue », la BD scénarisée par Alexandre Arlène, à la librairie Brüsel, boulevard Anspach 100. De 15 h à 18 h.",
+      "end": "2026-12-11",
+      "id": "cd98fb6a-12e2-4fd9-934d-28371f0e24a7",
+      "registration": false,
+      "title": "Dédicace de Justine Cunha — Fleur Bleue",
+      "town": "Bruxelles",
+      "type": "Dédicace"
+    },
+    "cd9c1350-0f0a-4d4a-835d-a37fe4813921": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-28",
+      "description": "Je serai en dédicace au Cultura de Brest, le samedi 28 novembre pour vous présenter mon nouveau roman : Jusqu'à la rupture. \n\nCe thriller psychologique vous plongera dans le côté sombre des jeux vidéo éducatifs...\n\nRendez-vous entre 10h et 18h.",
+      "end": "2026-11-28",
+      "id": "cd9c1350-0f0a-4d4a-835d-a37fe4813921",
+      "point": [
+        48.4085,
+        -4.4996
+      ],
+      "registration": false,
+      "title": "Dédicace de Fleur Meuron",
+      "town": "Brest",
+      "type": "Dédicace"
+    },
+    "cdab0a10-81fe-467f-b759-a349b61ab5a3": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-10-24",
+      "description": "Maia Hoti accompagnée de 29 auteurs ont ecrit un roman le calendrier de l'après. \nVenez le découvrir ! Et 2€ sont reversés aux blouses roses.",
+      "end": "2026-10-24",
+      "id": "cdab0a10-81fe-467f-b759-a349b61ab5a3",
+      "point": [
+        49.3833,
+        1.0909
+      ],
+      "registration": false,
+      "title": "Dédicace de Maia Hoti",
+      "town": "Saint-Étienne-du-Rouvray",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

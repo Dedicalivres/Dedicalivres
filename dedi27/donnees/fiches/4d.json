@@ -1,0 +1,71 @@
+{
+  "events": {
+    "4d46814e-2afc-4b51-9ede-95c1df6f53ae": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-13",
+      "description": "Rencontre littéraire avec Jacques Forgeas. Le titre exact de l'ouvrage n'est pas lisible dans la capture de l'annonce ; il n'est donc pas indiqué.\n\nDate : 13/11/2026 ; horaire annoncé : 19 h à 21 h.\nLieu : Librairie Les Traversées, 2 rue Édouard-Quénu, 75005 Paris.\nIllustration d'ambiance générique (pas une affiche officielle), photographie Elin Melaas, licence Unsplash.",
+      "end": "2026-11-13",
+      "id": "4d46814e-2afc-4b51-9ede-95c1df6f53ae",
+      "point": [
+        48.8393586,
+        2.3496781
+      ],
+      "registration": false,
+      "title": "Rencontre avec Jacques Forgeas — Librairie Les Traversées",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "4d8084c7-cd88-44ca-a37a-18957893a410": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-11",
+      "description": "Rencontre avec la sociologue Sofia Aouani autour de L’Émancipation empêchée (Seuil), consacrée aux trajectoires de femmes immigrées maghrébines et à leur rapport au travail et à l’autonomie.\n\nLieu : Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris\n\nHoraire annoncé : 19:30–22:00",
+      "end": "2027-01-11",
+      "id": "4d8084c7-cd88-44ca-a37a-18957893a410",
+      "point": [
+        48.874199,
+        2.389644
+      ],
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre avec Sofia Aouani – L’Émancipation empêchée",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris"
+    },
+    "4db48586-c8f0-44aa-851d-3395f0db21fa": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Rencontre avec Jérôme Colin autour de son roman « Je suis né dans la tempête » (Allary), animée par Agathe des Livres qu'on aime. Inscription demandée sur l'annonce de la librairie.\n\nDate : 14/11/2026 ; horaire : 18 h à 21 h.\nLieu : Livressence, 129 rue de Charenton, 75012 Paris.\nVisuel : photographie d'ambiance sous licence Unsplash, NON officielle et sans lien avec l'affiche de l'événement.",
+      "end": "2026-11-14",
+      "id": "4db48586-c8f0-44aa-851d-3395f0db21fa",
+      "point": [
+        48.845543,
+        2.380718
+      ],
+      "registration": false,
+      "title": "Rencontre littéraire avec Jérôme Colin — Je suis né dans la tempête",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "4df5377d-62f4-4c1e-a6ed-b6a7785db00b": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-27",
+      "description": "Vendredi 27 novembre 2026, de 17 h 30 à 18 h 30. « Les assoiffés de lecture » : club de lecture de la librairie Ryst réservé aux adolescents de 11 à 16 ans. Un rendez-vous pour discuter de livres et partager ses découvertes.\n\nLibrairie Ryst, 16–22 rue Grande Rue, 50100 Cherbourg-en-Cotentin (Manche).\nRenseignements : 02 33 53 48 57.\nLa photographie montre la librairie, et non la séance annoncée.",
+      "end": "2026-11-27",
+      "id": "4df5377d-62f4-4c1e-a6ed-b6a7785db00b",
+      "point": [
+        49.639823,
+        -1.623566
+      ],
+      "registration": false,
+      "title": "Les assoiffés de lecture — club des ados",
+      "town": "Cherbourg-en-Cotentin",
+      "type": "Rencontre"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

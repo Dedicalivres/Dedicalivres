@@ -1,0 +1,66 @@
+{
+  "events": {
+    "ea1939a6-938b-4b08-b6cd-d49ec05683eb": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-10-12",
+      "description": "Mont des Ourses est le récit de l’émancipation d’une jeune femme, à l’écoute de son instinct et de la nature.",
+      "end": "2026-10-12",
+      "id": "ea1939a6-938b-4b08-b6cd-d49ec05683eb",
+      "point": [
+        45.6638,
+        6.7614
+      ],
+      "registration": false,
+      "title": "Rencontre avec Emilie Devèze pour son livre \"Mont des Ourses\"",
+      "town": "Bourg-Saint-Maurice",
+      "type": "Dédicace"
+    },
+    "ea378059-bf30-4acf-99a6-cfd2602465c0": {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-12",
+      "description": "À la médiathèque Gambetta, découverte de « Nous sommes venus en France », projection d’archives et rencontre-dédicace avec Mathias Gardet, de 16 h 45 à 17 h 45. Entrée gratuite. Lecture collective à partir de 14 h, sur inscription au 02 38 68 45 45.\n\nSource : Médiathèques d’Orléans (Licence Ouverte 2.0). Visuel : Mathias Gardet.",
+      "end": "2026-12-12",
+      "id": "ea378059-bf30-4acf-99a6-cfd2602465c0",
+      "point": [
+        47.90731,
+        1.900591
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Mathias Gardet — Nous sommes venus en France",
+      "town": "Orléans",
+      "type": "Dédicace"
+    },
+    "ea4ae167-f76e-4cbd-8824-6a81cf31e262": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-11-03",
+      "description": "Mardi 3 novembre 2026 de 18 h 30 à 19 h 30, rencontre littéraire avec Adeline Dieudonné autour de son roman « Dans la jungle » (L’Iconoclaste), à la médiathèque de Varilhes (Ariège), dans le cadre des Passagers du livre. Rencontre présentée par L’Estive, scène nationale de Foix et de l’Ariège, avec le réseau des médiathèques de l’Agglo Foix-Varilhes. Entrée gratuite, réservation conseillée.",
+      "end": "2026-11-03",
+      "id": "ea4ae167-f76e-4cbd-8824-6a81cf31e262",
+      "point": [
+        43.0553,
+        1.6344
+      ],
+      "registration": false,
+      "title": "Rendez-vous littéraire avec Adeline Dieudonné - Les Passagers du livre",
+      "town": "Varilhes",
+      "type": "Dédicace"
+    },
+    "eaa3afba-442f-4c98-bda2-7ea23d3fdc00": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-07-25",
+      "description": "En ouverture du 36e Salon International du Livre de Montagne de PASSY, retrouvons nous tous les samedis de juillet 2026 avec des auteurs de livres de montagnes.\nThèmes : Paysages vivants",
+      "end": "2026-07-25",
+      "id": "eaa3afba-442f-4c98-bda2-7ea23d3fdc00",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "Rencontres littéraires du Salon International du Livre de Montagne        | Auvergne-Rhône-Alpes livre et lecture",
+      "town": "MEILHARDS",
+      "type": "Salon"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

@@ -1,0 +1,97 @@
+{
+  "events": {
+    "723d0f00-0fac-4c73-83f4-9b5cabd2a21c": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "11e Festival du livre « Au Gray des Mots », samedi 14 novembre 2026 de 14h à 19h et dimanche 15 novembre de 10h à 18h, à l'Espace Festi'Val, rue Louis Chauveau, 70100 Arc-lès-Gray. Rencontres d'auteurs et d'éditeurs, ateliers, conférences et dictée. Johan Heliot annoncé par Gulf Stream éditeur. Entrée gratuite. Important : la commune exacte est Arc-lès-Gray, pas Gray. Sources : Office de tourisme Val de Gray et Agence Livre & Lecture Bourgogne-Franche-Comté, affichage éditeur transmis le 30/10/2026. Point carte approximatif (commune).",
+      "end": "2026-11-15",
+      "id": "723d0f00-0fac-4c73-83f4-9b5cabd2a21c",
+      "point": [
+        47.457,
+        5.588
+      ],
+      "registration": false,
+      "title": "Festival Au Gray des Mots — 11e édition",
+      "town": "Arc-lès-Gray",
+      "type": "Festival"
+    },
+    "72709fb9-5cdb-4b1d-ab29-7b8162b66e8e": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-09-12",
+      "description": "Ecrivains, poètes, scénaristes, libraires, éditeurs, agents littéraires.\n\nTous unis par l'amour de la littérature.",
+      "end": "2026-09-13",
+      "id": "72709fb9-5cdb-4b1d-ab29-7b8162b66e8e",
+      "point": [
+        43.791521,
+        7.500604
+      ],
+      "registration": false,
+      "title": "Salon du livre spirituel des Rivieras",
+      "town": "Menton",
+      "type": "Salon"
+    },
+    "729470aa-3ca3-499f-adae-8206bc65756c": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-08-15",
+      "description": "Autour du Salon du livre et de la poésie, animé par des auteurs et autrices issu·es de tous les horizons, deux jours pour valoriser le livre, l’écrit et la créativité.\n\nSamedi 15 août 2026 : Salon du livre, dédicaces, conférence, buffet littéraire, récital, ateliers créatifs, film. (Entrée libre)\nDimanche 16 août : balade et scène ouverte.",
+      "end": "2026-08-16",
+      "id": "729470aa-3ca3-499f-adae-8206bc65756c",
+      "point": [
+        43.9792,
+        3.5356
+      ],
+      "registration": false,
+      "title": "Salon du Livre et de la poésie",
+      "town": "BEZ-ET-ESPARON",
+      "type": "Salon"
+    },
+    "72d07f7a-02be-4086-b1ac-bde50c22dee9": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-08-30",
+      "description": "Lussan vous invite le dernier dimanche d’août 2026 pour sa 22ème édition de Lussan se Livre. Rencontrez des écrivains d’ici et d’ailleurs dans ce beau village. Un rendez-vous littéraire à ne pas manquer !",
+      "end": "2026-08-30",
+      "id": "72d07f7a-02be-4086-b1ac-bde50c22dee9",
+      "point": [
+        44.1538,
+        4.3669
+      ],
+      "registration": false,
+      "title": "Lussan se livre - 22ème édition - Place aux écrivains !",
+      "town": "Lussan",
+      "type": "Salon"
+    },
+    "72e1b031-39d5-44b3-9d22-3ab7d7bd9622": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-01-17",
+      "description": "Festival du livre sur le thème de la correspondance, avec rencontres et dédicaces. Festival de 10 h à 18 h ; salon gratuit de 10 h à 12 h 30 et de 14 h à 18 h. Spectacle La BAL à 10 h 30 et 15 h 30, gratuit dès 5 ans.\n\nLieu : Salles Pierre Dosse, rue Joseph le Digabel, 56450 Theix-Noyalo",
+      "end": "2027-01-17",
+      "id": "72e1b031-39d5-44b3-9d22-3ab7d7bd9622",
+      "practical": "Gratuit (salon)",
+      "registration": false,
+      "title": "Festival Lisons !",
+      "town": "Theix-Noyalo",
+      "type": "Festival",
+      "venue": "Salles Pierre Dosse, rue Joseph le Digabel, 56450 Theix-Noyalo"
+    },
+    "725bbb28-748a-4ec1-9a7e-bd87d613742d": {
+      "id": "725bbb28-748a-4ec1-9a7e-bd87d613742d",
+      "title": "Rencontre Amélie Nothomb — L’adolescence du perroquet",
+      "type": "Autre",
+      "area": "Genève",
+      "country": "CH",
+      "town": "Genève",
+      "date": "2027-02-17",
+      "end": "2027-02-17",
+      "description": "L’auteure présente son roman, autour du langage et de l’amour ; échange en français animé par Pascal Schouwey. 12h30–14h ; buffet dès 12h. Réservation : membres dès maintenant ; non-membres à partir du 4 janvier 2027, 8 h. Tarifs : 30 CHF membre, 45 CHF non-membre, 10 CHF étudiant. Dédicace non annoncée.\n\nLieu : Société de Lecture, 11 Grand’Rue, 1204 Genève\n\nHoraire annoncé : 12:30",
+      "registration": false,
+      "venue": "Société de Lecture, 11 Grand’Rue, 1204 Genève",
+      "time": "12:30"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

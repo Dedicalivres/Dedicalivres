@@ -1,0 +1,30 @@
+.card.card-illustree{grid-template-columns:64px 90px minmax(0,1fr) auto}
+.vignette-agenda{display:block;width:90px;height:120px;object-fit:contain;border-radius:6px;background:var(--cream)}
+.card-illustree h3{overflow-wrap:anywhere}
+.col-visuels{display:grid;align-content:start;gap:12px;min-width:0}
+.illustration-dedi{margin:0;display:grid;grid-template-columns:95px minmax(0,1fr);align-items:center;gap:13px;border:1px solid var(--line);border-radius:12px;background:var(--white);padding:10px}
+.illustration-dedi img{display:block;width:95px;height:auto;aspect-ratio:3/4;object-fit:contain;border-radius:5px}
+.illustration-dedi figcaption{font-size:.84rem;color:var(--ink)}
+.proposer-visuel{margin-top:12px}.proposer-visuel summary{font-weight:750;color:var(--wine);cursor:pointer}
+.proposer-visuel form{display:grid;gap:10px;margin-top:12px}.proposer-visuel label{display:grid;gap:5px;font-weight:650}.proposer-visuel input{max-width:100%;font:inherit}
+.proposer-visuel .confirm-droit{display:flex;align-items:flex-start;font-weight:500}.proposer-visuel [role=status]{min-height:1.2em;margin:0}
+@media(max-width:650px){.card.card-illustree{grid-template-columns:46px 60px minmax(0,1fr) 32px}.vignette-agenda{width:60px;height:80px}}
+@media(max-width:350px){.card.card-illustree{grid-template-columns:40px 48px minmax(0,1fr) 26px;gap:6px}.vignette-agenda{width:48px;height:64px}}
+/* Identité d’aquarelle DEDI27 : format compact hors de l’accueil. */
+.dedi27-brand-strip{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:7px 10px 7px 14px;margin:6px 0 12px;border:1px solid var(--line,#e1d3e6);border-radius:11px;background:var(--cream,#f1e9f4);color:var(--wine2,#4d2c68)}
+.dedi27-brand-strip span{font-size:.77rem;font-weight:800;letter-spacing:.045em}
+.dedi27-brand-strip img{display:block;width:135px;height:auto;max-width:48%;aspect-ratio:16/9;object-fit:contain;border-radius:6px}
+html[data-tone="night"] .dedi27-brand-strip{color:var(--ink,#f7edf7)}
+html[data-tone="night"] .dedi27-brand-strip img{filter:brightness(.91) saturate(.92)}
+html[data-contrast="1"] .dedi27-brand-strip{display:none}
+.map-art-list{margin:0;padding:0;list-style:none}
+.map-art-list li,.mini-art-row{display:flex;align-items:center;gap:9px;margin:.4rem 0;min-width:0}
+.map-art-list img,.mini-art-row img{display:block;width:36px;height:48px;flex:none;object-fit:contain;border-radius:4px}
+.map-art-list a,.mini-art-row a{overflow-wrap:anywhere}
+.candidature-illustree{display:grid;grid-template-columns:66px minmax(0,1fr);gap:12px;align-items:start}
+.candidature-illustree img{display:block;align-self:center;width:66px;height:88px;object-fit:contain;border-radius:5px}
+.territory-list li.territory-illustree{position:relative;padding-inline-start:max(5.2rem,75px);min-height:84px}
+.territory-illustree>img{display:block;position:absolute;inset-block-start:12px;inset-inline-start:12px;width:48px;height:64px;object-fit:contain;border-radius:5px}
+.territory-hero .dedi27-brand-strip{margin-top:12px;max-width:420px}
+@media(max-width:650px){.hero .cover.cover-aquarelle{display:block;width:min(144px,42%);margin:8px 0 0 auto}.dedi27-brand-strip img{width:93px}.dedi27-brand-strip{margin-bottom:8px}.candidature-illustree{grid-template-columns:48px minmax(0,1fr)}.candidature-illustree img{width:48px;height:64px}}
+html[data-contrast="1"] .hero .cover.cover-aquarelle{display:none}

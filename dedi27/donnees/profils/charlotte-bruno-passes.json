@@ -1,0 +1,57 @@
+{
+  "events": [
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-12-06",
+      "description": "Rencontres et dédicaces autour du livre au centre socioculturel d’Elven.",
+      "end": "2026-12-06",
+      "id": "a189eb48-a96a-41bb-970a-85d5c47892c3",
+      "point": [
+        47.7319,
+        -2.5955
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Généraliste Salon du livre d'Elven 6 décembre 2026 Elven (56)",
+      "town": "Elven",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Dédicace de Charlotte Bruno à l'Espace Culturel Leclerc de Fouesnant-Pleuven, de 14h30 à 18h30\n\nCrédit visuel : portrait transmis par Charlotte Bruno à Dédicalivres, réutilisé dans le cadre de l’agenda selon les conditions de contribution (https://dedicalivres.fr/conditions-utilisation.html). Portrait documentaire de l’autrice, distinct d’une photographie de cette séance ; fichier non retouché. Droits conservés par leur titulaire.",
+      "end": "2026-11-14",
+      "id": "14d987d0-90fe-45cf-8f0f-3233c8c77c4c",
+      "point": [
+        47.9132,
+        -4.049
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Dédicace de Charlotte Bruno à l'Espace Culturel Leclerc de Fouesnant-Pleuven",
+      "town": "Pleuven",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-17",
+      "description": "Dédicace de Charlotte Bruno à la librairie Rayon de Soleil de Guidel, de 10h à 12h30",
+      "end": "2026-10-17",
+      "id": "855f52e0-63e1-4486-97ef-a9b88bf892d9",
+      "point": [
+        47.7938,
+        -3.4906
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Dédicace de Charlotte Bruno à la librairie Rayon de Soleil de Guidel",
+      "town": "Guidel",
+      "type": "Dédicace"
+    }
+  ],
+  "period": "passes",
+  "schema": "dedi27.profil/1"
+}

@@ -1,0 +1,72 @@
+{
+  "events": {
+    "8b2ec598-f526-47bc-bcc8-4245d64e603f": {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-18",
+      "description": "Luca Erbetta, Clotilde Bruneau et Didier Poli dédicacent leurs bandes dessinées à L’Échappée Bulle, 5 rue du Général-Leclerc à Issy-les-Moulineaux. Parmi les albums présentés : « Loki ».\n\nIllustration : couverture du livre, Catalogue général de la BnF.",
+      "end": "2026-12-18",
+      "id": "8b2ec598-f526-47bc-bcc8-4245d64e603f",
+      "point": [
+        48.826681,
+        2.27893
+      ],
+      "registration": false,
+      "title": "Dédicace de Luca Erbetta, Clotilde Bruneau et Didier Poli",
+      "town": "Issy-les-Moulineaux",
+      "type": "Dédicace"
+    },
+    "8b50f823-5a20-44d6-8812-4e93d87106f1": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "L'autrice Marie Boulic et l'llustratrice Stéphanie Augusseau se rencontrent pour une lecture illustrée sur le thème de la méditerranée.",
+      "end": "2026-10-03",
+      "id": "8b50f823-5a20-44d6-8812-4e93d87106f1",
+      "point": [
+        50.6078,
+        3.0215
+      ],
+      "registration": false,
+      "title": "Lecture illustrée",
+      "town": "Loos",
+      "type": "Dédicace"
+    },
+    "8b6788ee-9641-49d2-a4cb-2d2e4190a81b": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2027-03-06",
+      "description": "Salon littéraire organisé par l’association Flammette. Samedi 14 h–18 h, dimanche ouverture à 10 h. La clôture du dimanche diverge selon les annonces : 14 h au formulaire exposants et 18 h à l’office de tourisme ; horaire final à confirmer. Les stands auteurs sont complets, seules les personnes ayant réservé peuvent compléter leur inscription. Programme 2027 en préparation.\n\nLieu : Salle des sports, 49 rue du Bourg, 64450 Navailles-Angos\n\nHoraire annoncé : 14:00",
+      "end": "2027-03-07",
+      "id": "8b6788ee-9641-49d2-a4cb-2d2e4190a81b",
+      "point": [
+        43.4156,
+        -0.34167
+      ],
+      "practical": "Stands complets, formulaire réservé aux auteurs ayant réservé ; Accès PMR selon office de tourisme",
+      "registration": false,
+      "time": "14:00",
+      "title": "Salon du livre de Navailles-Angos",
+      "town": "Navailles-Angos",
+      "type": "Salon",
+      "venue": "Salle des sports, 49 rue du Bourg, 64450 Navailles-Angos"
+    },
+    "8bec5490-4366-45d2-8a34-42f0c421b911": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Découvrez le Salon National du Livre ancien et des métiers d'art du Livre de Paray-le-Monial : livres anciens, bibliophilie, artisans, programme et informations pratiques.",
+      "end": "2026-09-27",
+      "id": "8bec5490-4366-45d2-8a34-42f0c421b911",
+      "point": [
+        46.4429,
+        4.1115
+      ],
+      "registration": false,
+      "title": "Salon National du Livre ancien et des métiers d’art du Livre de Paray-le-Monial",
+      "town": "Paray-le-Monial",
+      "type": "Salon"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

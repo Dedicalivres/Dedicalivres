@@ -1,0 +1,209 @@
+{
+  "events": {
+    "2608d688-7c80-4f85-9362-7b309c148543": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-09-19",
+      "description": "La 4ᵉ édition du salon des auteurs auto édités ou d'édition de petite diffusion se prépare dans cette commune gardoise qui compte plus de 4 400 habitants.",
+      "end": "2026-09-19",
+      "id": "2608d688-7c80-4f85-9362-7b309c148543",
+      "point": [
+        43.8261,
+        4.2628
+      ],
+      "registration": false,
+      "title": "CAVEIRAC Un salon littéraire convivial célèbre les auteurs auto-édités",
+      "town": "Caveirac",
+      "type": "Salon"
+    },
+    "261029ff-6b85-4cf1-b68b-6065aabe0008": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-12-12",
+      "description": "Jul'ys Thild auteure de romantasy yong adulte vient présenter sa nouveauté les héroïnes de l'Olympe chez le Héron d'argent de 10 h à 18h.\nLe parking est gratuit, le métro est face du Leclerc. Venez nombreux !",
+      "end": "2026-12-12",
+      "id": "261029ff-6b85-4cf1-b68b-6065aabe0008",
+      "point": [
+        49.3833,
+        1.0909
+      ],
+      "registration": false,
+      "title": "Dédicaces de July'S Thild",
+      "town": "Saint-Étienne-du-Rouvray",
+      "type": "Dédicace"
+    },
+    "2611bfb9-bf56-46e3-b621-f70bb34a5300": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-07-11",
+      "description": "✨ Salon 100% Romance – 2e Édition ✨\nRejoins-nous pour un week-end inoubliable dédié à la romance ! 📚💖\nPlus de 15 maisons d’édition et 150 auteurs réunis pour célébrer l’amour sous toutes ses formes.\n📅 Samedi : 10h - 18h\n📅 Dimanche : 10h - 16h\n🌟 Before Pass (sur réservation) :\nPetit-déjeuner VIP dès 9h avec les auteurs + accès privatisé au salon 🥐☕\n🎉 After Pass (sur réservation) :\nSoirée exceptionnelle à la salle des fêtes des Andelys à partir de 20h jusqu’à 1h du matin :\n🖤 New’s Aly Romance Awards\n📚 Présentation d’auteurs\n🎶 Blind test musical\n🕺 Soirée dansante avec DJ",
+      "end": "2026-07-12",
+      "id": "2611bfb9-bf56-46e3-b621-f70bb34a5300",
+      "point": [
+        49.245779,
+        1.42127
+      ],
+      "registration": false,
+      "title": "New's Aly romance",
+      "town": "Les Andelys",
+      "type": "Salon"
+    },
+    "26514d4f-6b3e-4dff-84a3-aff893f1cfc1": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-17",
+      "description": "Rencontre avec Estelle Ferrarese, présentée par Youness Bousenna, à propos de Les Incandescences bourgeoises (Rivages). Annoncée de 19 h à 21 h. Date et heure affichées : 17/11/2026 à 19 h 00. Lieu annoncé : Librairie Les Nouveautés, 45 bis rue du Faubourg-du-Temple, 75010 Paris. Horaire de fin et modalités d'inscription non confirmés sauf indication contraire.",
+      "end": "2026-11-17",
+      "id": "26514d4f-6b3e-4dff-84a3-aff893f1cfc1",
+      "point": [
+        48.869458,
+        2.369158
+      ],
+      "registration": false,
+      "title": "Rencontre avec Estelle Ferrarese — Les Incandescences bourgeoises",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "265bb2ab-ed0b-48be-8c3b-3670dfe7d980": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-10-31",
+      "description": "12e édition du festival littéraire Le Donjon des Livres, à l'Espace Tartalin, 435 rue de l'Église, 79230 Aiffres. Invitée d'honneur : Anny Duperey. Samedi 31 octobre de 10h à 19h ; dimanche 1er novembre de 10h à 18h. Entrée gratuite. Affiche de l'organisateur transmise pour contribution à Dédicalivres.",
+      "end": "2026-11-01",
+      "id": "265bb2ab-ed0b-48be-8c3b-3670dfe7d980",
+      "point": [
+        46.28289,
+        -0.41358
+      ],
+      "registration": false,
+      "title": "Festival du Livre Niortais — Le Donjon des Livres (12e édition)",
+      "town": "Aiffres",
+      "type": "Festival"
+    },
+    "2664c3b7-53bb-415f-ba95-6ade5dade443": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-06-05",
+      "description": "Festival gratuit de BD sur le thème de la préhistoire, avec auteurs en dédicace, animations, concerts dessinés et expositions. Des actions sont prévues dès le 1er juin dans des communes du territoire. Programme des invités à venir.\n\nTarif : Entrée gratuite\n\nLieu : Hôtel de ville, cour d’honneur et parc, 2 avenue Pierre Mendès-France, Viviers",
+      "end": "2027-06-06",
+      "id": "2664c3b7-53bb-415f-ba95-6ade5dade443",
+      "point": [
+        44.480317,
+        4.691042
+      ],
+      "practical": "Entrée gratuite",
+      "registration": false,
+      "title": "Festival Vivier(s) de BD",
+      "town": "Viviers",
+      "type": "Festival",
+      "venue": "Hôtel de ville, cour d’honneur et parc, 2 avenue Pierre Mendès-France, Viviers"
+    },
+    "26699867-fcdd-4f21-8018-ac80b979633b": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-08",
+      "description": "Ce salon est une occasion de découvrir des auteurs locaux ou résidents du Finistère, avec une diversité de styles et de genres liés au polar.\nOrganisé par L’association « L’Assassin Habite Dans Le 29 »\nL’entrée est gratuite.",
+      "end": "2026-08-09",
+      "id": "26699867-fcdd-4f21-8018-ac80b979633b",
+      "point": [
+        48.6693,
+        -3.9118
+      ],
+      "registration": false,
+      "title": "Salon du livre Policier ",
+      "town": "Carantec",
+      "type": "Salon"
+    },
+    "2696239c-ed24-4233-89e2-d9802191e5fa": {
+      "area": "Genève",
+      "country": "CH",
+      "date": "2027-03-10",
+      "description": "Soirée de poésie de la Société Genevoise des Écrivaines et des Écrivains avec Marina Salzman et Marcel Burger, le 10 mars à 18 h 30.\n\nLieu : Maison Dufour, 9A rue des Contamines, 1206 Genève, Suisse\n\nHoraire annoncé : 18:30",
+      "end": "2027-03-10",
+      "id": "2696239c-ed24-4233-89e2-d9802191e5fa",
+      "point": [
+        46.1962966918945,
+        6.15765810012817
+      ],
+      "registration": false,
+      "time": "18:30",
+      "title": "Soirée poésie avec Marina Salzman et Marcel Burger",
+      "town": "Genève",
+      "type": "Autre",
+      "venue": "Maison Dufour, 9A rue des Contamines, 1206 Genève, Suisse"
+    },
+    "269b38fd-76bb-44e6-9531-ebd775cceeb1": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-06",
+      "description": "Rencontre littéraire en librairie. Fin annoncée à 22h00.\n\nLieu : Librairie L’Atelier, 2 bis rue du Jourdain\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-06",
+      "id": "269b38fd-76bb-44e6-9531-ebd775cceeb1",
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre avec Marie de Quatrebarbes – Vita Prima",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie L’Atelier, 2 bis rue du Jourdain"
+    },
+    "26a96d1a-6985-4f92-bb25-b39b14d68a2c": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-10-06",
+      "description": "<p>Offrez-vous un agréable moment de découverte et d&#39;évasion en compagnie d’Hélène Huillet, autrice de romans de terroir et de romans historiques. Des paysages d&#39;Alsace au Quercy médiéval, ses histoires mêlent aventures, suspense, amitiés et belles histoires d&#39;amour</p>",
+      "end": "2026-10-06",
+      "id": "26a96d1a-6985-4f92-bb25-b39b14d68a2c",
+      "point": [
+        44.8492,
+        1.9027
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicaces avec Hélène Huillet",
+      "town": "Saint-Céré",
+      "type": "Dédicace"
+    },
+    "26afd5af-9ba6-4465-9b05-70f8bcacbe5b": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-08",
+      "description": "Présentation du roman Peaux à peaux. Horaire à confirmer.\n\nLieu : Librairie Rose-May, 17 rue des Marchés",
+      "end": "2027-01-08",
+      "id": "26afd5af-9ba6-4465-9b05-70f8bcacbe5b",
+      "registration": false,
+      "title": "Rencontre et dédicace avec Melanie Page – Peaux à peaux",
+      "town": "Lagny-sur-Marne",
+      "type": "Dédicace",
+      "venue": "Librairie Rose-May, 17 rue des Marchés"
+    },
+    "26cd8e57-362b-4f6d-b651-20a5e59cae01": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Rencontre avec L'Homme étoilé, infirmier et auteur de bande dessinée, autour de son ouvrage Le soleil va se lever (Le Lombard), suivie d'une séance de dédicace.\n\nLe 14/11/2026 de 15 h 30 à 17 h 30.\nLieu : Librairie Maruani, 171 boulevard Vincent-Auriol, 75013 Paris.\nVisuel : photographie d'ambiance sous licence Unsplash, non fournie par l'organisateur.",
+      "end": "2026-11-14",
+      "id": "26cd8e57-362b-4f6d-b651-20a5e59cae01",
+      "point": [
+        48.831955,
+        2.360385
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec L'Homme étoilé — Le soleil va se lever",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "26eb6d4b-829d-47b1-ab5a-262fba0f000d": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-28",
+      "description": "Rencontre et dédicaces autour de son livre. Horaire à confirmer.\n\nLieu : Mémorial de la Shoah, 112 avenue Jean Jaurès",
+      "end": "2027-02-28",
+      "id": "26eb6d4b-829d-47b1-ab5a-262fba0f000d",
+      "registration": false,
+      "title": "Rencontre et dédicace avec Francis Huster – Un cancre au Paradis",
+      "town": "Drancy",
+      "type": "Dédicace",
+      "venue": "Mémorial de la Shoah, 112 avenue Jean Jaurès"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

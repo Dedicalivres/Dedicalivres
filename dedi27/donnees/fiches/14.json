@@ -1,0 +1,131 @@
+{
+  "events": {
+    "142f8afd-3f9a-42ba-91bd-87a258faed23": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-05-31",
+      "description": "1er Salon du livre de St Remy en Bouzemont 51290, Édition spéciale Fêtes des mères.\nInvité d'honneur : Thierry de Carbonnieres, auteur, acteur connu et réalisateur.\n\nARIZONA EVENTS organise des évènements divers, artistiques, culturels et solidaires dans le but de sensibiliser aux violences intrafamiliales afin de lever des fonds pour soutenir les victimes de violences conjugales.",
+      "end": "2026-05-31",
+      "id": "142f8afd-3f9a-42ba-91bd-87a258faed23",
+      "point": [
+        48.625502,
+        4.648274
+      ],
+      "registration": false,
+      "title": "1er Salon du livre de St Remy",
+      "town": "Saint-Remy-en-Bouzemont-Saint-Genest-et-Isson",
+      "type": "Salon"
+    },
+    "14560e26-9636-462a-adf5-a730c313da10": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-11-13",
+      "description": "26e Rendez-vous international du Carnet de Voyage les 13, 14 et 15 novembre 2026 au centre des congrès Polydome, place du 1er Mai, 63000 Clermont-Ferrand. Écrivains, carnettistes, éditeurs, libraires, livres et BD de voyage, expositions, rencontres et dédicaces. Olivier Weber est annoncé par Calmann-Lévy. Horaires vendredi et samedi 9 h-19 h, dimanche 9 h-18 h.",
+      "end": "2026-11-15",
+      "id": "14560e26-9636-462a-adf5-a730c313da10",
+      "point": [
+        45.779,
+        3.102
+      ],
+      "registration": false,
+      "title": "26e Rendez-vous international du carnet de voyage – Clermont-Ferrand",
+      "town": "Clermont-Ferrand",
+      "type": "Festival"
+    },
+    "147759c6-7aaa-401a-8aee-fe69405627c6": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-02-03",
+      "description": "Rencontre avec Olivier Neveux autour de son ouvrage Brecht et les mauvais temps nouveaux (La Fabrique).\n\nLieu : Théâtre Artphonème, 9 rue Lazare Carnot, 01000 Bourg-en-Bresse\n\nHoraire annoncé : 19:00",
+      "end": "2027-02-03",
+      "id": "147759c6-7aaa-401a-8aee-fe69405627c6",
+      "point": [
+        46.200785,
+        5.230267
+      ],
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre avec Olivier Neveux – Brecht et les mauvais temps nouveaux",
+      "town": "Bourg-en-Bresse",
+      "type": "Autre",
+      "venue": "Théâtre Artphonème, 9 rue Lazare Carnot, 01000 Bourg-en-Bresse"
+    },
+    "14b74626-3d4d-4e49-b832-1fc98892ce6a": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-10-30",
+      "description": "Entre quête d’identité, secret de famille, violence raciale et espoir de rédemption, les auteurs nous plongent dans une fresque, au cœur d’une Amérique où les cicatrices du passé ne s’effacent jamais vraiment… Marc Bourgne dessine un western âpre, au décor grandiose. Une belle célébration aux forces de la nature et à l’environnement.",
+      "end": "2026-10-30",
+      "id": "14b74626-3d4d-4e49-b832-1fc98892ce6a",
+      "point": [
+        48.4481,
+        1.5046
+      ],
+      "registration": false,
+      "title": "Séance de dédicace de Marc Bourgne pour Big Sky T.1",
+      "town": "Chartres",
+      "type": "Dédicace"
+    },
+    "14b81335-1dab-4f6d-9667-5e88675c6f98": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-10-24",
+      "description": "Rencontre littéraire et séance de dédicaces à Seclin\n\nSamedi 24 octobre 2026, de 10 h à 12 h 30, Camille Lemaire vous donne rendez-vous à La Palette du Libraire, au 8, rue Jean-Jaurès à Seclin, pour une rencontre conviviale autour de ses romans.\n\nEntre Histoire, mystères et aventures, venez découvrir son univers littéraire et échanger avec lui sur les coulisses de l'écriture, ses personnages et ses recherches historiques. L'occasion également de découvrir son dernier roman, Montségur – Le Testament secret, et de repartir avec un ouvrage personnalisé.\n\nUn moment de partage et de passion littéraire, dans le cadre chaleureux d'une librairie indépendante.",
+      "end": "2026-10-24",
+      "id": "14b81335-1dab-4f6d-9667-5e88675c6f98",
+      "point": [
+        50.5453,
+        3.0268
+      ],
+      "registration": false,
+      "title": "Rencontre littéraire et séance de dédicaces à Seclin",
+      "town": "Seclin",
+      "type": "Dédicace"
+    },
+    "14d282db-8ea2-4edd-b76d-e98e29a1e15c": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-07",
+      "description": "Lecture par Marie Darrieussecq de son nouveau roman, accompagnée d’une création sonore de Léonie Pernet. Tarif annoncé 12 €, adhérents 7 €.\n\nLieu : Maison de la Poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris\n\nHoraire annoncé : 20:00",
+      "end": "2027-01-07",
+      "id": "14d282db-8ea2-4edd-b76d-e98e29a1e15c",
+      "registration": false,
+      "time": "20:00",
+      "title": "Lecture musicale avec Marie Darrieussecq – Cracher dans l’océan",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Maison de la Poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris"
+    },
+    "14d987d0-90fe-45cf-8f0f-3233c8c77c4c": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Dédicace de Charlotte Bruno à l'Espace Culturel Leclerc de Fouesnant-Pleuven, de 14h30 à 18h30\n\nCrédit visuel : portrait transmis par Charlotte Bruno à Dédicalivres, réutilisé dans le cadre de l’agenda selon les conditions de contribution (https://dedicalivres.fr/conditions-utilisation.html). Portrait documentaire de l’autrice, distinct d’une photographie de cette séance ; fichier non retouché. Droits conservés par leur titulaire.",
+      "end": "2026-11-14",
+      "id": "14d987d0-90fe-45cf-8f0f-3233c8c77c4c",
+      "point": [
+        47.9132,
+        -4.049
+      ],
+      "registration": false,
+      "title": "Dédicace de Charlotte Bruno à l'Espace Culturel Leclerc de Fouesnant-Pleuven",
+      "town": "Pleuven",
+      "type": "Dédicace"
+    },
+    "14669828-8ae5-40b9-8f55-df7f8d57bccb": {
+      "id": "14669828-8ae5-40b9-8f55-df7f8d57bccb",
+      "title": "Dédicace Gaya Wisniewski et Caroline Solé — En vacances, Chnourka ! et Bienvenue demain",
+      "type": "Dédicace",
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "town": "Bordeaux",
+      "date": "2027-01-30",
+      "end": "2027-01-30",
+      "description": "Séance de dédicace annoncée. De 15 h 00 à 18 h 00.\n\nLieu : Librairie Mollat, 15 rue Vital-Carles, Bordeaux\n\nHoraire annoncé : 15:00",
+      "registration": false,
+      "venue": "Librairie Mollat, 15 rue Vital-Carles, Bordeaux",
+      "time": "15:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

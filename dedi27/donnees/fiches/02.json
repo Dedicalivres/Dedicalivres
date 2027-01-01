@@ -1,0 +1,92 @@
+{
+  "events": {
+    "02624d11-504d-482a-b0b0-037e532acfa3": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-15",
+      "description": "Cinquième édition du Salon du livre du Manoir du Thil-en-Vexin, dimanche 15 novembre 2026 de 10 h à 12 h 30 et de 14 h à 18 h. Manoir du Thil-en-Vexin, 25 rue Pierre-Langlois, 27150 Le Thil (Eure). 45 auteur(e)s attendus pour des rencontres littéraires et des dédicaces. Entrée libre. Organisé par l’association Délivrez des mots. Sources : affiche transmise le 30 octobre 2026 et Normandie Livre & Lecture. Coordonnées du centre de la commune.",
+      "end": "2026-11-15",
+      "id": "02624d11-504d-482a-b0b0-037e532acfa3",
+      "point": [
+        49.311417,
+        1.556321
+      ],
+      "registration": false,
+      "title": "5e Salon du livre au Manoir du Thil-en-Vexin",
+      "town": "Le Thil",
+      "type": "Salon"
+    },
+    "027ba018-8a04-451e-aa27-fc2eabc85ae2": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-03-20",
+      "description": "Journée publique de la 21e édition de L’Ivre Jeunesse. Dédicaces avec auteurs et illustrateurs, ateliers d’écriture, d’arts et de découverte. Le programme en construction annonce notamment Violette Bernad, Rebecca Galéra et Agathe Hennig pour des ateliers. Les horaires et conditions de chaque activité évoluent ; consulter le programme.\n\nLieu : Salle Daniel Ardin, Châtillon-Saint-Jean\n\nHoraire annoncé : Premiers ateliers annoncés dès 9 h ; pas d’horaire général confirmé",
+      "end": "2027-03-20",
+      "id": "027ba018-8a04-451e-aa27-fc2eabc85ae2",
+      "practical": "Modalités selon activité, programme en construction",
+      "registration": false,
+      "time": "Premiers ateliers annoncés dès 9 h ; pas d’horaire général confirmé",
+      "title": "L’Ivre Jeunesse – journée grand public",
+      "town": "Châtillon-Saint-Jean",
+      "type": "Salon",
+      "venue": "Salle Daniel Ardin, Châtillon-Saint-Jean"
+    },
+    "02956b63-48cb-4f5c-92e2-74b7148d39d3": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-25",
+      "description": "Créé en 2010, le Festival international du livre militaire se déroule lors des festivités du Triomphe qui marquent la fin de l’année scolaire des élèves-officiers de l’armée de Terre. Cet événement constitue une plate-forme d’échanges et de rencontres visant à mieux faire connaître l'armée, mais aussi à susciter l’intérêt du public pour les questions de défense.\n\nDans une librairie spécialisée de 1 000m², nous accueillons auteurs et maisons d'édition, et proposons une programmation variée, gratuite et accessible à tous afin de faire découvrir l’apport militaire à la culture générale passée, présente et future sous toutes ses formes : histoire militaire, stratégie, biographie, roman, jeunesse et BD, etc..\n\nUn grand moment culturel à venir découvrir en famille !",
+      "end": "2026-07-25",
+      "id": "02956b63-48cb-4f5c-92e2-74b7148d39d3",
+      "point": [
+        47.970253,
+        -2.157768
+      ],
+      "registration": false,
+      "title": "Festival International du Livre Militaire",
+      "town": "Beignon",
+      "type": "Festival"
+    },
+    "02e2aaf9-d28f-451e-b0ad-c19124d54ab1": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-05-15",
+      "description": "Festival BD au Moulin de Nouara : 13 artistes annoncés par l’organisateur via ARALL, séances de dédicace, ateliers et projections ; programme détaillé à confirmer.\n\nLieu : Moulin de Nouara, 667 route de la Combe, Ambert",
+      "end": "2027-05-16",
+      "id": "02e2aaf9-d28f-451e-b0ad-c19124d54ab1",
+      "registration": false,
+      "title": "Le Moulin à BD – Ambert BD Festival",
+      "town": "Ambert",
+      "type": "Festival",
+      "venue": "Moulin de Nouara, 667 route de la Combe, Ambert"
+    },
+    "02f9c22b-2e1b-4283-8384-1bd221210815": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-04-10",
+      "description": "Sixième salon du livre de Gémenos, annoncé avec une cinquantaine d'auteurs. L'association Gémenos Culture Événements est identifiée dans l'annuaire régional. Programme 2027 en préparation.\n\nLieu : Hôtel de Ville, place du Général de Gaulle, 13420 Gémenos (lieu annoncé)",
+      "end": "2027-04-11",
+      "id": "02f9c22b-2e1b-4283-8384-1bd221210815",
+      "registration": false,
+      "title": "Salon du livre de Gémenos – 6e édition",
+      "town": "Gémenos",
+      "type": "Salon",
+      "venue": "Hôtel de Ville, place du Général de Gaulle, 13420 Gémenos (lieu annoncé)"
+    },
+    "020c2e91-5c25-4fb0-baa0-fc57d54b70de": {
+      "id": "020c2e91-5c25-4fb0-baa0-fc57d54b70de",
+      "title": "Dédicace du Grand Livre des Sarthois — Ida Lespagnol et Gérard Ligaud",
+      "type": "Dédicace",
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "town": "Allonnes",
+      "date": "2027-01-30",
+      "end": "2027-01-30",
+      "description": "Ida Lespagnol et Gérard Ligaud dédicacent Le Grand Livre des Sarthois de 10 h à 17 h. Rencontre tout public ; prix de l’ouvrage 35 € (pas un tarif d’entrée).\n\nLieu : Espace culturel E.Leclerc, route de la Suze, 72700 Allonnes\n\nHoraire annoncé : 10:00",
+      "registration": false,
+      "venue": "Espace culturel E.Leclerc, route de la Suze, 72700 Allonnes",
+      "time": "10:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

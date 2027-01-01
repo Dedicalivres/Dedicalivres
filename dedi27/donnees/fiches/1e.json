@@ -1,0 +1,98 @@
+{
+  "events": {
+    "1e2a888e-4237-4927-be48-d466318ca7a1": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-04-25",
+      "description": "Le 8e Salon du livre autoédité se tiendra le dimanche 25 avril 2027, de 10 h à 18 h, à la salle des fêtes de Saint-Saturnin-lès-Apt. Venez rencontrer des auteurs indépendants et découvrir leurs ouvrages, ainsi que ceux des petites maisons d’édition.\n\nLieu : Salle des fêtes\n\nHoraire annoncé : 10:00",
+      "end": "2027-04-25",
+      "id": "1e2a888e-4237-4927-be48-d466318ca7a1",
+      "registration": false,
+      "time": "10:00",
+      "title": "Salon du livre autoédité de Saint-Saturnin-lès-Apt",
+      "town": "Saint-Saturnin-lès-Apt",
+      "type": "Salon",
+      "venue": "Salle des fêtes"
+    },
+    "1e5191bb-48a1-4fdc-be01-4f78e0bfb05b": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2027-01-15",
+      "description": "Rencontre avec Victor Dumiot autour de Lola va mourir, animée par Lorie selon la librairie. De 17h à 19h.\n\nLieu : Librairie Hisler, 1 rue Ambroise Thomas, 57000 Metz\n\nHoraire annoncé : 17:00",
+      "end": "2027-01-15",
+      "id": "1e5191bb-48a1-4fdc-be01-4f78e0bfb05b",
+      "point": [
+        49.119182,
+        6.174248
+      ],
+      "registration": false,
+      "time": "17:00",
+      "title": "Dédicace de Victor Dumiot – Lola va mourir",
+      "town": "Metz",
+      "type": "Dédicace",
+      "venue": "Librairie Hisler, 1 rue Ambroise Thomas, 57000 Metz"
+    },
+    "1ea13be2-8125-4358-b6d6-c9a25df82d0b": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-19",
+      "description": "Rencontre et lecture avec Brigitte Giraud autour de Je n’ai besoin de rien (Flammarion), entretien mené par Marie-Madeleine Rigopoulos. Entrée 10 €, adhérents 5 € ; réservation proposée.\n\nLieu : Maison de la Poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-19",
+      "id": "1ea13be2-8125-4358-b6d6-c9a25df82d0b",
+      "point": [
+        48.86218,
+        2.351844
+      ],
+      "practical": "10 € ; adhérent 5 € · Billetterie proposée",
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre avec Brigitte Giraud – Je n’ai besoin de rien",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Maison de la Poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris"
+    },
+    "1ea56afd-eac1-4bcb-a07c-93a9867b9354": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-10-13",
+      "description": "Dans le cadre d’octobre rose la médiathèque reçoit en dédicace l’autrice Marion Arnaudet. Elle vient nous parler avec humour de son parcours de lutte contre le cancer du sein",
+      "end": "2026-10-13",
+      "id": "1ea56afd-eac1-4bcb-a07c-93a9867b9354",
+      "point": [
+        44.9277,
+        1.8556
+      ],
+      "registration": false,
+      "title": "Octobre Rose - Rencontre avec l'autrice Marion Arnaudet",
+      "town": "Biars-sur-Cère",
+      "type": "Dédicace"
+    },
+    "1ebc51fb-3934-4103-839d-1dc9cb4f6ab5": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-02-13",
+      "end": "2027-02-14",
+      "id": "1ebc51fb-3934-4103-839d-1dc9cb4f6ab5",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "Breizh Romance",
+      "town": "Noyal-Pontivy",
+      "type": "Salon"
+    },
+    "1e634c67-4393-4162-b383-7ef7edbed964": {
+      "id": "1e634c67-4393-4162-b383-7ef7edbed964",
+      "title": "Conférence et dédicace Alex Alice",
+      "type": "Dédicace",
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "town": "Amiens",
+      "date": "2027-01-16",
+      "end": "2027-01-16",
+      "description": "Séance de dédicace annoncée. De 10 h 30 à 12 h 30. Conférence à 10 h 30, séance de signatures de 12 h à 12 h 30. Réservation obligatoire.\n\nLieu : Bibliothèque Louis Aragon, 50 rue de la République, 80000 Amiens\n\nHoraire annoncé : 10:30",
+      "registration": false,
+      "venue": "Bibliothèque Louis Aragon, 50 rue de la République, 80000 Amiens",
+      "time": "10:30"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

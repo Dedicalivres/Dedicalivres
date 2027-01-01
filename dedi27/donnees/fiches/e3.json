@@ -1,0 +1,139 @@
+{
+  "events": {
+    "e300d216-b756-4776-a630-e353eb6b8a86": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-15",
+      "description": "Le salon du livre à Sourzac promet une journée exceptionnelle pour les amateurs de lecture et d'échanges littéraires ! De nombreux auteurs seront présents pour partager leur passion et dédicacer leurs ouvrages.\n\nProfitez de cette occasion unique pour échanger avec vos auteurs préférés, découvrir de nouveaux talents et peut-être dénicher quelques pépites littéraires. Que vous soyez passionné de romans, de poésie, de bande dessinée ou de littérature jeunesse, il y en aura pour tous les goûts.\n\nL'entrée est gratuite, alors n'hésitez pas à venir nombreux et à partager ce moment d'échange et de convivialité !\nCette année, le salon se tiendra exceptionnellement à la salle des fêtes. 10h-18h",
+      "end": "2026-08-15",
+      "id": "e300d216-b756-4776-a630-e353eb6b8a86",
+      "point": [
+        45.05,
+        0.4149
+      ],
+      "registration": false,
+      "title": "Salon du livre",
+      "town": "SOURZAC",
+      "type": "Salon"
+    },
+    "e319b179-8986-4543-9ace-215839fbe46e": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-11-07",
+      "description": "Une journée pour la littérature qui ose\nChaque année, Oasis Littéraire réunit le temps d'une journée les autrices et auteurs autoédités, les petites maisons d'édition indépendantes et les artistes qui font vivre une littérature libre et foisonnante. Rencontres, dédicaces, échanges : le salon est un lieu où les lecteurs croisent celles et ceux qui écrivent, illustrent et publient en dehors des grandes maisons d'éditions.\n\nQue vous soyez curieux, grand lecteur ou simplement de passage, venez découvrir des univers que vous ne trouverez nulle part ailleurs.\n\n\nLe salon en quelques mots\nUn rendez-vous pour l’édition indépendante\n\nChaque année, Oasis Littéraire réunit le temps d'une journée celles et ceux qui font vivre la littérature indépendante :\n• Auteur.es autoédité·es ;\n• Illustrateurs et illustratrices ;\n• Collectifs littéraires ;\n• maisons d’édition indépendantes ou hybrides.\n\nCe salon invite les amoureux des livres à explorer des univers variés, à rencontrer celles et ceux qui les imaginent, et à découvrir des ouvrages singuliers, souvent loin des circuits habituels.\nÀ la Salle de l’Oustal, à Escalquens, le salon crée un moment simple et direct entre les créateurs et leurs lecteurs. On y vient pour découvrir des univers, discuter avec les exposants, feuilleter, choisir, repartir avec des livres que l'on ne croise pas toujours en librairie.\n\n\n\n\nInformations pratiques\n\n\n\n\nHoraires : de 10h00 à 18h00​\n\n\n\nLieu : Salle de l'Oustal, Escalquens (31750)​\n\n\n\nEntrée : gratuite​\n\n\nEn famille : les enfants sont les bienvenus\n\n\nAnimaux : non admis, sauf les chiens guides\n\nPour les visiteurs \nVenez rencontrer des auteurs, autrices, illustrateurs et éditeurs indépendants. Que vous soyez lecteur passionné, flâneur de librairie ou curieux des voix nouvelles, le salon est l'occasion de pousser la porte d'un univers littéraire foisonnant. Au fil des stands, vous pourrez échanger avec celles et ceux qui écrivent, illustrent et éditent autrement, découvrir des univers singuliers, feuilleter des ouvrages choisis avec soin et repartir avec des livres trouvés au détour d’une conversation\n\nPour les exposants (préinscription)\nPrésentez votre travail au public et aux autres acteurs de l’édition indépendante.\n\nLe salon offre aux créateurs de l'édition indépendante un espace privilégié pour rencontrer leur public, vendre leurs ouvrages et échanger avec d'autres acteurs du milieu. En rejoignant Oasis Littéraire, vous présentez vos publications dans un cadre à taille humaine, pensé pour favoriser les échanges de qualité, les découvertes éditoriales et les rencontres entre professionnels engagés dans une autre manière de faire vivre le livre.",
+      "end": "2026-11-07",
+      "id": "e319b179-8986-4543-9ace-215839fbe46e",
+      "point": [
+        43.5201,
+        1.5528
+      ],
+      "registration": false,
+      "title": "Oasis Littéraire - Salon de la culture littéraire indépendante",
+      "town": "Escalquens",
+      "type": "Salon"
+    },
+    "e327b15a-b537-473c-be33-e1d924154bbb": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-07-28",
+      "description": "Séance dédicace:\n\nLe 28 juillet 2026 venez faire signer votre livre par Jeanne Faivre d'arcier  .\n\nLieu : Maison de presse, 7 Av. de la Plage, 33740 Arès",
+      "end": "2026-07-28",
+      "id": "e327b15a-b537-473c-be33-e1d924154bbb",
+      "point": [
+        44.7997,
+        -1.0837
+      ],
+      "registration": false,
+      "title": "Séance signature par Jeanne Faivre d'arcier",
+      "town": "Arès",
+      "type": "Dédicace"
+    },
+    "e3564903-3484-4f18-b901-4aec2ebc764a": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-22",
+      "description": "Rencontre avec Tom Newlands autour de son roman Ici, maintenant (Métailié).\n\nLieu : Librairie L’Instant, 118 rue de Lourmel, 75015 Paris\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-22",
+      "id": "e3564903-3484-4f18-b901-4aec2ebc764a",
+      "point": [
+        48.842505,
+        2.285761
+      ],
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre avec Tom Newlands – Ici, maintenant",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie L’Instant, 118 rue de Lourmel, 75015 Paris"
+    },
+    "e36a84d7-bd03-4d01-ab38-814be8f6e387": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-05-08",
+      "description": "Salon de romance et fantasy : 70 autrices et auteurs annoncés, créateurs et ateliers de calligraphie, écriture et jaspage. Les horaires divergent : l’office de tourisme indique 10 h–16 h les deux jours, OpaleBD annonce 9 h 30–18 h samedi et 9 h 30–16 h dimanche. À confirmer.\n\nTarif : Gratuit\n\nLieu : Salle polyvalente Louis Maisonnat, 43 rue du 19 Mars 1962, Vif",
+      "end": "2027-05-09",
+      "id": "e36a84d7-bd03-4d01-ab38-814be8f6e387",
+      "point": [
+        45.043,
+        5.6712
+      ],
+      "practical": "Gratuit",
+      "registration": false,
+      "title": "Books&Cie Fantasy et romance",
+      "town": "Vif",
+      "type": "Salon",
+      "venue": "Salle polyvalente Louis Maisonnat, 43 rue du 19 Mars 1962, Vif"
+    },
+    "e380c538-2bc7-4ad4-b53e-22b601fb6381": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-11-11",
+      "description": "📚SALON INTERNATIONAL DU LIVRE DE GRENOBLE – ALPES\n\nAuteurs, autrices, maisons d’édition : inscrivez-vous !\n\nVous êtes auteur, autrice ou professionnel de l’édition ?\nVenez présenter vos ouvrages, rencontrer les lecteurs et participer à une journée entièrement consacrée au livre.\n\n👉 Et pour le grand public : venez nombreux !\nUne belle occasion de découvrir de nouveaux auteurs, échanger avec eux, feuilleter leurs livres et repartir avec vos coups de cœur.\n\n📔 Mercredi 11 novembre 2026\n⏰ 10h – 18h\n📍La Midinette\n43 avenue de la Mogne\n38400 Saint-Martin-d’Hères\n\n💶 Entrée libre\n\n⭐️Auteurs, autrices, éditeurs : les inscriptions sont ouvertes.\n\nEmail : contact@salondulivredegrenoble.com\nSite : \nhttps://salondulivredegrenoble.com\n\n📕 Lecteurs, passionnés de littérature et curieux : rendez-vous le 11 novembre !\n\nLe Salon International du Livre de Grenoble – Alpes : un rendez-vous pour ceux qui écrivent, ceux qui éditent et ceux qui aiment lire.",
+      "end": "2026-11-11",
+      "id": "e380c538-2bc7-4ad4-b53e-22b601fb6381",
+      "point": [
+        45.1787,
+        5.76281
+      ],
+      "registration": false,
+      "title": "Salon International du Livre de Grenoble-Alpes",
+      "town": "Saint-Martin-d'Hères",
+      "type": "Salon"
+    },
+    "e3f1d24b-3a37-42e0-b905-7d5ad06d0b0a": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "6e édition du Salon du polar Noir sur Ormesson, samedi 14 novembre 2026 de 10 h à 19 h et dimanche 15 novembre de 10 h à 18 h. Centre culturel Wladimir-d’Ormesson, 14 avenue Wladimir-d’Ormesson, 94490 Ormesson-sur-Marne. Plus de 60 auteurs annoncés, dédicaces, tables rondes, projections, spectacles, polar jeunesse et BD. Calmann-Lévy annonce Philippe Balland, Jacques Expert et Niko Tackian. Entrée et parking gratuits.",
+      "end": "2026-11-15",
+      "id": "e3f1d24b-3a37-42e0-b905-7d5ad06d0b0a",
+      "point": [
+        48.785742,
+        2.540624
+      ],
+      "registration": false,
+      "title": "6e Salon du polar Noir sur Ormesson",
+      "town": "Ormesson-sur-Marne",
+      "type": "Salon"
+    },
+    "e3fa59e8-687b-4bd3-9a9e-9b1db69c9b18": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-25",
+      "description": "Rencontre autour de L’expérience du rêve, à 20 h, annoncée par la librairie Nouvel Équipage.\n\nLieu : Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris\n\nHoraire annoncé : 20:00",
+      "end": "2027-01-25",
+      "id": "e3fa59e8-687b-4bd3-9a9e-9b1db69c9b18",
+      "point": [
+        48.855284,
+        2.39962
+      ],
+      "registration": false,
+      "time": "20:00",
+      "title": "Rencontre autour de L’expérience du rêve",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

@@ -1,0 +1,67 @@
+{
+  "events": {
+    "a6740740-4fac-4259-924f-59e71f76d593": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2027-05-29",
+      "description": "Week-end de rencontres autour des livres jeunesse, organisé par REEL. Le salon grand public des 29 et 30 mai est distinct des journées scolaires qui le précèdent ; thème annoncé : Avec toi ! Programme détaillé à venir.\n\nAccessibilité : Équipement sportif répondant aux normes d’accessibilité ; modalités spécifiques au salon à confirmer\n\nLieu : Palais des Sports Jacques-Chirac, 2 rue du Général d’Amade, Montauban",
+      "end": "2027-05-30",
+      "id": "a6740740-4fac-4259-924f-59e71f76d593",
+      "point": [
+        44.013773,
+        1.371873
+      ],
+      "practical": "Équipement sportif répondant aux normes d’accessibilité ; modalités spécifiques au salon à confirmer",
+      "registration": false,
+      "title": "Salon du livre jeunesse Les Jolis Mots de Mai – week-end public",
+      "town": "Montauban",
+      "type": "Salon",
+      "venue": "Palais des Sports Jacques-Chirac, 2 rue du Général d’Amade, Montauban"
+    },
+    "a67e395b-6020-495b-9e74-9e0024d7815f": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-06-27",
+      "description": "Et si vous deveniez enquêteur le temps d'une journée ?\nÀ l'occasion d'une séance de dédicace de son roman Amnésie Funèbre, l'auteure Morgane Le Guennic propose une animation originale mêlant littérature, jeu d'enquête et immersion. Les visiteurs pourront participer librement à une murder party inédite intitulée :\n« Disparition à Quéven : menez l'enquête ! »\n",
+      "end": "2026-06-27",
+      "id": "a67e395b-6020-495b-9e74-9e0024d7815f",
+      "point": [
+        47.788456,
+        -3.41623
+      ],
+      "registration": false,
+      "title": "Dédicaces et murder party",
+      "town": "Quéven",
+      "type": "Dédicace"
+    },
+    "a61fe58d-1ad8-4206-919a-9ebfd79bc070": {
+      "id": "a61fe58d-1ad8-4206-919a-9ebfd79bc070",
+      "title": "Dédicace Catherine Secq",
+      "type": "Dédicace",
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "town": "Aubigny-sur-Nère",
+      "date": "2027-01-09",
+      "end": "2027-01-09",
+      "description": "Signature des romans policiers de l’auteure, de 9h30 à 12h30. Titres précis et modalités non annoncés.\n\nLieu : Maison de la Presse, 5 rue du Prieuré, 18700 Aubigny-sur-Nère\n\nHoraire annoncé : 09:30",
+      "registration": false,
+      "venue": "Maison de la Presse, 5 rue du Prieuré, 18700 Aubigny-sur-Nère",
+      "time": "09:30"
+    },
+    "a67ac501-79d8-47ab-a5c6-d6675e7ab167": {
+      "id": "a67ac501-79d8-47ab-a5c6-d6675e7ab167",
+      "title": "Dédicace Jason Muscillo — Transfuge de la colère",
+      "type": "Dédicace",
+      "area": "Île-de-France",
+      "country": "FR",
+      "town": "Paris",
+      "date": "2027-01-21",
+      "end": "2027-01-21",
+      "description": "Entrée libre et gratuite ; discussion suivie d’une dédicace, au rez-de-chaussée. Horaire de fin non annoncé.\n\nLieu : Les Mots à la Bouche, 37 rue Saint-Ambroise, 75011 Paris\n\nHoraire annoncé : 19:00",
+      "registration": false,
+      "venue": "Les Mots à la Bouche, 37 rue Saint-Ambroise, 75011 Paris",
+      "time": "19:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

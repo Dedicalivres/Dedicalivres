@@ -1,0 +1,89 @@
+{
+  "events": {
+    "314339e7-3c9a-4c3b-ae74-5c7673105a14": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2027-01-09",
+      "description": "Rencontre et dédicace avec Manon Dubreuil à Bulles en Cavale. L’éditeur associe à cette annonce l’album Ce qui se cache derrière les étoiles. Horaire non annoncé.\n\nLieu : Bulles en Cavale, 54 rue de la République, 17300 Rochefort",
+      "end": "2027-01-09",
+      "id": "314339e7-3c9a-4c3b-ae74-5c7673105a14",
+      "point": [
+        45.937739,
+        -0.960758
+      ],
+      "registration": false,
+      "title": "Dédicaces de Manon Dubreuil à Rochefort",
+      "town": "Rochefort",
+      "type": "Dédicace",
+      "venue": "Bulles en Cavale, 54 rue de la République, 17300 Rochefort"
+    },
+    "31537da5-6091-4849-894c-91729cc52901": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-06-28",
+      "description": "Lieu : Parc du Casino Solvay – Dombasle-sur-Meurthe (54)\nHoraires : 10h – 18h\nOrganisé par : La Confrérie du Polar, en partenariat avec la Bibliothèque CSE Solvay",
+      "end": "2026-06-28",
+      "id": "31537da5-6091-4849-894c-91729cc52901",
+      "point": [
+        48.6209,
+        6.3613
+      ],
+      "registration": false,
+      "title": "Festival Scène de Crime",
+      "town": "Dombasle-sur-Meurthe",
+      "type": "Festival"
+    },
+    "315b66a7-312b-4e21-9d0c-85fb01588e3c": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-22",
+      "description": "Rencontre avec Patricia Houéfa et l’équipe des éditions Ròt-Bò-Krik autour des enjeux de traduction des littératures post-coloniales, dans le cadre de La Voix des Indés. De 19 h à 21 h, gratuit dès 16 ans ; réservation conseillée. Accessible aux personnes à mobilité réduite.\n\nLieu : Bibliothèque Václav Havel, 26 esplanade Nathalie Sarraute, 75018 Paris\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-22",
+      "id": "315b66a7-312b-4e21-9d0c-85fb01588e3c",
+      "point": [
+        48.889075,
+        2.363
+      ],
+      "practical": "Gratuit ; Réservation conseillée ; dès 16 ans",
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre avec Patricia Houéfa – Traduire la littérature post-coloniale",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Bibliothèque Václav Havel, 26 esplanade Nathalie Sarraute, 75018 Paris"
+    },
+    "316861b7-0dd1-4ea7-b458-9fd8da849881": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-14",
+      "description": "Le Finistellaire #5, festival des littératures de l’imaginaire à Quimper (Finistère, Bretagne), se tient les samedi 14 et dimanche 15 novembre 2026 à l’Espace Dan Ar Braz. Organisée par l’association La 29e Dimension, cette 5e édition a pour thème « Merveilleux » et met à l’honneur la science-fiction, la fantasy et le fantastique. Au programme : rencontres et séances de dédicaces avec les auteurs et autrices, conférences, tables rondes, ateliers d’écriture, arts visuels, jeux et animations autour des mondes imaginaires.\n\nAuteurs, autrices et participants annoncés par l’organisateur : Nicolas Asdaris, Henri Bleunven, Myriam Caillonneau, Julie Courtel Miossec, André David, Jeanne-A Debats, Richard Deckard, Esmée Dubois, Paul Feinte, Grégory Foucher, JC Gapdy, Paul A. Garance, Kévin Guivarch, Delfyne Gwenn, Dylan Heskin, Yann Jacob, Violaine Janeau, Christophe Lambert, Julien Laoche, Olivier Le Gal, Sophie Lefloch, Jean-Marc Ligny, Gilles Milliner, Frédéric Nerveur, Georgie Ozvan, Nicolas Skinner, Katell Poquet, Didier Reboussin, E.D. Rochard, Samuel Sadaune, Ludovic Salmon et Frank Scaldeyr.\n\nPlusieurs temps forts sont annoncés, notamment des rencontres sur le merveilleux scientifique et la création d’univers, ainsi que des interventions de Jeanne-A Debats, Jean-Marc Ligny, Dylan Heskin, Esmée Dubois, Didier Reboussin et Nicolas Skinner. La liste des participants provient de la publication Instagram de l’organisateur @finistellaire5 du 8 novembre 2026 ; elle n’indique pas le jour ni le créneau individuel de chaque personne. Pour les horaires, les conditions d’accès et le programme actualisé, consultez le site officiel de La 29e Dimension.",
+      "end": "2026-11-15",
+      "id": "316861b7-0dd1-4ea7-b458-9fd8da849881",
+      "point": [
+        47.9982,
+        -4.0972
+      ],
+      "registration": false,
+      "title": "Festival Finistellaire 2026",
+      "town": "Quimper",
+      "type": "Festival"
+    },
+    "31f9ccc2-fd42-41b4-abfc-631075a6288a": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-07-18",
+      "description": "La librairie L'Usage du Papier accueille le journaliste Aymeric Mantoux pour une séance de dédicace autour de son ouvrage « Voyage au pays des ultrariches », coécrit avec Tomek Heydinger et publié aux éditions du Faubourg.\n\nL’occasion d’échanger avec l’auteur autour de son enquête et de repartir avec un exemplaire dédicacé.",
+      "end": "2026-07-18",
+      "id": "31f9ccc2-fd42-41b4-abfc-631075a6288a",
+      "point": [
+        49.3726,
+        0.1034
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Aymeric Mantoux — « Voyage au pays des ultrariches »",
+      "town": "TROUVILLE-SUR-MER",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

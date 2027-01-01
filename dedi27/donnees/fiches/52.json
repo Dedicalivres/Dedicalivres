@@ -1,0 +1,98 @@
+{
+  "events": {
+    "5215bbe0-b0b1-4f85-9783-4f9e98524961": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-01",
+      "description": "Ce samedi 1er août la Librairie Récréation de Josselin accueille le photographe, Stéphane Champmartin, en présence de son éditeur, Donjon édition.\n\nVenez découvrir l'ouvrage regroupant ses plus beaux clichés agrémentés de textes mêlant humour et poésie, et laissez-vous emporter par la magie des paysages et portez un regard nouveau sur les Landes de Lanvaux !",
+      "end": "2026-08-01",
+      "id": "5215bbe0-b0b1-4f85-9783-4f9e98524961",
+      "point": [
+        47.9548,
+        -2.5517
+      ],
+      "registration": false,
+      "title": "Rencontre-Dédicaces Stéphane Champmartin",
+      "town": "Josselin",
+      "type": "Dédicace"
+    },
+    "5236ed05-314b-47e6-8de8-0ad1a3f35ece": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-02-06",
+      "description": "Rendez-vous littéraire de la 10e édition de Lecture par Nature, Photofolies, avec Yannick Haenel et Linda Tuloup. Entrée gratuite ; réservation fortement conseillée auprès de la médiathèque.\n\nLieu : Médiathèque Centre-ville, boulevard Aristide Briand, 13300 Salon-de-Provence\n\nHoraire annoncé : 18:00",
+      "end": "2027-02-06",
+      "id": "5236ed05-314b-47e6-8de8-0ad1a3f35ece",
+      "practical": "Gratuit ; Réservation fortement conseillée auprès de la médiathèque.",
+      "registration": false,
+      "time": "18:00",
+      "title": "Il faut de l’eau, de la pierre et du feu – Yannick Haenel et Linda Tuloup",
+      "town": "Salon-de-Provence",
+      "type": "Autre",
+      "venue": "Médiathèque Centre-ville, boulevard Aristide Briand, 13300 Salon-de-Provence"
+    },
+    "52795743-1183-4be6-93d9-b996442d6c1a": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-08-23",
+      "description": "Auteurs et lecteurs se retrouvent en bord de mer pour échanger sur tous les styles littéraires : roman, polar, jeunesse, histoire, bande dessinée… Par curiosité ou par affinité, ils sont des centaines chaque année à pousser les portes du Villare et à repartir avec un livre sous le bras, dédicacé par leur auteur préféré ou par celui avec qui ils auront eu plaisir à partager.",
+      "end": "2026-08-23",
+      "id": "52795743-1183-4be6-93d9-b996442d6c1a",
+      "point": [
+        49.3113,
+        0.0061
+      ],
+      "registration": false,
+      "title": "12ᵉ Salon du Livre de Villers-sur-Mer - inDeauville - Tourisme, Evénements, City Guide - Site officiel du territoire Deauville",
+      "town": "Villers-sur-Mer",
+      "type": "Salon"
+    },
+    "52c7d01b-5cb3-45e2-a36f-08ea06e1ea05": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-01-30",
+      "description": "Dédicace de Gurvan Kristanadjaja autour de Elle faisait partie de la famille (Philippe Rey), enquête consacrée à l’exploitation domestique. La librairie annonce de 15 h à 17 h 30, gratuit et tout public. La ville indique 15 h 30 : vérifier l’horaire de début auprès de la librairie avant de venir.\n\nLieu : Librairie Dialogues, Forum Roull, 3 square Monseigneur Roull, 29200 Brest",
+      "end": "2027-01-30",
+      "id": "52c7d01b-5cb3-45e2-a36f-08ea06e1ea05",
+      "point": [
+        48.38753,
+        -4.49038
+      ],
+      "practical": "Gratuit",
+      "registration": false,
+      "title": "Dédicace de Gurvan Kristanadjaja – Elle faisait partie de la famille - éd. Philippe Rey",
+      "town": "Brest",
+      "type": "Dédicace",
+      "venue": "Librairie Dialogues, Forum Roull, 3 square Monseigneur Roull, 29200 Brest"
+    },
+    "52eb8681-bec9-4081-a48f-8f375c7c2f00": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-07",
+      "description": "Rencontre et dédicace avec Justine Augier autour de Avec Timoclée. Début 19:30 ; fin annoncée 21:30.\n\nLieu : La Friche\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-07",
+      "id": "52eb8681-bec9-4081-a48f-8f375c7c2f00",
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre et dédicace avec Justine Augier – Avec Timoclée",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "La Friche"
+    },
+    "52b8e557-d85f-4e50-b73d-31645a200036": {
+      "id": "52b8e557-d85f-4e50-b73d-31645a200036",
+      "title": "Dédicace Club de Bridge — Valentin Amour",
+      "type": "Dédicace",
+      "area": "Île-de-France",
+      "country": "FR",
+      "town": "Paris",
+      "date": "2027-01-13",
+      "end": "2027-01-13",
+      "description": "Lancement de la BD, échange avec Club de Bridge et Valentin Amour, puis dédicace avec Le Monte-en-l’air et DJ set. Gratuit sur inscription. Fin non annoncée.\n\nLieu : Point Éphémère, 200 quai de Valmy, 75010 Paris\n\nHoraire annoncé : 19:30",
+      "registration": false,
+      "venue": "Point Éphémère, 200 quai de Valmy, 75010 Paris",
+      "time": "19:30"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

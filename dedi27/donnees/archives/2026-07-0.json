@@ -1,0 +1,961 @@
+{
+  "events": [
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-07-31",
+      "description": "Amène ton livre est un événement dédié aux amateurs de dark romance, de romantasy, de fantasy et de science-fiction.\n\nLes visiteurs peuvent rencontrer des auteurs, faire dédicacer leurs ouvrages et participer à de nombreuses animations, parmi lesquelles des ateliers, de la peinture sur figurines ou encore une initiation aux jeux de rôle.\n\nPensé comme un moment de partage entre passionnés, ce rendez-vous invite chacun à échanger autour de ses lectures favorites et à découvrir de nouveaux univers littéraires.",
+      "end": "2026-07-31",
+      "id": "7f8038aa-8595-45ed-ac01-527f9fc2127d",
+      "point": [
+        42.9686,
+        0.1298
+      ],
+      "registration": false,
+      "title": "Amène ton livre à Bagnères-de-Bigorre",
+      "town": "Bagnères-de-Bigorre",
+      "type": "Festival"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-30",
+      "description": "« Le Petit Prince fragile » - éd. Albin Michel jeunesse. \nL'autrice et illustratrice présentera ce joli conte sur la surprotection et les bienfaits de l'école de la vie malgré les risques. On y parle d'amour et d'inclusion, de l'enfant qui grandit, de liberté surtout, à travers les yeux d'enfants prêts à tout pour aller de l'avant !",
+      "end": "2026-07-30",
+      "id": "d7ba01af-7d7e-4435-b5aa-4b1562d81bc3",
+      "point": [
+        47.8674,
+        -4.2174
+      ],
+      "registration": false,
+      "title": "Dédicace de Jeanne Sterkers",
+      "town": "Pont-l'Abbé",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-07-30",
+      "description": "Patricia Olive qui nous proposera une rencontre interactive à l’occasion de la sortie de son livre « Corps libre, cœur sauvage » aux Éditions Jouvence. Cette rencontre sera suive d'une séance dédicaces.",
+      "end": "2026-07-30",
+      "id": "47dec02a-720f-4c18-b99f-307234dbb643",
+      "point": [
+        44.9669,
+        5.4254
+      ],
+      "registration": false,
+      "title": "Rencontre-Dédicace avec Patricia OLIVE",
+      "town": "La Chapelle-en-Vercors",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-07-30",
+      "description": "Rencontre avec Florence Delaunay, autrice du livre \"Le secret de l'île\".",
+      "end": "2026-07-30",
+      "id": "1d58c5f5-fa88-47c1-be23-04a84d2ee6d6",
+      "point": [
+        43.9287,
+        -1.2195
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicaces avec Florence Delaunay",
+      "town": "Linxe",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-07-29",
+      "description": "Rencontre avec Eva Binamé.\n\nVenez découvrir le 4ème roman de notre romancière belge préférée...\nQuand la nuit s’éclaire : deux femmes, deux trajectoires opposées. Deux destins qui rappellent que la vie n’obéit ni aux certitudes, ni aux rêves.\n\nAu programme : échanges, anecdotes d’écriture, dédicaces ...",
+      "end": "2026-07-29",
+      "id": "d908ae14-dcc1-42a8-b033-465eab3a243e",
+      "point": [
+        43.8377,
+        4.9192
+      ],
+      "registration": false,
+      "title": "Rencontre avec Eva Binamé",
+      "town": "Verquières",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-29",
+      "description": "50 auteurs et producteurs locaux, restauration, animations pour petits et grands.\n\nDe 10h à 22h\nDevant la Mairie, Place des Anciens combattants\n\nEntrée gratuite\n\nOrganisé par L'esquisse et le Mot",
+      "end": "2026-07-29",
+      "id": "9a212ac2-e9e1-45b0-89a9-af9b4291a1bd",
+      "point": [
+        47.82418,
+        -4.187143
+      ],
+      "registration": false,
+      "title": "Salon du livre et Saveurs du terroir",
+      "town": "Loctudy",
+      "type": "Festival"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-07-29",
+      "description": "Un cycle de salons littéraires répartis sur six communes du territoire, chacun dédié à une thématique spécifique pour valoriser le livre et les auteurs.",
+      "end": "2026-07-29",
+      "id": "95e8cbb0-3f8e-4bc5-b632-25b666670dc9",
+      "point": [
+        44.53,
+        1.8149
+      ],
+      "registration": false,
+      "title": "Salon du Livre à Saint-Chels",
+      "town": "Saint-Chels",
+      "type": "Salon"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-07-29",
+      "description": "Dédicace avec Céline Ghys à l'occasion de la sortie de son roman \"Jules Verne et le secret de la Tour Eiffel\" - Gratuit",
+      "end": "2026-07-29",
+      "id": "90bddf2a-8a9c-421a-9225-08d59436ce9f",
+      "point": [
+        50.052,
+        1.3759
+      ],
+      "registration": false,
+      "title": "Dédicace de Céline Ghys",
+      "town": "Le Tréport",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-07-28",
+      "description": "Lieu : Médiathèque\n25, rue de la libération. \nRencontre l'auteur Fabien Combes à l'occasion de la dédicace de son roman \" Les aventures mécaniques du croque soleil\", un récit d'aventure inspiré par le monde maritime et la mécanique. Dédicace de 10h à 12h Rencontre & échange de 12h à 13h",
+      "end": "2026-07-28",
+      "id": "f263c6f2-5ccf-47c4-9cc5-e510b7b879af",
+      "point": [
+        46.0225,
+        -1.3833
+      ],
+      "registration": false,
+      "title": "Dédicace & Rencontre avec Fabien Combes",
+      "town": "Saint-Denis-d'Oléron",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-07-28",
+      "description": "Séance dédicace:\n\nLe 28 juillet 2026 venez faire signer votre livre par Jeanne Faivre d'arcier  .\n\nLieu : Maison de presse, 7 Av. de la Plage, 33740 Arès",
+      "end": "2026-07-28",
+      "id": "e327b15a-b537-473c-be33-e1d924154bbb",
+      "point": [
+        44.7997,
+        -1.0837
+      ],
+      "registration": false,
+      "title": "Séance signature par Jeanne Faivre d'arcier",
+      "town": "Arès",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-28",
+      "description": "Rencontre autour de son livre jeunesse \"Team fantôme et beurre salé\".\n\nJo, 12 ans, est envoyée en colonie de vacances en Bretagne pour une semaine. Renfrognée et solitaire, elle compte bien passer ses journées casque sur les oreilles et nez plongé dans ses mangas. Se faire des copines ou rire aux blagues des anim’ ? Très peu pour elle. Mais c’était compter sans Yaren, une fille maladroite mais brillante et touchante, qui s’attache immédiatement à Jo.\nMalheureusement, Yaren devient vite la cible de Léana, la « reine » de la colo, et de sa bande de filles populaires…\n\nEntre plages bretonnes, nuits d’orage et secrets de famille enfouis, ces vacances en colo ne seront pas de tout repos !",
+      "end": "2026-07-28",
+      "id": "700317ed-80d0-4c53-b96f-03af34ae13c3",
+      "point": [
+        48.6743,
+        -3.989
+      ],
+      "registration": false,
+      "title": "Dédicace de Aurélie C. Moulin",
+      "town": "Saint-Pol-de-Léon",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-07-28",
+      "description": "Séance de dédicace de 9h à 12h de Bruno DELMAS et découvrir l'ensemble de ses ouvrages adulte et jeunesse à la maison de la presse de Laissac.",
+      "end": "2026-07-28",
+      "id": "405e2ee5-9af8-4098-9315-bcd206e4f5cc",
+      "point": [
+        44.3692,
+        2.8352
+      ],
+      "registration": false,
+      "title": "Dédicace avec Bruno DELMAS à Laissac",
+      "town": "Laissac-Sévérac l'Église",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-07-25",
+      "description": "BANQUET DU LIVRE D’ÉTÉ   4 Rive Gauche  Lagrasse Aude    2026-07-31  2026-07-31\n\nAuteurs annoncés : BANQUET DU LIVRE D’ÉTÉ  Lagrasse",
+      "end": "2026-07-31",
+      "id": "ef2d37b4-fb16-45ec-abd8-121a4bc44b7f",
+      "point": [
+        43.1048,
+        2.5914
+      ],
+      "registration": false,
+      "title": "Le Banquet du livre d'été : festival de littérature à Lagrasse",
+      "town": "Lagrasse",
+      "type": "Festival"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-07-25",
+      "description": "En ouverture du 36e Salon International du Livre de Montagne de PASSY, retrouvons nous tous les samedis de juillet 2026 avec des auteurs de livres de montagnes.\nThèmes : Paysages vivants",
+      "end": "2026-07-25",
+      "id": "eaa3afba-442f-4c98-bda2-7ea23d3fdc00",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "Rencontres littéraires du Salon International du Livre de Montagne        | Auvergne-Rhône-Alpes livre et lecture",
+      "town": "MEILHARDS",
+      "type": "Salon"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-07-25",
+      "description": "Retrouvez Fanny Valeix en dédicaces le samedi 25 juillet de 10h à 12h30. Elle vous présentera son univers noir et échangera volontiers avec vous.\nVous venez ?\n\nInfos pratiques :\n- Entrée libre ;\n- Livres vendus sur place",
+      "end": "2026-07-25",
+      "id": "d9d20fe1-5323-4600-bc7f-a6687c8e4b3f",
+      "point": [
+        45.3939,
+        2.4849
+      ],
+      "registration": false,
+      "title": "Fanny Valeix en dédicaces",
+      "town": "Bort-les-Orgues",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-07-25",
+      "description": "Depuis près de 30 ans, le bourg de La Fouillade se tient à la page tous les étés. La 28e édition aura lieu samedi 25 juillet 2026.",
+      "end": "2026-07-25",
+      "id": "c1962edb-015f-496b-9694-416f9c4134b5",
+      "point": [
+        44.2346,
+        2.0517
+      ],
+      "registration": false,
+      "title": "Plus de 75 auteurs le 25 juillet en Aveyron, à la 28e édition du festival des livres et BD de La Fouillade",
+      "town": "La Fouillade",
+      "type": "Festival"
+    },
+    {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-07-25",
+      "description": "Rencontre & dédicace avec Mélodie MILLER  Office de Tourisme à Tonnerre 61 rue de l'hôpital  Tonnerre Yonne",
+      "end": "2026-07-25",
+      "id": "bf5e7562-4d53-4fa9-bbe7-c1bc79c75343",
+      "point": [
+        47.8403,
+        3.9771
+      ],
+      "registration": false,
+      "title": "Rencontre &#038; dédicace avec Mélodie MILLER Office de Tourisme à Tonnerre Tonnerre",
+      "town": "Tonnerre",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-07-25",
+      "description": "Au Repaire de l'Imaginaire participera au Marché Artisanal de Moyenmoutier, le samedi 25 juillet, de 17 h à 23 h, dans le magnifique parc de l'Abbaye.\n\nUne belle occasion de venir découvrir la librairie autrement et de partager un moment convivial.\n\n📚 Au programme sur le stand :\n- des romans fantastiques, policiers, jeunesse, poésie...\n- des guides pratiques pour les auteurs et les entrepreneurs\n- des auteurs indépendants à découvrir\n- des échanges autour des livres, de l'autoédition et de l'imaginaire\n\nSi vous aimez sortir des sentiers battus et découvrir des ouvrages que vous ne trouverez pas forcément partout, venez faire un tour !\nEt puis... entre nous... discuter livres est toujours une excellente excuse pour passer un bon moment. 😉\n\n📍 Marché Artisanal de Moyenmoutier\n🗓️ Samedi 25 juillet\n🕔 De 17 h à 23 h\n📍 Parc de l'Abbaye",
+      "end": "2026-07-25",
+      "id": "b81ee247-030d-40fb-8f84-df43ac3ee3e6",
+      "point": [
+        48.3893,
+        6.9146
+      ],
+      "registration": false,
+      "title": "Marché Artisanal",
+      "town": "Moyenmoutier",
+      "type": "Autre"
+    },
+    {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-07-25",
+      "description": "Lieu : Boutiques et Galerie Mengotti\nCentre du village. Présence d'auteurs annoncée. Source : https://www.jds.fr/foires-et-salons/foires/salon-de-la-bd-9eme-edition-1534501_A",
+      "end": "2026-07-26",
+      "id": "b42c1fb1-5219-414b-b863-36dbb639eef3",
+      "point": [
+        48.449,
+        6.657
+      ],
+      "registration": false,
+      "title": "Salon de la BD - 9ème édition",
+      "town": "Fontenoy-la-Joûte",
+      "type": "Salon"
+    },
+    {
+      "area": "Corse",
+      "country": "FR",
+      "date": "2026-07-25",
+      "description": "Corsicapolar est le Festival du polar corse et méditerranéen, un événement annuel qui réunit auteurs corses, continentaux et méditerranéens à Ajaccio pour des dédicaces, rencontres, débats et animations autour du roman noir. La 20e édition est prévue fin juillet/début août 2026 place Foch et au cinéma Ellipse, avec environ 25-30 auteurs et musiques corses en soirée.",
+      "end": "2026-08-01",
+      "id": "90467c01-32c2-4c0b-acd3-e5af13497f5d",
+      "point": [
+        41.9228,
+        8.7058
+      ],
+      "registration": false,
+      "title": "Festival du Polar corse et méditerranéen à Ajaccio",
+      "town": "Ajaccio",
+      "type": "Festival"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-07-25",
+      "description": "Le Festival des Livres & BD de La Fouillade est annoncé pour le samedi 25 juillet 2026 à la Salle Omnisport, 12 route de Laudinie, 12270 La Fouillade. C’est présenté comme l’un des plus importants rendez-vous du livre en Aveyron, avec environ 70 auteurs, des animations gratuites pour les enfants et une entrée gratuite.",
+      "end": "2026-07-25",
+      "id": "624b8ab2-ee6c-4f11-8abe-9d228468ee83",
+      "point": [
+        44.2346,
+        2.0517
+      ],
+      "registration": false,
+      "title": "Festival des Livres &BD à La Fouillade",
+      "town": "La Fouillade",
+      "type": "Festival"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-25",
+      "description": "Venez faire le plein de belles histoires avec Betty et Manech !\n\nIls vous parleront d'amitié, de différence, de découverte de soi et des autres, et toujours avec humour et poésie !\n\nRendez-vous à la Librairie Récréation pour découvrir leurs albums jeunesse et prendre le temps de partager avec eux un moment convivial autour de leur travail.",
+      "end": "2026-07-25",
+      "id": "109602c5-ef7d-4d4b-84c8-17b4ac6f06e0",
+      "point": [
+        47.9548,
+        -2.5517
+      ],
+      "registration": false,
+      "title": "Rencontre-Dédicaces Betty Séré de Rivières et Manech",
+      "town": "Josselin",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-25",
+      "description": "Créé en 2010, le Festival international du livre militaire se déroule lors des festivités du Triomphe qui marquent la fin de l’année scolaire des élèves-officiers de l’armée de Terre. Cet événement constitue une plate-forme d’échanges et de rencontres visant à mieux faire connaître l'armée, mais aussi à susciter l’intérêt du public pour les questions de défense.\n\nDans une librairie spécialisée de 1 000m², nous accueillons auteurs et maisons d'édition, et proposons une programmation variée, gratuite et accessible à tous afin de faire découvrir l’apport militaire à la culture générale passée, présente et future sous toutes ses formes : histoire militaire, stratégie, biographie, roman, jeunesse et BD, etc..\n\nUn grand moment culturel à venir découvrir en famille !",
+      "end": "2026-07-25",
+      "id": "02956b63-48cb-4f5c-92e2-74b7148d39d3",
+      "point": [
+        47.970253,
+        -2.157768
+      ],
+      "registration": false,
+      "title": "Festival International du Livre Militaire",
+      "town": "Beignon",
+      "type": "Festival"
+    },
+    {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-07-24",
+      "description": "En résidence du 21 au 24 juillet sur le territoire, Wei Middag auteur illustrateur jeunesse  sera présent à la médiathèque de Bar-le-Duc pour un moment convivial d’échanges avec le public, suivi d’une séance de dédicaces.\n\nGratuit.",
+      "end": "2026-07-24",
+      "id": "f21b46a2-dd3c-45e4-9197-707f83b1c2e0",
+      "point": [
+        48.7628,
+        5.1732
+      ],
+      "registration": false,
+      "title": "Rencontre dédicaces",
+      "town": "Bar-le-Duc",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-07-24",
+      "description": "Après son premier roman Recoudre la nuit, éditions L’Oiseau Parleur, 2023, Myriam Frégonèse nous revient avec un deuxième opus Les Attentes silencieuses, éditions L’oiseau Parleur, 2026.  Elle sera accompagnée pour une lecture musicale par Bettina Martinez, pianiste jazz du Conservatoire National, récemment recrutée par l’Orchestre National de jazz des Jeunes, et régulièrement sur la scène Rue des Lombards à Paris avec son trio, le Bettina Martinez Trio.  Entrée libre sur réservation.",
+      "end": "2026-07-24",
+      "id": "a7f00a2f-4f49-46eb-91ed-f204b7edb286",
+      "point": [
+        49.286375,
+        0.186162
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Myriam Frégonèse.",
+      "town": "Pont-l'Évêque",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-24",
+      "description": "Premier tome d'une nouvelle série ancrée en Bretagne, qui met en scène Ariane Caradec, une journaliste au caractère bien trempé. La disparition de candidates au concours de Miss Bretagne l'engage dans une enquête policière où les femmes jouent leur rôle à tous les niveaux !",
+      "end": "2026-07-24",
+      "id": "8d9c21c1-f4ba-4ae4-b500-cef412ae1b53",
+      "point": [
+        47.8674,
+        -4.2174
+      ],
+      "registration": false,
+      "title": "Dédicace de Anne-Sophie Cloarec",
+      "town": "Pont-l'Abbé",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-07-24",
+      "description": "La librairie L’Arbre à Palabres accueille Michel De Caurel pour une séance de dédicace autour de son dernier thriller « L’insuffisance du Désir », paru aux éditions La Geste. L’auteur nous entraîne dans une intrigue au cœur d’un village du Périgord.",
+      "end": "2026-07-24",
+      "id": "554242ef-163a-4b75-96d3-b08936ddbcc0",
+      "point": [
+        45.2428,
+        0.3402
+      ],
+      "registration": false,
+      "title": "Dédicace avec Michel de Caurel",
+      "town": "Ribérac",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-07-24",
+      "description": "Vito met son talent au service d'un avenir durable. Avec humilité et humour, ce dessinateur engagé donne vie à des œuvres qui font sourire autant qu'elles font réfléchir.",
+      "end": "2026-07-24",
+      "id": "3abc2b17-4df0-472e-ad95-935af0a418c3",
+      "point": [
+        50.5445,
+        3.2699
+      ],
+      "registration": false,
+      "title": "Séance de dédicace",
+      "town": "Bachy",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-07-24",
+      "description": "Rendez-vous pour un moment convivial de dédicaces, autour du livre le Canal des secrets.\nL'auteur Bruno Hayotte vous présentera son second roman où il a choisi de placer l' action sur le canal des Vosges, entre Le réservoir de Bouzey et Fontenoy le Château. Un décor local pour un récit intimiste. A découvrir!\nAttention le 24 juillet de 15h à 18h évènement à la crêperie le coin du Seb\nPrésence de l'auteur dans la salle de convivialité.",
+      "end": "2026-07-24",
+      "id": "0099415e-0936-40b4-845b-dc83bb753b4d",
+      "point": [
+        48.017,
+        6.2543
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace - Bruno Hayotte",
+      "town": "LA VOGE LES BAINS",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-07-23",
+      "description": "Conférence dédicace  l'auteure Murielle Lucie Clément viendra vous parler des tueurs en série, frissons garantis. Mais pas que, Elle dédicacera pour l'occasion son livre \"Crime à Saint Gaultier\".   L'histoire se passe lors du salon du livre, fiction ou réalité.....",
+      "end": "2026-07-23",
+      "id": "3c974791-8d41-4108-9b81-226b48b01ade",
+      "point": [
+        46.649,
+        1.4304
+      ],
+      "registration": false,
+      "title": "Conférence par Murielle Lucie Clément",
+      "town": "Saint-Gaultier",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-07-22",
+      "description": "Rencontrez Anne-Laure Bondoux, écrivaine du livre \"Nous traverserons les orages\". Dans ce livre, Anne-Laure racconte l'histoire d'une famille, d'une maison et d'un pays. Cette histoire commence la veille d'une guerre planétaire, dans une ferme qu'on appelle Les Chaumes. Elle s'achèvera un siècle plus tard au même endroit. Durant cette période, tu verras y vivre quatre générations hantées par des secrets et des fantômes.",
+      "end": "2026-07-22",
+      "id": "ab681898-afcd-44ca-9f51-9b8addae7c75",
+      "point": [
+        47.2102,
+        4.1674
+      ],
+      "registration": false,
+      "title": "Rencontre littéraire autour du livre \"Nous traverserons les orages\"",
+      "town": "Alligny-en-Morvan",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-22",
+      "description": "Venez rencontrer  et échanger  avec Laure Manel dans l'espace culturel  de Quimperlé le Mercredi 22Juillet  a 17h30",
+      "end": "2026-07-22",
+      "id": "0c543c6d-4756-4bcd-9efa-388146642a10",
+      "point": [
+        47.861737,
+        -3.559902
+      ],
+      "registration": false,
+      "title": "Rencontre avec Laure Manel",
+      "town": "Quimperlé",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-07-21",
+      "description": "Le salon du livre de Pornic est un événement incontournable pour les amoureux de la littérature.\nPourquoi venir ?\nRencontrer des auteurs et autrices de talent. Le salon réunit chaque année des auteurs et autrices de tous horizons. Vous aurez l'occasion de les rencontrer, d'échanger avec eux sur leurs œuvres et de faire dédicacer vos livres préférés.\nDécouvrir de nouveaux livres et de nouvelles idées. Le salon est l'occasion idéale pour découvrir de nouveaux genres littéraires et de nouvelles maisons d'édition. Vous pourrez également assister à des conférences, des ateliers et des animations autour du livre. Alors, n'hésitez pas à venir au salon du livre de Pornic ! Vous y passerez un moment enrichissant et inoubliable.\nProfiter d'une ambiance festive pour petits et grands. Sur place, des animations, des jeux, des livres à gagner et des rencontres sont organisés !",
+      "end": "2026-07-23",
+      "id": "e7c19b70-2b01-49fd-b720-f7aed2f5f059",
+      "point": [
+        47.1302,
+        -2.0569
+      ],
+      "registration": false,
+      "title": "Salon du livre de Pornic",
+      "town": "Pornic",
+      "type": "Salon"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-07-21",
+      "description": "Cette rencontre littéraire avec l'auteur et le naturaliste amateur Pascal Dessaint est animée par Hamed Berkane.",
+      "end": "2026-07-21",
+      "id": "4cd02dd2-a2d6-46c9-b478-b8f209cbd4e3",
+      "point": [
+        49.267,
+        -0.1999
+      ],
+      "registration": false,
+      "title": "Rencontre avec Pascal Dessaint",
+      "town": "Merville-Franceville-Plage",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-21",
+      "description": "Je serai en dédicace à l'Espace Culturel E.Leclerc de Concarneau, le mardi 21 juillet, de 10h à 18h.\n\nJe présenterai mes deux livres :\n• Performants, un roman d'anticipation sur les conséquences du dépassement de soi.\n• La Nuit des Taille-Crayons, un recueil de douze nouvelles sur les dérives de la modernité.\n\nMots clés : science-fiction, dystopie, hiérarchie sociale, dépassement de soi, burnout, dérives idéologiques.",
+      "end": "2026-07-21",
+      "id": "39982164-8270-4431-b19f-5741b2e6ce8d",
+      "point": [
+        47.8977,
+        -3.8993
+      ],
+      "registration": false,
+      "title": "Dylan Heskin en dédicace à l'Espace Culturel de Concarneau",
+      "town": "Concarneau",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-07-21",
+      "description": "Danièle Massardi fera une séance dédicace de ses deux livres : La vie jusqu'à la dernière goutte & Léontine, mardi 21 juillet de 16h à 18h, à l'office de tourisme de Bagnols-les-Bains. N'hésitez pas à venir la rencontrer, échanger avec elle de ses deux histoires de vie, histoires de femmes, de douleur, de courage.",
+      "end": "2026-07-21",
+      "id": "1a605452-4449-4c70-b9ec-0ed89e54e2b1",
+      "point": [
+        44.5099,
+        3.749
+      ],
+      "registration": false,
+      "title": "SÉANCE DÉDICACE DANIÈLE MASSARDI",
+      "town": "Mont Lozère et Goulet",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-20",
+      "description": "Festival du Livre de Belle-Île-en-Mer 2026, organisé par l'association Belle-Île en Livres. Cette fiche concerne le salon du lundi 20 juillet 2026, de 10 h à 18 h, à la salle Sarah Bernhardt de Sauzon (56360). Entrée libre : rencontres et dédicaces avec les auteurs invités. Une deuxième journée distincte du même festival s'est tenue le lundi 10 août 2026, au même lieu et aux mêmes horaires. Le festival n'était pas ouvert en continu du 20 juillet au 10 août. Programme officiel du 20 juillet : https://www.belleile-en-livres.fr/salonjuillet/ ; programme du 10 août : https://www.belleile-en-livres.fr/salon_aout/.",
+      "end": "2026-07-20",
+      "id": "74b2cef1-d126-45f3-80b7-b5b577eec304",
+      "point": [
+        47.355724,
+        -3.225409
+      ],
+      "registration": false,
+      "title": "Festival du Livre de Belle-Île-en-Mer",
+      "town": "Sauzon",
+      "type": "Salon"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-07-20",
+      "description": "Rdv au Styl'oPlumes de 9h à 12h30 à caussade 82300\nTarn et garonne.",
+      "end": "2026-07-20",
+      "id": "5e95a6bb-6e0d-47f5-948e-86b3c53382d0",
+      "point": [
+        44.1582,
+        1.5426
+      ],
+      "registration": false,
+      "title": "Dédicaces ",
+      "town": "Caussade",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-07-19",
+      "description": "<p>La 34ème édition du Festival de BD de Martel c&#39;est 25 auteurs présents au festival. Rencontres d&#39;auteurs, dédicaces, expos, vente d&#39;albums, ateliers dessin et coloriage de la fresque 4réalisée par Mopi . Tout public.</p>",
+      "end": "2026-07-19",
+      "id": "f3412280-b2d6-44a1-9398-a633c2a57b3f",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "39e Festival du livre jeunesse et de bande dessinée de Cherbourg-en-Cotentin | Centre national de la littérature de jeunesse",
+      "town": "Martel",
+      "type": "Festival"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-07-19",
+      "description": "Carole Séguier dédicacera ses romans \"Petit meurtre tiré par les cheveux\" et \"Petit meurtre à feu doux\" ainsi que sa nouveauté.",
+      "end": "2026-07-19",
+      "id": "ceedb710-7b25-463b-a920-6d183d7f3ab7",
+      "point": [
+        43.6027,
+        2.6915
+      ],
+      "registration": false,
+      "title": "DÉDICACE DE CAROLE SÉGUIER",
+      "town": "La Salvetat-sur-Agout",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-07-19",
+      "description": "Le Salon du livre de Frontignan-de-Comminges est un rendez-vous littéraire de proximité qui réunit auteurs, lecteurs et passionnés de lecture dans une ambiance chaleureuse et authentique. Organisé dans cette commune de Haute-Garonne, l’événement met en avant la richesse de la création littéraire et favorise les échanges directs entre écrivains et public.\n\nTout au long de la journée, les visiteurs peuvent rencontrer des auteurs venus présenter leurs ouvrages et partager leur univers. Romans, récits de vie, littérature jeunesse, ouvrages régionaux ou encore poésie composent une offre variée, accessible à tous les publics.\n\nLe salon se distingue par son format à taille humaine, propice aux discussions et aux découvertes. Les séances de dédicaces permettent des échanges privilégiés, tandis que l’atmosphère conviviale invite à prendre le temps de flâner entre les stands.\n\nLe Salon du livre de Frontignan-de-Comminges s’inscrit ainsi comme un événement culturel local apprécié, mettant en valeur les auteurs et encourageant le goût de la lecture dans un cadre accueillant.",
+      "end": "2026-07-19",
+      "id": "af3fe496-1e90-455b-bbf9-cf3d50c05adb",
+      "point": [
+        42.969725,
+        0.658755
+      ],
+      "registration": false,
+      "title": "Salon du livre de Frontignan-de-Comminges",
+      "town": "Frontignan-de-Comminges",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-19",
+      "description": "Lieu : Face allée des alignements\n6 Boulevard de la Plage. Présence d'auteurs annoncée.",
+      "end": "2026-07-21",
+      "id": "9dcbdaed-1ba7-4e36-8b6e-1c96cdf358c4",
+      "point": [
+        47.6034,
+        -3.0664
+      ],
+      "registration": false,
+      "title": "Le Camion qui Livre",
+      "town": "Carnac",
+      "type": "Festival"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-07-19",
+      "description": "Créatrice des célèbres Triplés depuis 1983, Nicole Lambert fait rire et rêver les enfants depuis plus de quarante ans à travers ses albums et ses dessins animés, désormais diffusés sur France 5. Elle sera présente à l'Office de Tourisme et d'Attractivité de Trouville-sur-Mer le dimanche 19 juillet pour une séance dédicace en famille.\n\nL'occasion de rencontrer l'autrice, de lui faire dédicacer ses ouvrages et de partager un moment autour de personnages qui ont accompagné des générations de jeunes lecteurs. Les livres sont en vente sur place à l'Office de Tourisme.\n\nInfos pratiques\n– Date : dimanche 19 juillet 2026\n– Horaires : 11 h – 13 h\n– Lieu : Office de Tourisme et d'Attractivité de Trouville-sur-Mer\n– Entrée libre\n– Livres en vente sur place",
+      "end": "2026-07-19",
+      "id": "1da2e8c9-ff12-49f2-82e7-fc3143fe4a66",
+      "point": [
+        49.3726,
+        0.1034
+      ],
+      "registration": false,
+      "title": "Séance dédicace avec Nicole Lambert",
+      "town": "Trouville-sur-Mer",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Luxembourg",
+      "country": "LU",
+      "date": "2026-07-18",
+      "description": "des bulles, des planches, des dédicaces, de l’animation, des exposants\n\nUne fête pour les irréductibles de la bande dessinée, des mangas, des comics, mais aussi pour toute la famille avec… :\n\nune cinquantaine d’auteurs internationaux, une dizaine d’auteurs luxembourgeois \nune centaine d’exposants BD\nune animation de rue pour petits et grands (voir programme !)\nune super Parade-BD\nune restauration diversifiée proposée par nos associations et entreprises locales\nEt bien plus encore!",
+      "end": "2026-07-19",
+      "id": "c55d3cad-5be3-48d5-a6ae-39e038ca6fef",
+      "point": [
+        49.5858294,
+        6.2262883
+      ],
+      "registration": false,
+      "title": "Festival de la Bande Dessinée Contern – 1er Festival de BD de la Grande Région",
+      "town": "Contern",
+      "type": "Festival"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-18",
+      "description": "Dédicace de Linda et Laëtitia Percheron pour le livre \"Le colosse de l'Ille-aux-Moines\", un roman d'aventure pour les enfants qui n'ont pas peur des mythes bretons!\n\nVenez rencontrer l'autrice et l'illustratrice de ce livre pour les 10 ans et plus.",
+      "end": "2026-07-18",
+      "id": "bd6a71cf-0429-4ac7-8568-f59c4c769520",
+      "point": [
+        47.6358,
+        -3.1568
+      ],
+      "registration": false,
+      "title": "Dédicace de Linda et Laëtitia Percheron",
+      "town": "Erdeven",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-07-18",
+      "description": "Salon du livre et des arts à La Rochelle invite les amoureux des mots et des formes à un rendez-vous enchanteur au bord de l’océan Atlantique. Cet événement hybride, alliant littérature et expressions artistiques, transforme la vibrante cité rochelais en un écrin dédié à la création.\n\nAu cœur de La Rochelle, le salon déploie ses stands regorgeant d’ouvrages neufs et rares, de romans captivants aux essais profonds, en passant par la poésie et la jeunesse. Les visiteurs croisent des auteurs locaux et nationaux, participent à des échanges intimes, des ateliers d’écriture ou des démonstrations artistiques où la plume dialogue avec le pinceau. L’atmosphère marine et lumineuse de La Rochelle infuse chaque moment, rendant l’expérience unique.\n\nPlus qu’une simple foire, ce salon du livre et des arts valorise les talents émergents et les maisons d’édition indépendantes, tout en tissant des liens entre disciplines. Peintures, sculptures et illustrations côtoient les livres, offrant une vision plurielle de la culture. Gratuit et familial, il s’adresse aux lecteurs voraces comme aux curieux flânant dans les ruelles historiques.\n\nSalon du livre et des arts La Rochelle incarne l’esprit rochelais : ouverture, créativité et partage. Un rendez-vous annuel qui brille par sa qualité et sa proximité, renforçant le rayonnement littéraire de la Charente-Maritime.",
+      "end": "2026-07-19",
+      "id": "aa6549a1-ac91-4529-b5be-7f5974a30805",
+      "point": [
+        46.159732,
+        -1.1515951
+      ],
+      "registration": false,
+      "title": "Salon du livre et des arts à La Rochelle",
+      "town": "La Rochelle",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-18",
+      "description": "Pascal Millet en dédicace à Tom' Librairie le samedi 18 juillet de 10h30 à 12h30 !",
+      "end": "2026-07-18",
+      "id": "a24f0508-015c-4cd7-b206-b136b7734ba0",
+      "point": [
+        48.8376,
+        -3.476
+      ],
+      "registration": false,
+      "title": "Rencontre - Dédicace de Pascal Millet",
+      "town": "Perros-Guirec",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-07-18",
+      "description": "Catherine Cesp, autrice et thérapeute, fera une séance de dédicaces à la librairie Plumes et Bulles à Bagnères de Bigorre samedi 10 juillet entre 10h et 13h.\n\nAuteurs annoncés : Catherine Cesp-",
+      "end": "2026-07-18",
+      "id": "8ad0b590-d5c2-4e1c-a341-c2c516f1933d",
+      "point": [
+        42.9686,
+        0.1298
+      ],
+      "registration": false,
+      "title": "Dédicace de Catherine Cesp- librairie Plumes et Bulles",
+      "town": "Bagnères-de-Bigorre",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-18",
+      "description": "RDV à la Maison pour Tous de Penmarc'h pour rencontrer nos auteurs !",
+      "end": "2026-07-19",
+      "id": "83edf99e-dfab-4bce-ae9e-716ed136c4a9",
+      "point": [
+        47.8122,
+        -4.3406
+      ],
+      "registration": false,
+      "title": "Salon du Livre Policier",
+      "town": "Penmarch",
+      "type": "Salon"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-07-18",
+      "description": "La librairie L'Usage du Papier accueille le journaliste Aymeric Mantoux pour une séance de dédicace autour de son ouvrage « Voyage au pays des ultrariches », coécrit avec Tomek Heydinger et publié aux éditions du Faubourg.\n\nL’occasion d’échanger avec l’auteur autour de son enquête et de repartir avec un exemplaire dédicacé.",
+      "end": "2026-07-18",
+      "id": "31f9ccc2-fd42-41b4-abfc-631075a6288a",
+      "point": [
+        49.3726,
+        0.1034
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Aymeric Mantoux — « Voyage au pays des ultrariches »",
+      "town": "TROUVILLE-SUR-MER",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-18",
+      "description": "Venez rencontrer Pascal Le Breton, auteur natif de Josselin !\n\nLaissez-vous entraîner dans les aventures de Patrick Britonny, ancien agent de la DGSI devenu professeur à Josselin.\n\nEntre meurtres rituels et conspirations, il sera contraint de reprendre du service pour mener l'enquête.\n\nDe Josselin au Mont-Saint-Michel et de Rennes jusqu'à Alzey, vous voyagerez à travers souvenirs, secrets et révélations à la recherche d'un mystérieux ennemi.",
+      "end": "2026-07-18",
+      "id": "25698a69-8078-403a-a6ef-582d8afe1b31",
+      "point": [
+        47.9548,
+        -2.5517
+      ],
+      "registration": false,
+      "title": "Rencontre-Dédicaces Pascal Le Breton",
+      "town": "Josselin",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-18",
+      "description": "Rencontre et dédicace. Et si nos rêves n’étaient plus le fruit du hasard, mais l’œuvre d’un artisan patient et invisible ? Pierre-Marie Le Campion interroge le rapport au temps, à la liberté, et le monde moderne dans cette fable poétique.\n\nDans Le faiseur de rêves, il imagine un monde où le sommeil devient un territoire manufacturé, où l’imaginaire s’achète, se distribue, se consomme. Rigobert, emporté dans un songe d’une troublante lucidité, y rencontre Oulali, créateur de rêves pour des humains trop pressés pour encore rêver. Sous une apparente légèreté, il dévoile la fatigue d’un monde qui a troqué l’émerveillement contre la performance. Un texte lumineux, subtil et profondément humaniste, pour ceux qui savent que rêver demeure un acte de résistance.\nPrix : 13,00€\nSamedi 18 juillet de 10h à 12h30.",
+      "end": "2026-07-18",
+      "id": "1c55a545-2792-48dd-827e-02eb6c4643e4",
+      "point": [
+        47.8674,
+        -4.2174
+      ],
+      "registration": false,
+      "title": "Dédicace de Pierre-Marie Le Campion",
+      "town": "Pont-l'Abbé",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-07-18",
+      "description": "Le Festival du livre revient pour notre plus grand plaisir les 18 et 19 juillet, il a lieu cette année encore sur l'esplanade de la Marina en présence de nombreux auteurs. Venez nombreux à leur rencontre pour échanger avec eux, découvrir leurs oeuvres, vous faire dédicacer leurs livres.",
+      "end": "2026-07-18",
+      "id": "1c1c287a-b144-4e4e-821d-e265b96a7173",
+      "point": [
+        49.5937,
+        -1.266
+      ],
+      "registration": false,
+      "title": "Festival du livre Ancres & Encres - Saint-Vaast-la-Hougue",
+      "town": "SAINT-VAAST-LA-HOUGUE",
+      "type": "Festival"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-18",
+      "description": "Cet été encore la librairie Récréation vous propose de belles rencontres autour du livre et de la lecture.\n\nDu roman noir à l'album jeunesse, en passant par les littératures de l'imaginaire, il y en aura pour tous les goûts et tous les âges !\n\nRendez-vous tous les samedis matins à partir de 10h, du 4 juillet au 29 août inclus.\n\nRetrouvez plus d'informations sur les réseaux de la librairie (Facebook et Instagram).",
+      "end": "2026-07-18",
+      "id": "15324d55-a1c0-448d-a382-594943ed0df4",
+      "point": [
+        47.9548,
+        -2.5517
+      ],
+      "registration": false,
+      "title": "Rencontre-Dédicaces estivales",
+      "town": "Josselin",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-07-18",
+      "description": "Le rendez-vous annuel de la BD à Dieppe ! Direction le front de mer, traverse Colonel Dollard-Ménard, face à l'hôtel Aguado, pour un week-end de rencontres avec des dizaines d'invités. L'occasion de faire dédicacer vos ouvrages favoris ou de découvrir de nouvelles lectures pour l'été.\n\nDessinateurs, scénaristes, coloristes, éditeurs seront répartis sous les tentes, spécialités et nationalités mêlées.\n\n→ Programmation bientôt disponible.",
+      "end": "2026-07-19",
+      "id": "06dd45b5-a616-4e73-abdf-e224a5b2dfc9",
+      "point": [
+        49.9199,
+        1.0838
+      ],
+      "registration": false,
+      "title": "[Festival de bande-dessinées]",
+      "town": "Dieppe",
+      "type": "Festival"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-07-17",
+      "description": "Vendredi 17 juillet à 17h, Fiamma Luzzati viendra échanger à la librairie autour de son roman graphique Dumas à Naples publié chez Actes Sud BD, une adaptation librement inspirée du Corricolo d'Alexandre Dumas.\n\nL'autrice sera présente jusqu'à 19h pour dédicacer son oeuvre à l'issue de la rencontre.\n\nInscription conseillée auprès de la librairie.",
+      "end": "2026-07-17",
+      "id": "ec4b677c-bfd1-4063-bab1-d27d6aa7b041",
+      "point": [
+        49.9199,
+        1.0838
+      ],
+      "registration": false,
+      "title": "[Rencontre & dédicace] Fiamma Luzzati",
+      "town": "Dieppe",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-07-17",
+      "description": "Treizième salon du polar Noir Vézère, au Bugue (24).\nDu vendredi après-midi 17 juillet au samedi 18 jullet 18h00.\n33 auteurs présents.\nLe prix Noir Vézère sera remis le vendredi soir à 1 des 5 finalistes encore en lisse.",
+      "end": "2026-07-18",
+      "id": "c8168a5a-e4f7-4e98-8623-c74ae9e7f0cb",
+      "point": [
+        44.9249,
+        0.9198
+      ],
+      "registration": false,
+      "title": "Salon du polar  Noir Vézère, au Bugue (24)",
+      "town": "Le Bugue",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-17",
+      "description": "Alice Maigné et Ludivine Labbé présenteront leurs romans publiés aux éditions Eyrolles. Entre cosy crime en Bretagne et émotions, quête de soi, venez les rencontrer dans votre Espace culturel E.Leclerc de Quimperlé le vendredi 17 juillet de 15h à 17h. ",
+      "end": "2026-07-17",
+      "id": "7bbc20eb-7a96-4a08-8d93-7679abd03efe",
+      "point": [
+        47.8558,
+        -3.5586
+      ],
+      "registration": false,
+      "title": "Dédicace \"Tournée des plages des éditions Eyrolles \"",
+      "town": "Quimperlé",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-07-17",
+      "description": "Découvrez Les Nuitées Littéraires Aixoises : dates, programme, auteurs invités, dédicaces, animations et toutes les informations pratiques pour votre visite.",
+      "end": "2026-07-17",
+      "id": "504553d2-2d00-476a-971f-b798166dc4c7",
+      "point": [
+        43.536,
+        5.3879
+      ],
+      "registration": false,
+      "title": "Les nuitées littéraires Aixoises",
+      "town": "Aix en Provence",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-17",
+      "description": "Les auteurs Dylan Heskin et Mathieu Le Berre dédicaceront leurs ouvrages :\n\n- Le vendredi 17 juillet\n- Au bar Le Rocher (Port-Manech, 29920 Névez)\n- De 8h à 13h\n\nDylan Heskin : SF - anticipation\nMathieu Le Berre : jeunesse",
+      "end": "2026-07-17",
+      "id": "46f35b0e-0d87-463d-8d05-a8951d990918",
+      "point": [
+        47.8091,
+        -3.7745
+      ],
+      "registration": false,
+      "title": "Dylan Heskin et Mathieu Le Berre en dédicace au bar Le Rocher (Névez)",
+      "town": "Névez",
+      "type": "Dédicace"
+    }
+  ],
+  "next": 60,
+  "period": "2026-07",
+  "schema": "dedi27.archives/1"
+}

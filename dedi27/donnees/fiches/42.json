@@ -1,0 +1,134 @@
+{
+  "events": {
+    "422d0cf0-2ca4-46e7-ba5a-4afdac127349": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-08-07",
+      "description": "L'animateur en botanique, Laurent Occelli, auteur de 4 livres sur les plantes sauvages comestibles, choux et tomates, fera découvrir ses ouvrages autour d'une dédicace.",
+      "end": "2026-08-07",
+      "id": "422d0cf0-2ca4-46e7-ba5a-4afdac127349",
+      "point": [
+        44.936,
+        2.9767
+      ],
+      "registration": false,
+      "title": "Dédicace-rencontre avec Laurent Occelli",
+      "town": "Neuvéglise-sur-Truyère",
+      "type": "Dédicace"
+    },
+    "423d036f-a715-4487-b43e-0e1a52410638": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-12",
+      "description": "Présentation de la maison d'édition Les Aurores et de sa ligne éditoriale, qui propose des ouvrages pour comprendre les débats et les grands enjeux contemporains.\n\nLe 12/11/2026 de 18 h 30 à 20 h 30.\nLieu : Librairie Gallimard, 15 boulevard Raspail, 75007 Paris.\nVisuel : photographie d'ambiance sous licence Unsplash, non fournie par l'organisateur.",
+      "end": "2026-11-12",
+      "id": "423d036f-a715-4487-b43e-0e1a52410638",
+      "point": [
+        48.85437,
+        2.32628
+      ],
+      "registration": false,
+      "title": "Lancement des éditions Les Aurores",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "42413652-2c58-4809-b34d-ad8c21bcd653": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-14",
+      "description": "Rencontre littéraire en librairie. Fin annoncée à 22h00.\n\nLieu : Librairie L’Atelier, 2 bis rue du Jourdain\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-14",
+      "id": "42413652-2c58-4809-b34d-ad8c21bcd653",
+      "point": [
+        48.874199,
+        2.389644
+      ],
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre croisée avec Maxime Decout et Pierre Vinclair",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris"
+    },
+    "42432751-0bd3-44f7-9eac-bb14ad734866": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2027-10-06",
+      "description": "Festival consacré en 2027 à la jeunesse dans l’histoire, avec conférences, échanges entre chercheurs et public, et salon du livre. Programme détaillé à venir.\n\nLieu : Blois, plusieurs lieux du festival (implantation 2027 à préciser)",
+      "end": "2027-10-10",
+      "id": "42432751-0bd3-44f7-9eac-bb14ad734866",
+      "registration": false,
+      "title": "Les Rendez-vous de l’histoire – 30e édition",
+      "town": "Blois",
+      "type": "Festival",
+      "venue": "Blois, plusieurs lieux du festival (implantation 2027 à préciser)"
+    },
+    "42693d09-82a2-4ee5-8aa6-c3825060c8d4": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-09-12",
+      "end": "2026-09-13",
+      "id": "42693d09-82a2-4ee5-8aa6-c3825060c8d4",
+      "point": [
+        44.1264,
+        4.8031
+      ],
+      "registration": false,
+      "title": "Salon de l’Ecrivain combattant et du Livre historique d’Orange",
+      "town": "Orange",
+      "type": "Salon"
+    },
+    "426b5cc6-af77-4720-8327-49c684746c1b": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-09-19",
+      "description": "S'appuyant sur des articles de presse de l'époque, l'auteur fait le récit des fugues de Philippe Daudet, fils du militant royaliste Léon Daudet et petit-fils de l'écrivain Alphonse Daudet. Le 23 a 14…",
+      "end": "2026-09-19",
+      "id": "426b5cc6-af77-4720-8327-49c684746c1b",
+      "point": [
+        43.8322,
+        4.3429
+      ],
+      "registration": false,
+      "title": "Rencontre avec Jean-Jacques Salgon autour de son dernier livre",
+      "town": "Nîmes",
+      "type": "Dédicace"
+    },
+    "429a95a8-9357-4236-8818-44f11f4c4750": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2027-02-20",
+      "description": "Rencontre et dédicace avec M. A. Graff, annoncées par les éditions Ramsès VI, de 10 h à 19 h. Le titre signé n'est pas précisé.\n\nLieu : Cultura, 2 avenue Descartes, 60000 Beauvais\n\nHoraire annoncé : 10:00",
+      "end": "2027-02-20",
+      "id": "429a95a8-9357-4236-8818-44f11f4c4750",
+      "point": [
+        49.409204,
+        2.114011
+      ],
+      "registration": false,
+      "time": "10:00",
+      "title": "Dédicace de M. A. Graff",
+      "town": "Beauvais",
+      "type": "Dédicace",
+      "venue": "Cultura, 2 avenue Descartes, 60000 Beauvais"
+    },
+    "42bc075d-ca12-45a5-8467-68dd7c784c25": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-01-16",
+      "description": "Cinquième édition du salon du livre optimiste : dédicaces, ateliers, échanges et conférences. Entrée gratuite indiquée ; certaines animations peuvent nécessiter une réservation. Samedi de 10 h à 18 h 30, dimanche de 10 h à 17 h 30.\n\nLieu : Espace culturel de la mairie, 90 avenue Joseph Combier, 26250 Livron-sur-Drôme",
+      "end": "2027-01-17",
+      "id": "42bc075d-ca12-45a5-8467-68dd7c784c25",
+      "point": [
+        44.768064,
+        4.840603
+      ],
+      "registration": false,
+      "title": "Les Optimales de Livron",
+      "town": "Livron-sur-Drôme",
+      "type": "Salon",
+      "venue": "Espace culturel de la mairie, 90 avenue Joseph Combier, 26250 Livron-sur-Drôme"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

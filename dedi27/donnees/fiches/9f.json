@@ -1,0 +1,87 @@
+{
+  "events": {
+    "9f1221ac-d480-451b-8c88-105d1688bbfd": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-30",
+      "description": "Table ronde de La Voix des Indés sur les effets de la concentration de l’édition pour les lecteurs, avec Séphora Pondi, Jean-Yves Mollier et Arnaud Frossard, animée par Lauren Malka. De 18 h à 21 h, gratuit sur réservation obligatoire (billetterie indiquée par la bibliothèque). Public adulte. Accessible PMR ; accueil LSF non disponible selon la ville.\n\nLieu : Bibliothèque Marguerite Audoux, 10 rue Portefoin, 75003 Paris\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-30",
+      "id": "9f1221ac-d480-451b-8c88-105d1688bbfd",
+      "point": [
+        48.863702,
+        2.359974
+      ],
+      "practical": "Gratuit ; Obligatoire : https://www.billetweb.fr/la-concentration-editoriale-quel-impact-dans-la-vie-de-lecteurices ; PMR accessible ; déficiences auditives, visuelles et mentales non accessibles selon l’annonce ; LSF indisponible",
+      "registration": false,
+      "time": "18:00",
+      "title": "La Voix des Indés – La concentration éditoriale et ses effets sur les lecteurs",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Bibliothèque Marguerite Audoux, 10 rue Portefoin, 75003 Paris"
+    },
+    "9f2a9c92-e27e-4a08-9048-5a9f6340a714": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-06-12",
+      "description": "Rencontres autour de la littérature jeunesse et de la BD sur le thème de la mer et ses trésors. Samedi 10 h–19 h et dimanche 10 h–18 h 30 selon l’association.\n\nTarif : 2,50 € ; gratuit jusqu’à 16 ans (paiement en espèces)\n\nLieu : Esplanade, place de l’Océan, Le Pouldu, Clohars-Carnoët\n\nHoraire annoncé : 10:00",
+      "end": "2027-06-13",
+      "id": "9f2a9c92-e27e-4a08-9048-5a9f6340a714",
+      "practical": "2,50 € ; gratuit jusqu’à 16 ans (paiement en espèces)",
+      "registration": false,
+      "time": "10:00",
+      "title": "Rêves d’Océans – 23e Festival du livre jeunesse et BD",
+      "town": "Clohars-Carnoët",
+      "type": "Festival",
+      "venue": "Esplanade, place de l’Océan, Le Pouldu, Clohars-Carnoët"
+    },
+    "9f3b5d30-d3d8-4481-a69f-98b6d9820190": {
+      "area": "Wallonie",
+      "country": "BE",
+      "date": "2026-06-27",
+      "description": "Entrez dans le monde de Dragonia !\nLe festival médiéval fantastique où vous pourrez voyager dans le temps et l’espace pour vous plonger dans un monde rempli de magie, de chevaliers, de dragons et de créatures fantastiques.\nSamedi 27/06 10h-19h\nDimanche 28/06 10h-18h\nChâteau de Spontin (Belgique)",
+      "end": "2026-06-28",
+      "id": "9f3b5d30-d3d8-4481-a69f-98b6d9820190",
+      "point": [
+        50.3232161,
+        5.007496
+      ],
+      "registration": false,
+      "title": "Festival Dragonia",
+      "town": "Spontin",
+      "type": "Festival"
+    },
+    "9fc7bde0-29c8-4f6a-a403-4ffd8a4e814d": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2027-01-21",
+      "description": "Rencontre avec Alice Raybaud autour de Nos puissantes amitiés et Nos solitudes (La Découverte), consacrée aux liens d’amitié et à l’isolement. De 18 h à 19 h, gratuit ; réservation proposée sur la page officielle.\n\nLieu : L’Estive, salle Isabelle Sandy, 20 avenue du Général de Gaulle, 09000 Foix\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-21",
+      "id": "9fc7bde0-29c8-4f6a-a403-4ffd8a4e814d",
+      "point": [
+        42.961049,
+        1.609929
+      ],
+      "practical": "Gratuit ; Réservation proposée via billetterie officielle",
+      "registration": false,
+      "time": "18:00",
+      "title": "Rencontre avec Alice Raybaud – Nos solitudes",
+      "town": "Foix",
+      "type": "Autre",
+      "venue": "L’Estive, salle Isabelle Sandy, 20 avenue du Général de Gaulle, 09000 Foix"
+    },
+    "9fcc2f9e-8b70-4600-aa55-690afa4148bd": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-09-25",
+      "description": "Festival littéraire consacré aux débats de société et à la découverte d’idées, organisé autour du livre et de l’accès à la lecture. Programme 2027 à venir.\n\nLieu : Salle Montgrabelle, ZA Plan Cumin, 530 rue de la Jacquère, Les Marches, Porte-de-Savoie",
+      "end": "2027-09-26",
+      "id": "9fcc2f9e-8b70-4600-aa55-690afa4148bd",
+      "registration": false,
+      "title": "Festival Livres en Marches",
+      "town": "Porte-de-Savoie",
+      "type": "Festival",
+      "venue": "Salle Montgrabelle, ZA Plan Cumin, 530 rue de la Jacquère, Les Marches, Porte-de-Savoie"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

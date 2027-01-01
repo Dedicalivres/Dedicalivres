@@ -1,0 +1,408 @@
+{
+  "events": [
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-08-08",
+      "description": "Venez à la rencontre de l'écrivain Claude Carré pour la présentation de sont dernier roman \"La fille des collines de Sahorle\" un ouvrage mêlant thriller psychologique, roman de moeurs et récit littéraire contemporain. Présentation suivie d'une dédicace.",
+      "end": "2026-08-08",
+      "id": "da3c55d6-cc98-420f-9351-87e5c4cf26f0",
+      "point": [
+        42.6431,
+        2.5225
+      ],
+      "registration": false,
+      "title": "PRÉSENTATION ET DÉDICACE",
+      "town": "Vinça",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-08",
+      "description": "le samedi  8 Aout \nVenez rencontrer a l'espace culturel de Quimperlé \nl'excellent auteur  Christopher Bouix avec ses romans SF;\nAlfie, tout sous contrôle, un mensonge suffit .\nAvec son nouveau livre policier  Sf désopilant et violent  ,  Tuez les tous !\n",
+      "end": "2026-08-08",
+      "id": "5c6307de-1822-4442-8d3b-973ccec7ca46",
+      "point": [
+        47.8558,
+        -3.5586
+      ],
+      "registration": false,
+      "title": "Dédicace Chistopher Bouix",
+      "town": "Quimperlé",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-08-08",
+      "description": "Lieu : Le Falgoux. Présence d'auteurs annoncée.",
+      "end": "2026-08-08",
+      "id": "59882c11-4bf4-4656-99af-b345b37ac4a1",
+      "point": [
+        45.142,
+        2.6299
+      ],
+      "registration": false,
+      "title": "Mini salon du livre du Haut-Cantal",
+      "town": "Le Falgoux",
+      "type": "Salon"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-08",
+      "description": "Rencontre , dédicace, lecture avec Laurent Delpit \"Une nonnette au miel des petites choses\", ed. Chroniques.\n\n\"Dans les sillons creusés par le hasard, dans ma rue, à l’hôtel ou au supermarché, à Paris ou à Marseille, je croise des anonymes, je chine un sourire, un geste, un éclat de voix, un regard et je compose un bouquet de rencontres ou d’échanges piquants, insolites, humains. Ce sont ces tout petits riens qui font du bien.\"",
+      "end": "2026-08-08",
+      "id": "4e37acf0-5124-4673-a4cb-9ec514db9117",
+      "point": [
+        44.8689,
+        0.407
+      ],
+      "registration": false,
+      "title": "Rencontre dédicace lecture",
+      "town": "Prigonrieux",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-08-08",
+      "description": "Rencontre avec Michel Charton, président de l'association Saint-Aubin patrimoine, qui vient de publier une version enrichie de ce livre consacré à l'histoire de Saint-Aubin-sur-mer.",
+      "end": "2026-08-08",
+      "id": "2784cc6c-4327-4df5-a543-4f82fe94bf34",
+      "point": [
+        49.3225,
+        -0.3914
+      ],
+      "registration": false,
+      "title": "Festival La Semaine Acadienne : vente dédicace par Michel Charton du livre \"Saint-Aubin-sur-mer, la reine de l'iode\"",
+      "town": "Saint-Aubin-sur-Mer",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-08",
+      "description": "Ce salon est une occasion de découvrir des auteurs locaux ou résidents du Finistère, avec une diversité de styles et de genres liés au polar.\nOrganisé par L’association « L’Assassin Habite Dans Le 29 »\nL’entrée est gratuite.",
+      "end": "2026-08-09",
+      "id": "26699867-fcdd-4f21-8018-ac80b979633b",
+      "point": [
+        48.6693,
+        -3.9118
+      ],
+      "registration": false,
+      "title": "Salon du livre Policier ",
+      "town": "Carantec",
+      "type": "Salon"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-08",
+      "description": "Exposition «Le laboratoire de Bande dessinée» à la médiathèque, Dédicaces avec les auteurs Mathieu Reynès, Joël Callède, Christian Hung, Steven Lejeune et Hideyo Kaneko.\nSamedi 8 :\n10h à 13h Stand «votre portrait en manga» et dédicaces avec la librairie Loun Presse\nDimanche 9 :\n10h à 13h Stand «votre portrait en manga» et dédicaces avec la librairie Loun Presse \n16h à 17h30 Film «In waves» \n17h30 à 19h Ciné atelier (dès 12 ans)\nLundi 10 :\n10h à 17h Atelier BD avec Joël Callède (dès 9 ans)\nInscriptions aux ateliers mediatheque@leon.fr",
+      "end": "2026-08-10",
+      "id": "20d28e3e-2a97-4228-acfa-c012c9b3c93c",
+      "registration": false,
+      "title": "Festival BD & Manga",
+      "town": "Léon",
+      "type": "Festival"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-08-07",
+      "description": "Au pied du massif des Fiz et face au Mont-Blanc, le Salon International du Livre de Montagne est un événement phare de l'été, temps fort de rencontres et d’échanges, de découvertes, de frissons ou de joie partagée.",
+      "end": "2026-08-09",
+      "id": "ade1bdca-c169-48cd-b640-08c17a94d5c8",
+      "point": [
+        45.9579,
+        6.7507
+      ],
+      "registration": false,
+      "title": "Salon international du livre - 36ème édition",
+      "town": "Passy",
+      "type": "Salon"
+    },
+    {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-08-07",
+      "description": "Le vendredi 7 et le samedi 8 août, venez célébrer la littérature sous toute ses formes avec la présence de plus de 40 auteurs et éditeurs à découvr...",
+      "end": "2026-08-08",
+      "id": "98cb069e-a6e7-4de7-84d8-c2ce6af660ae",
+      "registration": false,
+      "title": "Festival du livre de la Haute-Tinée",
+      "town": "Saint-Étienne-de-Tinée",
+      "type": "Festival"
+    },
+    {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-08-07",
+      "description": "Dédicace Marjorie Levasseur pour son roman Et laisser l'eau couler sous les ponts",
+      "end": "2026-08-07",
+      "id": "7e97b2f9-b573-4bca-ab22-4cc2d07bc242",
+      "point": [
+        47.066,
+        3.9261
+      ],
+      "registration": false,
+      "title": "Dédicace Marjorie Levasseur",
+      "town": "Château-Chinon (Ville)",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-08-07",
+      "description": "L'animateur en botanique, Laurent Occelli, auteur de 4 livres sur les plantes sauvages comestibles, choux et tomates, fera découvrir ses ouvrages autour d'une dédicace.",
+      "end": "2026-08-07",
+      "id": "422d0cf0-2ca4-46e7-ba5a-4afdac127349",
+      "point": [
+        44.936,
+        2.9767
+      ],
+      "registration": false,
+      "title": "Dédicace-rencontre avec Laurent Occelli",
+      "town": "Neuvéglise-sur-Truyère",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-08-07",
+      "description": "Le temps d’une matinée, plongez dans la vie d’Isabelle Krief lors d’une conférence et séance de dédicace autour de son livre \"Le fil de soi\".\n\nRendez vous dans la salle 401 du Centre Anne de Beaujeu\n\nPartez à la découverte de ces pages qui livrent les confidences d’une vie ayant su, au fil des épreuves, retisser seule son lien au sacré. Un témoignage vibrant sur la force de la reconstruction et la beauté de la reconnexion à soi.",
+      "end": "2026-08-07",
+      "id": "1bc20d22-2961-4503-ab79-838cda471707",
+      "point": [
+        47.7175,
+        2.6687
+      ],
+      "registration": false,
+      "title": "Conférence et Dédicace avec Isabelle Krief",
+      "town": "Gien",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-08-07",
+      "description": "Participez au Festival du Livre dans la Haute Tinée ! Au Camp des Fourches, au village de St Etienne de Tinée et à la station d&#039;Auron.    Venez célébrer la littérature sous toute ses formes avec la présence de plus de 40 auteurs et éditeurs à découvrir ou redécouvrir, des séances de dédicaces, des débats et des contes captivants. Vous pourrez échanger avec les écrivains et partager votre passions pour la lecture.    Un rendez-vous incontournable pour tous les amoureux des livres et de l&#039;évasion littéraire.    Vendredi 07 août 2026 - matin : Rendez-vous à Saint Etienne de Tinée ( marché hebdomadaire le matin)    &lt;img class=&quot;alignnone wp-image-14219 &quot; src=&quot;https://ete.auron.com/wp-content/uploads/2022/07/Festival-du-livre-St-Etienne.png&quot; alt=&quot;&quot; width=&quot;499&quot; height=&quot;566&quot; /&gt;  Vendredi 07 août 2026 - après-midi : Direction Saint Dalmas Le Selvage et Le Camp des Fourches    &lt;img class=&quot;alignnone wp-image-14216 &quot; src=&quot;https://ete.auron.com/wp-content/uploads/2022/07/Visite-du-camp-des-fourches-7-aout.png&quot; alt=&quot;&quot; width=&quot;493&quot; height=&quot;304&quot; /&gt;  Samedi 08 août 2026 : Le fest",
+      "end": "2026-08-08",
+      "id": "0527af42-40b3-46e6-8819-d48a41d9f066",
+      "point": [
+        44.2597,
+        6.9252
+      ],
+      "registration": false,
+      "title": "12ème Festival du Livre de la Haute Tinée 2026",
+      "town": "Saint-Étienne-de-Tinée",
+      "type": "Festival"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-06",
+      "description": "Ce salon est une occasion de découvrir des auteurs locaux ou résidents du Finistère, avec une diversité de styles et de genres liés au polar. Le collectif met en avant la richesse du genre policier.",
+      "end": "2026-08-06",
+      "id": "8253c7e9-56a7-4368-b963-060a84ddcd68",
+      "point": [
+        47.8444,
+        -4.0403
+      ],
+      "registration": false,
+      "title": "SALON DU LIVRE L'ASSASSIN HABITE DANS LE 29",
+      "town": "Fouesnant",
+      "type": "Salon"
+    },
+    {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-08-05",
+      "description": "11e Nuit du livre à Bormes-les-Mimosas, le 5 août 2026 de 18 h à 23 h. Rencontres et dédicaces au cœur du village, place Gambetta, esplanade Saint-François et rue Carnot.",
+      "end": "2026-08-05",
+      "id": "de82b8fb-1959-46d8-bf37-0cb3a106a44c",
+      "registration": false,
+      "title": "La Nuit du livre - Site officiel de la ville de Bormes les Mimosas",
+      "town": "Bormes-les-Mimosas",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-05",
+      "description": "Rencontre et dédicaces avec Virginie Troussier, autrice, windsurfeuse, skieuse et chroniqueuse du France Inter. \nAprès le succès de son roman \"Au milieu de l'été un invincibles hiver\" aux éditions Paulsen, Virginie nous met la tête dans les nuages, examinant les grains, les tempêtes, les brumes. Une invitation au voyage, poétique et empirique. \nUn \"ennuagement\", dirait-elle, intime et philosophique. \n\nEntrée libre, réservation conseillée.",
+      "end": "2026-08-05",
+      "id": "c87ab098-7b5c-4212-b1da-06b3a95b776d",
+      "point": [
+        48.6693,
+        -3.9118
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicaces avec Virginie Troussier",
+      "town": "Carantec",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-05",
+      "description": "Venez rencontrer Clara Hérault en dédicace au Jardin de la plage à Biarritz le mercredi 5 août de 11h à 13h puis de 15h à 18h à l'occasion de la 13e édition de l'événement, Le Camion qui livre.",
+      "end": "2026-08-05",
+      "id": "aad22ca8-1b42-440e-b2a4-6aadb938be49",
+      "point": [
+        43.4709,
+        -1.5557
+      ],
+      "registration": false,
+      "title": "Clara HÃ©raut en dÃ©dicace - Biarritz",
+      "town": "Biarritz",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-02",
+      "description": "Une quinzaine d'auteurs et la librairie De L'encre à l'Ecran seront présents.\nRécits maritimes - Rencontres, dédicaces, lectures, ateliers d'écriture...\nRomans, essais, carnets de voyages, BD et littérature jeunesse.\n\nRetrouvez aussi le Festival à la libraire de l'Encre à l'écran, 1 rue Jules Baudry.\nTombola. Vente des tickets à la librairie De l'encre à l'écran, 1 rue Jean Baudry.",
+      "end": "2026-08-02",
+      "id": "cf357fa6-d3f1-43cf-a3bb-a599aa92e9a4",
+      "point": [
+        47.7995,
+        -4.2871
+      ],
+      "registration": false,
+      "title": "En mer, en livre : festival littéraire 2026 -  Guilvinec : dates, programmation, billetterie",
+      "town": "Guilvinec",
+      "type": "Festival"
+    },
+    {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-08-02",
+      "description": "Une quarantaine d'auteurs, des bouquinistes, la librairie Le Goût des mots, un relieur et des animations pour petits et grands mettront en valeur l'écrit, la communication, l'imagination et le partage. De nombreuses associations d'Anost et partenaires du magazine \"Vents du Morvan\" seront présents.\nTables rondes avec des auteurs, animations à la maison du patrimoine oral de Bourgogne (MPOB), buvette et restauration sur place.",
+      "end": "2026-08-02",
+      "id": "6bb5b22c-e0e7-4fea-9a2a-205c10ef1e8a",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "Fête du livre et des médias : Salon, foire à Anost",
+      "town": "Vic-sur-Cère",
+      "type": "Salon"
+    },
+    {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-08-02",
+      "description": "Les Estivales des mots et des arts\nLe salon a lieu à la salle des fêtes.\nSoixante auteurs présents.\nRemise du VIIIe prix littéraire du Galet Presse-Livres de la Baie de Somme.",
+      "end": "2026-08-02",
+      "id": "6a757f62-148d-4287-9257-16bfc1eb2bb4",
+      "point": [
+        50.1772,
+        1.5201
+      ],
+      "registration": false,
+      "title": "XX ème Salon du Livre et des arts",
+      "town": "Cayeux-sur-Mer",
+      "type": "Salon"
+    },
+    {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-08-02",
+      "description": "Place à la culture avec le Salon du livre, des arts et de la peinture, au complexe sportif, organisé par le comité d'animation. Plus de 40 auteurs seront présents pour échanger avec vous, dédicacer leurs ouvrages et vous faire découvrir leurs univers. Vous pourrez aussi profiter des expositions d'une trentaine d'artistes peintres qui vous présenteront leurs œuvres.",
+      "end": "2026-08-02",
+      "id": "69844c6c-26fc-4eeb-8bf9-fba5c448c550",
+      "point": [
+        44.1863,
+        2.3468
+      ],
+      "registration": false,
+      "title": "20ème édition : Salon du livre, peinture et art",
+      "town": "Naucelle",
+      "type": "Salon"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-01",
+      "description": "Le Musée de Néandertal organise un salon du livre entièrement dédié à la préhistoire aui aura lieu pendant la Fête de la Préhistoire. Une vingtaine d'auteurs de livres scientifiques, romans, livres jeunesse et bandes dessinées. Dédicaces, animations, tables rondes.",
+      "end": "2026-08-02",
+      "id": "f49a5918-cab4-47e1-8a71-c04594ca8a62",
+      "point": [
+        44.9818,
+        1.7205
+      ],
+      "registration": false,
+      "title": "Salon du livre préhistorique",
+      "town": "La Chapelle-aux-Saints",
+      "type": "Salon"
+    },
+    {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-08-01",
+      "description": "Présentation sur Ticket. \nSe renseigner auprès de la librairie Autour de la romance à Entraigues sur la Sorgue (84) \n\nTicket automatique en cas de commande du livre \"A nobody in Neverland\" \n\n",
+      "end": "2026-08-01",
+      "id": "dbb80f01-76b1-4d43-bbd8-8ea928990ed5",
+      "point": [
+        43.9959,
+        4.9347
+      ],
+      "registration": false,
+      "title": "Dédicace Mathieu Guibé",
+      "town": "Entraigues-sur-la-Sorgue",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-01",
+      "description": "Rencontre et dédicace avec Ana Tissot Gadret pour son dernier ouvrage \"Vanités\"\n\"Fanny, une jeune biologiste éprise de nature et de sagesse déiste, s'interroge sur les choix de son frère, Hadrien, consumé peu à peu par des croyances et des codes sociaux opposés à ceux qui ont longtemps rendu leur relation fusionnelle. Impuissante, elle observe leur lien se déliter au fur et à mesure que son frère plonge dans un mode de vie dont elle perçoit la triste vanité. Pourtant, lorsqu'un drame bouleverse la vie d'Hadrien, ce dernier ne retrouve un peu de paix qu'en suivant à nouveau sa sœur dans une démarche de sincérité contemplative.\"",
+      "end": "2026-08-01",
+      "id": "9177f3bc-e97a-41e3-bdde-abbbf215d819",
+      "point": [
+        43.7025,
+        -1.0637
+      ],
+      "registration": false,
+      "title": "Dédicace de Ana Tissot Gadret",
+      "town": "Dax",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-01",
+      "description": "La Fête et Salon du Livre de la Préhistoire de La Chapelle-aux-Saints est un événement original qui célèbre à la fois le patrimoine préhistorique et la littérature consacrée aux origines de l'humanité. Organisée dans le village mondialement connu pour la découverte de l'un des premiers squelettes de Néandertal, cette manifestation attire chaque année des passionnés de préhistoire, des chercheurs, des auteurs et un large public.\n\nLe salon du livre met à l'honneur les ouvrages scientifiques, historiques, pédagogiques et les romans inspirés de la Préhistoire. Les visiteurs peuvent rencontrer les auteurs, assister à des séances de dédicaces et échanger avec des spécialistes de cette période fascinante de l'histoire humaine. Des conférences, tables rondes et animations complètent généralement le programme.\n\nEn parallèle, la fête propose de nombreuses activités autour de la Préhistoire : ateliers de démonstration, artisanat, expositions, visites, reconstitutions, marché et animations familiales. Cet événement offre une immersion ludique et culturelle dans le quotidien de nos ancêtres, tout en valorisant le patrimoine exceptionnel de La Chapelle-aux-Saints.\n\nSur cette page, retrouvez les dates de la prochaine édition, le programme, les auteurs invités lorsqu'ils sont annoncés, ainsi que toutes les informations pratiques pour préparer votre visite. Les informations sont régulièrement mises à jour afin de vous tenir informé des dernières nouveautés.",
+      "end": "2026-08-02",
+      "id": "822cfa3a-3f16-49e3-966f-1dc43eb1dd74",
+      "point": [
+        44.9818,
+        1.7205
+      ],
+      "registration": false,
+      "title": "Fête et Salon du Livre de la Préhistoire de La Chapelle-aux-Saints",
+      "town": "La Chapelle-aux-Saints",
+      "type": "Salon"
+    },
+    {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-01",
+      "description": "Ce samedi 1er août la Librairie Récréation de Josselin accueille le photographe, Stéphane Champmartin, en présence de son éditeur, Donjon édition.\n\nVenez découvrir l'ouvrage regroupant ses plus beaux clichés agrémentés de textes mêlant humour et poésie, et laissez-vous emporter par la magie des paysages et portez un regard nouveau sur les Landes de Lanvaux !",
+      "end": "2026-08-01",
+      "id": "5215bbe0-b0b1-4f85-9783-4f9e98524961",
+      "point": [
+        47.9548,
+        -2.5517
+      ],
+      "registration": false,
+      "title": "Rencontre-Dédicaces Stéphane Champmartin",
+      "town": "Josselin",
+      "type": "Dédicace"
+    }
+  ],
+  "next": null,
+  "period": "2026-08",
+  "schema": "dedi27.archives/1"
+}

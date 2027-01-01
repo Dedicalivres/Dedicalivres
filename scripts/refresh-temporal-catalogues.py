@@ -62,19 +62,32 @@ def corpus(root):
         raise ValueError('événement non publié dans la capture')
     published = {p for p in files(root) if p.startswith('evenement/') and p.endswith('.html')
                  and p != 'evenement/index.html'}
-    if published != set(mapping.values()):
+    historical_path = root / 'docs/territoires/event-canonical-historical.json'
+    historical = json.loads(historical_path.read_text()) if historical_path.is_file() else {}
+    extras = set(historical.values())
+    if (len(extras)!=len(historical) or set(historical)&set(mapping) or extras&set(mapping.values())
+            or published != set(mapping.values())|extras):
         raise ValueError('fiches et canonicals non alignés')
+    for path in extras:
+        if not re.fullmatch(r'evenement/[^/]+\.html',path) or (root/path).read_bytes()!=run(root,'git','show','HEAD:'+path):
+            raise ValueError('archive protégée modifiée : '+path)
     urls = sitemap_urls((root / 'sitemap-evenements.xml').read_text())
-    if set(urls) != {'https://dedicalivres.fr/' + p for p in published | {'evenement/index.html'}}:
+    if set(urls) != {'https://dedicalivres.fr/' + p for p in set(mapping.values()) | {'evenement/index.html'}}:
         raise ValueError('sitemap des fiches incohérent')
     return snapshot, mapping
 
 
-def allowed_paths(root):
+def allowed_paths(root, day=None):
     audit = json.loads((root / 'docs/territoires/audit.json').read_text())
     cities = {p.name for p in root.glob('evenements-litteraires-*.html')
               if re.search(r'data-city="[^"]+"', p.read_text())}
-    return {'index.html', 'salons-du-livre.html', 'dedicaces.html', 'evenement/index.html',
+    extra=set()
+    if 'data-dedi27-release="1"' in (root/'index.html').read_text():
+        if day is None:raise ValueError('date DEDI27 requise')
+        spec = importlib.util.spec_from_file_location('dedi27rotate', root/'scripts/refresh-dedi27-temporal.py')
+        rotate = importlib.util.module_from_spec(spec); spec.loader.exec_module(rotate)
+        extra={'agenda-classique.html'}|{str(p.relative_to(root)) for p in rotate.plan(root,day.isoformat())[0]}
+    return extra | {'index.html', 'salons-du-livre.html', 'dedicaces.html', 'evenement/index.html',
             'sitemap.xml', 'sitemap-evenements.xml', 'docs/territoires/audit.json'} | cities | {
                 p['file'] for p in audit['territorialPages']} | {
                     p.name for p in root.glob('evenements-litteraires-france-archives-*.html')
@@ -85,7 +98,7 @@ def assert_scope(before, after, allowed):
     removed = set(before) - set(after)
     changed = {p for p in after if before.get(p) != after[p]}
     added = set(after) - set(before)
-    if removed or any(not ARCHIVE.fullmatch(p) for p in added):
+    if removed or any(not ARCHIVE.fullmatch(p) and not (p in allowed and re.fullmatch(r'dedi27/donnees/archives/\d{4}-\d{2}-\d+\.json',p)) for p in added):
         raise ValueError('suppression ou nouvelle page non autorisée')
     if len(changed) > 250 or changed - allowed - {p for p in added if ARCHIVE.fullmatch(p)}:
         raise ValueError('différentiel hors périmètre : ' + ', '.join(sorted(changed - allowed - added)))
@@ -127,7 +140,9 @@ def assert_previews(stage, day):
             event = {'date_debut': e['start_date'], 'date_fin': e.get('end_date')}
             if refresh.generator.index_status(event, day) != expected:
                 raise ValueError('classement temporel incohérent dans un aperçu')
-    for key, file in [('home', 'index.html'), ('salons', 'salons-du-livre.html'), ('dedicaces', 'dedicaces.html')]:
+    targets=[('home', 'index.html'), ('salons', 'salons-du-livre.html'), ('dedicaces', 'dedicaces.html')]
+    if 'data-dedi27-release="1"' in (stage/'index.html').read_text():targets.append(('home','agenda-classique.html'))
+    for key, file in targets:
         html = (stage / file).read_text()
         blocks = re.findall(r'<!-- STATIC-EVENT-PREVIEW:' + key + r':START -->(.*?)<!-- STATIC-EVENT-PREVIEW:' + key + r':END -->', html, re.S)
         if len(blocks) != 1:
@@ -173,6 +188,8 @@ def generate(stage, day, before, allowed):
     for script in ('build-static-agenda-previews.mjs', 'build-territorial-pages.mjs'):
         run(stage, 'node', 'scripts/' + script, env=env)
     run(stage, 'node', 'scripts/project-targeted-publication.mjs', 'temporal-aggregates', env=env)
+    if 'data-dedi27-release="1"' in (stage/'index.html').read_text():
+        run(stage,sys.executable,'scripts/refresh-dedi27-temporal.py','--day',day.isoformat(),'--apply',env=env)
     assert_previews(stage, day)
     assert_france_archives(stage, day)
     current = files(stage)
@@ -198,7 +215,7 @@ def generate(stage, day, before, allowed):
         if path in before and (seo(before[path].decode()) != seo(html)
                                or structured(before[path].decode()) != structured(html)):
             raise ValueError('métadonnées SEO modifiées : ' + path)
-        if path in before and (path in {'index.html', 'salons-du-livre.html', 'dedicaces.html'}
+        if path in before and (path in {'index.html', 'agenda-classique.html', 'salons-du-livre.html', 'dedicaces.html'}
                                or 'data-city=' in html):
             if preview_frame(before[path].decode()) != preview_frame(html):
                 raise ValueError('contenu hors aperçu modifié : ' + path)
@@ -235,7 +252,7 @@ def project(root, output, day):
         before = files(stage)
         for name in ('sitemap.xml', 'sitemap-evenements.xml'):
             sitemap_urls(before[name].decode())
-        allowed = allowed_paths(stage)
+        allowed = allowed_paths(stage,day)
         after = generate(stage, day, before, allowed)
         second = generate(stage, day, before, allowed)
         if after != second:

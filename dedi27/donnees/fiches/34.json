@@ -1,0 +1,83 @@
+{
+  "events": {
+    "34397628-f91a-40ce-bf7a-49d71ae46fd1": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-11-21",
+      "description": "Rencontre dédicaces pour découvrir ses ouvrages \"Rugby en chœurs\" et \"Parce que Toulon\"\nGratuit.\nInscriptions au 05 58 89 47 56 ou mediatheque@castets.fr",
+      "end": "2026-11-21",
+      "id": "34397628-f91a-40ce-bf7a-49d71ae46fd1",
+      "point": [
+        43.8806,
+        -1.1487
+      ],
+      "registration": false,
+      "title": "Rencontres dédicaces avec Guilhem Herbert",
+      "town": "Castets",
+      "type": "Dédicace"
+    },
+    "347c1ec7-8215-4aea-93f5-ee418d124219": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-12",
+      "description": "Lancement du récit « Tout pour être heureux ? » de Jérôme Adam, écrit avec Marine Lamoureux (éditions Favre), suivi d'une rencontre animée par Marine Lamoureux.\n\nDate : 12/11/2026 ; horaire : 18 h à 21 h 30.\nLieu : Librairie K — Kiléma Le Lieu, 24 avenue de la Porte-de-Clichy, 75017 Paris.\nVisuel : photographie d'ambiance sous licence Unsplash, NON officielle et sans lien avec l'affiche de l'événement.",
+      "end": "2026-11-12",
+      "id": "347c1ec7-8215-4aea-93f5-ee418d124219",
+      "point": [
+        48.895076,
+        2.312644
+      ],
+      "registration": false,
+      "title": "Lancement et dédicace avec Jérôme Adam — Tout pour être heureux ?",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "347c40f4-c071-4d67-b4e2-fe362dc928cb": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-05-23",
+      "description": "Festival du roman noir, de la BD, jeunesse. Prix Mor Vran de la BD, prix du 1er roman et prix de la nouvlle en breton.",
+      "end": "2026-05-25",
+      "id": "347c40f4-c071-4d67-b4e2-fe362dc928cb",
+      "point": [
+        47.81157,
+        -4.340832
+      ],
+      "registration": false,
+      "title": "Festival international Le Goéland masqué",
+      "town": "Penmarch",
+      "type": "Festival"
+    },
+    "34b3f6b2-15c3-4349-b0e0-95a8c90ae267": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-10-31",
+      "description": "La librairie Tandem a invité l'auteur local Alain Hégoburu qui dédicacera son dernier roman à Mauléon.\nCe roman, dont l'action se déroule principalement entre Mauléon, Tardets et Lacarry, devrait plaire à celles et ceux qui aiment les histoires qui traitent de relations intergénérationnelles, de la diaspora basque et des traditions qui façonnent les existences sur notre territoire.",
+      "end": "2026-10-31",
+      "id": "34b3f6b2-15c3-4349-b0e0-95a8c90ae267",
+      "point": [
+        43.214,
+        -0.8842
+      ],
+      "registration": false,
+      "title": "Alain Hégoburu en séance de dédicaces",
+      "town": "Mauléon-Licharre",
+      "type": "Dédicace"
+    },
+    "3472c98d-bb73-4ac0-8197-e5972ecd8834": {
+      "id": "3472c98d-bb73-4ac0-8197-e5972ecd8834",
+      "title": "Dédicace Aurora Gonzales",
+      "type": "Dédicace",
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "town": "Valence",
+      "date": "2027-01-16",
+      "end": "2027-01-16",
+      "description": "Dédicace annoncée de 15 h 00 à 17 h 30. Réservation proposée. Livre concerné, tarif et conditions non précisés.\n\nLieu : Romance Librairie Café, 4 rue Saunière, 26000 Valence\n\nHoraire annoncé : 15:00",
+      "registration": false,
+      "venue": "Romance Librairie Café, 4 rue Saunière, 26000 Valence",
+      "time": "15:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

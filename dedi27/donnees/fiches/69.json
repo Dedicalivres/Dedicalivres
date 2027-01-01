@@ -1,0 +1,117 @@
+{
+  "events": {
+    "6901a57f-a3a3-4cc4-9433-16124327228a": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-10-02",
+      "description": "Rencontre et dédicace avec Éric Savoldelli",
+      "end": "2026-10-02",
+      "id": "6901a57f-a3a3-4cc4-9433-16124327228a",
+      "point": [
+        44.8646,
+        6.4333
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Éric Savoldelli",
+      "town": "Vallouise-Pelvoux",
+      "type": "Dédicace"
+    },
+    "6906e9c6-89d4-4ba1-a719-d0d2222727ab": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-10-09",
+      "description": "180 auteurs réunis, des animations en pagaille, des rencontres humaines et artistiques… De vendredi à dimanche, la Fête du livre fait à nouveau ...",
+      "end": "2026-10-11",
+      "id": "6906e9c6-89d4-4ba1-a719-d0d2222727ab",
+      "point": [
+        45.4241,
+        4.3665
+      ],
+      "registration": false,
+      "title": "Fête du Livre 2026 à Saint-Étienne",
+      "town": "Saint-Étienne",
+      "type": "Salon"
+    },
+    "694e6ec2-dd3d-4b89-a3cf-62b881d53f5f": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-10-17",
+      "description": "Les Rencontres Littéraires des Auteurs Indépendants réunissent une vingtaine d’auteurs pour une journée placée sous le signe des livres et du partage. Rencontres, dédicaces, animations jeunesse,  prix littéraires rythmeront cette journée conviviale, ouverte à tous, le samedi 17 octobre 2026 à Sermaises (45), de 10 h à 18 h.\n\nLES AUTEURS (ES) PRÉSENTS\nAvoriaz / Estelle Ridel\nGérard Edwin\nNabila Jaffar\nA titre postume: Antoine Mazzeo\nKori - Jun\nNelly Delas\nAhcene Benaouadia \nLydie Perez\nKatia Eray\nDavid Devaux\nMichelArmand Chatard\nTamara Cziepozi\nChloé Boré\nMarie Bandini\nFlorence Semence\nRenaud Rigart\nVanessa Martinet\nMichel Hissard Tissier\nDorothée Fontanillas\nLydie Delanoue\nClaire Miller\nAïda Miguel\nBrigitte Pabigu \" B.MOI\"\nCorinne Plancke\nPatricia Mazzeo\nAmélie Sartori",
+      "end": "2026-10-17",
+      "id": "694e6ec2-dd3d-4b89-a3cf-62b881d53f5f",
+      "point": [
+        48.2956,
+        2.2055
+      ],
+      "registration": false,
+      "title": "Rencontres Littéraires des Auteurs Indépendants",
+      "town": "Sermaises",
+      "type": "Salon"
+    },
+    "69737f46-8b12-41eb-81e2-a069629322c7": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-05-23",
+      "description": "Étonnants Voyageurs, c’est la joyeuse fête des curieux et des passionnés de romans, polars, essais, bandes-dessinées, romance et cinéma à Saint-Malo ! Ses 50 000 visiteurs en font l’un des plus grands festivals littéraires français actuels.\n\nChaque année, plongez dans 3 jours de découverte du meilleur de la littérature internationale en compagnie des écrivains et des cinéastes venus des quatre coins du monde.\n\nEtonnants Voyageurs",
+      "end": "2026-05-25",
+      "id": "69737f46-8b12-41eb-81e2-a069629322c7",
+      "point": [
+        48.642082,
+        -1.988626
+      ],
+      "registration": false,
+      "title": "Festival Etonnants voyageurs",
+      "town": "Saint-Malo",
+      "type": "Festival"
+    },
+    "69844c6c-26fc-4eeb-8bf9-fba5c448c550": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-08-02",
+      "description": "Place à la culture avec le Salon du livre, des arts et de la peinture, au complexe sportif, organisé par le comité d'animation. Plus de 40 auteurs seront présents pour échanger avec vous, dédicacer leurs ouvrages et vous faire découvrir leurs univers. Vous pourrez aussi profiter des expositions d'une trentaine d'artistes peintres qui vous présenteront leurs œuvres.",
+      "end": "2026-08-02",
+      "id": "69844c6c-26fc-4eeb-8bf9-fba5c448c550",
+      "point": [
+        44.1863,
+        2.3468
+      ],
+      "registration": false,
+      "title": "20ème édition : Salon du livre, peinture et art",
+      "town": "Naucelle",
+      "type": "Salon"
+    },
+    "6992952d-af0d-452d-a93c-71f58302ed66": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-18",
+      "description": "Rencontre avec Barbara Métais-Chastanier, chercheuse et essayiste, autour de Elles ne mouraient pas toutes (La Découverte). Date et heure affichées : 18/11/2026 à 19 h 30. Lieu annoncé : Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris. Horaire de fin et modalités d'inscription non confirmés sauf indication contraire.",
+      "end": "2026-11-18",
+      "id": "6992952d-af0d-452d-a93c-71f58302ed66",
+      "point": [
+        48.8742788,
+        2.3896709
+      ],
+      "registration": false,
+      "title": "Rencontre avec Barbara Métais-Chastanier — Elles ne mouraient pas toutes",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "69b13c0d-0708-4c01-a4d8-db5c97b30514": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-11-12",
+      "description": "Grande soirée polar avec Jacques Expert à l’occasion de son roman « L’Ascenseur », jeudi 12 novembre 2026 de 19 h à 21 h, à la librairie Colbert, 1 place Colbert, 76130 Mont-Saint-Aignan. Catégorie Rencontre (Autre) : la soirée est annoncée, mais la dédicace n’est pas explicitement confirmée pour ce créneau.",
+      "end": "2026-11-12",
+      "id": "69b13c0d-0708-4c01-a4d8-db5c97b30514",
+      "point": [
+        49.4637,
+        1.0911
+      ],
+      "registration": false,
+      "title": "Grande soirée polar avec Jacques Expert – Librairie Colbert",
+      "town": "Mont-Saint-Aignan",
+      "type": "Autre"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

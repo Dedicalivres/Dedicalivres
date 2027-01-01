@@ -1,0 +1,40 @@
+{
+  "events": [
+    {
+      "area": "Provence-Alpes-Côte d'Azur",
+      "country": "FR",
+      "date": "2026-12-18",
+      "description": "Grande conférence sur Alexandre le Grand, sa tombe perdue depuis des millénaires et les derniers secrets archéologiques et historiques. Raconté par l'auteur Alexandre Schoedler lors de la soirée de conférence, avec une vidéo exclusive. Suivi d'un verre de l'amitié avec l'auteur et les spectateurs. Sur réservation uniquement, dans la limite des places disponibles. Séance de dédicace en fin de soirée en bord de mer, dans l'enceinte de l'Atrium de la célèbre villa Kérylos. Une soirée d'exception !",
+      "end": "2026-12-18",
+      "id": "bc9ec711-56fd-4651-897c-73c70304fd8c",
+      "point": [
+        43.7081,
+        7.3324
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Conférence-dédicace : Alexandre le Grand, l’assassinat, le tombeau perdu et les derniers mystères",
+      "town": "Beaulieu-sur-Mer",
+      "type": "Dédicace"
+    },
+    {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-11-28",
+      "description": "Dans le cadre de sa tournée de dédicaces dans le sud de la France, l'écrivain Alexandre Schoedler sera en dédicace lors des journées du 28-29 novembre 2026 de Lecture en Fête.  De Roquebrune Cap Martin. \n\nVenez découvrir son tout nouveau roman de SF avec des annexes de recherche scientifique sur l'exploration spatiale et les dossiers secrets sur la technologie des étoiles.\n\nPlus de 70 auteurs présents !\n\nAdresse :Esplanade Jean-Gioan, 06190 Roquebrune-Cap-Martin\nde 10h à 18h. Les 28 et 29 novembre.\n\n\nIl signera aussi ses autres titres, des romans historiques aux thrillers.\n\nAdresse de l'évènement dans le lien ci-dessous.",
+      "end": "2026-11-29",
+      "id": "49ab7120-1669-4452-aa3a-a7e627e45589",
+      "point": [
+        43.7638,
+        7.4576
+      ],
+      "presenceVerified": false,
+      "registration": false,
+      "title": "Lecture en Fête 28-29 novembre 2026 Roquebrune Cap Martin-Rencontre avec Alexandre Schoedler",
+      "town": "Roquebrune-Cap-Martin",
+      "type": "Salon"
+    }
+  ],
+  "period": "passes",
+  "schema": "dedi27.profil/1"
+}

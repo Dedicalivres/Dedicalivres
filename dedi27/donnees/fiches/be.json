@@ -1,0 +1,34 @@
+{
+  "events": {
+    "be7faab2-f6e7-4833-9ae7-c561027db6bb": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-01-09",
+      "description": "Rencontre et dédicace avec Mlle Caroline. L’éditeur associe à cette annonce le roman graphique La Voie des dieux. Horaire non annoncé.\n\nLieu : Librairies Momie, 47–53 rue Victor Hugo, 69002 Lyon ; boutique exacte à confirmer",
+      "end": "2027-01-09",
+      "id": "be7faab2-f6e7-4833-9ae7-c561027db6bb",
+      "registration": false,
+      "title": "Dédicaces de Mlle Caroline à Lyon",
+      "town": "Lyon",
+      "type": "Dédicace",
+      "venue": "Librairies Momie, 47–53 rue Victor Hugo, 69002 Lyon ; boutique exacte à confirmer"
+    },
+    "beaa66d1-8c91-4335-8644-56b957901c76": {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-11",
+      "description": "Sabri Giroud présente et dédicace « La Palestine en 50 portraits », avant un repas partagé. À La Pointe Emmaüs, 21 route de la Pointe du Raz. De 18 h 15 à 22 h, entrée libre.\n\nSource : La Obra (Licence Ouverte 2.0). Visuel : Strollad La Obra.",
+      "end": "2026-12-11",
+      "id": "beaa66d1-8c91-4335-8644-56b957901c76",
+      "point": [
+        48.030161,
+        -4.616331
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace avec Sabri Giroud — La Palestine en 50 portraits",
+      "town": "Primelin",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

@@ -1,0 +1,97 @@
+{
+  "events": {
+    "a22078c8-d93f-40cf-960b-ad74119057e9": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-01-18",
+      "description": "Rencontre et dédicaces organisées par la librairie Le Failler. Sur inscription selon les modalités indiquées par la librairie. Fin annoncée à 20h30.\n\nLieu : Espace Ouest-France, 38 rue du Pré Botté\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-18",
+      "id": "a22078c8-d93f-40cf-960b-ad74119057e9",
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre et dédicace avec Camille Étienne – Facteur X",
+      "town": "Rennes",
+      "type": "Dédicace",
+      "venue": "Espace Ouest-France, 38 rue du Pré Botté"
+    },
+    "a2454e47-63ba-4add-812e-1f1586f95f6c": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-11-22",
+      "description": "Dimanche 22 novembre 2026 de 9 h à 17 h, à la Maison du Temps Libre (MTL), 25 place de l’Europe, 87270 Bonnac-la-Côte. Quatrième édition, avec près de vingt auteurs régionaux et des rencontres autour du livre. Entrée libre ; ateliers créatifs gratuits animés en continu par Cultura. Restauration sur place avec le food truck Chez Fernand et Paulette. Renseignements : 05 55 39 93 01.",
+      "end": "2026-11-22",
+      "id": "a2454e47-63ba-4add-812e-1f1586f95f6c",
+      "point": [
+        45.9422,
+        1.28601
+      ],
+      "registration": false,
+      "title": "4e Salon du livre de Bonnac-la-Côte",
+      "town": "Bonnac-la-Côte",
+      "type": "Salon"
+    },
+    "a24f0508-015c-4cd7-b206-b136b7734ba0": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-18",
+      "description": "Pascal Millet en dédicace à Tom' Librairie le samedi 18 juillet de 10h30 à 12h30 !",
+      "end": "2026-07-18",
+      "id": "a24f0508-015c-4cd7-b206-b136b7734ba0",
+      "point": [
+        48.8376,
+        -3.476
+      ],
+      "registration": false,
+      "title": "Rencontre - Dédicace de Pascal Millet",
+      "town": "Perros-Guirec",
+      "type": "Dédicace"
+    },
+    "a282deec-b5c4-4098-a125-021e83ca1f88": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2027-02-20",
+      "description": "Le Salon du livre de Sigean annoncé pour le samedi 20 février 2027 n’aura pas lieu. L’association organisatrice Voyages et Loisirs pour Tous a annoncé l’arrêt du Salon du Livre en Fête après douze éditions. La date reste affichée pour identifier l’annonce initiale. Source : communiqué de l’équipe organisatrice relayé par OpaleBD.",
+      "end": "2027-02-20",
+      "id": "a282deec-b5c4-4098-a125-021e83ca1f88",
+      "point": [
+        43.0344,
+        2.9793
+      ],
+      "registration": false,
+      "title": "Annulé : Salon du livre de Sigean",
+      "town": "Sigean",
+      "type": "Salon"
+    },
+    "a2ad8a1f-6638-4d83-8b2d-428aedce6f1c": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-18",
+      "description": "16e édition flash du festival littéraire et artistique Transversales, intitulée « Amour·s », mercredi 18 novembre 2026 à Rennes, organisée avec les étudiants et enseignants de l’Université Rennes 2. Plusieurs propositions sont annoncées dans différents lieux et en ligne : rencontres littéraires, lectures, écriture et projections, selon les mises à jour du programme officiel. À NOTER : le spectacle/lecture musicale « À vos amours » initialement prévu le matin au Tambour a été ANNULÉ par Rennes 2 le 5 novembre en raison de l’inaccessibilité du campus ; il ne faut plus annoncer sa tenue ni son horaire. En revanche, l’organisateur annonce notamment l’atelier d’écriture « Amours vivantes » avec Juliette Thomas, mercredi 18 novembre de 15h à 17h à la Maison de la poésie de Rennes, 47 rue Armand Rébillon : gratuit, sur inscription par courriel à festivaltransversales@gmail.com. Vérifier le maintien des autres activités directement auprès de l’organisateur : https://transversales.hypotheses.org/ . La carte indique le campus Villejean à titre indicatif : le festival comporte plusieurs lieux, dont la Maison de la poésie hors campus. Horaires généraux et tarification des autres propositions non confirmés.",
+      "end": "2026-11-18",
+      "id": "a2ad8a1f-6638-4d83-8b2d-428aedce6f1c",
+      "point": [
+        48.120899,
+        -1.704046
+      ],
+      "registration": false,
+      "title": "Festival Transversales 2026 — Amour·s (Rennes)",
+      "town": "Rennes",
+      "type": "Festival"
+    },
+    "a2d47f51-dea7-4ad2-b2a1-17a145fb9c82": {
+      "id": "a2d47f51-dea7-4ad2-b2a1-17a145fb9c82",
+      "title": "Rencontre et dédicace Judith Duportail — En finir avec l’adulte-roi : l’adultisme, une domination ordinaire",
+      "type": "Dédicace",
+      "area": "Île-de-France",
+      "country": "FR",
+      "town": "Paris",
+      "date": "2027-01-14",
+      "end": "2027-01-14",
+      "description": "Séance de dédicace annoncée. De 19 h 00 à 21 h 00. Rencontre pour la parution du livre. Inscription proposée.\n\nLieu : Ici Librairie, 25 boulevard Poissonnière, 75002 Paris\n\nHoraire annoncé : 19:00",
+      "registration": false,
+      "venue": "Ici Librairie, 25 boulevard Poissonnière, 75002 Paris",
+      "time": "19:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

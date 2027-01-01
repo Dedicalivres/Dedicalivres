@@ -1,0 +1,106 @@
+{
+  "events": {
+    "363b31a3-5eca-4bfb-a07b-e4bbf4593f5f": {
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "date": "2027-01-09",
+      "description": "L'historien dialogue avec Aude Merlin autour de son livre. Participation de 5 €.\n\nLieu : Maison CFC, 14 place des Martyrs\n\nHoraire annoncé : 12:00",
+      "end": "2027-01-09",
+      "id": "363b31a3-5eca-4bfb-a07b-e4bbf4593f5f",
+      "point": [
+        50.8514679170815,
+        4.35662341144954
+      ],
+      "registration": false,
+      "time": "12:00",
+      "title": "Rencontre avec Nicolas Werth – Adieu ma Russie",
+      "town": "Bruxelles",
+      "type": "Autre",
+      "venue": "Maison CFC, 14 place des Martyrs"
+    },
+    "3649bc23-343d-47a7-bfab-17f68f417445": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-10-09",
+      "description": "autour du thème \"Soif d'idéal\". \n\nLes archives de la dernière édition sont disponibles à partir du menu principal.\n\nN'hésitez pas à consulter les actualités ci-dessous.",
+      "end": "2026-10-11",
+      "id": "3649bc23-343d-47a7-bfab-17f68f417445",
+      "point": [
+        44.7681,
+        -0.6163
+      ],
+      "registration": false,
+      "title": "LE SALON DES LIVRES DE POCHE",
+      "town": "Gradignan",
+      "type": "Salon"
+    },
+    "368edbde-58cd-46d4-af24-82b7b4fe01a2": {
+      "area": "Genève",
+      "country": "CH",
+      "date": "2027-01-16",
+      "description": "Séance de dédicaces de Tamara-Mi Sook Trieger autour de La maison rose et ses mystères, de 14 h à 18 h. Entrée gratuite, tout public.\n\nLieu : Centre Balexert, Petite Place, avenue Louis-Casaï 27, Vernier\n\nHoraire annoncé : 14:00",
+      "end": "2027-01-16",
+      "id": "368edbde-58cd-46d4-af24-82b7b4fe01a2",
+      "point": [
+        46.2198067,
+        6.1137276
+      ],
+      "practical": "Gratuit",
+      "registration": false,
+      "time": "14:00",
+      "title": "Dédicace de Tamara-Mi Sook Trieger – La maison rose et ses mystères",
+      "town": "Vernier",
+      "type": "Dédicace",
+      "venue": "Centre Balexert, Petite Place, avenue Louis-Casaï 27, Vernier"
+    },
+    "36aa7a0f-0b30-438a-8e1f-0a1904eef09c": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-12-05",
+      "description": "Auteurs et artisans se retrouvent au gymnase de l’Amphithéâtre de Rodez pour un marché de Noël : rencontres, dédicaces et créations artisanales. Entrée gratuite.",
+      "end": "2026-12-06",
+      "id": "36aa7a0f-0b30-438a-8e1f-0a1904eef09c",
+      "point": [
+        44.3591,
+        2.5699
+      ],
+      "registration": false,
+      "title": "Salon L&M : Elles aiment la Romance & Noël",
+      "town": "Rodez",
+      "type": "Salon"
+    },
+    "36cde7c1-621d-438f-9927-f271d2d93267": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-10-24",
+      "description": "Et bim, chose promise...\nOn continues donc les annonces dédicaces/rencontres de ce mois d'octobre.\nSamedi 24, votre P'tite Boutique reçoit à partir de 14h, @e.b.ashford , qui prendra plaisir à vous faire découvrir et son univers.\n\nPetite présentation du monsieur:\n\"E.B. Ashford est un architecte des ombres, un auteur qui ouvre des portes dérobées vers des univers où le surnaturel, l’horreur et les tourments psychologiques s’entrelacent.\nDepuis 2023, il transforme ses propres cauchemars en récits aussi troublants que captivants. Ces nuits agitées deviennent la matière première de livres comme La Légende de Lac Rouge ou Alouka, dans lesquels il tisse des intrigues où les démons intérieurs et les relations toxiques se mêlent à des frissons horrifiques. Écrivant à l’instinct, il se glisse dans la peau de ses personnages, rappelant à chaque lecteur que « le choix vous appartient » et que chaque décision dans ses pages est un pas vers l’inconnu.\nE.B. Ashford ne se contente pas de simplement raconter des histoires : il crée des expériences immersives où le lecteur est invité à ressentir le malaise, la tension et parfois même une curiosité inquiétante. Son univers est peuplé de créatures issues de ses propres hantises, et chaque livre est une plongée dans un monde où l’horreur est à la fois intime et universelle.\nAvec plusieurs sorties par an, il offre une constante invitation à explorer de nouveaux abîmes. Chaque ouvrage est une porte vers un territoire inconnu, et lorsqu’un lecteur referme un livre de sa plume, il sait qu’il a entrevu une part d’ombre familière, réveillée par les nuits tourmentées de l’auteur.\nAinsi, E.B. Ashford construit son image d’auteur d’horreur et de thriller psychologique sans jamais se comparer à quiconque. Il forge un chemin unique, porté par la conviction que ses histoires parleront d’elles-mêmes. Le choix vous appartient, comme il le dit souvent, mais une fois la porte ouverte, il est difficile de revenir en arrière.\"\n\nVoili voilou. Comme d'hab, on vous attend nombreux pour un chouette moment de découverte et de partage.\n\n#dedicace #horrorbooks #douaimaville #cauchemars",
+      "end": "2026-10-24",
+      "id": "36cde7c1-621d-438f-9927-f271d2d93267",
+      "point": [
+        50.379896,
+        3.094897
+      ],
+      "registration": false,
+      "title": "Rencontre/dédicace E.B Ashford",
+      "town": "Douai",
+      "type": "Dédicace"
+    },
+    "36ecca18-7ccf-4dfc-af82-87cb5d7dea43": {
+      "area": "Provence-Alpes-Côte d'Azur",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Mercredi 4 novembre 2026 à 19 h, rencontre avec Michel Jean autour de son roman « Nishim » (Seuil), à la Librairie Expression, 10 place des Pins, 06740 Châteauneuf-Grasse. Rencontre gratuite sur inscription. Les modalités et places restantes sont à vérifier auprès de la librairie (04 93 42 52 64).",
+      "end": "2026-11-04",
+      "id": "36ecca18-7ccf-4dfc-af82-87cb5d7dea43",
+      "point": [
+        43.6803,
+        6.97318
+      ],
+      "registration": false,
+      "title": "Rencontre avec Michel Jean — Nishim",
+      "town": "Châteauneuf-Grasse",
+      "type": "Autre"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

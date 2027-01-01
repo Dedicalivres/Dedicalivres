@@ -1,0 +1,86 @@
+{
+  "events": {
+    "3807ee7e-96fd-49bd-b909-0708f0fcf131": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-10-17",
+      "description": "Les auteurs présent : \nAnne&Minh (Manga & Jeunesse)\nkuma édition\nMatthieu Badiou (Manga & Roman)\nP.LordVig (BD)\nKami no Akurio (Light Novel)",
+      "end": "2026-10-18",
+      "id": "3807ee7e-96fd-49bd-b909-0708f0fcf131",
+      "point": [
+        45.5426,
+        4.1784
+      ],
+      "registration": false,
+      "title": "Chibi manga",
+      "town": "Sury-le-Comtal",
+      "type": "Festival"
+    },
+    "380edda7-1cde-45b0-b9d2-4727fa06b861": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2027-01-15",
+      "description": "Rencontre autour du livre. Horaire à confirmer.\n\nLieu : Librairie Ombres Blanches, 50 rue Léon Gambetta, 31000 Toulouse",
+      "end": "2027-01-15",
+      "id": "380edda7-1cde-45b0-b9d2-4727fa06b861",
+      "point": [
+        43.603382,
+        1.442265
+      ],
+      "registration": false,
+      "title": "Rencontre avec Marie Darrieussecq – Cracher dans l’océan",
+      "town": "Toulouse",
+      "type": "Autre",
+      "venue": "Librairie Ombres Blanches, 50 rue Léon Gambetta, 31000 Toulouse"
+    },
+    "381742b6-ec5f-496d-87f7-3e3b30d34657": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-19",
+      "description": "Jeudi 19 novembre 2026 à 19 h, rencontre et dédicace avec Joann Sfar à la librairie Le Divan, 203 rue de la Convention, 75015 Paris. L’ouvrage « Cohen contre l’intelligence : Ou comment survivre à l’I.A. ? », de Joann Sfar (Seuil, septembre 2026), est identifié par la notice de l’éditeur déposée à la BnF (ISBN 9782021560190). La rencontre est annoncée par OpaleBD avec mention « source : librairie » ; le livre précisément présenté lors de la séance reste à confirmer auprès du Divan. Entrée libre annoncée par l’agenda de la librairie.",
+      "end": "2026-11-19",
+      "id": "381742b6-ec5f-496d-87f7-3e3b30d34657",
+      "point": [
+        48.836589,
+        2.298742
+      ],
+      "registration": false,
+      "title": "Rencontre avec Joann Sfar — Cohen contre l’intelligence",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "383d8251-7f0e-441c-a019-a087a18d115d": {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-02",
+      "description": "Dédicace de Philippe Aymond pour la bande dessinée Sur les traces de Billy the Kid (Glénat), à la librairie Le Failler, 8–14 rue Saint-Georges, Rennes. Horaire et modalités non précisés. Illustration : couverture du livre (ISBN 9782344056141) issue du service Couvertures du Catalogue général de la BnF, récupérée le 30 novembre 2026 : https://api.bnf.fr/fr/api-service-couvertures-du-catalogue-general. Il ne s’agit pas de l’affiche de l’événement.",
+      "end": "2026-12-02",
+      "id": "383d8251-7f0e-441c-a019-a087a18d115d",
+      "point": [
+        48.111713,
+        -1.677034
+      ],
+      "registration": false,
+      "title": "Dédicace de Philippe Aymond — Sur les traces de Billy the Kid",
+      "town": "Rennes",
+      "type": "Dédicace"
+    },
+    "38c619d6-d3da-420b-a0f5-56f761ebf7e8": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-10-27",
+      "description": "Dédicace de son ouvrage dans la boutique du musée",
+      "end": "2026-10-27",
+      "id": "38c619d6-d3da-420b-a0f5-56f761ebf7e8",
+      "point": [
+        43.6007,
+        1.4328
+      ],
+      "registration": false,
+      "title": "Violette Mirgue : Rencontre-Dédicace avec l'autrice-illustratrice Marie-Constance Mallard",
+      "town": "Toulouse",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

@@ -1,0 +1,81 @@
+{
+  "events": {
+    "4a6da203-e946-4e55-93da-69cf4d7baae0": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "4a6da203-e946-4e55-93da-69cf4d7baae0",
+      "point": [
+        44.7643,
+        1.7125
+      ],
+      "registration": false,
+      "title": "Rencontre-Dédicace avec Hélène HUILLET",
+      "town": "Gramat",
+      "type": "Dédicace"
+    },
+    "4aa20590-0f1e-451c-bf79-35f78bbed0fd": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-05-30",
+      "description": "Le Festival du livre de Moreuil revient pour sa quatrième édition les 30 et 31 mai 2026. \n59 auteurs/illustrateurs sur le week-end avec rencontres, dédicaces, ateliers pour petits et grands, conférences, animation musicale…\nRestauration possible et buvette sur place. \nEntrée libre.",
+      "end": "2026-05-31",
+      "id": "4aa20590-0f1e-451c-bf79-35f78bbed0fd",
+      "point": [
+        49.778513,
+        2.474414
+      ],
+      "registration": false,
+      "title": "Festival du livre ",
+      "town": "Moreuil",
+      "type": "Festival"
+    },
+    "4ac0f777-b35c-4d93-b4a2-ba2b0a7a9a8b": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-10-01",
+      "description": "Prix des libraires 2026 avec son roman Trois fois la colère, éditions du Sonneur, 2025\n\nAuteurs annoncés : Laurine Roux, Laurine Roux Bouches-du-Rhône",
+      "end": "2026-10-01",
+      "id": "4ac0f777-b35c-4d93-b4a2-ba2b0a7a9a8b",
+      "point": [
+        43.5951,
+        5.4991
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Laurine Roux",
+      "town": "Venelles",
+      "type": "Dédicace"
+    },
+    "4aeb18b9-a65e-498c-80c9-890e59125e75": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2027-01-15",
+      "description": "Séance de rencontre et dédicace avec Rolande Moreau. Entrée libre.\n\nLieu : Magasin Carrefour",
+      "end": "2027-01-15",
+      "id": "4aeb18b9-a65e-498c-80c9-890e59125e75",
+      "practical": "Gratuit",
+      "registration": false,
+      "title": "Dédicace de Rolande Moreau",
+      "town": "Aire-sur-la-Lys",
+      "type": "Dédicace",
+      "venue": "Magasin Carrefour"
+    },
+    "4aef4dea-8450-4d92-b64d-0ca23d0edbcd": {
+      "id": "4aef4dea-8450-4d92-b64d-0ca23d0edbcd",
+      "title": "Dédicace de Charlotte Pudlowski — La beauté ne sera plus interdite",
+      "type": "Dédicace",
+      "area": "Île-de-France",
+      "country": "FR",
+      "town": "Paris",
+      "date": "2027-01-20",
+      "end": "2027-01-20",
+      "description": "Séance de dédicace annoncée. De 19 h 00 à 21 h 00. Inscription proposée par la librairie.\n\nLieu : Ici Librairie, 25 boulevard Poissonnière, 75002 Paris\n\nHoraire annoncé : 19:00",
+      "registration": false,
+      "venue": "Ici Librairie, 25 boulevard Poissonnière, 75002 Paris",
+      "time": "19:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

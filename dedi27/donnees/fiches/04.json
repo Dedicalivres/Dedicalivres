@@ -1,0 +1,136 @@
+{
+  "events": {
+    "04436a93-ead3-42ad-b1c1-1247d9f2a4b9": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-28",
+      "description": "Sieste acoustique et littéraire imaginée par Bastien Lallemant : musique en direct et lecture de La Manucure par Julie Luong. Début à 15 h. Tarif plein 12 €, adhérents 7 € ; réservation proposée sur la billetterie du lieu.\n\nLieu : Maison de la poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris\n\nHoraire annoncé : 15:00",
+      "end": "2027-02-28",
+      "id": "04436a93-ead3-42ad-b1c1-1247d9f2a4b9",
+      "point": [
+        48.86218,
+        2.351844
+      ],
+      "practical": "12 € ; adhérents 7 € ; Réservation proposée via la billetterie",
+      "registration": false,
+      "time": "15:00",
+      "title": "Lecture avec Julie Luong – La Manucure",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Maison de la poésie, passage Molière, 157 rue Saint-Martin, 75003 Paris"
+    },
+    "046e879f-0b9e-4a91-9ca7-140720a592df": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2026-07-04",
+      "description": "Parrainé par Daniel Picouly\n50 auteurs nationaux, locaux et jeunesse",
+      "end": "2026-07-04",
+      "id": "046e879f-0b9e-4a91-9ca7-140720a592df",
+      "point": [
+        43.5414,
+        5.072
+      ],
+      "registration": false,
+      "title": "Fête du livre de Saint Chamas",
+      "town": "Saint-Chamas",
+      "type": "Salon"
+    },
+    "047c7e3a-b2d1-45bc-ac15-f0fdfbe771fc": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-11-24",
+      "description": "Victor Dumiot en rencontre avec les lecteurs autour de « Lola va mourir », mardi 24 novembre 2026 à la librairie La Chouette qui Lit, 2 rue Saint-Pierre, 32230 Marciac. Horaire non précisé.\n\nCrédit photographique : Librairie Mollat — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), source originale : https://commons.wikimedia.org/wiki/File:Victor_Dumiot_in_the_video_%27Victor_Dumiot_-_Acide%27.png. Capture d'une vidéo de la librairie Mollat présentant Victor Dumiot, sans rapport photographique direct avec les séances de 2026. Fichier non recadré ni modifié.",
+      "end": "2026-11-24",
+      "id": "047c7e3a-b2d1-45bc-ac15-f0fdfbe771fc",
+      "point": [
+        43.5239,
+        0.161
+      ],
+      "registration": false,
+      "title": "Rencontre et dédicace de Victor Dumiot – La Chouette qui Lit",
+      "town": "Marciac",
+      "type": "Dédicace"
+    },
+    "0493f323-28fa-4f54-b687-69047550b8d4": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2027-05-15",
+      "description": "Salon consacré à la romance autoéditée et aux métiers de l’édition au château des Planches à Saint-Maur. Rencontres avec des autrices, auteurs et professionnels du livre. Entrée gratuite ; réservation conseillée.",
+      "end": "2027-05-16",
+      "id": "0493f323-28fa-4f54-b687-69047550b8d4",
+      "point": [
+        46.80364,
+        1.63007
+      ],
+      "registration": false,
+      "title": "Salon du livre de la romance auto-éditée et des métiers de l’édition de Saint-Maur",
+      "town": "Saint-Maur",
+      "type": "Salon"
+    },
+    "049b0de6-cae0-4cf0-b0e5-9cb72a3f7598": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-11",
+      "description": "Séance de dédicace de Bernard Vrancken pour le premier tome de 27 cercueils (Le Lombard).\n\nLieu : Librairie BD 16, 43 rue de la Pompe, 75116 Paris\n\nHoraire annoncé : 17 h–19 h",
+      "end": "2027-02-11",
+      "id": "049b0de6-cae0-4cf0-b0e5-9cb72a3f7598",
+      "point": [
+        48.861474,
+        2.275478
+      ],
+      "registration": false,
+      "time": "17:00",
+      "title": "Dédicace de Bernard Vrancken – 27 cercueils",
+      "town": "Paris",
+      "type": "Dédicace",
+      "venue": "Librairie BD 16, 43 rue de la Pompe, 75116 Paris"
+    },
+    "049f36db-fe5e-4c89-8fd7-103aaf54cf2d": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-11-20",
+      "description": "43e édition de bd BOUM, festival de bande dessinée de Blois, du vendredi 20 au dimanche 22 novembre 2026. Lieu principal : Halle aux Grains et chapiteau, 2 place Jean Jaurès, 41000 Blois ; animations également à la Maison de la BD, à la bibliothèque Abbé-Grégoire et au cinéma Les Lobis. Horaires de la partie salon : vendredi 9 h-19 h, samedi 10 h-19 h, dimanche 10 h-18 h. Rencontres, dédicaces, expositions, conférences et ateliers. Gallimard BD annonce notamment Lisa Chetteau et Sylvain Bordesoules. Entrée gratuite au festival (certaines activités annexes peuvent être payantes).",
+      "end": "2026-11-22",
+      "id": "049f36db-fe5e-4c89-8fd7-103aaf54cf2d",
+      "point": [
+        47.59028,
+        1.33556
+      ],
+      "registration": false,
+      "title": "43e festival BD BOUM 2026 – Blois",
+      "town": "Blois",
+      "type": "Festival"
+    },
+    "04c9fd08-dee1-492c-a907-5b55d572f4ef": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-04",
+      "description": "Présentation du roman Midgar paru chez Gallimard. Date : 04/11/2026, début annoncé à 19 h 30. Lieu : Librairie La Ruche, 47 avenue du Général-de-Gaulle, 94700 Maisons-Alfort. L’accès et la gratuité ne sont pas présumés sans mention explicite.",
+      "end": "2026-11-04",
+      "id": "04c9fd08-dee1-492c-a907-5b55d572f4ef",
+      "point": [
+        48.803488,
+        2.428715
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Noham Selcer — Midgar",
+      "town": "Maisons-Alfort",
+      "type": "Dédicace"
+    },
+    "04cafa48-b4d5-4789-8a1f-1f706132a4be": {
+      "id": "04cafa48-b4d5-4789-8a1f-1f706132a4be",
+      "title": "Dédicace Bruno Salomon — Mon PSG",
+      "type": "Dédicace",
+      "area": "Île-de-France",
+      "country": "FR",
+      "town": "Boulogne-Billancourt",
+      "date": "2027-01-23",
+      "end": "2027-01-23",
+      "description": "Dédicace du livre Mon PSG (Hugo Sport) à 15h, gratuite dans la limite des places disponibles ; fin non annoncée.\n\nLieu : Fnac Boulogne, CC Les Passages, 5 rue Tony Garnier, 92100 Boulogne-Billancourt\n\nHoraire annoncé : 15:00",
+      "registration": false,
+      "venue": "Fnac Boulogne, CC Les Passages, 5 rue Tony Garnier, 92100 Boulogne-Billancourt",
+      "time": "15:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "dedi27.affiches.1",
+  "events": {
+    "0a17538a-2f3a-4d11-b7a1-e32d228a91f2": {
+      "eventId": "0a17538a-2f3a-4d11-b7a1-e32d228a91f2",
+      "officielle": true,
+      "reemploiAutorise": true,
+      "base": "autorisation-explicite",
+      "credit": "Salon du livre de Bondues",
+      "reference": "Accord écrit de l’organisateur le 14 décembre 2026 pour l’agenda Dédicalivres",
+      "src": "/dedi27/visuels/affiches/bondues-2027.jpg",
+      "source": "https://salondulivrebondues.fr/rendez-vous-les-20-et-21-mars-2027-bondues"
+    }
+  }
+}

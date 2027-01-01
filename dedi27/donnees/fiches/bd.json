@@ -1,0 +1,71 @@
+{
+  "events": {
+    "bd6a71cf-0429-4ac7-8568-f59c4c769520": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-18",
+      "description": "Dédicace de Linda et Laëtitia Percheron pour le livre \"Le colosse de l'Ille-aux-Moines\", un roman d'aventure pour les enfants qui n'ont pas peur des mythes bretons!\n\nVenez rencontrer l'autrice et l'illustratrice de ce livre pour les 10 ans et plus.",
+      "end": "2026-07-18",
+      "id": "bd6a71cf-0429-4ac7-8568-f59c4c769520",
+      "point": [
+        47.6358,
+        -3.1568
+      ],
+      "registration": false,
+      "title": "Dédicace de Linda et Laëtitia Percheron",
+      "town": "Erdeven",
+      "type": "Dédicace"
+    },
+    "bda19cfa-e211-4be6-aa31-d15aa92ecc7e": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-08-12",
+      "description": "A quelques pas de la plage centrale de Montalivet , la bouquinerie accueille en dédicace plusieurs auteurs .\nEntre 10 h 15 et 13 h et de 15 h à 19 h ",
+      "end": "2026-08-12",
+      "id": "bda19cfa-e211-4be6-aa31-d15aa92ecc7e",
+      "point": [
+        45.3378,
+        -1.0953
+      ],
+      "registration": false,
+      "title": "Les 14 jours de Léa ",
+      "town": "Vendays-Montalivet",
+      "type": "Dédicace"
+    },
+    "bdb4f41f-f80a-4f2d-9e1d-3a2285283e34": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-15",
+      "description": "Rencontre avec Doan Bui autour de son ouvrage Mentions marginales.\n\nLieu : Librairie Les Nouveautés, 45 bis rue du Faubourg du Temple",
+      "end": "2027-01-15",
+      "id": "bdb4f41f-f80a-4f2d-9e1d-3a2285283e34",
+      "point": [
+        48.869469,
+        2.369154
+      ],
+      "registration": false,
+      "title": "Rencontre avec Doan Bui – Mentions marginales",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Les Nouveautés, 45 bis rue du Faubourg du Temple, 75010 Paris"
+    },
+    "bdcee1d9-0838-4357-98c6-5ee8a1ed08a4": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-01-15",
+      "description": "Rencontre avec Alice Raybaud autour de Nos solitudes. Horaire non annoncé.\n\nLieu : Librairie Maupetit, 142 La Canebière, 13001 Marseille",
+      "end": "2027-01-15",
+      "id": "bdcee1d9-0838-4357-98c6-5ee8a1ed08a4",
+      "point": [
+        43.298456,
+        5.383976
+      ],
+      "registration": false,
+      "title": "Rencontre avec Alice Raybaud – Nos solitudes",
+      "town": "Marseille",
+      "type": "Autre",
+      "venue": "Librairie Maupetit, 142 La Canebière, 13001 Marseille"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

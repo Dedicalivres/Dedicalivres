@@ -1,0 +1,83 @@
+{
+  "events": {
+    "9e60391c-5d01-4086-a3b8-f5ba0020533f": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2027-01-28",
+      "description": "Rencontre avec Maxime Decout autour de Lire les fantômes. Perec contre-enquête, à 18 h.\n\nLieu : Librairie Ombres Blanches, 50 rue Léon Gambetta, 31000 Toulouse\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-28",
+      "id": "9e60391c-5d01-4086-a3b8-f5ba0020533f",
+      "point": [
+        43.603382,
+        1.442265
+      ],
+      "registration": false,
+      "time": "18:00",
+      "title": "Rencontre avec Maxime Decout – Lire les fantômes",
+      "town": "Toulouse",
+      "type": "Autre",
+      "venue": "Librairie Ombres Blanches, 50 rue Léon Gambetta, 31000 Toulouse"
+    },
+    "9e664e42-9d5f-494b-b33b-367387c0014b": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-13",
+      "description": "Soirée consacrée à Astor Piazzolla et aux confidences du musicien recueillies par le journaliste argentin Alberto Speratti. Réservation proposée par la librairie sur Eventbrite.\n\nDate : 13/11/2026 ; horaire : à partir de 19 h.\nLieu : Librairie de Paris, 7–11 place de Clichy, 75017 Paris.\nVisuel : photographie d'ambiance NON officielle, sans lien avec les participants ou l'affiche de l'événement.",
+      "end": "2026-11-13",
+      "id": "9e664e42-9d5f-494b-b33b-367387c0014b",
+      "point": [
+        48.883799,
+        2.326878
+      ],
+      "registration": false,
+      "title": "Soirée littéraire autour d'Astor Piazzolla — Librairie de Paris",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "9ee7b669-e9a3-46a4-956f-b1801ea402e7": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-11-15",
+      "description": "Troisième édition du salon Le Dimanche du Livre, dimanche 15 novembre 2026, de 10h à 18h, salle Jacques-Brel, 31380 Montastruc-la-Conseillère. Environ 30 auteurs, rencontres et animations pour enfants proposées par la bibliothèque municipale et la MJC. Présence de Dana B. Chalys annoncée sur son agenda officiel et le visuel Gulf Stream éditeur. Entrée libre. Sources : La Dépêche du 27/10/2026, agenda de Dana B. Chalys et affichage éditeur. Point carte approximatif (commune).",
+      "end": "2026-11-15",
+      "id": "9ee7b669-e9a3-46a4-956f-b1801ea402e7",
+      "point": [
+        43.716,
+        1.593
+      ],
+      "registration": false,
+      "title": "Le Dimanche du Livre — 3e Salon du livre de Montastruc-la-Conseillère",
+      "town": "Montastruc-la-Conseillère",
+      "type": "Salon"
+    },
+    "9e318ad6-488a-4db1-97d7-8f7b914a23a1": {
+      "id": "9e318ad6-488a-4db1-97d7-8f7b914a23a1",
+      "title": "Rencontre Erri De Luca — L’âge expérimental",
+      "type": "Autre",
+      "area": "Genève",
+      "country": "CH",
+      "town": "Genève",
+      "date": "2027-01-12",
+      "end": "2027-01-12",
+      "description": "Échange avec l’écrivain sur la vieillesse et la transmission, autour de L’âge expérimental (Gallimard). Rencontre en français, animée par Alain Elkann. 19h–20h30 ; apéritif dès 18h30. Réservation : membres dès maintenant ; non-membres à partir du 4 janvier 2027, 8 h. Tarifs : 30 CHF membre, 45 CHF non-membre, 10 CHF étudiant. Dédicace non annoncée.\n\nLieu : Société de Lecture, 11 Grand’Rue, 1204 Genève\n\nHoraire annoncé : 19:00",
+      "registration": false,
+      "venue": "Société de Lecture, 11 Grand’Rue, 1204 Genève",
+      "time": "19:00"
+    },
+    "9ea725f6-b854-4696-b09e-a3d6b5e5fb5b": {
+      "id": "9ea725f6-b854-4696-b09e-a3d6b5e5fb5b",
+      "title": "Rencontre Anne Godard — Nous aussi",
+      "type": "Autre",
+      "area": "Genève",
+      "country": "CH",
+      "town": "Genève",
+      "date": "2027-02-02",
+      "end": "2027-02-02",
+      "description": "Échange autour de Nous aussi, roman d’Anne Godard (Actes Sud), animé par Manuela Salvi. Rencontre en français. 19h–20h30 ; apéritif dès 18h30. Réservation : membres dès maintenant ; non-membres à partir du 4 janvier 2027, 8 h. Tarifs : 30 CHF membre, 45 CHF non-membre, 10 CHF étudiant. Dédicace non annoncée.\n\nLieu : Société de Lecture, 11 Grand’Rue, 1204 Genève\n\nHoraire annoncé : 19:00",
+      "registration": false,
+      "venue": "Société de Lecture, 11 Grand’Rue, 1204 Genève",
+      "time": "19:00"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

@@ -1,0 +1,115 @@
+{
+  "events": {
+    "1c066d37-25fd-4b0c-881c-29065614ccda": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-09-05",
+      "description": "<p>Le 28ème salon du livre ancien et moderne de Cahors se tiendra à l’espace Valentré.</p><p><br></p><p>L’entrée de ce grand rendez-vous de Midi-Pyrénées des amateurs de livres anciens et modernes est entièrement libre et gratuite. 25 exposants et exposantes, libraires de livres anciens et d’occasion venu·es de toute la France, présenteront une sélection de plus de 30 000 livres et documents curieux ou rares.</p>",
+      "end": "2026-09-06",
+      "id": "1c066d37-25fd-4b0c-881c-29065614ccda",
+      "point": [
+        44.4565,
+        1.439
+      ],
+      "registration": false,
+      "title": "Salon du livre ancien et moderne de Cahors",
+      "town": "Cahors",
+      "type": "Salon"
+    },
+    "1c1c287a-b144-4e4e-821d-e265b96a7173": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-07-18",
+      "description": "Le Festival du livre revient pour notre plus grand plaisir les 18 et 19 juillet, il a lieu cette année encore sur l'esplanade de la Marina en présence de nombreux auteurs. Venez nombreux à leur rencontre pour échanger avec eux, découvrir leurs oeuvres, vous faire dédicacer leurs livres.",
+      "end": "2026-07-18",
+      "id": "1c1c287a-b144-4e4e-821d-e265b96a7173",
+      "point": [
+        49.5937,
+        -1.266
+      ],
+      "registration": false,
+      "title": "Festival du livre Ancres & Encres - Saint-Vaast-la-Hougue",
+      "town": "SAINT-VAAST-LA-HOUGUE",
+      "type": "Festival"
+    },
+    "1c413d18-a906-4067-8363-4221362fffd1": {
+      "area": "Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "date": "2027-04-16",
+      "description": "Neuvième édition d'Entrelivres, consacrée aux échanges autour des livres avec des auteurs issus notamment du théâtre, du cinéma et de la littérature.\n\nLieu : Musée des Beaux-Arts, 9 rue de la République, 83300 Draguignan",
+      "end": "2027-04-17",
+      "id": "1c413d18-a906-4067-8363-4221362fffd1",
+      "point": [
+        43.537982,
+        6.464818
+      ],
+      "registration": false,
+      "title": "Entrelivres – 9e édition",
+      "town": "Draguignan",
+      "type": "Salon",
+      "venue": "Musée des Beaux-Arts, 9 rue de la République, 83300 Draguignan"
+    },
+    "1c54dc0a-b9ee-45e4-8a2f-350c7547c212": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-09-20",
+      "description": "Linda Percheron participera au salon du livre À Livre Ouvert à Surzur le dimanche 20 septembre 2026, de 10 h à 18 h, pour rencontrer les lecteurs et présenter son premier roman jeunesse, Le Colosse de l’Île-aux-Moines – Lande de Légende.\n\nDestiné aux lecteurs à partir de 10 ans, ce premier tome mêle aventure, mystère, amitié et légendes bretonnes. Il ouvre une saga jeunesse construite à partir de lieux réels, de leur histoire et de leur patrimoine, à la frontière du réel et de l’imaginaire.\n\nAutrice et fondatrice de la maison d’édition indépendante Take a Breizh, Linda Percheron sera présente tout au long du salon pour échanger avec les lecteurs et dédicacer son roman.\n\nEntrée libre.",
+      "end": "2026-09-20",
+      "id": "1c54dc0a-b9ee-45e4-8a2f-350c7547c212",
+      "point": [
+        47.5698,
+        -2.6246
+      ],
+      "registration": false,
+      "title": "Salon du livre À Livre Ouvert – Linda Percheron – Surzur",
+      "town": "Surzur",
+      "type": "Salon"
+    },
+    "1c55a545-2792-48dd-827e-02eb6c4643e4": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-07-18",
+      "description": "Rencontre et dédicace. Et si nos rêves n’étaient plus le fruit du hasard, mais l’œuvre d’un artisan patient et invisible ? Pierre-Marie Le Campion interroge le rapport au temps, à la liberté, et le monde moderne dans cette fable poétique.\n\nDans Le faiseur de rêves, il imagine un monde où le sommeil devient un territoire manufacturé, où l’imaginaire s’achète, se distribue, se consomme. Rigobert, emporté dans un songe d’une troublante lucidité, y rencontre Oulali, créateur de rêves pour des humains trop pressés pour encore rêver. Sous une apparente légèreté, il dévoile la fatigue d’un monde qui a troqué l’émerveillement contre la performance. Un texte lumineux, subtil et profondément humaniste, pour ceux qui savent que rêver demeure un acte de résistance.\nPrix : 13,00€\nSamedi 18 juillet de 10h à 12h30.",
+      "end": "2026-07-18",
+      "id": "1c55a545-2792-48dd-827e-02eb6c4643e4",
+      "point": [
+        47.8674,
+        -4.2174
+      ],
+      "registration": false,
+      "title": "Dédicace de Pierre-Marie Le Campion",
+      "town": "Pont-l'Abbé",
+      "type": "Dédicace"
+    },
+    "1c5fa308-82c8-4c4c-af61-ba1102bd428d": {
+      "area": "Brabant wallon",
+      "country": "BE",
+      "date": "2027-01-16",
+      "description": "Rencontre et dédicace annoncée par l’éditeur : Philippe Berthet – Deux sœurs et un fusil. Horaire à confirmer.\n\nLieu : Brüsel Waterloo, 225 chaussée de Bruxelles, 1410 Waterloo",
+      "end": "2027-01-16",
+      "id": "1c5fa308-82c8-4c4c-af61-ba1102bd428d",
+      "registration": false,
+      "title": "Dédicace de Philippe Berthet – Deux sœurs et un fusil",
+      "town": "Waterloo",
+      "type": "Dédicace",
+      "venue": "Brüsel Waterloo, 225 chaussée de Bruxelles, 1410 Waterloo"
+    },
+    "1c6b161e-f3dc-4d20-acf8-1d70c901840e": {
+      "area": "",
+      "country": "FR",
+      "date": "2026-12-12",
+      "description": "Rencontres et dédicaces avec Blandine Aubin, Johan Leynaud et Bastien Quignon, lectures et ateliers jeunesse. Médiathèque de Lezennes, 20 place de la République, de 14 h à 18 h. Entrée libre. Accès adapté aux personnes à mobilité réduite.\n\nSource : Ville de Lezennes (Licence Ouverte 2.0). Visuel : Johan Leynaud, Éditions Sarbacane.",
+      "end": "2026-12-12",
+      "id": "1c6b161e-f3dc-4d20-acf8-1d70c901840e",
+      "point": [
+        50.614525,
+        3.116023
+      ],
+      "registration": false,
+      "title": "4e Salon du livre jeunesse de Lezennes",
+      "town": "Lezennes",
+      "type": "Salon"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

@@ -1,0 +1,136 @@
+{
+  "events": {
+    "cf0d1827-384d-42a1-a8ca-7eebffbb081d": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Lancement de Dictionnaire amoureux du désert (Plon), échange animé par Léo Fourrier puis signature. Date : 05/11/2026, début annoncé à 19 h 00. Lieu : Librairie L'Écume des Pages, 174 boulevard Saint-Germain, 75006 Paris. Ne pas déduire le tarif ou les conditions d'accès quand ils ne sont pas indiqués.",
+      "end": "2026-11-05",
+      "id": "cf0d1827-384d-42a1-a8ca-7eebffbb081d",
+      "point": [
+        48.85419,
+        2.33234
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Blanche de Richemont — Dictionnaire amoureux du désert",
+      "town": "Paris",
+      "type": "Dédicace"
+    },
+    "cf111e86-6e3d-4365-a815-821b0aedc442": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-10-10",
+      "description": "Salon du livre de Fitou avec les auteurs du Cac66, de l’AOC (associations) et la mairie de Fitou \nA la salle polyvalente de Fitou (proche de la mairie) \n",
+      "end": "2026-10-10",
+      "id": "cf111e86-6e3d-4365-a815-821b0aedc442",
+      "point": [
+        42.8992,
+        2.9572
+      ],
+      "registration": false,
+      "title": "Salon du livre Fitou : Fitou entre les Pages ",
+      "town": "Fitou",
+      "type": "Salon"
+    },
+    "cf357fa6-d3f1-43cf-a3bb-a599aa92e9a4": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-08-02",
+      "description": "Une quinzaine d'auteurs et la librairie De L'encre à l'Ecran seront présents.\nRécits maritimes - Rencontres, dédicaces, lectures, ateliers d'écriture...\nRomans, essais, carnets de voyages, BD et littérature jeunesse.\n\nRetrouvez aussi le Festival à la libraire de l'Encre à l'écran, 1 rue Jules Baudry.\nTombola. Vente des tickets à la librairie De l'encre à l'écran, 1 rue Jean Baudry.",
+      "end": "2026-08-02",
+      "id": "cf357fa6-d3f1-43cf-a3bb-a599aa92e9a4",
+      "point": [
+        47.7995,
+        -4.2871
+      ],
+      "registration": false,
+      "title": "En mer, en livre : festival littéraire 2026 -  Guilvinec : dates, programmation, billetterie",
+      "town": "Guilvinec",
+      "type": "Festival"
+    },
+    "cf503c53-112e-4b98-b3ed-fb3d72741ecb": {
+      "area": "Berne",
+      "country": "CH",
+      "date": "2027-01-25",
+      "description": "Soirée de lectures et d’échanges au Literaturcafé, avec Odile Cornuz et Ruth Loosli annoncées. De 19 h 30 à 21 h, participation à la collecte (Kollekte).\n\nLieu : Literaturcafé, rue Haute / Obergasse 11, 2502 Biel/Bienne\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-25",
+      "id": "cf503c53-112e-4b98-b3ed-fb3d72741ecb",
+      "point": [
+        47.1423530578613,
+        7.24641847610474
+      ],
+      "practical": "Participation à la collecte (Kollekte)",
+      "registration": false,
+      "time": "19:30",
+      "title": "Lundi Lesungen – Odile Cornuz et Ruth Loosli",
+      "town": "Biel/Bienne",
+      "type": "Autre",
+      "venue": "Literaturcafé, rue Haute / Obergasse 11, 2502 Biel/Bienne"
+    },
+    "cfb9e58d-3d7e-470b-83f8-9d57868650df": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2027-02-16",
+      "description": "Table ronde des Mardis de l’égalité avec le sociologue Benoît Coquard et la journaliste Nassira El Moaddem sur les discriminations de classe, territoriales et raciales. Vente de livres avec la librairie Comment dire. Entrée gratuite, réservation proposée ; vérifier le lieu en cas de changement.\n\nLieu : Auditorium Le Tambour, campus Villejean, Université Rennes 2, Rennes (lieu de repli possible)\n\nHoraire annoncé : 18:00",
+      "end": "2027-02-16",
+      "id": "cfb9e58d-3d7e-470b-83f8-9d57868650df",
+      "registration": false,
+      "time": "18:00",
+      "title": "Rencontre avec Benoît Coquard – Les nouvelles têtes",
+      "town": "Rennes",
+      "type": "Autre",
+      "venue": "Auditorium Le Tambour, campus Villejean, Université Rennes 2, Rennes (lieu de repli possible)"
+    },
+    "cfca9af0-44a1-45c4-8dc6-c8c4934a8af8": {
+      "area": "Bruxelles-Capitale",
+      "country": "BE",
+      "date": "2027-02-27",
+      "description": "Présentation de l’essai Claustropolis par Julien Jeusette à la librairie Météores. Début à 19 h 30 ; les modalités d’accès ne sont pas précisées dans l’annonce de l’éditeur.\n\nLieu : Librairie Météores, 207 rue Blaes, 1000 Bruxelles\n\nHoraire annoncé : 19:30",
+      "end": "2027-02-27",
+      "id": "cfca9af0-44a1-45c4-8dc6-c8c4934a8af8",
+      "point": [
+        50.8359801132284,
+        4.34474124357386
+      ],
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre avec Julien Jeusette – Claustropolis",
+      "town": "Bruxelles",
+      "type": "Autre",
+      "venue": "Librairie Météores, 207 rue Blaes, 1000 Bruxelles"
+    },
+    "cfebb933-642b-4038-b74a-c92bff2cc297": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-10-02",
+      "description": "Dans le cadre du Festival Un aller-retour dans le noir, Susana Fortes, figure de la littérature espagnole contemporaine, présente son dernier roman Les Disparus d'As Covas, suspense sombre et atmosphérique en Galice sur la disparition d'enfants jamais élucidée.\nVente de livres et dédicaces assurées par la librairie L'Escapade.",
+      "end": "2026-10-02",
+      "id": "cfebb933-642b-4038-b74a-c92bff2cc297",
+      "point": [
+        43.1679,
+        -0.5954
+      ],
+      "registration": false,
+      "title": "Culture et vous en Haut-Béarn : Rencontre avec Susana Fortes",
+      "town": "Oloron-Sainte-Marie",
+      "type": "Festival"
+    },
+    "cff46670-e2a3-4962-8d9b-0255d68b352f": {
+      "area": "Wallonie",
+      "country": "BE",
+      "date": "2026-11-04",
+      "description": "Rencontre au B3 de Liège avec Philippe Claudel, écrivain, cinéaste, dramaturge et président du Prix Goncourt. À travers une étonnante fable dystopique, à savoir son dernier roman « Wanted » paru aux éditions Stock, l’auteur nous présente un Trump et un Musk qui, bien que travestis par la dystopie, ne sont pas très éloignés de notre réalité actuelle. Ce sera aussi l’occasion pour le public de découvrir ou redécouvrir la richesse et le foisonnement de l’œuvre de l’auteur. …Séance de questions et dédicaces à la fin de la rencontre. À découvrir à La Scène du B3 le 4 novembre 2026 dès 18h30. En collaboration avec la librairie L'oiseau lire de Visée",
+      "end": "2026-11-04",
+      "id": "cff46670-e2a3-4962-8d9b-0255d68b352f",
+      "point": [
+        50.6452074,
+        5.5898336
+      ],
+      "registration": false,
+      "title": "Rencontre littéraire avec Philippe Claudel",
+      "town": "Liège",
+      "type": "Dédicace"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

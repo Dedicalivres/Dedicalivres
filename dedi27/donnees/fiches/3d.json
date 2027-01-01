@@ -1,0 +1,131 @@
+{
+  "events": {
+    "3d1c29c8-8a43-480b-8248-3fd3cc8a69a5": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-01-28",
+      "description": "Fête du livre jeunesse sur le thème Ici, là, ensemble, du 28 au 31 janvier. Rencontres, animations, auteurs, illustrateurs et éditeurs. Le jeudi 28 est la journée professionnelle et deux journées comportent des rencontres scolaires ; vérifier les créneaux ouverts au grand public dans le programme. Majorité des activités gratuites.\n\nLieu : Espace de la Gare, place du 14 juillet, 26130 Saint-Paul-Trois-Châteaux",
+      "end": "2027-01-31",
+      "id": "3d1c29c8-8a43-480b-8248-3fd3cc8a69a5",
+      "registration": false,
+      "title": "Fête du livre jeunesse – Ici, là, ensemble",
+      "town": "Saint-Paul-Trois-Châteaux",
+      "type": "Festival",
+      "venue": "Espace de la Gare, place du 14 juillet, 26130 Saint-Paul-Trois-Châteaux"
+    },
+    "3d509e99-5e2d-478d-9300-f86ba6c478f6": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-10-24",
+      "description": "Je serai en dédicace au Cultura de Brest, le samedi 28 octobre, de 10h à 18h.\n\nJe présenterai mes deux livres :\n• Performants, un roman d'anticipation sur les conséquences du dépassement de soi.\n• La Nuit des Taille-Crayons, un recueil de douze nouvelles sur les dérives de la modernité.\n\nMots clés : science-fiction, dystopie, hiérarchie sociale, dépassement de soi, burnout, dérives idéologiques.",
+      "end": "2026-10-24",
+      "id": "3d509e99-5e2d-478d-9300-f86ba6c478f6",
+      "point": [
+        48.4085,
+        -4.4996
+      ],
+      "registration": false,
+      "title": "Dédicace Dylan Heskin - Cultura Brest",
+      "town": "Brest",
+      "type": "Dédicace"
+    },
+    "3d55067a-0024-4386-8cd9-5c194c7a67c0": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-10-11",
+      "description": "Venez rencontrer des auteurs auto-édités lors de ce salon organisé avec l’association Le Chat Pito, avec dédicaces, animations et échanges autour de créations originales.",
+      "end": "2026-10-11",
+      "id": "3d55067a-0024-4386-8cd9-5c194c7a67c0",
+      "point": [
+        43.4019,
+        -1.4704
+      ],
+      "registration": false,
+      "title": "Salon des auteurs auto-édités",
+      "town": "Ustaritz",
+      "type": "Salon"
+    },
+    "3d6414c7-8ad0-4788-86dd-23dbddcc8a68": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2026-06-27",
+      "description": "Rencontrez M.L Benoist à l’occasion de la sortie de son premier roman de romantasy, Les Larmes de la Lune. Venez échanger autour de l’écriture, découvrir les coulisses de la création du livre et repartir avec votre exemplaire dédicacé. Une belle occasion de partager un moment convivial avec l’autrice.",
+      "end": "2026-06-27",
+      "id": "3d6414c7-8ad0-4788-86dd-23dbddcc8a68",
+      "point": [
+        46.2061,
+        6.2579
+      ],
+      "registration": false,
+      "title": "Dédicace",
+      "town": "Ville-la-Grand",
+      "type": "Dédicace"
+    },
+    "3d87190e-22be-4780-9394-7aeac41f6211": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-28",
+      "description": "Rencontre et dédicace avec Laure Salmona autour de 15 idées reçues sur les cyberviolences et le cyberharcèlement, en partenariat avec ASTS. De 19 h à 21 h, gratuit, public adulte, réservation conseillée via Eventbrite. Accessibilité annoncée : mobilité réduite, déficiences auditives, visuelles et mentales, accueil en langue des signes.\n\nLieu : Médiathèque Virginia Woolf, 4 rue Germaine Krull, 75013 Paris\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-28",
+      "id": "3d87190e-22be-4780-9394-7aeac41f6211",
+      "point": [
+        48.817383,
+        2.359182
+      ],
+      "practical": "Conseillée via billetterie",
+      "registration": false,
+      "time": "19:00",
+      "title": "Rencontre et dédicace avec Laure Salmona – Cyberviolences et cyberharcèlement",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Médiathèque Virginia Woolf, 4 rue Germaine Krull, 75013 Paris"
+    },
+    "3d9c9a8b-e7a2-4a96-8ab1-e72162da961a": {
+      "area": "Provence-Alpes-Côte d'Azur",
+      "country": "FR",
+      "date": "2027-05-08",
+      "description": "Rencontres avec auteurs, éditeurs et créateurs, édition 2027 annoncée les 8 et 9 mai. Horaire et tarif 2027 non confirmés.\n\nInscription : Préinscriptions exposants annoncées ouvertes par l’organisatrice\n\nLieu : Salle Émilien Ventre, boulevard de la Cairanne, Rousset",
+      "end": "2027-05-09",
+      "id": "3d9c9a8b-e7a2-4a96-8ab1-e72162da961a",
+      "practical": "Préinscriptions exposants annoncées ouvertes par l’organisatrice",
+      "registration": false,
+      "title": "La Cigale Lit Aussi – 5e édition",
+      "town": "Rousset",
+      "type": "Salon",
+      "venue": "Salle Émilien Ventre, boulevard de la Cairanne, Rousset"
+    },
+    "3db0d410-aaa3-4920-afb0-3d1ff057d6ec": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-13",
+      "description": "Club de lecture en italien animé par Elena Rui, autour de « Lessico famigliare » de Natalia Ginzburg, prix Strega 1963.\n\nDate : 13/11/2026 ; horaire : 19 h à 21 h.\nLieu : La Libreria, 89 rue du Faubourg-Poissonnière, 75009 Paris.\nVisuel : photographie d'ambiance sous licence Unsplash, NON officielle et sans lien avec l'affiche de l'événement.",
+      "end": "2026-11-13",
+      "id": "3db0d410-aaa3-4920-afb0-3d1ff057d6ec",
+      "point": [
+        48.876771,
+        2.348633
+      ],
+      "registration": false,
+      "title": "Club de lecture en italien — Lessico famigliare de Natalia Ginzburg",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "3dd049d9-d5a4-420d-bf16-74b72c971e96": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-10-25",
+      "description": "L’Amour Dé…Livre(s) est un salon littéraire organisé à Saumur, à l’Espace André Lacaze de Saint-Hilaire-Saint-Florent. L’événement met à l’honneur les auteurs régionaux dans une ambiance conviviale tournée vers la rencontre et le partage autour du livre.\n\nLe salon rassemble des écrivains saumurois, angevins, tourangeaux et poitevins représentant de nombreux genres littéraires : romans, poésie, polars, fantastique, récits historiques, contes jeunesse, patrimoine ou encore photographie. Les visiteurs peuvent échanger avec les auteurs et profiter de séances de dédicaces tout au long de la journée.\n\nDes animations viennent également enrichir l’événement, avec notamment des concours littéraires, un espace dédié aux enfants et différentes activités culturelles organisées autour de la lecture et de l’écriture.",
+      "end": "2026-10-25",
+      "id": "3dd049d9-d5a4-420d-bf16-74b72c971e96",
+      "point": [
+        47.2645,
+        -0.0837
+      ],
+      "registration": false,
+      "title": "L’Amour Dé…Livre(s)",
+      "town": "Saumur",
+      "type": "Salon"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

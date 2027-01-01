@@ -1,0 +1,87 @@
+{
+  "events": {
+    "ff35f76f-c574-42b8-88ae-7b79ef29f315": {
+      "area": "Pays de la Loire",
+      "country": "FR",
+      "date": "2026-11-05",
+      "description": "Jeudi 5 novembre 2026 de 18 h à 19 h, Eva Taulois dédicace sa monographie « Paravents », parue chez Tombolo Presses, à la librairie-boutique du Musée d’arts de Nantes, 10 rue Georges-Clemenceau, 44000 Nantes. Rencontre et séance de signatures ouvertes au public, annoncées gratuitement par Nantes Métropole. À ne pas confondre avec une autre rencontre prévue le même soir à 19 h 15 au musée.",
+      "end": "2026-11-05",
+      "id": "ff35f76f-c574-42b8-88ae-7b79ef29f315",
+      "point": [
+        47.219277,
+        -1.547096
+      ],
+      "registration": false,
+      "title": "Dédicace d'Eva Taulois",
+      "town": "Nantes",
+      "type": "Dédicace"
+    },
+    "ff579560-c38e-454e-adc0-427138e78052": {
+      "area": "Bourgogne-Franche-Comté",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Biblis en folie 2026",
+      "end": "2026-10-03",
+      "id": "ff579560-c38e-454e-adc0-427138e78052",
+      "point": [
+        46.7454,
+        4.4755
+      ],
+      "registration": false,
+      "title": "Rencontre avec Frédéric Abergel",
+      "town": "Montchanin",
+      "type": "Dédicace"
+    },
+    "ff8c6de4-f1d2-4a57-90d2-154b81120aa7": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-21",
+      "description": "Dédicace de Charlotte Bruno à l'Espace Culturel Leclerc de Quéven, de 14h30 à 18h30\n\nCrédit visuel : portrait transmis par Charlotte Bruno à Dédicalivres, réutilisé dans le cadre de l’agenda selon les conditions de contribution (https://dedicalivres.fr/conditions-utilisation.html). Portrait documentaire de l’autrice, distinct d’une photographie de cette séance ; fichier non retouché. Droits conservés par leur titulaire.",
+      "end": "2026-11-21",
+      "id": "ff8c6de4-f1d2-4a57-90d2-154b81120aa7",
+      "point": [
+        47.7871,
+        -3.4172
+      ],
+      "registration": false,
+      "title": "Dédicace de Charlotte Bruno à l'Espace Culturel Leclerc de Quéven",
+      "town": "Quéven",
+      "type": "Dédicace"
+    },
+    "ffeea6a3-0bb8-44ba-9b89-21edcd86285c": {
+      "area": "Occitanie",
+      "country": "FR",
+      "date": "2026-11-12",
+      "description": "Le jeudi 12 novembre, à partir de 18 heures, à l'Ostal d'Occitania à Toulouse, sera proposée une table ronde autour du livre Florilangues, à l'initiative de la librairie La Tuta d'Oc. Seront invités Olivia Egrot, de l'Agence Unique Occitanie Culture, Marie-Jeanne Verny, membre du collectif Pour les littératures en langues régionales à l'école (qui a conçu l'ouvrage) et Philippe Pratx, coordonnateur de ce même collectif. Florilangues regroupe 35 textes littéraires issus de 16 langues dites \"régionales\", avec leurs traductions en français ainsi qu'une mise en contexte. Il est préfacé par l'académicienne Barbara Cassin et le linguiste Bernard Cerquiglini. Une séance de dédicaces suivra les débats",
+      "end": "2026-11-12",
+      "id": "ffeea6a3-0bb8-44ba-9b89-21edcd86285c",
+      "point": [
+        43.6007,
+        1.4328
+      ],
+      "registration": false,
+      "title": "Table ronde autour de Florilangues",
+      "town": "Toulouse",
+      "type": "Dédicace"
+    },
+    "fffc598e-7b78-4461-a591-f8e6572cb2c1": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-02-22",
+      "description": "Rencontre avec l'équipe du livre collectif Réinventer la psychanalyse, programmée le lundi 22 février à 19 h 30 par la librairie. L'agenda mensuel est régulièrement mis à jour.\n\nLieu : Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris\n\nHoraire annoncé : 19:30",
+      "end": "2027-02-22",
+      "id": "fffc598e-7b78-4461-a591-f8e6572cb2c1",
+      "point": [
+        48.855284,
+        2.39962
+      ],
+      "registration": false,
+      "time": "19:30",
+      "title": "Rencontre autour du livre collectif Réinventer la psychanalyse",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

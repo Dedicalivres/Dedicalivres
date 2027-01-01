@@ -1,0 +1,70 @@
+{
+  "events": {
+    "9911e73f-5a56-4f00-841e-7440a146fbb4": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-10",
+      "description": "Rencontre et dédicace avec Élodie Broussard. Réservation proposée par la librairie : https://www.eventbrite.fr/e/billets-elodie-broussard-2003654448392.\n\nDate : 10/11/2026, 19 h (heure de fin non communiquée).\nLieu : Librairie Le Divan, 203 rue de la Convention, 75015 Paris.\nIllustration d'ambiance sous licence Unsplash, non officielle et non représentative de l'événement.",
+      "end": "2026-11-10",
+      "id": "9911e73f-5a56-4f00-841e-7440a146fbb4",
+      "point": [
+        48.836589,
+        2.298742
+      ],
+      "registration": false,
+      "title": "Rencontre-dédicace avec Élodie Broussard",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "99146dd5-03df-4e42-bb2a-9a2274c4e6ed": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2026-11-17",
+      "description": "Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris. Présentation du volume 1 de Pèlerinage de Dorothy Richardson (éditions du Chemin de fer), avec la traductrice Marie-Odile Probst et une lecture par Anne Alvaro. Le 17/11/2026 à 19 h 30. Informations d'inscription, de gratuité et horaires de fin non renseignées.",
+      "end": "2026-11-17",
+      "id": "99146dd5-03df-4e42-bb2a-9a2274c4e6ed",
+      "point": [
+        48.8742788,
+        2.3896709
+      ],
+      "registration": false,
+      "title": "Rencontre autour de Pèlerinage de Dorothy Richardson — Marie-Odile Probst et Anne Alvaro",
+      "town": "Paris",
+      "type": "Rencontre"
+    },
+    "994f29f3-6ef4-4f6c-ba97-d9fc22d32e3f": {
+      "area": "Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "date": "2027-03-20",
+      "description": "Festival de bande dessinée, avec dédicaces et librairie. L’entrée et le parking côté digue sont gratuits ; l’organisateur permet d’apporter ses propres bandes dessinées, selon sa charte de dédicaces. Les horaires de signature sont annoncés sous réserve.\n\nLieu : Maison de l’Europe, Lac des Sapins, côté digue, 69550 Cublize\n\nHoraire annoncé : Dédicaces prévues samedi 14 h 30–18 h 30 ; dimanche 10 h–12 h et 14 h–17 h 30 (sous réserve)",
+      "end": "2027-03-21",
+      "id": "994f29f3-6ef4-4f6c-ba97-d9fc22d32e3f",
+      "practical": "Entrée et parking gratuits",
+      "registration": false,
+      "time": "Dédicaces prévues samedi 14 h 30–18 h 30 ; dimanche 10 h–12 h et 14 h–17 h 30 (sous réserve)",
+      "title": "Bulles dans le lac",
+      "town": "Cublize",
+      "type": "Festival",
+      "venue": "Maison de l’Europe, Lac des Sapins, côté digue, 69550 Cublize"
+    },
+    "99c7b7f8-4d18-4459-8c8b-13154d3c126b": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-06-12",
+      "description": "Salon du livre et de la BD d’Île-de-France, les 12 et 13 juin 2027. Ouvert les deux jours de 10 h à 18 h. Entrée libre et gratuite ; parking gratuit sur place.\n\nLieu : Esplanade des Orangeries, parc de Villeroy, 7 avenue de Villeroy, 91540 Mennecy",
+      "end": "2027-06-13",
+      "id": "99c7b7f8-4d18-4459-8c8b-13154d3c126b",
+      "point": [
+        48.566348,
+        2.426685
+      ],
+      "registration": false,
+      "time": "10:00",
+      "title": "Salon du livre et de la BD",
+      "town": "Mennecy",
+      "type": "Salon",
+      "venue": "Esplanade des Orangeries, parc de Villeroy, 7 avenue de Villeroy, 91540 Mennecy"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}

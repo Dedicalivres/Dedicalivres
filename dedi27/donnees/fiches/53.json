@@ -1,0 +1,167 @@
+{
+  "events": {
+    "533797bb-2a42-4326-bce5-b95f25577c81": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2026-10-04",
+      "description": "La 2ᵉ édition du salon du livre noir prépare son grand retour au cœur de la Venise du Périgord. \nEscale Polar revient à Brantôme le 4 octobre 2026 ! \nAuteurs, éditeurs, … tenez-vous prêts. \nLes inscriptions pour y participer débutent dès le mois de mars ",
+      "end": "2026-10-04",
+      "id": "533797bb-2a42-4326-bce5-b95f25577c81",
+      "point": [
+        45.3756,
+        0.6596
+      ],
+      "registration": false,
+      "title": "Salon du livre à Brantôme",
+      "town": "Brantôme en Périgord",
+      "type": "Festival"
+    },
+    "5338ff48-293f-4e68-ab7d-1cd1fa75317f": {
+      "area": "Nouvelle-Aquitaine",
+      "country": "FR",
+      "date": "2027-04-03",
+      "description": "Festival jeunesse du 1er au 3 avril 2027 : les deux premiers jours sont consacrés aux interventions en établissements scolaires et bibliothèques ; salon public et dédicaces le samedi 3 avril. La salle Carnot est accessible PMR selon la mairie.\n\nLieu : Salle Carnot, 22 rue Carnot, 17600 Saujon",
+      "end": "2027-04-03",
+      "id": "5338ff48-293f-4e68-ab7d-1cd1fa75317f",
+      "point": [
+        45.674847,
+        -0.924971
+      ],
+      "practical": "Salle accessible PMR (mairie)",
+      "registration": false,
+      "title": "Salon du livre jeunesse Je Lis Mômes – 14e édition",
+      "town": "Saujon",
+      "type": "Salon",
+      "venue": "Salle Carnot, 22 rue Carnot, 17600 Saujon"
+    },
+    "5352e3d4-f156-47c3-9131-f9d08cce014f": {
+      "area": "Hauts-de-France",
+      "country": "FR",
+      "date": "2026-10-03",
+      "description": "Cette année, le Festival des livres d'en haut se tient en une seule journée et s'amarre à pleines voiles à la Gare Saint Sauveur !",
+      "end": "2026-10-03",
+      "id": "5352e3d4-f156-47c3-9131-f9d08cce014f",
+      "point": [
+        50.6311,
+        3.0468
+      ],
+      "registration": false,
+      "title": "6ème édition du Festival des livres d'en haut",
+      "town": "Lille",
+      "type": "Festival"
+    },
+    "5368f7db-b5df-4699-adba-5eac19acb6ce": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-09-13",
+      "description": "5ème édition de ce rendez-vous devenu incontournable, avec cette année de nombreux auteurs présents, des expositions d'artistes, des ateliers et de passionnantes conférences. \nRestauration sur place.",
+      "end": "2026-09-13",
+      "id": "5368f7db-b5df-4699-adba-5eac19acb6ce",
+      "point": [
+        47.1505,
+        0.5773
+      ],
+      "registration": false,
+      "title": "Salon du Livre - Regards de femmes",
+      "town": "Saint-Épain",
+      "type": "Salon"
+    },
+    "536f50ec-b7b9-41f5-b1dd-2da0907a8a39": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-09-12",
+      "description": "Par le biais de deux personnages hautement futés, Régis Hautière et Xavier Fourquemin (déjà complices sur la série Révolutionnaires) nous entraînent au sein d’un univers foisonnant et cosmopolite, mêlant science-fiction et fantasy. \nLe rythme est haletant, et promet pour les prochains tomes… Les planches du bédéiste, tout en encre de Chine et aquarelles, sont toujours aussi élégantes et détaillées : vous prendrez plaisir à les décortiquer des heures durant !",
+      "end": "2026-09-12",
+      "id": "536f50ec-b7b9-41f5-b1dd-2da0907a8a39",
+      "point": [
+        48.4481,
+        1.5046
+      ],
+      "registration": false,
+      "title": "Séance de dédicace de Xavier Fourquemin pour Chroniques de Fer et d'Écailles",
+      "town": "Chartres",
+      "type": "Dédicace"
+    },
+    "53730f2d-a560-456d-b01d-2bcb578d5daa": {
+      "area": "Normandie",
+      "country": "FR",
+      "date": "2026-09-26",
+      "description": "Découvrez le Festival Thuit Romance : présentation, auteurs de romance, dédicaces, animations, programme et informations pratiques pour préparer votre visite.",
+      "end": "2026-09-27",
+      "id": "53730f2d-a560-456d-b01d-2bcb578d5daa",
+      "practical": "Informations de cette fiche en cours de réconciliation. Consulter la fiche officielle et vérifier auprès de l’organisateur.",
+      "registration": false,
+      "title": "Festival Thuit Romance",
+      "town": "Le Thuit-Signol",
+      "type": "Festival"
+    },
+    "5380613e-2e1c-484b-b495-12f9175d791e": {
+      "area": "Grand Est",
+      "country": "FR",
+      "date": "2026-10-10",
+      "description": "Rose Romance est une entreprise spécialisée dans la romance. Nous proposons des produits dérivés disponibles sur notre site Internet. Rendez-vous les 10 et 11 Octobre à Reims pour le Salon Rose Romance !",
+      "end": "2026-10-11",
+      "id": "5380613e-2e1c-484b-b495-12f9175d791e",
+      "point": [
+        49.250948,
+        4.055595
+      ],
+      "registration": false,
+      "title": "REIMS 2026 | Rose Romance",
+      "town": "Reims",
+      "type": "Salon"
+    },
+    "53ae3a92-f5da-495d-9fde-0845a7284cf0": {
+      "area": "Centre-Val de Loire",
+      "country": "FR",
+      "date": "2026-09-05",
+      "description": "Samedi 5 septembre à 14h30, rencontre et dédicaces avec Nathalie Cabrol  dans la salle Renaissance au Clos Lucé.\n\nÀ l’occasion de la parution (printemps 2026) du roman Dimensions de Nathalie A. Cabrol, dont une partie de l’intrigue se déroule au Clos Lucé, la boutique culturelle du Clos Lucé organise une rencontre avec l’autrice.\n\nUn entretien d'une heure et demie environ avec l'autrice sera suivi d'une séance de dédicace en libre accès.\n\nRéservation obligatoire (dans la limite des places disponibles) : boutiques.culturelles@vinci-closluce.com\nCapacité : 70 personnes \n\n⚠️ L’accès à l’événement est conditionné à la détention d’un billet d’entrée du Clos Lucé.",
+      "end": "2026-09-05",
+      "id": "53ae3a92-f5da-495d-9fde-0845a7284cf0",
+      "point": [
+        47.3967,
+        0.9989
+      ],
+      "registration": false,
+      "title": "Entretien et séance de dédicaces avec Nathalie Cabrol",
+      "town": "Amboise",
+      "type": "Dédicace"
+    },
+    "53db7c4f-8577-4575-9f4c-474d3ef4c3bb": {
+      "area": "Bretagne",
+      "country": "FR",
+      "date": "2026-11-21",
+      "description": "Nous avons le plaisir d’accueillir Anne Le Garrec et Florian Le Priol, à l’occasion de la sortie de leur nouvel ouvrage, La Mare aux têtards. Ils sont également les auteurs de Un petit crabe.\nUne belle occasion de venir à leur rencontre, d’échanger avec eux et de découvrir leur univers !\n\n📍Rɑyon Ԁᥱ soleil – Librɑirie, Jeᴜx & Pɑpᥱtᥱriᥱ 3 rᴜᥱ mɑrc moᴜᥱllo, 56520 ᧁᴜiԀᥱl",
+      "end": "2026-11-21",
+      "id": "53db7c4f-8577-4575-9f4c-474d3ef4c3bb",
+      "point": [
+        47.790921,
+        -3.488034
+      ],
+      "registration": false,
+      "title": "Dédicace Anne Le Garrec & Florian Le Priol",
+      "town": "Guidel",
+      "type": "Dédicace"
+    },
+    "53fa75f9-1f39-4fab-9569-78aa26a3876a": {
+      "area": "Île-de-France",
+      "country": "FR",
+      "date": "2027-01-21",
+      "description": "Soirée de lancement de D’amour vide de Maud Lübeck, de 20 h à 22 h. Inscription proposée sur l’annonce Librest (compte requis).\n\nLieu : Librairie Le Genre urbain, 60 rue de Belleville, 75020 Paris\n\nHoraire annoncé : 20:00",
+      "end": "2027-01-21",
+      "id": "53fa75f9-1f39-4fab-9569-78aa26a3876a",
+      "point": [
+        48.873305,
+        2.382452
+      ],
+      "practical": "Inscription proposée via Librest (compte requis)",
+      "registration": false,
+      "time": "20:00",
+      "title": "Soirée de lancement avec Maud Lübeck – D’amour vide",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Le Genre urbain, 60 rue de Belleville, 75020 Paris"
+    }
+  },
+  "schema": "dedi27.fiches/1"
+}
