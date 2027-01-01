@@ -1,0 +1,8 @@
+#compteurs{grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:.6rem}
+#compteurs article{padding:.8rem;margin:0;display:flex;flex-direction:column;gap:.3rem}
+#compteurs h3{font-size:clamp(1.35rem,3vw,2rem);line-height:1.1;margin:0}
+#compteurs p{margin:0;flex:1}
+#compteurs button{width:100%;margin-top:.25rem}
+#compteurs button:disabled{opacity:.6}
+#resultats .aide{margin-top:1rem}
+@media(max-width:600px){#compteurs{grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}#compteurs article{padding:.65rem}#compteurs button{padding:.45rem .25rem;font-size:.86rem}#compteurs p{font-size:.9rem}}
