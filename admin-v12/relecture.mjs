@@ -17,6 +17,7 @@ export function creerRelecture({client,parent,row,etantActif,status,apres}){
    el(bloc,'h3',f.titre??'Fiche sans titre');
    el(bloc,'p',[f.commune,f.debut,f.fin&&f.fin!==f.debut?f.fin:null].filter(Boolean).join(' · '));
    if(f.source_url){try{const url=new URL(f.source_url);if(['http:','https:'].includes(url.protocol)&&!url.username&&!url.password){const a=el(bloc,'a','Ouvrir la source');a.href=url.href;a.target='_blank';a.rel='noopener noreferrer';}}catch{}}
+   const correction=el(bloc,'a','Corriger les informations avant validation');correction.href='/admin-v12/agenda-correction.html?id='+encodeURIComponent(f.id);
    const d=el(el(bloc,'label','Description publique'),'textarea');d.value=f.description??'';d.maxLength=10000;
    const m=el(el(bloc,'label','Motif privé en cas de refus'),'textarea');m.maxLength=500;
    const conf=el(bloc,'section');

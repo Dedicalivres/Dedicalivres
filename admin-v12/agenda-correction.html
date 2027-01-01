@@ -1,0 +1,14 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net; connect-src https://pwyetrqyiaxpzjrafpvb.supabase.co; style-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'">
+<title>Dédicalivres · ADMIN V12 · Correction d’une rencontre</title><link rel="stylesheet" href="./veille/veille.css">
+<script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script defer src="/config.js?v=shared-client-1"></script><script type="module" src="./agenda-correction.mjs"></script>
+<link rel="stylesheet" href="./dashboard-shell.css"><script defer src="./dashboard-shell.js"></script></head><body>
+<header><nav class="ligne" aria-label="Administration"><b>Dédicalivres · ADMIN V12</b><a href="/admin-v12/agenda-archives.html">Inventaire</a><a href="/admin-v12/soumissions.html">Soumissions</a><a href="/admin-v12/agenda-photo-upload.html">Dépôt image</a></nav></header>
+<main><h1>Agenda · Corriger une rencontre</h1><p>Corrige le contenu, le type, la source, le lieu, les dates ou une référence de visuel. Le justificatif reste privé. Une soumission corrigée reste en attente d’une validation séparée.</p>
+<p id="statut" role="status">Vérification de la session habituelle…</p>
+<form id="recherche" hidden><label>Rechercher par titre<input id="mot" maxlength="160" type="search"></label><label>État<select id="scope"><option value="current">À venir</option><option value="pending">Soumissions à valider</option><option value="past">Archives</option></select></label><button type="submit">Rechercher</button></form>
+<button id="actualiser" type="button">Actualiser</button>
+<section id="fiches" aria-label="Rencontres"></section>
+<nav aria-label="Pages"><button id="precedent" hidden type="button">Page précédente</button><button id="suivant" hidden type="button">Page suivante</button></nav>
+<section id="edition" aria-label="Correction de la rencontre"></section>
+</main></body></html>

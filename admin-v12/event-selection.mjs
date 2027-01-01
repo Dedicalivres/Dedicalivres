@@ -1,5 +1,5 @@
 // Selection stable d'une fiche. Pas de stockage, pas de requête sans garde existante.
-export const pages=[['agenda-texte','Texte'],['agenda-dates','Dates'],['agenda-lieux','Lieu'],['agenda-inscriptions','Inscriptions'],['agenda-photo-reference','Photo · référence'],['agenda-photo-upload','Photo · dépôt'],['agenda-archives','Historique']];
+export const pages=[['agenda-correction','Correction complète'],['agenda-texte','Texte'],['agenda-dates','Dates'],['agenda-lieux','Lieu'],['agenda-inscriptions','Inscriptions'],['agenda-photo-reference','Photo · référence'],['agenda-photo-upload','Photo · dépôt'],['agenda-archives','Historique']];
 export function eventId(search=globalThis.location?.search||''){
  const ids=new URLSearchParams(search).getAll('id');
  if(!ids.length)return null;
@@ -18,6 +18,7 @@ export function eventNav(container,row){
  const caption=document.createElement('p');caption.textContent=row.title||'Rencontre';nav.append(caption);
  const current=location.pathname.split('/').pop()?.replace('.html','');
  for(const [page,label] of pages){
+  if(page==='agenda-correction'&&row.rejected===true)continue;
   if(page==='agenda-inscriptions'&&!['Salon','Festival'].includes(row.type))continue;
   const a=document.createElement('a');a.textContent=label;a.href=eventHref(page,row.id);
   if(current===page)a.setAttribute('aria-current','page');
