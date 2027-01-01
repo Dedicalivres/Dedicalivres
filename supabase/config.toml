@@ -4,3 +4,7 @@ verify_jwt = false
 [functions.hotte-lecteurs]
 # Le formulaire est public. Le relais interne reste protégé par une clé dédiée.
 verify_jwt = false
+
+[functions.automatte-v12-dispatch]
+# Verification stricte du bearer par Auth /auth/v1/user dans la fonction + membership SQL.
+verify_jwt = false

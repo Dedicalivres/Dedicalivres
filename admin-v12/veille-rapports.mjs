@@ -1,3 +1,4 @@
+import {createDispatchPanel} from './veille-dispatch.mjs';
 // Reports of Auto-Matte: aggregate-only, independent of catalogue counters.
 const date=new Intl.DateTimeFormat('fr-FR',{dateStyle:'short',timeStyle:'short',timeZone:'Europe/Paris'});
 const el=(tag,text='')=>{let e=document.createElement(tag);e.textContent=String(text);return e};
@@ -11,7 +12,7 @@ export function createReportsPanel({client,stillActive,mount}){
  const h=el('h2','Scans Auto-Matte');h.id='watch-reports-title';
  const intro=el('p','Rapports réellement exécutés en pilote privé. Ces compteurs ne remplacent pas ceux du catalogue et n’activent aucune source. Le rapprochement affiché est celui enregistré lors du scan ; une relecture ultérieure peut le préciser.');
  const status=el('p','Rapports non chargés.');status.setAttribute('role','status');
- const health=el('p');health.setAttribute('role','status');const launch=el('a','Consulter / relancer le pilote hébergé (GitHub)');launch.href='https://github.com/Dedicalivres/automatte-veille/actions/workflows/veille.yml';launch.target='_blank';launch.rel='noopener noreferrer';const handoff=el('p','Le lancement reste une action humaine dans GitHub, authentification GitHub requise. Aucun token n’est conservé dans V12. Téléchargez l’artefact automatte-scan et utilisez le rapprochement avant d’importer des compteurs ; aucune publication.');
+ const health=el('p');health.setAttribute('role','status');const launch=el('a','Consulter / relancer le pilote hébergé (GitHub)');launch.href='https://github.com/Dedicalivres/automatte-veille/actions/workflows/veille.yml';launch.target='_blank';launch.rel='noopener noreferrer';const handoff=el('p','Secours GitHub : authentification GitHub requise. Téléchargez l’artefact automatte-scan et utilisez le rapprochement avant d’importer des compteurs ; aucune publication.');
  const list=el('div');list.className='watch-report-grid';
  const history=el('details');const histList=el('div');history.append(el('summary','Historique des rapports (100 dernières lignes)'),histList);
  const file=el('input');file.type='file';file.accept='.json,application/json';file.id='watch-report-file';
@@ -22,10 +23,10 @@ export function createReportsPanel({client,stillActive,mount}){
  const preview=el('div');preview.hidden=true;preview.setAttribute('aria-live','polite');
  const actions=el('div');actions.className='watch-transfer-actions';actions.append(previewBtn,commit);
  const form=el('details');form.append(el('summary','Importer un rapport manuel'),label,file,areaLabel,area,actions,preview);
- section.append(h,intro,status,health,launch,handoff,list,history,form);mount.prepend(section);let generation=0,staged=null,busy=false;
+ section.append(h,intro,status,health,launch,handoff,list,history,form);const dispatch=createDispatchPanel({client,mount:section,stillActive});mount.prepend(section);let generation=0,staged=null,busy=false;
  const active=g=>g===generation&&stillActive();
  function invalidate(){staged=null;commit.disabled=true;preview.replaceChildren();preview.hidden=true}
- function clear(){generation++;busy=false;invalidate();list.replaceChildren();histList.replaceChildren();area.value='';file.value='';file.disabled=area.disabled=previewBtn.disabled=false;status.textContent='Rapports non chargés.';health.textContent='';form.open=false;history.open=false;}
+ function clear(){dispatch.clear();generation++;busy=false;invalidate();list.replaceChildren();histList.replaceChildren();area.value='';file.value='';file.disabled=area.disabled=previewBtn.disabled=false;status.textContent='Rapports non chargés.';health.textContent='';form.open=false;history.open=false;}
  function card(row){const m=row.metrics||{};let a=el('article');
   a.append(el('h3',row.title||host(row.canonical_url||row.source_url)),el('p','Scan : '+when(row.scanned_at)+' · '+(m.status||'État absent')),
    el('p',count(m.http_success)+' / '+count(m.http_requests)+' requêtes réussies · '+count(m.errors)+' erreurs'),
@@ -55,5 +56,5 @@ export function createReportsPanel({client,stillActive,mount}){
   try{let r=await client.rpc('v12_automatte_rapport_importer',{p_rapport:p.payload,p_confirme:true,p_empreinte:p.hash});if(!active(g))return;if(r.error)throw r.error;if(r.data?.confirme!==true)throw Error('format');invalidate();area.value='';file.value='';form.open=false;await load();if(active(g))status.textContent=count(r.data.a_enregistrer)+' ligne(s) enregistrée(s), '+count(r.data.deja_enregistres)+' déjà présente(s). Aucun événement créé.';
   }catch(e){if(active(g)){invalidate();status.textContent=error(e)}}finally{if(active(g))toggle(false)}
  };
- return {load,clear};
+ return {load:()=>{dispatch.load();return load()},clear};
 }

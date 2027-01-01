@@ -1,5 +1,5 @@
 import {createOperationsPanel} from './veille-operations.mjs';
-import {createReportsPanel} from './veille-rapports.mjs';
+import {createReportsPanel} from './veille-rapports.mjs?v=20270101-automatte-dispatch';
 import {createTransferPanel} from './veille-transfert.mjs';
 import {suivreIdentite} from './session-events.mjs';
 export const SOURCE_FIELDS='id,version,title,canonical_url,is_active,last_seen_at,analyses_count,observed_count,complete_count,review_count,rejected_count,duplicate_certain_count,duplicate_probable_count';
