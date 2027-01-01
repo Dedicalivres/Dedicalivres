@@ -54,7 +54,7 @@ function demarrer(){
   const retrait=action==='detacher';
   const actionTxt=retrait?'Retirer la photo de la fiche':'Restaurer le dernier retrait V12';
   add(zone,'p',retrait?'Une photo est associée. Le fichier sera conservé.':'Aucune photo n’est associée. Seul un retrait V12 sur la version actuelle peut être restauré.');
-  add(zone,'p','Pour ajouter ou remplacer un fichier, utilise V11.');
+  add(zone,'p','Pour ajouter ou remplacer un fichier, ouvre le dépôt image V12.');
   const msg=add(zone,'p');msg.setAttribute('role','status');
   const debut=add(zone,'button',actionTxt);debut.type='button';
   const save=add(zone,'button',retrait?'Confirmer le retrait':'Confirmer la restauration');save.type='button';save.hidden=true;
