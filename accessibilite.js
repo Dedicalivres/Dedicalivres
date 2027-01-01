@@ -188,6 +188,36 @@
       }
     });
 
+    /* Canonical event pages only: remove redundant disabled presentation,
+       once the working comfort control has been installed. Preserve the source
+       URL and all form contents. The four historic URLs retain their presentation. */
+    function simplifyCanonicalEventFooter() {
+      var event = document.querySelector('article#event-detail[data-event-id]');
+      if (!event || !/^\/evenement\/[^/]+\.html$/.test(location.pathname)) return;
+      if (['006b3ed2-a845-44d7-8c07-df47ff5e908d', '87b344f6-f500-4b87-b19f-5b9e49e4b7f4', 'db6a095b-b493-4493-bbd8-4e389f48d09b', 'e4b829d4-5ba5-4082-b16f-5bfaffad5dbe'].includes(event.dataset.eventId)) return;
+      var parent = event.parentElement;
+      if (!parent || !panel.isConnected || toggle.disabled || !options.length) return;
+      var presentation = event.nextElementSibling;
+      if (presentation && presentation.matches('section[aria-label="Confort de lecture et ambiance"]')) {
+        var legacyButtons = Array.from(presentation.querySelectorAll('button'));
+        if (legacyButtons.length && legacyButtons.every(function (button) { return button.disabled; })) presentation.hidden = true;
+      }
+      var footer = parent.querySelector(':scope > footer');
+      if (!footer) return;
+      var original = "Fiche publiée par l'association Dédicalivres. Vérifiez toujours les informations sur le site de l'organisateur.";
+      var replacement = "Informations relayées par Dédicalivres. Vérifiez-les auprès de l’organisateur.";
+      var note = Array.from(footer.childNodes).find(function (node) { return node.nodeType === Node.TEXT_NODE && node.textContent.includes(original); });
+      if (!note) return; // Any other footer structure is deliberately untouched.
+      note.textContent = note.textContent.replace(original, replacement);
+      var source = footer.querySelector(':scope > a[href]');
+      if (source && /^https?:/.test(source.href) && /^https?:\/\//i.test(source.textContent.trim())) {
+        source.textContent = 'Voir le site source';
+      }
+      footer.classList.add('event-footer-simple');
+      parent.classList.add('event-footer-wrap');
+      document.body.classList.add('event-footer-clean');
+    }
+
     /* Bascules */
     options.forEach(function (btn) {
       btn.addEventListener("click", function () {
@@ -205,6 +235,7 @@
         live.textContent = labels[mode] + (state[mode] ? " activ\u00e9" : " d\u00e9sactiv\u00e9");
       });
     });
+    simplifyCanonicalEventFooter();
   });
 
 

@@ -608,3 +608,8 @@ html.a11y-soir .author-human-actions a { background:#f3ecff; color:#2c1257; }
 html.a11y-soir .author-submit-button { color:#241143; }
 html.a11y-soir #author-contribution-feedback.error { color:#ffb4ab; }
 html.a11y-soir #author-contribution-feedback.success { color:#92d8af; }
+
+/* Compact, legible footer on canonical event fiches only; the working comfort panel stays available. */
+body.event-footer-clean .wrap > footer.event-footer-simple{margin-top:22px;padding-top:12px;padding-bottom:12px;font-size:14px;line-height:1.55;overflow-wrap:anywhere;}
+body.event-footer-clean .wrap > footer.event-footer-simple a{font-weight:650;text-underline-offset:2px;display:inline-block;min-height:28px;}
+body.event-footer-clean .event-footer-wrap{padding-bottom:max(72px,env(safe-area-inset-bottom,0px));}
