@@ -1,0 +1,12 @@
+@font-face{font-family:"Dedi Garamond";src:url('/dedi27/identite/polices/EBGaramond.woff') format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:"Dedi Atkinson";src:url('/dedi27/identite/polices/Atkinson-Regular.woff') format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:"Dedi Atkinson";src:url('/dedi27/identite/polices/Atkinson-Bold.woff') format('woff');font-weight:700;font-display:swap}
+#media-exports .media-actions{display:flex;flex-wrap:wrap;gap:.55rem;margin:.75rem 0}
+#media-exports fieldset{border:1px solid var(--dash-line,#dcd8e4);border-radius:.5rem;padding:.7rem;margin:.75rem 0}
+#media-exports fieldset label{display:flex;align-items:center;gap:.35rem;margin:.3rem 0}
+#media-exports fieldset input{flex:0 0 auto;margin:0}
+#media-previews{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:.75rem}
+#media-previews article{padding:.75rem;margin:0}
+#media-previews img{display:block;width:100%;height:auto;max-height:420px;object-fit:contain;background:#f2e8de;margin:.4rem 0}
+#media-previews button{width:100%}
+#media-errors{overflow-wrap:anywhere;max-height:20rem;overflow:auto}

@@ -5,11 +5,13 @@ const btn=text=>{let e=el('button',text);e.type='button';return e};
 const count=x=>Number.isSafeInteger(x)&&x>=0?String(x):'—';
 function when(s){return Number.isFinite(Date.parse(s))?date.format(new Date(s)):'Date indisponible'}
 function host(s){try{return new URL(s).hostname}catch{return 'Source'}} 
+export function reportHealth(rows,now=Date.now()){if(!Array.isArray(rows)||!rows.length)return {text:'Aucune preuve de scan hébergé dans le registre.'};const times=rows.map(x=>Date.parse(x.scanned_at)).filter(Number.isFinite);if(times.length!==rows.length||times.some(t=>t>now+5*60e3))return {text:'Dates de scan incohérentes : santé non établie.'};const stale=times.filter(t=>now-t>48*3600e3).length;const errors=rows.filter(x=>x.metrics?.status!=='ok'||!Number.isSafeInteger(x.metrics?.errors)||x.metrics.errors!==0||!Number.isSafeInteger(x.metrics?.http_requests)||x.metrics.http_requests<1||x.metrics.http_success!==x.metrics.http_requests).length;return {text:'Derniers rapports enregistrés : '+rows.length+' source(s), '+stale+' antérieure(s) à 48 h, '+errors+' avec erreurs ou compteurs incomplets. Ne préjuge pas de l’état GitHub actuel.'}}
 export function createReportsPanel({client,stillActive,mount}){
  const section=el('section');section.className='watch-reports';section.setAttribute('aria-labelledby','watch-reports-title');
  const h=el('h2','Scans Auto-Matte');h.id='watch-reports-title';
  const intro=el('p','Rapports réellement exécutés en pilote privé. Ces compteurs ne remplacent pas ceux du catalogue et n’activent aucune source. Le rapprochement affiché est celui enregistré lors du scan ; une relecture ultérieure peut le préciser.');
  const status=el('p','Rapports non chargés.');status.setAttribute('role','status');
+ const health=el('p');health.setAttribute('role','status');const launch=el('a','Consulter / relancer le pilote hébergé (GitHub)');launch.href='https://github.com/Dedicalivres/automatte-veille/actions/workflows/veille.yml';launch.target='_blank';launch.rel='noopener noreferrer';const handoff=el('p','Le lancement reste une action humaine dans GitHub, authentification GitHub requise. Aucun token n’est conservé dans V12. Téléchargez l’artefact automatte-scan et utilisez le rapprochement avant d’importer des compteurs ; aucune publication.');
  const list=el('div');list.className='watch-report-grid';
  const history=el('details');const histList=el('div');history.append(el('summary','Historique des rapports (100 dernières lignes)'),histList);
  const file=el('input');file.type='file';file.accept='.json,application/json';file.id='watch-report-file';
@@ -20,10 +22,10 @@ export function createReportsPanel({client,stillActive,mount}){
  const preview=el('div');preview.hidden=true;preview.setAttribute('aria-live','polite');
  const actions=el('div');actions.className='watch-transfer-actions';actions.append(previewBtn,commit);
  const form=el('details');form.append(el('summary','Importer un rapport manuel'),label,file,areaLabel,area,actions,preview);
- section.append(h,intro,status,list,history,form);mount.prepend(section);let generation=0,staged=null,busy=false;
+ section.append(h,intro,status,health,launch,handoff,list,history,form);mount.prepend(section);let generation=0,staged=null,busy=false;
  const active=g=>g===generation&&stillActive();
  function invalidate(){staged=null;commit.disabled=true;preview.replaceChildren();preview.hidden=true}
- function clear(){generation++;busy=false;invalidate();list.replaceChildren();histList.replaceChildren();area.value='';file.value='';file.disabled=area.disabled=previewBtn.disabled=false;status.textContent='Rapports non chargés.';form.open=false;history.open=false;}
+ function clear(){generation++;busy=false;invalidate();list.replaceChildren();histList.replaceChildren();area.value='';file.value='';file.disabled=area.disabled=previewBtn.disabled=false;status.textContent='Rapports non chargés.';health.textContent='';form.open=false;history.open=false;}
  function card(row){const m=row.metrics||{};let a=el('article');
   a.append(el('h3',row.title||host(row.canonical_url||row.source_url)),el('p','Scan : '+when(row.scanned_at)+' · '+(m.status||'État absent')),
    el('p',count(m.http_success)+' / '+count(m.http_requests)+' requêtes réussies · '+count(m.errors)+' erreurs'),
@@ -36,9 +38,9 @@ export function createReportsPanel({client,stillActive,mount}){
   const g=generation;if(!active(g))return;
   status.textContent='Lecture des rapports…';
   try{const r=await client.rpc('v12_automatte_rapports_lire');if(!active(g))return;if(r.error)throw r.error;if(!Array.isArray(r.data?.latest)||!Array.isArray(r.data?.history))throw Error('format');
-   list.replaceChildren(...r.data.latest.map(card));histList.replaceChildren(...r.data.history.map(card));history.hidden=r.data.history.length===0;
+   health.textContent=reportHealth(r.data.latest).text;list.replaceChildren(...r.data.latest.map(card));histList.replaceChildren(...r.data.history.map(card));history.hidden=r.data.history.length===0;
    status.textContent=r.data.latest.length?r.data.latest.length+' source(s) avec rapport enregistré. Historique : '+r.data.history.length+' ligne(s) récente(s).':'Aucun rapport Auto-Matte enregistré à ce jour.';
-  }catch(e){if(active(g)){list.replaceChildren();histList.replaceChildren();status.textContent=error(e)}}
+  }catch(e){if(active(g)){health.textContent='Santé indisponible : aucune conclusion.';list.replaceChildren();histList.replaceChildren();status.textContent=error(e)}}
  }
  function toggle(on){busy=on;file.disabled=area.disabled=previewBtn.disabled=on;commit.disabled=on||!staged;}
  file.addEventListener('change',async()=>{const f=file.files?.[0],g=generation;invalidate();if(!f)return;if(f.size>25000){status.textContent='Rapport trop grand (25 Ko maximum).';return}const v=await f.text();if(active(g)){area.value=v;invalidate()}});
