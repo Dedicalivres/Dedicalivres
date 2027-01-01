@@ -63,4 +63,75 @@ class Tests(unittest.TestCase):
     def test_heading_conflicting_structured(self):
         h=html(obj(name="Autre salon"))+"<main><h1>Salon des livres (annulé)</h1>Berné 9 janvier 2027</main>"
         self.assertFalse(w.analyze(E,h,w.now())[0])
+    def test_adapter_paca_exact_edition(self):
+        e={**E,"title":"Salon des livres – 2e édition","city":"Marseille","website":"https://www.livre-provencealpescotedazur.fr/la-vie-du-livre/agenda/salon-123"}
+        h='<header class="headings__header"><h1>Salon des livres (annulé)</h1><p>2 e édition</p></header><div class="mb-12 font-medium"><p>09/01/2027</p><p>Salle des arts - Marseille</p></div>'
+        a=w.analyze(e,h,w.now())[0];self.assertEqual(a[0]["field"],"cancelled");self.assertIn("2 e édition",a[0]["proof"]["excerpt"])
+        self.assertFalse(w.analyze({**e,"title":"Salon des livres – 3e édition"},h,w.now())[0])
+        self.assertFalse(w.analyze({**e,"city":"Aix"},h,w.now())[0])
+        self.assertFalse(w.analyze({**e,"start_date":"2027-01-10"},h,w.now())[0])
+    def test_adapter_fabrique_separate_share_block(self):
+        e={**E,"title":"Rencontre avec Jean Martin – Le livre des saisons","city":"Berné","website":"https://lafabrique.fr/meet/jean-martin/"}
+        h='<div class="bloc-content bloc-rencontre">Partager</div><div class="bloc-content bloc-rencontre"><div class="titre">samedi 9 janvier</div><div class="auteur">Jean Martin à Berné</div><div class="text">Jean Martin présente Le livre des saisons le 9 janvier 2027, à Berné.</div></div>'
+        a,s=w.analyze(e,h,w.now());self.assertFalse(a);self.assertIn("identité/date",s)
+        self.assertNotIn("identité/date",w.analyze({**e,"title":"Rencontre avec Jean Martin – Autre ouvrage"},h,w.now())[1])
+        self.assertNotIn("identité/date",w.analyze(e,h+h,w.now())[1])
+    def test_adapter_equipage_only_exact_row(self):
+        e={**E,"title":"Rencontre avec Jean Martin","city":"Paris","website":"https://nouvelequipage.fr/evenement/janvier/"}
+        h='<article class="type-evenement"><h1>Les rencontres de janvier 2027</h1><ul class="wp-block-list"><li>Samedi 9 janvier à 20h : Rencontre avec Jean Martin</li><li>Samedi 9 janvier à 19h : Rencontre avec Paul Durand (annulée)</li></ul></article><footer>104 rue Alexandre Dumas Paris</footer>'
+        a,s=w.analyze(e,h,w.now());self.assertFalse(a);self.assertIn("identité/date",s)
+        a,s=w.analyze(e,h.replace("Jean Martin</li>","Jean Martin (annulée)</li>"),w.now());self.assertEqual(a[0]["field"],"cancelled")
+        self.assertFalse(w.analyze({**e,"start_date":"2027-01-10"},h,w.now())[0])
+        self.assertNotIn("identité/date",w.analyze(e,h.replace("janvier 2027","janvier 2026"),w.now())[1])
+        self.assertNotIn("identité/date",w.analyze(e,h.replace("104 rue Alexandre Dumas","99 rue inconnue"),w.now())[1])
+    def test_adapter_librest_conflicting_mobile_desktop(self):
+        e={**E,"title":"Rencontre avec Jean Martin – Le livre des saisons","city":"Paris","website":"https://librest.com/rencontres/123/"}
+        aside='<aside class="single-event__aside"><div class="card-shop">Où ? Librairie Paris</div><div class="card-shop">Quand ? <time datetime="2027-01-09T20:00:00">9 janvier</time></div></aside>'
+        h='<section class="single-event"><h2 class="single-event__title">Soirée de lancement (reportée)</h2><p class="single-event__subtitle">Le livre des saisons de Jean Martin</p>'+aside+aside+'</section>'
+        self.assertEqual(w.analyze(e,h,w.now())[0][0]["field"],"postponed")
+        self.assertFalse(w.analyze(e,h.replace(aside+aside,aside+aside.replace("2027-01-09","2027-01-10")),w.now())[0])
+        self.assertFalse(w.analyze(e,h.replace("Jean Martin","Paul Durand"),w.now())[0])
+    def test_adapter_maison_location_and_book(self):
+        e={**E,"title":"Rencontre avec Jean Martin – Le livre des saisons","city":"Paris","website":"https://maisondelapoesieparis.com/programme/jean-martin/"}
+        h='<article class="type-event"><header class="entry-header"><h1>Jean Martin, Le livre des saisons</h1><span class="datetime-date">samedi 9 janvier 2027</span></header></article><footer>157 rue Saint-Martin Paris</footer>'
+        a,s=w.analyze(e,h,w.now());self.assertFalse(a);self.assertIn("identité/date",s)
+        self.assertNotIn("identité/date",w.analyze(e,h.replace("</article>","<p>Hors les murs</p></article>"),w.now())[1])
+        self.assertNotIn("identité/date",w.analyze({**e,"website":"https://other.fr/programme/jean-martin/"},h,w.now())[1])
+        self.assertNotIn("identité/date",w.analyze({**e,"title":"Rencontre avec Jean Martin – Autre livre"},h,w.now())[1])
+    def test_adapter_conflicts_do_not_alert(self):
+        e={**E,"title":"Rencontre avec Jean Martin","city":"Paris","website":"https://nouvelequipage.fr/evenement/janvier/"}
+        h='<article class="type-evenement"><h1>Les rencontres de janvier 2027</h1><ul class="wp-block-list"><li>Samedi 9 janvier à 20h : Rencontre avec Jean Martin (annulé)</li></ul></article><footer>104 rue Alexandre Dumas Paris</footer>'
+        d=html(obj(name="Autre salon",eventStatus="https://schema.org/EventScheduled"))+h
+        a,s=w.analyze(e,d,w.now());self.assertFalse(a);self.assertIn("contradictoire",s)
+    def test_shared_url_one_read_even_on_failure(self):
+        rows=[{**E,"id":f"00000000-0000-4000-8000-{i:012d}"} for i in range(1,6)]
+        class R:
+            count=1
+            def __init__(self,fail):self.fail=fail
+            def get(self,url):
+                self.count+=1
+                if self.fail:raise ValueError("HTTP 503")
+                return html(obj(eventStatus="EventScheduled"))
+        for fail in (True,False):
+            r=w.scan(R(fail),rows,{e["id"] for e in rows},"2027-01-01",5,0,w.now())
+            self.assertEqual(r["summary"]["monitored"],5);self.assertEqual(r["network_http"],2);self.assertFalse(r["changes"])
+    def test_domain_limit_distinct_pages(self):
+        rows=[{**E,"id":f"00000000-0000-4000-8000-{i:012d}","website":f"https://festival.fr/{i}"} for i in range(1,6)]
+        class R:
+            count=1
+            def get(self,url):self.count+=1;return html(obj(eventStatus="EventScheduled"))
+        r=w.scan(R(),rows,{e["id"] for e in rows},"2027-01-01",5,0,w.now())
+        self.assertEqual(r["summary"]["monitored"],2);self.assertEqual(r["network_http"],3)
+    def test_variant_source_edition_missing_catalogue(self):
+        e={**E,"title":"Salon des livres","city":"Marseille","website":"https://www.livre-provencealpescotedazur.fr/la-vie-du-livre/agenda/salon"}
+        h='<header class="headings__header"><h1>Salon des livres</h1><p>3 e édition</p></header><div class="mb-12 font-medium"><p>09/01/2027</p><p>Salle Marseille</p></div>'
+        self.assertIn("identité/date",w.analyze(e,h,w.now())[1]);self.assertNotIn("identité/date",w.analyze({**e,"title":"Salon des livres – 2e édition"},h,w.now())[1])
+    def test_librest_main_heading_with_book(self):
+        e={**E,"title":"Rencontre avec Jean Martin – Le livre des saisons","city":"Paris","website":"https://librest.com/rencontres/123/"}
+        h='<section class="single-event"><h2 class="single-event__title">Rencontre avec Jean Martin pour Le livre des saisons [éd. La Découverte]</h2><aside class="single-event__aside"><div class="card-shop">Où ? Librairie Paris</div><time datetime="2027-01-09T20:00:00">9 janvier</time></aside></section>'
+        self.assertIn("identité/date",w.analyze(e,h,w.now())[1]);self.assertNotIn("identité/date",w.analyze(e,h.replace("saisons","saisons suivantes"),w.now())[1])
+    def test_maison_reading_reference_not_enough(self):
+        e={**E,"title":"Lecture avec Jean Martin – Le livre des saisons","city":"Paris","website":"https://maisondelapoesieparis.com/programme/lecture/"}
+        h='<article class="type-event"><header class="entry-header"><h1>Sieste littéraire</h1><div class="subtitle">Lecture par Jean Martin</div><span class="datetime-date">samedi 9 janvier 2027</span></header><div class="to-read">À lire – Jean Martin, Le livre des saisons, éditeur</div></article><footer>157 rue Saint-Martin Paris</footer>'
+        self.assertIn("identité/date",w.analyze(e,h,w.now())[1]);self.assertNotIn("identité/date",w.analyze(e,h.replace("Lecture par Jean Martin","Lecture par Paul Durand"),w.now())[1])
 if __name__=="__main__":unittest.main()

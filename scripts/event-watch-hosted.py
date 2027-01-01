@@ -4,8 +4,9 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit, urlencode
 from zoneinfo import ZoneInfo
+from event_watch_adapters import observe
 UTC=dt.timezone.utc
-VERSION="event-watch-hosted-1"
+VERSION="event-watch-hosted-2"
 DB="pwyetrqyiaxpzjrafpvb.supabase.co"
 MAX_BYTES=2_000_000
 MAX_HTTP=20
@@ -124,7 +125,7 @@ def visible_identity(e,html):
 def make_alert(e,field,label,old,new,excerpt,method,detected):
     key=hashlib.sha256(json.dumps([e["id"],field,old,new,e["website"].rstrip("/")],ensure_ascii=False,separators=(",",":")).encode()).hexdigest()[:20]
     return dict(id=key,dedicalivres_event_id=e["id"],dedicalivres_status="validated_remote",event_title=e["title"],event_city=e["city"],event_date=e["start_date"],field=field,field_label=label,old_value=old,new_value=new,source=e["website"],proof=dict(url=e["website"],excerpt=excerpt,method=method,source_type="public source",engine_version=VERSION),detected_at=detected,confidence=.95,review_state="pending",silent_overwrite=False)
-def analyze(e,html,detected):
+def analyze_base(e,html,detected):
     p=LD();p.feed(html)
     all_events=[o for root in p.objects for o in nodes(root) if event_obj(o)]
     candidates=[o for o in all_events if isinstance(o.get("name"),str) and norm(o["name"])==norm(e["title"]) and cities(o)=={norm(e["city"])}]
@@ -154,6 +155,20 @@ def analyze(e,html,detected):
         if len(excerpt)>500:return [],"preuve trop longue"
         result.append(make_alert(e,field,label,old,new,excerpt,"json-ld Event identity + locality + date",detected))
     return result,"signal structuré à vérifier"
+def analyze(e,html,detected):
+    signals,status=analyze_base(e,html,detected)
+    if signals or status in ("date confirmée ; statut annoncé","identité confirmée ; pas de changement structuré exploitable","titre, date et commune visibles ; statut non explicite"):return signals,status
+    a=observe(e,html)
+    if not a:return signals,status
+    # Never let an adapter hide an explicit conflicting structured status.
+    p=LD();p.feed(html)
+    explicit={term(o.get("eventStatus")) for root in p.objects for o in nodes(root) if event_obj(o) and isinstance(o.get("eventStatus"),str) and re.fullmatch(r"https?://schema\.org/Event(?:Cancelled|Postponed|Rescheduled|Scheduled)",o["eventStatus"])}
+    flag=a["flag"]; wanted="EventCancelled" if flag and flag.startswith("annul") else "EventPostponed" if flag else None
+    if explicit and (wanted and explicit!={wanted} or not wanted and explicit-{"EventScheduled"}):
+        return [],"preuve contradictoire à relire : statut structuré et adaptateur"
+    if not flag:return [],("identité/date recoupées par adaptateur : "+a["method"].removeprefix("adaptateur ")+" | "+a["proof"])[:296]
+    field,label=("cancelled","Annulation") if wanted=="EventCancelled" else ("postponed","Report")
+    return [make_alert(e,field,label,False,True,a["proof"],a["method"]+" ; statut explicite rattaché",detected)],"signal adapté à vérifier"
 def query(reader,config,today):
     s=Path(config).read_text()
     u=re.search(r'supabaseUrl:\s*"([^"]+)"',s); k=re.search(r'supabaseAnonKey:\s*"([^"]+)"',s)
@@ -175,21 +190,26 @@ def qualified(rows,today,public_ids):
     return sorted(result,key=lambda e:(e["start_date"],e["id"])),skipped
 def scan(reader,rows,public_ids,today,limit,offset,started):
     eligible,excluded=qualified(rows,today,public_ids)
-    selected=[];domains=Counter()
+    selected=[];domains={}
     for e in eligible[offset:]:
         host=urlsplit(e["website"]).hostname
-        if domains[host]>=2:continue
-        domains[host]+=1;selected.append(e)
+        known=domains.setdefault(host,set())
+        if e["website"] not in known and len(known)>=2:continue
+        known.add(e["website"]);selected.append(e)
         if len(selected)>=limit:break
-    results=[];changes=[];cache={}
+    results=[];changes=[];cache={};failures={}
     for e in selected:
         url=e["website"]
         try:
-            if url not in cache:cache[url]=reader.get(url)
+            if url in failures:raise ValueError(failures[url])
+            if url not in cache:
+                try:cache[url]=reader.get(url)
+                except (ValueError,OSError,http.client.HTTPException,ssl.SSLError,RecursionError,LookupError) as err:
+                    failures[url]=str(err)[:160];raise
             signals,status=analyze(e,cache[url],now()); changes.extend(signals)
         except (ValueError,OSError,http.client.HTTPException,ssl.SSLError,RecursionError,LookupError) as err: status="lecture non concluante : "+str(err)[:160]
         results.append({"id":e["id"],"title":e["title"],"date":e["start_date"],"source":url,"result":status})
-    return dict(ok=True,mode="controlled",started_at=started,finished_at=now(),publication=False,sqlite_write=False,network_http=reader.count,summary=dict(changes=len(changes),monitored=len(results),catalogue_public=len(public_ids),catalogue_db=len(rows),eligible=len(eligible),excluded=dict(excluded),offset=offset,outcomes=dict(Counter(x["result"].split(" : ")[0] for x in results)),strict_scope="Annulation, report, nouvelle date, JSON-LD exact ou statut explicite dans le titre avec date et commune"),changes=changes,coverage=results)
+    return dict(ok=True,mode="controlled",started_at=started,finished_at=now(),publication=False,sqlite_write=False,network_http=reader.count,summary=dict(changes=len(changes),monitored=len(results),catalogue_public=len(public_ids),catalogue_db=len(rows),eligible=len(eligible),excluded=dict(excluded),offset=offset,outcomes=dict(Counter(x["result"].split(" : ")[0] for x in results)),strict_scope="Annulation, report, nouvelle date, JSON-LD exact, titre explicite avec date/commune, ou adaptateurs de sources identifiées"),changes=changes,coverage=results)
 def main():
     p=argparse.ArgumentParser();p.add_argument("--config",default="config.js");p.add_argument("--catalogue",default="dedi27/catalogue-index.json");p.add_argument("--limit",type=int,default=10);p.add_argument("--offset",type=int,default=0);p.add_argument("--output",required=True);a=p.parse_args()
     if not 1<=a.limit<=19 or a.offset<0: p.error("limite 1..19 et offset positif")
