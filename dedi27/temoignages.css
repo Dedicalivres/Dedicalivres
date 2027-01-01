@@ -1,0 +1,34 @@
+/* DEDI27 témoignages: same navigation, preferences, and editorial palette as contribution. */
+html.public-ux body.dedi27-testimonials .submit-page-main{max-width:1000px;display:grid;gap:20px}
+html.public-ux body.dedi27-testimonials .testimonials-hero{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:0}
+.dedi27-testimonials .testimonials-hero>div{flex:1 1 270px;min-width:0}
+.dedi27-testimonials .testimonials-hero .btn-secondary{display:inline-flex;align-items:center;text-align:center;justify-content:center;text-decoration:none}
+.dedi27-testimonials :is(.testimonials-section,.testimonial-submit-section){margin:0;padding:0;background:transparent!important;box-shadow:none!important;border:0!important;min-width:0}
+.dedi27-testimonials :is(.testimonials-section,.testimonial-submit-section) h2{color:var(--d-ink)!important;font-family:var(--serif);font-size:clamp(1.6rem,3vw,2.1rem);margin:0 0 12px}
+.dedi27-testimonials .section-intro{color:var(--d-muted)!important}
+.dedi27-testimonials .testimonial-submit-layout{display:block;min-width:0;width:100%;max-width:none}
+.dedi27-testimonials :is(.testimonial-card,.empty-state,.testimonial-form){background:var(--d-white)!important;color:var(--d-ink)!important;box-shadow:none!important;border:1px solid var(--d-line)!important;border-radius:12px!important;min-width:0}
+.dedi27-testimonials .testimonial-form{display:grid;gap:15px;max-width:none;padding:clamp(16px,3vw,30px)}
+.dedi27-testimonials .testimonial-form label,.dedi27-testimonials .testimonial-card :is(h3,blockquote,.testimonial-author){color:var(--d-ink)!important;overflow-wrap:anywhere}
+.dedi27-testimonials .testimonial-form :is(input:not([type=checkbox]),textarea){background:var(--d-input)!important;color:var(--d-ink)!important;border:1px solid var(--d-line)!important;border-radius:8px!important;box-shadow:none!important;width:100%;max-width:100%;min-height:42px;font:inherit;padding:8px 10px}
+.dedi27-testimonials .testimonial-form :is(input,textarea)::placeholder{color:var(--d-muted);opacity:.85}
+.dedi27-testimonials .testimonial-form input[type=checkbox]{accent-color:var(--d-accent);width:20px;height:20px}
+.dedi27-testimonials .testimonial-form :is(.upload-box,.legal-consent){background:var(--d-cream)!important;color:var(--d-ink)!important;border:1px solid var(--d-line)!important;box-shadow:none!important;border-radius:9px!important}
+.dedi27-testimonials .testimonial-form :is(small,.form-feedback){color:var(--d-muted)!important}
+.dedi27-testimonials :is(.btn-primary,.testimonial-form button[type=submit]){background:var(--d-deep)!important;color:#fff!important;box-shadow:none!important;border-radius:8px!important;min-height:44px;font-weight:700}
+.dedi27-testimonials :is(.testimonial-card-body,.testimonial-image-placeholder,.badge){background:var(--d-cream)!important;color:var(--d-ink)!important}
+.dedi27-testimonials :focus-visible{outline:2px solid var(--d-focus)!important;outline-offset:3px}
+.dedi27-testimonials .testimonials-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+@media(max-width:650px){.dedi27-testimonials .testimonials-hero .btn-secondary{width:100%}.dedi27-testimonials .testimonial-form .form-grid-2{grid-template-columns:1fr}}
+/* Avoid legacy card placeholders, oversized checkbox and low-contrast footer. */
+html.public-ux body.dedi27-testimonials .testimonials-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr))}
+html.public-ux body.dedi27-testimonials .testimonial-image-placeholder{height:56px!important;min-height:0!important;aspect-ratio:auto!important;background:var(--d-white)!important}
+html.public-ux body.dedi27-testimonials .testimonial-image{width:100%;height:auto;max-height:300px;object-fit:contain;background:var(--d-cream)}
+html.public-ux body.dedi27-testimonials .testimonial-form .legal-consent{display:flex!important;align-items:flex-start!important;justify-content:flex-start!important;gap:12px;padding:14px!important;text-align:left!important}
+html.public-ux body.dedi27-testimonials .testimonial-form .legal-consent::before,html.public-ux body.dedi27-testimonials .testimonial-form .legal-consent::after{display:none!important}
+html.public-ux body.dedi27-testimonials .testimonial-form .legal-consent input{appearance:auto!important;display:block!important;position:static!important;flex:0 0 20px;width:20px!important;height:20px!important;min-width:20px!important;min-height:20px!important;max-width:20px!important;max-height:20px!important;margin:3px 0 0!important;padding:0!important;transform:none!important;opacity:1!important;box-shadow:none!important}
+html.public-ux body.dedi27-testimonials .site-footer .site-footer-card,html.public-ux body.dedi27-testimonials .site-footer .site-footer-brand{background:var(--d-paper)!important;opacity:1!important;color:var(--d-ink)!important;text-align:left;padding:0!important}
+html.public-ux body.dedi27-testimonials .site-footer :is(strong,p,small){color:var(--d-ink)!important;opacity:1!important;-webkit-text-fill-color:currentColor!important}
+html.public-ux body.dedi27-testimonials .site-footer nav{justify-content:flex-start;gap:12px;padding:0;margin:12px 0}
+html.public-ux body.dedi27-testimonials .site-footer a{background:transparent!important;color:var(--d-accent)!important;border:0!important;opacity:1!important;-webkit-text-fill-color:currentColor!important;box-shadow:none!important;text-decoration:underline;padding:4px 0!important}
+html.public-ux body.dedi27-testimonials .site-footer :is(.site-footer-card,.site-footer-brand)::before,html.public-ux body.dedi27-testimonials .site-footer :is(.site-footer-card,.site-footer-brand)::after{display:none!important}
