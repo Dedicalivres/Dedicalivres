@@ -109,6 +109,22 @@
       "title": "4e Salon du livre jeunesse de Lezennes",
       "town": "Lezennes",
       "type": "Salon"
+    },
+    "1c2268ba-6897-40a8-96d6-c3cc5387a094": {
+      "id": "1c2268ba-6897-40a8-96d6-c3cc5387a094",
+      "title": "Salon du livre de Bénodet",
+      "type": "Salon",
+      "area": "Bretagne",
+      "country": "FR",
+      "town": "Bénodet",
+      "date": "2027-05-30",
+      "end": "2027-05-30",
+      "description": "Salon du livre organisé par l’association littéraire À Demi-Mots.\n\nDimanche 30 mai 2027, de 10 h 30 à 19 h.\nSalle L’Albatros, 31 route de Poulpry, 29950 Bénodet.\nEntrée libre.\n\nPréinscriptions : contacter l’association À Demi-Mots à ademimots.asso29@gmail.com. Droit de table : 15 € après validation de la participation. Priorité aux autrices et auteurs autoédités. Genres de fiction : roman, romance, polar, thriller, BD, jeunesse, fantastique ; biographies et autobiographies exclues. Artistes liés à l’écriture avec démonstration sur place. Aucune date limite communiquée ; places sous réserve de confirmation.\n\nInformations et liste des participants à compléter lors des prochaines annonces.",
+      "registration": false,
+      "point": [
+        47.8762,
+        -4.0743
+      ]
     }
   },
   "schema": "dedi27.fiches/1"

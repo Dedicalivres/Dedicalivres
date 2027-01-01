@@ -1656,7 +1656,9 @@
   "41fdd657-1ea1-48e3-b8b4-f73a4eae2e76": "evenement/dedicace-victoria-nk-sans-filtre-ou-la-quete-de-la-jeunesse-eternelle-41fdd657-1ea1-48e3-b8b4-f73a4eae2e76.html",
   "9ea725f6-b854-4696-b09e-a3d6b5e5fb5b": "evenement/rencontre-anne-godard-nous-aussi-geneve-9ea725f6-b854-4696-b09e-a3d6b5e5fb5b.html",
   "a67ac501-79d8-47ab-a5c6-d6675e7ab167": "evenement/dedicace-jason-muscillo-transfuge-de-la-colere-paris-a67ac501-79d8-47ab-a5c6-d6675e7ab167.html",
-  "d6166a40-c972-43c1-90a1-c3bf0224bac6": "evenement/cafe-litteraire-avec-floriane-joseph-arras-d6166a40-c972-43c1-90a1-c3bf0224bac6.html"
+  "d6166a40-c972-43c1-90a1-c3bf0224bac6": "evenement/cafe-litteraire-avec-floriane-joseph-arras-d6166a40-c972-43c1-90a1-c3bf0224bac6.html",
+  "1c2268ba-6897-40a8-96d6-c3cc5387a094": "evenement/salon-du-livre-de-benodet-benodet-1c2268ba-6897-40a8-96d6-c3cc5387a094.html",
+  "63eeae20-f78d-4810-b36a-7135caa4e2be": "evenement/salon-du-livre-pile-a-lire-rouen-63eeae20-f78d-4810-b36a-7135caa4e2be.html"
 });
 
   function eventId(value) {

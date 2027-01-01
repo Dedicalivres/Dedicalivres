@@ -1,8 +1,8 @@
 {
-  "base": "f5fcd7357ad508a7970c621e53583381b62d29d8",
-  "capturedAt": "2026-12-31T11:10:41.489Z",
+  "base": "56525b30e43da210686b6ad1692b387bdd6dfe76",
+  "capturedAt": "2027-01-01T12:53:57.242Z",
   "today": "2027-01-01",
-  "total": 1654,
+  "total": 1656,
   "registryCountries": [
     {
       "code": "FR",
@@ -52,7 +52,7 @@
       "id": "FR-BRE",
       "label": "Bretagne",
       "country": "FR",
-      "count": 204
+      "count": 205
     },
     {
       "id": "FR-local-04",
@@ -88,7 +88,7 @@
       "id": "FR-local-09",
       "label": "Normandie",
       "country": "FR",
-      "count": 106
+      "count": 107
     },
     {
       "id": "FR-local-10",
@@ -1690,8 +1690,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "",
-      "total": 204,
-      "upcoming": 58,
+      "total": 205,
+      "upcoming": 59,
       "ongoing": 0,
       "past": 146,
       "undated": 0,
@@ -1896,6 +1896,7 @@
         "9c127f9b-744b-41c7-9b64-baf75a557b86",
         "2e47b1ea-42be-4f93-8729-1ed2ef6ce3ce",
         "ac98f682-e21d-4638-9c41-02f5ac5c8d7e",
+        "1c2268ba-6897-40a8-96d6-c3cc5387a094",
         "6da14fd3-2553-4a79-98db-a53a27150a29",
         "2fe9350c-f29b-4934-9e14-fc863b54ac21",
         "9f2a9c92-e27e-4a08-9048-5a9f6340a714",
@@ -1980,8 +1981,8 @@
         "Provence-Alpes-Côte d’Azur"
       ],
       "editorial": "",
-      "total": 1543,
-      "upcoming": 597,
+      "total": 1545,
+      "upcoming": 599,
       "ongoing": 0,
       "past": 946,
       "undated": 0,
@@ -3372,6 +3373,7 @@
         "2e705b7a-8749-4f30-a520-1046a3ef4a80",
         "f05eaf59-798b-4302-a2b7-f51b17c150fa",
         "5e69cf4a-e7dc-4c0d-b1d5-0a5a2310921a",
+        "63eeae20-f78d-4810-b36a-7135caa4e2be",
         "339468da-ac1f-4933-b5ee-2a10ef538316",
         "6dd56f2b-4679-49d9-b42f-1a9f927de16b",
         "54fd7b60-2475-4971-955a-cd1b9e1653d5",
@@ -3477,6 +3479,7 @@
         "0a182a20-efc4-4767-8e0b-7c70231841f2",
         "a6740740-4fac-4259-924f-59e71f76d593",
         "6af8025c-ade5-413a-bd47-6b48f6dfb286",
+        "1c2268ba-6897-40a8-96d6-c3cc5387a094",
         "d38f2345-7897-4e70-b377-c6dcea7bd32b",
         "0e71d97b-b971-4fe0-b309-587ae9cee966",
         "fbf00ac5-031c-470e-81ac-abd94fd02911",
@@ -4026,8 +4029,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "",
-      "total": 204,
-      "upcoming": 58,
+      "total": 205,
+      "upcoming": 59,
       "ongoing": 0,
       "past": 146,
       "undated": 0,
@@ -4232,6 +4235,7 @@
         "9c127f9b-744b-41c7-9b64-baf75a557b86",
         "2e47b1ea-42be-4f93-8729-1ed2ef6ce3ce",
         "ac98f682-e21d-4638-9c41-02f5ac5c8d7e",
+        "1c2268ba-6897-40a8-96d6-c3cc5387a094",
         "6da14fd3-2553-4a79-98db-a53a27150a29",
         "2fe9350c-f29b-4934-9e14-fc863b54ac21",
         "9f2a9c92-e27e-4a08-9048-5a9f6340a714",
@@ -4973,8 +4977,8 @@
       "imageWidth": 2172,
       "imageHeight": 724,
       "editorial": "<section class=\"seo-hero\">\n    <p class=\"category-kicker\">Agenda littéraire régional</p>\n    <h2>Événements littéraires en Normandie</h2>\n    <p>La Normandie accueille de nombreux rendez-vous autour du livre, entre salons, festivals, librairies, médiathèques et rencontres culturelles. Dédicalivres centralise ces événements pour aider les lecteurs à découvrir les prochaines sorties littéraires régionales.</p>\n  </section>\n<section class=\"seo-text-block\">\n  <h2>Agenda littéraire en Normandie</h2>\n  <p>La région Normandie regroupe plusieurs villes où se tiennent les rencontres autour du livre — salons, festivals et dédicaces. Dédicalivres centralise les dates proposées par la communauté pour l’ensemble du territoire, après vérification.</p>\n  <p class=\"seo-nearby\">Villes de la région avec une page dédiée : <a href=\"evenements-litteraires-rouen.html\">Rouen</a></p>\n  <h2>Un agenda participatif et vérifié</h2>\n  <p>Les dates affichées sont celles actuellement référencées en Normandie. L’agenda s’enrichit au fil des contributions vérifiées ; une absence de date signale simplement qu’aucun événement n’est encore inscrit pour cette zone.</p>\n  <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement en Normandie</a></p>\n</section>\n<section class=\"seo-text-block\">\n    <h2>Vous organisez un événement littéraire en Normandie ?</h2>\n    <p>Salon du livre, séance de dédicace, rencontre avec une autrice ou un auteur, festival littéraire ou animation autour de la lecture : vous pouvez proposer votre événement sur Dédicalivres pour lui donner une visibilité auprès des lecteurs.</p>\n    <p><a class=\"btn-primary\" href=\"soumettre.html\">Proposer un événement</a> <a class=\"btn-secondary\" href=\"index.html#agenda\">Voir l’agenda francophone</a></p>\n  </section>",
-      "total": 106,
-      "upcoming": 40,
+      "total": 107,
+      "upcoming": 41,
       "ongoing": 0,
       "past": 66,
       "undated": 0,
@@ -5078,6 +5082,7 @@
         "74113852-547f-4e33-a6c9-f45a0f52b25d",
         "9d7b8549-b0cb-4b63-b832-679c101d11fe",
         "9cbd9481-59a9-469b-ad45-f9e59122f27f",
+        "63eeae20-f78d-4810-b36a-7135caa4e2be",
         "56e2b62d-f85a-4ff6-b4a9-aecd0a40e19a",
         "ce68251d-cac3-4cef-bbc5-9a13c30daa6f",
         "27ca32b5-5a8c-48da-bab8-91f25bd81d07",

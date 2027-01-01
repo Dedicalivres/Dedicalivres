@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T11:10:41.489Z",
+  "capturedAt": "2027-01-01T12:53:57.242Z",
   "source": "Public events API: validated=true, rejected=false; complete ID cursor pagination",
   "events": [
     {
@@ -2619,6 +2619,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://ports-manche.com/festival-du-livre-ancres-encres-saint-vaast-la-hougue-2026"
+    },
+    {
+      "id": "1c2268ba-6897-40a8-96d6-c3cc5387a094",
+      "title": "Salon du livre de Bénodet",
+      "type": "Salon",
+      "country_code": "FR",
+      "region": "Bretagne",
+      "city": "Bénodet",
+      "start_date": "2027-05-30",
+      "end_date": "2027-05-30",
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": null
     },
     {
       "id": "1c413d18-a906-4067-8363-4221362fffd1",
@@ -8933,6 +8947,20 @@
       "rejected": false,
       "registration_force_status": null,
       "website": "https://www.billetweb.fr/dedicace-azra-reed5"
+    },
+    {
+      "id": "63eeae20-f78d-4810-b36a-7135caa4e2be",
+      "title": "Salon du livre Pile à lire",
+      "type": "Salon",
+      "country_code": "FR",
+      "region": "Normandie",
+      "city": "Rouen",
+      "start_date": "2027-03-20",
+      "end_date": "2027-03-21",
+      "validated": true,
+      "rejected": false,
+      "registration_force_status": null,
+      "website": "https://pilealirefr.wordpress.com/a-propos-2/informations-pratiques/"
     },
     {
       "id": "6439f67c-3f83-4cff-bbe6-0d1222fe54df",

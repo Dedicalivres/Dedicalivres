@@ -112,6 +112,20 @@
       "registration": false,
       "venue": "Aux Grimoires Romantiques, 5 rue du Plat, 69002 Lyon",
       "time": "16:00"
+    },
+    "63eeae20-f78d-4810-b36a-7135caa4e2be": {
+      "id": "63eeae20-f78d-4810-b36a-7135caa4e2be",
+      "title": "Salon du livre Pile à lire",
+      "type": "Salon",
+      "area": "Normandie",
+      "country": "FR",
+      "town": "Rouen",
+      "date": "2027-03-20",
+      "end": "2027-03-21",
+      "description": "Deuxième édition du salon Pile à lire, à la Halle aux Toiles, place de la Haute-Vieille-Tour, 76000 Rouen. Rencontres avec des auteurs et des acteurs du livre, dédicaces, animations et buvette. Entrée libre. Samedi 20 mars : 10 h–18 h ; dimanche 21 mars : 10 h–17 h, selon le site de l’organisateur. Accès PMR. Les préinscriptions exposants sont closes ; une liste d’attente reste proposée sur la page Inscriptions du salon, sans garantie de place.\n\nLieu : Halle aux Toiles\n\nHoraire annoncé : 10:00",
+      "registration": false,
+      "venue": "Halle aux Toiles",
+      "time": "10:00"
     }
   },
   "schema": "dedi27.fiches/1"
