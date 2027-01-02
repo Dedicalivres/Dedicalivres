@@ -59,32 +59,32 @@
       "venue": "Librairie L’Atelier, 2 bis rue du Jourdain"
     },
     {
-      "id": "6b859a85-f15f-4a1b-bd0f-008b4b99af6b",
-      "title": "Rencontre Lisa Gardner — Comment te dire adieu",
-      "type": "Autre",
       "area": "Normandie",
       "country": "FR",
-      "town": "Le Havre",
       "date": "2027-01-06",
-      "end": "2027-01-06",
       "description": "Rencontre littéraire annoncée de 18 h à 19 h selon la billetterie, autour du thriller Comment te dire adieu. Entrée gratuite, réservation obligatoire. Signature non annoncée.\n\nLieu : La Galerne, 148 rue Victor Hugo, 76600 Le Havre\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-06",
+      "id": "6b859a85-f15f-4a1b-bd0f-008b4b99af6b",
       "registration": false,
-      "venue": "La Galerne, 148 rue Victor Hugo, 76600 Le Havre",
-      "time": "18:00"
+      "time": "18:00",
+      "title": "Rencontre Lisa Gardner — Comment te dire adieu",
+      "town": "Le Havre",
+      "type": "Autre",
+      "venue": "La Galerne, 148 rue Victor Hugo, 76600 Le Havre"
     },
     {
-      "id": "a5df3c5c-cbf1-461e-afec-c9679920c1b9",
-      "title": "Dédicace Fanny Anderson — Lauren et moi",
-      "type": "Dédicace",
       "area": "Île-de-France",
       "country": "FR",
-      "town": "Paris",
       "date": "2027-01-06",
-      "end": "2027-01-06",
       "description": "Entrée libre et gratuite ; discussion suivie d’une dédicace, au rez-de-chaussée. Horaire de fin non annoncé.\n\nLieu : Les Mots à la Bouche, 37 rue Saint-Ambroise, 75011 Paris\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-06",
+      "id": "a5df3c5c-cbf1-461e-afec-c9679920c1b9",
       "registration": false,
-      "venue": "Les Mots à la Bouche, 37 rue Saint-Ambroise, 75011 Paris",
-      "time": "19:00"
+      "time": "19:00",
+      "title": "Dédicace Fanny Anderson — Lauren et moi",
+      "town": "Paris",
+      "type": "Dédicace",
+      "venue": "Les Mots à la Bouche, 37 rue Saint-Ambroise, 75011 Paris"
     },
     {
       "area": "Île-de-France",
@@ -101,18 +101,18 @@
       "venue": "Librairie Gallimard, 15 boulevard Raspail, 75007 Paris"
     },
     {
-      "id": "d55865bd-6355-4842-9508-97c2e23d7423",
-      "title": "Dédicace Éric-Emmanuel Schmitt — Juste après Dieu, il y a papa",
-      "type": "Dédicace",
       "area": "Berne",
       "country": "CH",
-      "town": "Saanen",
       "date": "2027-01-06",
-      "end": "2027-01-06",
       "description": "Séance de signature de 11 h à 13 h. Conditions d’accès non annoncées.\n\nLieu : Librairie des Alpages, Dorfstrasse 81, 3792 Saanen\n\nHoraire annoncé : 11:00",
+      "end": "2027-01-06",
+      "id": "d55865bd-6355-4842-9508-97c2e23d7423",
       "registration": false,
-      "venue": "Librairie des Alpages, Dorfstrasse 81, 3792 Saanen",
-      "time": "11:00"
+      "time": "11:00",
+      "title": "Dédicace Éric-Emmanuel Schmitt — Juste après Dieu, il y a papa",
+      "town": "Saanen",
+      "type": "Dédicace",
+      "venue": "Librairie des Alpages, Dorfstrasse 81, 3792 Saanen"
     },
     {
       "area": "Provence-Alpes-Côte d’Azur",
@@ -188,18 +188,18 @@
       "venue": "La Friche"
     },
     {
-      "id": "6e74e65f-af86-4481-aae2-eb5243d86312",
-      "title": "Dédicace Diglee — Demeure",
-      "type": "Dédicace",
       "area": "Hauts-de-France",
       "country": "FR",
-      "town": "Lille",
       "date": "2027-01-07",
-      "end": "2027-01-07",
       "description": "Dédicace à 17 h 30 puis rencontre de 19 h à 20 h 30. Rencontre annoncée complète sur la billetterie ; disponibilité de la séance de signature à vérifier.\n\nLieu : L’Affranchie, 6 place Sébastopol, 59000 Lille\n\nHoraire annoncé : 17:30",
+      "end": "2027-01-07",
+      "id": "6e74e65f-af86-4481-aae2-eb5243d86312",
       "registration": false,
-      "venue": "L’Affranchie, 6 place Sébastopol, 59000 Lille",
-      "time": "17:30"
+      "time": "17:30",
+      "title": "Dédicace Diglee — Demeure",
+      "town": "Lille",
+      "type": "Dédicace",
+      "venue": "L’Affranchie, 6 place Sébastopol, 59000 Lille"
     },
     {
       "area": "Île-de-France",
@@ -216,18 +216,18 @@
       "venue": "Librairie L’Atelier, 2 bis rue du Jourdain"
     },
     {
-      "id": "bcf679dd-4835-4194-984f-7a648a9c7d1b",
-      "title": "Rencontre Alexandre Gefen — Histoire culturelle de l’IA",
-      "type": "Autre",
       "area": "Bruxelles-Capitale",
       "country": "BE",
-      "town": "Uccle",
       "date": "2027-01-07",
-      "end": "2027-01-07",
       "description": "Rencontre littéraire annoncée. De 18 h 30 à 20 h 00. Présentation de l’ouvrage par l’auteur.\n\nLieu : Librairie Quartier Libre, 374 chaussée d’Alsemberg, 1180 Uccle (Bruxelles)\n\nHoraire annoncé : 18:30",
+      "end": "2027-01-07",
+      "id": "bcf679dd-4835-4194-984f-7a648a9c7d1b",
       "registration": false,
-      "venue": "Librairie Quartier Libre, 374 chaussée d’Alsemberg, 1180 Uccle (Bruxelles)",
-      "time": "18:30"
+      "time": "18:30",
+      "title": "Rencontre Alexandre Gefen — Histoire culturelle de l’IA",
+      "town": "Uccle",
+      "type": "Autre",
+      "venue": "Librairie Quartier Libre, 374 chaussée d’Alsemberg, 1180 Uccle (Bruxelles)"
     },
     {
       "area": "Île-de-France",
@@ -276,18 +276,18 @@
       "venue": "Maison CFC, 14 place des Martyrs"
     },
     {
-      "id": "25c8c705-ac36-40ec-92ee-cb3b9a03a874",
-      "title": "Dédicace Cyril Pedrosa — Nanbanjin",
-      "type": "Dédicace",
       "area": "Auvergne-Rhône-Alpes",
       "country": "FR",
-      "town": "Lyon",
       "date": "2027-01-08",
-      "end": "2027-01-08",
       "description": "Séance de dédicace annoncée. De 16 h 00 à 19 h 00. Réservation téléphonique obligatoire, trois créneaux d’une heure.\n\nLieu : Librairie Expérience, 5 place Antonin Poncet, 69002 Lyon\n\nHoraire annoncé : 16:00",
+      "end": "2027-01-08",
+      "id": "25c8c705-ac36-40ec-92ee-cb3b9a03a874",
       "registration": false,
-      "venue": "Librairie Expérience, 5 place Antonin Poncet, 69002 Lyon",
-      "time": "16:00"
+      "time": "16:00",
+      "title": "Dédicace Cyril Pedrosa — Nanbanjin",
+      "town": "Lyon",
+      "type": "Dédicace",
+      "venue": "Librairie Expérience, 5 place Antonin Poncet, 69002 Lyon"
     },
     {
       "area": "Île-de-France",
@@ -487,46 +487,46 @@
       "venue": "Maison CFC, 14 place des Martyrs"
     },
     {
-      "id": "5f1e2ce8-4fd6-487d-8d83-3ef973801a11",
-      "title": "Dédicace Nine Gorman",
-      "type": "Dédicace",
       "area": "Auvergne-Rhône-Alpes",
       "country": "FR",
-      "town": "Annecy",
       "date": "2027-01-09",
-      "end": "2027-01-09",
       "description": "Dédicace annoncée de 15 h 00 à 17 h 30. Réservation proposée ; livre concerné, tarif et disponibilité des places non annoncés.\n\nLieu : Librairie 9e Quai Romance, 55 rue Carnot, 74000 Annecy\n\nHoraire annoncé : 15:00",
+      "end": "2027-01-09",
+      "id": "5f1e2ce8-4fd6-487d-8d83-3ef973801a11",
       "registration": false,
-      "venue": "Librairie 9e Quai Romance, 55 rue Carnot, 74000 Annecy",
-      "time": "15:00"
+      "time": "15:00",
+      "title": "Dédicace Nine Gorman",
+      "town": "Annecy",
+      "type": "Dédicace",
+      "venue": "Librairie 9e Quai Romance, 55 rue Carnot, 74000 Annecy"
     },
     {
-      "id": "74435d48-ae57-4d15-a4ba-50722aceb3ca",
-      "title": "Rencontre Luigi Critone — Les deux imbéciles du moulin aux oiseaux",
-      "type": "Autre",
       "area": "Hauts-de-France",
       "country": "FR",
-      "town": "Amiens",
       "date": "2027-01-09",
-      "end": "2027-01-09",
       "description": "Rencontre littéraire annoncée. De 14 h 30 à 17 h 00. Créneau à réserver le jour même dès 10 h.\n\nLieu : Bulle en Stock, 4 rue du Marché Lanselles, 80000 Amiens\n\nHoraire annoncé : 14:30",
+      "end": "2027-01-09",
+      "id": "74435d48-ae57-4d15-a4ba-50722aceb3ca",
       "registration": false,
-      "venue": "Bulle en Stock, 4 rue du Marché Lanselles, 80000 Amiens",
-      "time": "14:30"
+      "time": "14:30",
+      "title": "Rencontre Luigi Critone — Les deux imbéciles du moulin aux oiseaux",
+      "town": "Amiens",
+      "type": "Autre",
+      "venue": "Bulle en Stock, 4 rue du Marché Lanselles, 80000 Amiens"
     },
     {
-      "id": "779fb037-1f3c-4c04-b2a2-35e813a08012",
-      "title": "Dédicace Solveig Foucher — Pourquoi votre ado vous déteste (parfois) ?",
-      "type": "Dédicace",
       "area": "Nouvelle-Aquitaine",
       "country": "FR",
-      "town": "Limoges",
       "date": "2027-01-09",
-      "end": "2027-01-09",
       "description": "Dédicace de 14 h à 17 h, entrée libre et gratuite.\n\nLieu : Librairie Page et Plume, 4 place de la Motte, 87000 Limoges\n\nHoraire annoncé : 14:00",
+      "end": "2027-01-09",
+      "id": "779fb037-1f3c-4c04-b2a2-35e813a08012",
       "registration": false,
-      "venue": "Librairie Page et Plume, 4 place de la Motte, 87000 Limoges",
-      "time": "14:00"
+      "time": "14:00",
+      "title": "Dédicace Solveig Foucher — Pourquoi votre ado vous déteste (parfois) ?",
+      "town": "Limoges",
+      "type": "Dédicace",
+      "venue": "Librairie Page et Plume, 4 place de la Motte, 87000 Limoges"
     },
     {
       "area": "Jura",
@@ -547,32 +547,32 @@
       "venue": "Café-librairie L’Infusion des mots, rue du Moulin 20, 2740 Moutier"
     },
     {
-      "id": "7bcee205-500d-4f94-b56a-14f6120291cd",
-      "title": "Dédicace Laura Sobral — Les entraves du pouvoir",
-      "type": "Dédicace",
       "area": "Auvergne-Rhône-Alpes",
       "country": "FR",
-      "town": "Valence",
       "date": "2027-01-09",
-      "end": "2027-01-09",
       "description": "Dédicace annoncée de 15 h 00 à 17 h 00. Réservation proposée par la librairie. Tarif, disponibilité des places et conditions de signature à vérifier.\n\nLieu : Romance Librairie Café, 4 rue Saunière, 26000 Valence\n\nHoraire annoncé : 15:00",
+      "end": "2027-01-09",
+      "id": "7bcee205-500d-4f94-b56a-14f6120291cd",
       "registration": false,
-      "venue": "Romance Librairie Café, 4 rue Saunière, 26000 Valence",
-      "time": "15:00"
+      "time": "15:00",
+      "title": "Dédicace Laura Sobral — Les entraves du pouvoir",
+      "town": "Valence",
+      "type": "Dédicace",
+      "venue": "Romance Librairie Café, 4 rue Saunière, 26000 Valence"
     },
     {
-      "id": "948e06b7-7f2e-4e49-8026-3cc74cd1817f",
-      "title": "Dédicace Anita Rigins — Touch the Line",
-      "type": "Dédicace",
       "area": "Auvergne-Rhône-Alpes",
       "country": "FR",
-      "town": "Lyon",
       "date": "2027-01-09",
-      "end": "2027-01-09",
       "description": "Dédicace annoncée de 14 h 30 à 17 h 30. Créneaux sur réservation. Deux livres au maximum, dont Touch the Line ; un accompagnant maximum ; téléphone laissé dans une boîte pendant la séance à la mezzanine. Tarif et accès adaptés non précisés.\n\nLieu : Aux Grimoires Romantiques, 5 rue du Plat, 69002 Lyon\n\nHoraire annoncé : 14:30",
+      "end": "2027-01-09",
+      "id": "948e06b7-7f2e-4e49-8026-3cc74cd1817f",
       "registration": false,
-      "venue": "Aux Grimoires Romantiques, 5 rue du Plat, 69002 Lyon",
-      "time": "14:30"
+      "time": "14:30",
+      "title": "Dédicace Anita Rigins — Touch the Line",
+      "town": "Lyon",
+      "type": "Dédicace",
+      "venue": "Aux Grimoires Romantiques, 5 rue du Plat, 69002 Lyon"
     },
     {
       "area": "Grand Est",
@@ -623,18 +623,18 @@
       "venue": "Librairie-café La Parenthèse, 16 rue du Pont, 37150 Bléré"
     },
     {
-      "id": "a61fe58d-1ad8-4206-919a-9ebfd79bc070",
-      "title": "Dédicace Catherine Secq",
-      "type": "Dédicace",
       "area": "Centre-Val de Loire",
       "country": "FR",
-      "town": "Aubigny-sur-Nère",
       "date": "2027-01-09",
-      "end": "2027-01-09",
       "description": "Signature des romans policiers de l’auteure, de 9h30 à 12h30. Titres précis et modalités non annoncés.\n\nLieu : Maison de la Presse, 5 rue du Prieuré, 18700 Aubigny-sur-Nère\n\nHoraire annoncé : 09:30",
+      "end": "2027-01-09",
+      "id": "a61fe58d-1ad8-4206-919a-9ebfd79bc070",
       "registration": false,
-      "venue": "Maison de la Presse, 5 rue du Prieuré, 18700 Aubigny-sur-Nère",
-      "time": "09:30"
+      "time": "09:30",
+      "title": "Dédicace Catherine Secq",
+      "town": "Aubigny-sur-Nère",
+      "type": "Dédicace",
+      "venue": "Maison de la Presse, 5 rue du Prieuré, 18700 Aubigny-sur-Nère"
     },
     {
       "area": "Centre-Val de Loire",
@@ -643,15 +643,15 @@
       "description": "Stars Books, 2e édition. Les 9 et 10 janvier 2027, Feline et Aurore donnent rendez-vous au public pour deux jours de rencontres littéraires. La billetterie officielle indique une ouverture le samedi à 9 h et une fin le dimanche à 17 h. Réserver son entrée : https://www.billetweb.fr/salon-stars-books-2eme-edition.\n\nLieu : CO’Met, 1 rue du Président Robert Schuman, 45100 Orléans (hall exact à confirmer).",
       "end": "2027-01-10",
       "id": "ae50c535-922b-4022-b798-7d0fe1c1fa62",
+      "point": [
+        47.871842,
+        1.913896
+      ],
       "practical": "Hall exact à confirmer auprès de l’organisateur.",
       "registration": false,
       "title": "Stars Books — 2e édition",
       "town": "Orléans",
       "type": "Salon",
-      "point": [
-        47.871842,
-        1.913896
-      ],
       "venue": "CO’Met, 1 rue du Président Robert Schuman, 45100 Orléans (hall exact à confirmer)."
     },
     {
@@ -674,18 +674,18 @@
       "venue": "Espace culturel E.Leclerc, 201 rue de Pont-Aven, 29300 Quimperlé"
     },
     {
-      "id": "b347a335-48c7-4212-9903-8dcd6ca0e921",
-      "title": "Dédicace Eva Roussel — Moi aussi",
-      "type": "Dédicace",
       "area": "Île-de-France",
       "country": "FR",
-      "town": "Paris",
       "date": "2027-01-09",
-      "end": "2027-01-09",
       "description": "Entrée libre et gratuite ; discussion suivie d’une dédicace, au rez-de-chaussée. Horaire de fin non annoncé.\n\nLieu : Les Mots à la Bouche, 37 rue Saint-Ambroise, 75011 Paris\n\nHoraire annoncé : 17:00",
+      "end": "2027-01-09",
+      "id": "b347a335-48c7-4212-9903-8dcd6ca0e921",
       "registration": false,
-      "venue": "Les Mots à la Bouche, 37 rue Saint-Ambroise, 75011 Paris",
-      "time": "17:00"
+      "time": "17:00",
+      "title": "Dédicace Eva Roussel — Moi aussi",
+      "town": "Paris",
+      "type": "Dédicace",
+      "venue": "Les Mots à la Bouche, 37 rue Saint-Ambroise, 75011 Paris"
     },
     {
       "area": "Auvergne-Rhône-Alpes",
@@ -718,18 +718,18 @@
       "venue": "Ça va buller, 46 rue du Fossé des Tanneurs, 67000 Strasbourg"
     },
     {
-      "id": "d2d7899b-bfe3-42c9-bc8a-4afdd99e1167",
-      "title": "Rencontre-dédicace Louisa Lesage",
-      "type": "Dédicace",
       "area": "Nouvelle-Aquitaine",
       "country": "FR",
-      "town": "Angoulême",
       "date": "2027-01-09",
-      "end": "2027-01-09",
       "description": "Rencontre dès 15 h 30 autour du premier album de l’auteure, suivie d’une dédicace avec la librairie de la Cité de la bande dessinée. Accès libre. Fin non précisée.\n\nLieu : Médiathèque L’Alpha, 1 rue Coulomb, 16000 Angoulême\n\nHoraire annoncé : 15:30",
+      "end": "2027-01-09",
+      "id": "d2d7899b-bfe3-42c9-bc8a-4afdd99e1167",
       "registration": false,
-      "venue": "Médiathèque L’Alpha, 1 rue Coulomb, 16000 Angoulême",
-      "time": "15:30"
+      "time": "15:30",
+      "title": "Rencontre-dédicace Louisa Lesage",
+      "town": "Angoulême",
+      "type": "Dédicace",
+      "venue": "Médiathèque L’Alpha, 1 rue Coulomb, 16000 Angoulême"
     },
     {
       "area": "Bourgogne-Franche-Comté",
@@ -967,18 +967,18 @@
       "venue": "Librairie Les Volcans"
     },
     {
-      "id": "71d0970d-2211-436c-8d6e-2e9f1cffe777",
-      "title": "Dédicace Mathieu Simonet — La pépite",
-      "type": "Dédicace",
       "area": "Île-de-France",
       "country": "FR",
-      "town": "Paris",
       "date": "2027-01-12",
-      "end": "2027-01-12",
       "description": "Entrée libre et gratuite ; discussion suivie d’une dédicace, au rez-de-chaussée. Horaire de fin non annoncé.\n\nLieu : Les Mots à la Bouche, 37 rue Saint-Ambroise, 75011 Paris\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-12",
+      "id": "71d0970d-2211-436c-8d6e-2e9f1cffe777",
       "registration": false,
-      "venue": "Les Mots à la Bouche, 37 rue Saint-Ambroise, 75011 Paris",
-      "time": "19:00"
+      "time": "19:00",
+      "title": "Dédicace Mathieu Simonet — La pépite",
+      "town": "Paris",
+      "type": "Dédicace",
+      "venue": "Les Mots à la Bouche, 37 rue Saint-Ambroise, 75011 Paris"
     },
     {
       "area": "Nouvelle-Aquitaine",
@@ -1013,18 +1013,18 @@
       "venue": "Médiathèque du centre-ville (Mediateca Centru Cità), place du Théâtre, rue Favalelli, 20200 Bastia"
     },
     {
-      "id": "9e318ad6-488a-4db1-97d7-8f7b914a23a1",
-      "title": "Rencontre Erri De Luca — L’âge expérimental",
-      "type": "Autre",
       "area": "Genève",
       "country": "CH",
-      "town": "Genève",
       "date": "2027-01-12",
-      "end": "2027-01-12",
       "description": "Échange avec l’écrivain sur la vieillesse et la transmission, autour de L’âge expérimental (Gallimard). Rencontre en français, animée par Alain Elkann. 19h–20h30 ; apéritif dès 18h30. Réservation : membres dès maintenant ; non-membres à partir du 4 janvier 2027, 8 h. Tarifs : 30 CHF membre, 45 CHF non-membre, 10 CHF étudiant. Dédicace non annoncée.\n\nLieu : Société de Lecture, 11 Grand’Rue, 1204 Genève\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-12",
+      "id": "9e318ad6-488a-4db1-97d7-8f7b914a23a1",
       "registration": false,
-      "venue": "Société de Lecture, 11 Grand’Rue, 1204 Genève",
-      "time": "19:00"
+      "time": "19:00",
+      "title": "Rencontre Erri De Luca — L’âge expérimental",
+      "town": "Genève",
+      "type": "Autre",
+      "venue": "Société de Lecture, 11 Grand’Rue, 1204 Genève"
     },
     {
       "area": "Normandie",
@@ -1158,32 +1158,32 @@
       "venue": "Studio Edern, avenue Winston Churchill 28, 1180 Uccle"
     },
     {
-      "id": "52b8e557-d85f-4e50-b73d-31645a200036",
-      "title": "Dédicace Club de Bridge — Valentin Amour",
-      "type": "Dédicace",
       "area": "Île-de-France",
       "country": "FR",
-      "town": "Paris",
       "date": "2027-01-13",
-      "end": "2027-01-13",
       "description": "Lancement de la BD, échange avec Club de Bridge et Valentin Amour, puis dédicace avec Le Monte-en-l’air et DJ set. Gratuit sur inscription. Fin non annoncée.\n\nLieu : Point Éphémère, 200 quai de Valmy, 75010 Paris\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-13",
+      "id": "52b8e557-d85f-4e50-b73d-31645a200036",
       "registration": false,
-      "venue": "Point Éphémère, 200 quai de Valmy, 75010 Paris",
-      "time": "19:30"
+      "time": "19:30",
+      "title": "Dédicace Club de Bridge — Valentin Amour",
+      "town": "Paris",
+      "type": "Dédicace",
+      "venue": "Point Éphémère, 200 quai de Valmy, 75010 Paris"
     },
     {
-      "id": "543cf648-f52c-4640-8459-4bd85ef7a9c2",
-      "title": "Rencontre et dédicace Agnès Martin-Lugand — Retour à Folegandros",
-      "type": "Dédicace",
       "area": "Normandie",
       "country": "FR",
-      "town": "Le Havre",
       "date": "2027-01-13",
-      "end": "2027-01-13",
       "description": "Séance de dédicace annoncée. De 18 h 00 à 19 h 00. Places assises complètes ; possibilité d’assister debout annoncée par l’organisateur.\n\nLieu : La Galerne, 148 rue Victor Hugo, 76600 Le Havre\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-13",
+      "id": "543cf648-f52c-4640-8459-4bd85ef7a9c2",
       "registration": false,
-      "venue": "La Galerne, 148 rue Victor Hugo, 76600 Le Havre",
-      "time": "18:00"
+      "time": "18:00",
+      "title": "Rencontre et dédicace Agnès Martin-Lugand — Retour à Folegandros",
+      "town": "Le Havre",
+      "type": "Dédicace",
+      "venue": "La Galerne, 148 rue Victor Hugo, 76600 Le Havre"
     },
     {
       "area": "Bretagne",
@@ -1200,18 +1200,18 @@
       "venue": "Espace Ouest-France, 38 rue du Pré Botté"
     },
     {
-      "id": "7f9f0ca4-58eb-4841-8365-d49acc46c4c6",
-      "title": "Dédicace de Magali Lafourcade — Ingérences",
-      "type": "Dédicace",
       "area": "Île-de-France",
       "country": "FR",
-      "town": "Paris",
       "date": "2027-01-13",
-      "end": "2027-01-13",
       "description": "Séance de dédicace annoncée. De 19 h 00 à 21 h 00. Inscription proposée par la librairie.\n\nLieu : Ici Librairie, 25 boulevard Poissonnière, 75002 Paris\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-13",
+      "id": "7f9f0ca4-58eb-4841-8365-d49acc46c4c6",
       "registration": false,
-      "venue": "Ici Librairie, 25 boulevard Poissonnière, 75002 Paris",
-      "time": "19:00"
+      "time": "19:00",
+      "title": "Dédicace de Magali Lafourcade — Ingérences",
+      "town": "Paris",
+      "type": "Dédicace",
+      "venue": "Ici Librairie, 25 boulevard Poissonnière, 75002 Paris"
     },
     {
       "area": "Pays de la Loire",
@@ -1232,18 +1232,18 @@
       "venue": "Le Lieu Unique, quai Ferdinand-Favre, 44000 Nantes (accès PMR au 2 rue de la Biscuiterie)"
     },
     {
-      "id": "d9777994-04d9-4591-a6bc-3608446dc225",
-      "title": "Dédicace Anita Rigins",
-      "type": "Dédicace",
       "area": "Nouvelle-Aquitaine",
       "country": "FR",
-      "town": "Bordeaux",
       "date": "2027-01-13",
-      "end": "2027-01-13",
       "description": "Dédicace annoncée de 14 h 30 à 17 h 30. Réservation proposée. Livre à dédicacer, conditions et tarif non précisés sur l'annonce de Bordeaux.\n\nLieu : Librairie Book Lovers, 21 rue Saint-James, 33000 Bordeaux\n\nHoraire annoncé : 14:30",
+      "end": "2027-01-13",
+      "id": "d9777994-04d9-4591-a6bc-3608446dc225",
       "registration": false,
-      "venue": "Librairie Book Lovers, 21 rue Saint-James, 33000 Bordeaux",
-      "time": "14:30"
+      "time": "14:30",
+      "title": "Dédicace Anita Rigins",
+      "town": "Bordeaux",
+      "type": "Dédicace",
+      "venue": "Librairie Book Lovers, 21 rue Saint-James, 33000 Bordeaux"
     },
     {
       "area": "Pays de la Loire",
@@ -1469,18 +1469,18 @@
       "venue": "Librairie Les Modernes, 6 rue Lakanal, 38000 Grenoble"
     },
     {
-      "id": "a2d47f51-dea7-4ad2-b2a1-17a145fb9c82",
-      "title": "Rencontre et dédicace Judith Duportail — En finir avec l’adulte-roi : l’adultisme, une domination ordinaire",
-      "type": "Dédicace",
       "area": "Île-de-France",
       "country": "FR",
-      "town": "Paris",
       "date": "2027-01-14",
-      "end": "2027-01-14",
       "description": "Séance de dédicace annoncée. De 19 h 00 à 21 h 00. Rencontre pour la parution du livre. Inscription proposée.\n\nLieu : Ici Librairie, 25 boulevard Poissonnière, 75002 Paris\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-14",
+      "id": "a2d47f51-dea7-4ad2-b2a1-17a145fb9c82",
       "registration": false,
-      "venue": "Ici Librairie, 25 boulevard Poissonnière, 75002 Paris",
-      "time": "19:00"
+      "time": "19:00",
+      "title": "Rencontre et dédicace Judith Duportail — En finir avec l’adulte-roi : l’adultisme, une domination ordinaire",
+      "town": "Paris",
+      "type": "Dédicace",
+      "venue": "Ici Librairie, 25 boulevard Poissonnière, 75002 Paris"
     },
     {
       "area": "Auvergne-Rhône-Alpes",
@@ -1498,18 +1498,18 @@
       "venue": "Espace 55, 5 rue de l’Espace 55 (adresse du lieu ; billetterie indique 55 rue de l’Espace), parc du Calvi, 74330 Poisy."
     },
     {
-      "id": "c4aa895d-48ca-41c4-85eb-6889fc13dff4",
-      "title": "Dédicace Antoine Mozziconacci et Jimmy Robert-Teyssier — LORE",
-      "type": "Dédicace",
       "area": "Île-de-France",
       "country": "FR",
-      "town": "Paris",
       "date": "2027-01-14",
-      "end": "2027-01-14",
       "description": "Entrée libre et gratuite ; discussion suivie d’une dédicace, au rez-de-chaussée. Horaire de fin non annoncé.\n\nLieu : Les Mots à la Bouche, 37 rue Saint-Ambroise, 75011 Paris\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-14",
+      "id": "c4aa895d-48ca-41c4-85eb-6889fc13dff4",
       "registration": false,
-      "venue": "Les Mots à la Bouche, 37 rue Saint-Ambroise, 75011 Paris",
-      "time": "19:00"
+      "time": "19:00",
+      "title": "Dédicace Antoine Mozziconacci et Jimmy Robert-Teyssier — LORE",
+      "town": "Paris",
+      "type": "Dédicace",
+      "venue": "Les Mots à la Bouche, 37 rue Saint-Ambroise, 75011 Paris"
     },
     {
       "area": "Provence-Alpes-Côte d'Azur",
@@ -1545,18 +1545,18 @@
       "venue": "Librairie 47° Nord, Maison Engelmann, 8 bis rue du Moulin, 68100 Mulhouse"
     },
     {
-      "id": "e5f01a15-78a7-4edc-85d4-f37f6b424b84",
-      "title": "Rencontre et dédicace Agnès Martin-Lugand",
-      "type": "Dédicace",
       "area": "Normandie",
       "country": "FR",
-      "town": "Dieppe",
       "date": "2027-01-14",
-      "end": "2027-01-14",
       "description": "Séance de dédicace annoncée. De 18 h 00 à 20 h 30. Complet ; liste d’attente annoncée.\n\nLieu : Médiathèque Jean Renoir, boulevard Bérigny, 76200 Dieppe\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-14",
+      "id": "e5f01a15-78a7-4edc-85d4-f37f6b424b84",
       "registration": false,
-      "venue": "Médiathèque Jean Renoir, boulevard Bérigny, 76200 Dieppe",
-      "time": "18:00"
+      "time": "18:00",
+      "title": "Rencontre et dédicace Agnès Martin-Lugand",
+      "town": "Dieppe",
+      "type": "Dédicace",
+      "venue": "Médiathèque Jean Renoir, boulevard Bérigny, 76200 Dieppe"
     },
     {
       "area": "Auvergne-Rhône-Alpes",
@@ -1680,18 +1680,18 @@
       "venue": "Librairie Ravy, 10–12 rue de la Providence, 29000 Quimper"
     },
     {
-      "id": "47bf7729-4278-4eb5-9c18-3c4f3492ee40",
-      "title": "Rencontre Emma Cambier — Notre-Dame-des-Laves",
-      "type": "Autre",
       "area": "Bruxelles-Capitale",
       "country": "BE",
-      "town": "Bruxelles",
       "date": "2027-01-15",
-      "end": "2027-01-15",
       "description": "Rencontre à 19 h autour de son premier roman. Réservation proposée ; fin et tarif non annoncés.\n\nLieu : Tropismes, 11 galerie des Princes, 1000 Bruxelles\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-15",
+      "id": "47bf7729-4278-4eb5-9c18-3c4f3492ee40",
       "registration": false,
-      "venue": "Tropismes, 11 galerie des Princes, 1000 Bruxelles",
-      "time": "19:00"
+      "time": "19:00",
+      "title": "Rencontre Emma Cambier — Notre-Dame-des-Laves",
+      "town": "Bruxelles",
+      "type": "Autre",
+      "venue": "Tropismes, 11 galerie des Princes, 1000 Bruxelles"
     },
     {
       "area": "Bretagne",
@@ -1708,18 +1708,18 @@
       "venue": "Salle des fêtes de Tronjoly, 56110 Gourin"
     },
     {
-      "id": "496fc3ad-f08a-4916-b067-4adfd3762e9f",
-      "title": "Rencontre et dédicace Camille Froidevaux-Metterie — Colosses",
-      "type": "Dédicace",
       "area": "Normandie",
       "country": "FR",
-      "town": "Le Havre",
       "date": "2027-01-15",
-      "end": "2027-01-15",
       "description": "Rencontre autour de Colosses à 18 h, suivie d’une séance de dédicaces. Créneau de rencontre 18 h–19 h selon la billetterie ; fin de la signature non précisée. Entrée gratuite, réservation obligatoire.\n\nLieu : La Galerne, 148 rue Victor Hugo, 76600 Le Havre\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-15",
+      "id": "496fc3ad-f08a-4916-b067-4adfd3762e9f",
       "registration": false,
-      "venue": "La Galerne, 148 rue Victor Hugo, 76600 Le Havre",
-      "time": "18:00"
+      "time": "18:00",
+      "title": "Rencontre et dédicace Camille Froidevaux-Metterie — Colosses",
+      "town": "Le Havre",
+      "type": "Dédicace",
+      "venue": "La Galerne, 148 rue Victor Hugo, 76600 Le Havre"
     },
     {
       "area": "Hauts-de-France",
@@ -1856,32 +1856,32 @@
       "venue": "Librairie Le Delta, 1 rue Cassette, 75006 Paris"
     },
     {
-      "id": "d7a6e64a-2a05-4352-ab99-30ae9d280833",
-      "title": "Dédicace de Marie-Christine Vitte — L’herbe repoussera",
-      "type": "Dédicace",
       "area": "Île-de-France",
       "country": "FR",
-      "town": "Paris",
       "date": "2027-01-15",
-      "end": "2027-01-15",
       "description": "Séance de dédicace annoncée. De 19 h 00 à 21 h 30. Le livre est annoncé à 19 € sur place ; ce montant ne correspond pas à un tarif d’entrée.\n\nLieu : Librairie L'Écailler, 101 rue du Théâtre, 75015 Paris\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-15",
+      "id": "d7a6e64a-2a05-4352-ab99-30ae9d280833",
       "registration": false,
-      "venue": "Librairie L'Écailler, 101 rue du Théâtre, 75015 Paris",
-      "time": "19:00"
+      "time": "19:00",
+      "title": "Dédicace de Marie-Christine Vitte — L’herbe repoussera",
+      "town": "Paris",
+      "type": "Dédicace",
+      "venue": "Librairie L'Écailler, 101 rue du Théâtre, 75015 Paris"
     },
     {
-      "id": "dbf79533-210e-4d2d-8d6b-d05a11ffecb1",
-      "title": "Dédicace Pascal Broulis — Dialogues",
-      "type": "Dédicace",
       "area": "Vaud",
       "country": "CH",
-      "town": "Aigle",
       "date": "2027-01-15",
-      "end": "2027-01-15",
       "description": "Rencontre et dédicace de 16 h 15 à 18 h 15. Entrée gratuite ; réservation non précisée.\n\nLieu : Librairie Le Chrono’page, rue Farel 9, 1860 Aigle\n\nHoraire annoncé : 16:15",
+      "end": "2027-01-15",
+      "id": "dbf79533-210e-4d2d-8d6b-d05a11ffecb1",
       "registration": false,
-      "venue": "Librairie Le Chrono’page, rue Farel 9, 1860 Aigle",
-      "time": "16:15"
+      "time": "16:15",
+      "title": "Dédicace Pascal Broulis — Dialogues",
+      "town": "Aigle",
+      "type": "Dédicace",
+      "venue": "Librairie Le Chrono’page, rue Farel 9, 1860 Aigle"
     },
     {
       "area": "Bruxelles-Capitale",
@@ -1922,18 +1922,18 @@
       "venue": "Librairie Atout Livre, 203 bis avenue Daumesnil, 75012 Paris"
     },
     {
-      "id": "efe24a07-aa7a-48ce-bf57-760b7f94364f",
-      "title": "Dédicace d’Éric Lemasson — La Madone",
-      "type": "Dédicace",
       "area": "Île-de-France",
       "country": "FR",
-      "town": "Paris",
       "date": "2027-01-15",
-      "end": "2027-01-15",
       "description": "Séance de dédicace annoncée. De 19 h 00 à 21 h 00. Inscription proposée.\n\nLieu : Ici Librairie, 25 boulevard Poissonnière, 75002 Paris\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-15",
+      "id": "efe24a07-aa7a-48ce-bf57-760b7f94364f",
       "registration": false,
-      "venue": "Ici Librairie, 25 boulevard Poissonnière, 75002 Paris",
-      "time": "19:00"
+      "time": "19:00",
+      "title": "Dédicace d’Éric Lemasson — La Madone",
+      "town": "Paris",
+      "type": "Dédicace",
+      "venue": "Ici Librairie, 25 boulevard Poissonnière, 75002 Paris"
     },
     {
       "area": "Île-de-France",
@@ -1998,18 +1998,18 @@
       "venue": "Brüsel Waterloo, 225 chaussée de Bruxelles, 1410 Waterloo"
     },
     {
-      "id": "1e634c67-4393-4162-b383-7ef7edbed964",
-      "title": "Conférence et dédicace Alex Alice",
-      "type": "Dédicace",
       "area": "Hauts-de-France",
       "country": "FR",
-      "town": "Amiens",
       "date": "2027-01-16",
-      "end": "2027-01-16",
       "description": "Séance de dédicace annoncée. De 10 h 30 à 12 h 30. Conférence à 10 h 30, séance de signatures de 12 h à 12 h 30. Réservation obligatoire.\n\nLieu : Bibliothèque Louis Aragon, 50 rue de la République, 80000 Amiens\n\nHoraire annoncé : 10:30",
+      "end": "2027-01-16",
+      "id": "1e634c67-4393-4162-b383-7ef7edbed964",
       "registration": false,
-      "venue": "Bibliothèque Louis Aragon, 50 rue de la République, 80000 Amiens",
-      "time": "10:30"
+      "time": "10:30",
+      "title": "Conférence et dédicace Alex Alice",
+      "town": "Amiens",
+      "type": "Dédicace",
+      "venue": "Bibliothèque Louis Aragon, 50 rue de la République, 80000 Amiens"
     },
     {
       "area": "Grand Est",
@@ -2049,32 +2049,32 @@
       "venue": "Librairie Coulier, 4 rue de la Libération, 81100 Castres"
     },
     {
-      "id": "2ee71ba7-68ed-4cf9-9f17-f41b8d4fa6a1",
-      "title": "Dédicace de Thomas Verdois — Moonstone",
-      "type": "Dédicace",
       "area": "Nouvelle-Aquitaine",
       "country": "FR",
-      "town": "Bordeaux",
       "date": "2027-01-16",
-      "end": "2027-01-16",
       "description": "Séance de dédicace annoncée. Début annoncé à 15 h 00.\n\nLieu : Librairie Mollat, 15 rue Vital-Carles, Bordeaux\n\nHoraire annoncé : 15:00",
+      "end": "2027-01-16",
+      "id": "2ee71ba7-68ed-4cf9-9f17-f41b8d4fa6a1",
       "registration": false,
-      "venue": "Librairie Mollat, 15 rue Vital-Carles, Bordeaux",
-      "time": "15:00"
+      "time": "15:00",
+      "title": "Dédicace de Thomas Verdois — Moonstone",
+      "town": "Bordeaux",
+      "type": "Dédicace",
+      "venue": "Librairie Mollat, 15 rue Vital-Carles, Bordeaux"
     },
     {
-      "id": "3472c98d-bb73-4ac0-8197-e5972ecd8834",
-      "title": "Dédicace Aurora Gonzales",
-      "type": "Dédicace",
       "area": "Auvergne-Rhône-Alpes",
       "country": "FR",
-      "town": "Valence",
       "date": "2027-01-16",
-      "end": "2027-01-16",
       "description": "Dédicace annoncée de 15 h 00 à 17 h 30. Réservation proposée. Livre concerné, tarif et conditions non précisés.\n\nLieu : Romance Librairie Café, 4 rue Saunière, 26000 Valence\n\nHoraire annoncé : 15:00",
+      "end": "2027-01-16",
+      "id": "3472c98d-bb73-4ac0-8197-e5972ecd8834",
       "registration": false,
-      "venue": "Romance Librairie Café, 4 rue Saunière, 26000 Valence",
-      "time": "15:00"
+      "time": "15:00",
+      "title": "Dédicace Aurora Gonzales",
+      "town": "Valence",
+      "type": "Dédicace",
+      "venue": "Romance Librairie Café, 4 rue Saunière, 26000 Valence"
     },
     {
       "area": "Île-de-France",
@@ -2114,32 +2114,32 @@
       "venue": "Centre Balexert, Petite Place, avenue Louis-Casaï 27, Vernier"
     },
     {
-      "id": "3b4a7575-00f7-4a1b-8514-864041253322",
-      "title": "Dédicace Alex Alice — Les chants du cygne noir",
-      "type": "Dédicace",
       "area": "Hauts-de-France",
       "country": "FR",
-      "town": "Amiens",
       "date": "2027-01-16",
-      "end": "2027-01-16",
       "description": "Séance de dédicace annoncée. De 15 h 00 à 18 h 00. Créneau à réserver le jour même dès 10 h.\n\nLieu : Bulle en Stock, 4 rue du Marché Lanselles, 80000 Amiens\n\nHoraire annoncé : 15:00",
+      "end": "2027-01-16",
+      "id": "3b4a7575-00f7-4a1b-8514-864041253322",
       "registration": false,
-      "venue": "Bulle en Stock, 4 rue du Marché Lanselles, 80000 Amiens",
-      "time": "15:00"
+      "time": "15:00",
+      "title": "Dédicace Alex Alice — Les chants du cygne noir",
+      "town": "Amiens",
+      "type": "Dédicace",
+      "venue": "Bulle en Stock, 4 rue du Marché Lanselles, 80000 Amiens"
     },
     {
-      "id": "41fdd657-1ea1-48e3-b8b4-f73a4eae2e76",
-      "title": "Dédicace Victoria NK — Sans filtre ou la quête de la jeunesse éternelle",
-      "type": "Dédicace",
       "area": "Île-de-France",
       "country": "FR",
-      "town": "Noisy-le-Grand",
       "date": "2027-01-16",
-      "end": "2027-01-16",
       "description": "Dédicace du thriller dès 10 h, accès gratuit selon places disponibles. Fin non annoncée.\n\nLieu : Fnac Noisy-le-Grand, centre commercial Arcades, 270 Clos du Mont d’Est, 93160 Noisy-le-Grand\n\nHoraire annoncé : 10:00",
+      "end": "2027-01-16",
+      "id": "41fdd657-1ea1-48e3-b8b4-f73a4eae2e76",
       "registration": false,
-      "venue": "Fnac Noisy-le-Grand, centre commercial Arcades, 270 Clos du Mont d’Est, 93160 Noisy-le-Grand",
-      "time": "10:00"
+      "time": "10:00",
+      "title": "Dédicace Victoria NK — Sans filtre ou la quête de la jeunesse éternelle",
+      "town": "Noisy-le-Grand",
+      "type": "Dédicace",
+      "venue": "Fnac Noisy-le-Grand, centre commercial Arcades, 270 Clos du Mont d’Est, 93160 Noisy-le-Grand"
     },
     {
       "area": "Auvergne-Rhône-Alpes",
@@ -2159,18 +2159,18 @@
       "venue": "Espace culturel de la mairie, 90 avenue Joseph Combier, 26250 Livron-sur-Drôme"
     },
     {
-      "id": "47819c02-ba4b-4930-8e5f-f7cf41b80e57",
-      "title": "Dédicace Myah Elan — Clause interdite",
-      "type": "Dédicace",
       "area": "Auvergne-Rhône-Alpes",
       "country": "FR",
-      "town": "Bellerive-sur-Allier",
       "date": "2027-01-16",
-      "end": "2027-01-16",
       "description": "Rencontre et dédicace autour du roman Clause interdite, à 15h. Gratuit ; fin non annoncée.\n\nLieu : Médiathèque Ferme-modèle, 52 rue Jean Zay, 03700 Bellerive-sur-Allier\n\nHoraire annoncé : 15:00",
+      "end": "2027-01-16",
+      "id": "47819c02-ba4b-4930-8e5f-f7cf41b80e57",
       "registration": false,
-      "venue": "Médiathèque Ferme-modèle, 52 rue Jean Zay, 03700 Bellerive-sur-Allier",
-      "time": "15:00"
+      "time": "15:00",
+      "title": "Dédicace Myah Elan — Clause interdite",
+      "town": "Bellerive-sur-Allier",
+      "type": "Dédicace",
+      "venue": "Médiathèque Ferme-modèle, 52 rue Jean Zay, 03700 Bellerive-sur-Allier"
     },
     {
       "area": "Île-de-France",
@@ -2248,18 +2248,18 @@
       "venue": "Librairie Dialogues, 3 square Monseigneur Roull, 29200 Brest"
     },
     {
-      "id": "7405fddb-d29c-439c-b757-9b920d4ef314",
-      "title": "Dédicace Hervé Svoboda — La magie du calcul mental",
-      "type": "Dédicace",
       "area": "Provence-Alpes-Côte d'Azur",
       "country": "FR",
-      "town": "Antibes",
       "date": "2027-01-16",
-      "end": "2027-01-16",
       "description": "Séance de dédicace annoncée. De 15 h 00 à 18 h 00.\n\nLieu : La joie de lire, 2 rue de la République, 06600 Antibes\n\nHoraire annoncé : 15:00",
+      "end": "2027-01-16",
+      "id": "7405fddb-d29c-439c-b757-9b920d4ef314",
       "registration": false,
-      "venue": "La joie de lire, 2 rue de la République, 06600 Antibes",
-      "time": "15:00"
+      "time": "15:00",
+      "title": "Dédicace Hervé Svoboda — La magie du calcul mental",
+      "town": "Antibes",
+      "type": "Dédicace",
+      "venue": "La joie de lire, 2 rue de la République, 06600 Antibes"
     },
     {
       "area": "Bretagne",
@@ -2312,18 +2312,18 @@
       "venue": "Librairie La Traversée, Verviers"
     },
     {
-      "id": "9bfe52f5-f5ca-4db0-9bcf-b0c18d78ec95",
-      "title": "Dédicace Mahuna Vigam — Comète",
-      "type": "Dédicace",
       "area": "Île-de-France",
       "country": "FR",
-      "town": "Paris",
       "date": "2027-01-16",
-      "end": "2027-01-16",
       "description": "Rencontre et dédicace à 19 h 30. Inscription par e-mail auprès de la librairie ; tarif et fin non annoncés.\n\nLieu : Librairie Majo, 27 rue des Boulangers, 75005 Paris\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-16",
+      "id": "9bfe52f5-f5ca-4db0-9bcf-b0c18d78ec95",
       "registration": false,
-      "venue": "Librairie Majo, 27 rue des Boulangers, 75005 Paris",
-      "time": "19:30"
+      "time": "19:30",
+      "title": "Dédicace Mahuna Vigam — Comète",
+      "town": "Paris",
+      "type": "Dédicace",
+      "venue": "Librairie Majo, 27 rue des Boulangers, 75005 Paris"
     },
     {
       "area": "Hauts-de-France",
@@ -2392,18 +2392,18 @@
       "venue": "Librairie Calligrammes, 7 rue Voltaire, 89100 Sens"
     },
     {
-      "id": "dd9c3103-a991-4418-8deb-46401be227de",
-      "title": "Dédicace Audrey Arnod — De l’écran à la page, tome 3",
-      "type": "Dédicace",
       "area": "Auvergne-Rhône-Alpes",
       "country": "FR",
-      "town": "Lyon",
       "date": "2027-01-16",
-      "end": "2027-01-16",
       "description": "Dédicace à partir de 14 h autour du troisième livre de recettes de l’auteure, gratuit dans la limite des places disponibles. Fin non annoncée.\n\nLieu : Fnac Lyon Bellecour, 85 rue de la République, 69002 Lyon\n\nHoraire annoncé : 14:00",
+      "end": "2027-01-16",
+      "id": "dd9c3103-a991-4418-8deb-46401be227de",
       "registration": false,
-      "venue": "Fnac Lyon Bellecour, 85 rue de la République, 69002 Lyon",
-      "time": "14:00"
+      "time": "14:00",
+      "title": "Dédicace Audrey Arnod — De l’écran à la page, tome 3",
+      "town": "Lyon",
+      "type": "Dédicace",
+      "venue": "Fnac Lyon Bellecour, 85 rue de la République, 69002 Lyon"
     },
     {
       "area": "Normandie",
@@ -2453,18 +2453,18 @@
       "venue": "Espace Ouest-France, 38 rue du Pré Botté"
     },
     {
-      "id": "d6166a40-c972-43c1-90a1-c3bf0224bac6",
-      "title": "Café littéraire avec Floriane Joseph",
-      "type": "Autre",
       "area": "Hauts-de-France",
       "country": "FR",
-      "town": "Arras",
       "date": "2027-01-18",
-      "end": "2027-01-18",
       "description": "Rencontre tout public avec la poétesse et romancière Floriane Joseph, dans le cycle Escales des lettres. Réservation auprès de l’organisateur. Fin, tarif et dédicace non annoncés.\n\nLieu : CDI site Carnot, cité scolaire Gambetta-Carnot, square Benoît Frachon, 62000 Arras\n\nHoraire annoncé : 18:30",
+      "end": "2027-01-18",
+      "id": "d6166a40-c972-43c1-90a1-c3bf0224bac6",
       "registration": false,
-      "venue": "CDI site Carnot, cité scolaire Gambetta-Carnot, square Benoît Frachon, 62000 Arras",
-      "time": "18:30"
+      "time": "18:30",
+      "title": "Café littéraire avec Floriane Joseph",
+      "town": "Arras",
+      "type": "Autre",
+      "venue": "CDI site Carnot, cité scolaire Gambetta-Carnot, square Benoît Frachon, 62000 Arras"
     },
     {
       "area": "Île-de-France",
@@ -2631,18 +2631,18 @@
       "venue": "Librairie L’Armitière, 66 rue Jeanne d’Arc, 76000 Rouen"
     },
     {
-      "id": "c98072e6-dcf4-433e-8ad1-b51b5073f5af",
-      "title": "Café littéraire avec Floriane Joseph",
-      "type": "Autre",
       "area": "Hauts-de-France",
       "country": "FR",
-      "town": "Lille",
       "date": "2027-01-19",
-      "end": "2027-01-19",
       "description": "Rencontre tout public avec la poétesse et romancière Floriane Joseph, dans le cycle Escales des lettres. Réservation auprès de l’organisateur. Fin, tarif et dédicace non annoncés.\n\nLieu : La Chouette Librairie, 72 rue de l’Hôpital Militaire, 59800 Lille\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-19",
+      "id": "c98072e6-dcf4-433e-8ad1-b51b5073f5af",
       "registration": false,
-      "venue": "La Chouette Librairie, 72 rue de l’Hôpital Militaire, 59800 Lille",
-      "time": "19:00"
+      "time": "19:00",
+      "title": "Café littéraire avec Floriane Joseph",
+      "town": "Lille",
+      "type": "Autre",
+      "venue": "La Chouette Librairie, 72 rue de l’Hôpital Militaire, 59800 Lille"
     },
     {
       "area": "Wallonie",
@@ -2697,18 +2697,18 @@
       "venue": "Librairie De Beaux Lendemains, 8 allée Rosa Parks, 93170 Bagnolet"
     },
     {
-      "id": "0d480fa2-e34c-4bdd-af64-7d5813d9d3b9",
-      "title": "Odile Cornuz — Prendre forme : lecture et discussion",
-      "type": "Autre",
       "area": "Neuchâtel",
       "country": "CH",
-      "town": "Neuchâtel",
       "date": "2027-01-20",
-      "end": "2027-01-20",
       "description": "Rencontre littéraire annoncée. De 18 h 00 à 19 h 30. Lecture et discussion, suivies d’un temps convivial jusqu’à 20 h 30. Entrée libre, réservation conseillée.\n\nLieu : La coopérative d’en face, rue Edmond-de-Reynier 3, 2000 Neuchâtel\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-20",
+      "id": "0d480fa2-e34c-4bdd-af64-7d5813d9d3b9",
       "registration": false,
-      "venue": "La coopérative d’en face, rue Edmond-de-Reynier 3, 2000 Neuchâtel",
-      "time": "18:00"
+      "time": "18:00",
+      "title": "Odile Cornuz — Prendre forme : lecture et discussion",
+      "town": "Neuchâtel",
+      "type": "Autre",
+      "venue": "La coopérative d’en face, rue Edmond-de-Reynier 3, 2000 Neuchâtel"
     },
     {
       "area": "Bretagne",
@@ -2730,32 +2730,32 @@
       "venue": "Librairie Dialogues, square Monseigneur Roull, 29200 Brest"
     },
     {
-      "id": "2145792f-0c16-4b78-9cb2-4a08e5e24529",
-      "title": "Dédicace Nicolas Keramidas — Mamie Luger, tome 2",
-      "type": "Dédicace",
       "area": "Auvergne-Rhône-Alpes",
       "country": "FR",
-      "town": "Lyon",
       "date": "2027-01-20",
-      "end": "2027-01-20",
       "description": "Événement de 17 h à 19 h autour de la BD : dédicace en accès libre, enquête immersive sur inscription (30 participants par créneau). Horaire exact de la signature distincte non précisé.\n\nLieu : Fnac Lyon Bellecour, 85 rue de la République, 69002 Lyon\n\nHoraire annoncé : 17:00",
+      "end": "2027-01-20",
+      "id": "2145792f-0c16-4b78-9cb2-4a08e5e24529",
       "registration": false,
-      "venue": "Fnac Lyon Bellecour, 85 rue de la République, 69002 Lyon",
-      "time": "17:00"
+      "time": "17:00",
+      "title": "Dédicace Nicolas Keramidas — Mamie Luger, tome 2",
+      "town": "Lyon",
+      "type": "Dédicace",
+      "venue": "Fnac Lyon Bellecour, 85 rue de la République, 69002 Lyon"
     },
     {
-      "id": "27132195-2344-47fd-846c-d76924a38363",
-      "title": "Rencontre Françoise Vergès — L’économie de la mort",
-      "type": "Autre",
       "area": "Provence-Alpes-Côte d'Azur",
       "country": "FR",
-      "town": "Marseille",
       "date": "2027-01-20",
-      "end": "2027-01-20",
       "description": "Rencontre autour de l’ouvrage L’économie de la mort (La Fabrique). Début 17h00. Fin, conditions d’accès et séance de signature non précisées.\n\nLieu : Librairie Maupetit, 142 La Canebière, 13001 Marseille\n\nHoraire annoncé : 17:00",
+      "end": "2027-01-20",
+      "id": "27132195-2344-47fd-846c-d76924a38363",
       "registration": false,
-      "venue": "Librairie Maupetit, 142 La Canebière, 13001 Marseille",
-      "time": "17:00"
+      "time": "17:00",
+      "title": "Rencontre Françoise Vergès — L’économie de la mort",
+      "town": "Marseille",
+      "type": "Autre",
+      "venue": "Librairie Maupetit, 142 La Canebière, 13001 Marseille"
     },
     {
       "area": "Île-de-France",
@@ -2776,18 +2776,18 @@
       "venue": "Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris"
     },
     {
-      "id": "30ca13c4-cfc1-436a-ab07-c1c0805c32b6",
-      "title": "Rencontre Nicolas Geibel — La Brûlure",
-      "type": "Autre",
       "area": "Grand Est",
       "country": "FR",
-      "town": "Strasbourg",
       "date": "2027-01-20",
-      "end": "2027-01-20",
       "description": "Rencontre autour du roman La Brûlure, prévue de 18 h à 19 h 15 selon l’annonce relayée. Gratuit sur inscription. La librairie reçoit actuellement dans ses locaux provisoires ; aucune dédicace explicitement annoncée.\n\nLieu : Librairie Kléber éphémère, salle Pic-Pic, 30 rue du 22 Novembre, 67000 Strasbourg\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-20",
+      "id": "30ca13c4-cfc1-436a-ab07-c1c0805c32b6",
       "registration": false,
-      "venue": "Librairie Kléber éphémère, salle Pic-Pic, 30 rue du 22 Novembre, 67000 Strasbourg",
-      "time": "18:00"
+      "time": "18:00",
+      "title": "Rencontre Nicolas Geibel — La Brûlure",
+      "town": "Strasbourg",
+      "type": "Autre",
+      "venue": "Librairie Kléber éphémère, salle Pic-Pic, 30 rue du 22 Novembre, 67000 Strasbourg"
     },
     {
       "area": "Bretagne",
@@ -2804,32 +2804,32 @@
       "venue": "Librairie Le Failler, 8-14 rue Saint-Georges"
     },
     {
-      "id": "4aef4dea-8450-4d92-b64d-0ca23d0edbcd",
-      "title": "Dédicace de Charlotte Pudlowski — La beauté ne sera plus interdite",
-      "type": "Dédicace",
       "area": "Île-de-France",
       "country": "FR",
-      "town": "Paris",
       "date": "2027-01-20",
-      "end": "2027-01-20",
       "description": "Séance de dédicace annoncée. De 19 h 00 à 21 h 00. Inscription proposée par la librairie.\n\nLieu : Ici Librairie, 25 boulevard Poissonnière, 75002 Paris\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-20",
+      "id": "4aef4dea-8450-4d92-b64d-0ca23d0edbcd",
       "registration": false,
-      "venue": "Ici Librairie, 25 boulevard Poissonnière, 75002 Paris",
-      "time": "19:00"
+      "time": "19:00",
+      "title": "Dédicace de Charlotte Pudlowski — La beauté ne sera plus interdite",
+      "town": "Paris",
+      "type": "Dédicace",
+      "venue": "Ici Librairie, 25 boulevard Poissonnière, 75002 Paris"
     },
     {
-      "id": "6a477eb7-6536-4412-a831-7308b6f3abda",
-      "title": "Rencontre-dédicace Azra Reed — Ghost, Acte 1 : Genesis",
-      "type": "Dédicace",
       "area": "Île-de-France",
       "country": "FR",
-      "town": "Paris",
       "date": "2027-01-20",
-      "end": "2027-01-20",
       "description": "Rencontre suivie d’une dédicace de 16 h à 18 h 30. Inscription obligatoire via l’annonce officielle, accès gratuit selon places disponibles.\n\nLieu : Fnac Montparnasse, 1er étage, 136 rue de Rennes, 75006 Paris\n\nHoraire annoncé : 16:00",
+      "end": "2027-01-20",
+      "id": "6a477eb7-6536-4412-a831-7308b6f3abda",
       "registration": false,
-      "venue": "Fnac Montparnasse, 1er étage, 136 rue de Rennes, 75006 Paris",
-      "time": "16:00"
+      "time": "16:00",
+      "title": "Rencontre-dédicace Azra Reed — Ghost, Acte 1 : Genesis",
+      "town": "Paris",
+      "type": "Dédicace",
+      "venue": "Fnac Montparnasse, 1er étage, 136 rue de Rennes, 75006 Paris"
     },
     {
       "area": "Île-de-France",
@@ -2869,46 +2869,46 @@
       "venue": "Sciences Po, 27 rue Saint-Guillaume, 75007 Paris"
     },
     {
-      "id": "ae35cfeb-c5fb-433c-91ac-b0ef8d474d4d",
-      "title": "Dédicace Benoit Crou — La couleur du vide",
-      "type": "Dédicace",
       "area": "Île-de-France",
       "country": "FR",
-      "town": "Paris",
       "date": "2027-01-20",
-      "end": "2027-01-20",
       "description": "Entrée libre et gratuite ; discussion suivie d’une dédicace, au rez-de-chaussée. Horaire de fin non annoncé.\n\nLieu : Les Mots à la Bouche, 37 rue Saint-Ambroise, 75011 Paris\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-20",
+      "id": "ae35cfeb-c5fb-433c-91ac-b0ef8d474d4d",
       "registration": false,
-      "venue": "Les Mots à la Bouche, 37 rue Saint-Ambroise, 75011 Paris",
-      "time": "19:00"
+      "time": "19:00",
+      "title": "Dédicace Benoit Crou — La couleur du vide",
+      "town": "Paris",
+      "type": "Dédicace",
+      "venue": "Les Mots à la Bouche, 37 rue Saint-Ambroise, 75011 Paris"
     },
     {
-      "id": "b6900fca-22d4-4bf5-a17b-6b7dcb435db1",
-      "title": "Rencontre Marie-Claire Lacombe — Rafael et ses guerres",
-      "type": "Autre",
       "area": "Occitanie",
       "country": "FR",
-      "town": "Varilhes",
       "date": "2027-01-20",
-      "end": "2027-01-20",
       "description": "Rencontre de 19 h à 20 h autour du roman, animée par Le Relais de poche. Gratuite ; réservation recommandée, non obligatoire. Lieu annoncé accessible et prestations adaptées à la déficience visuelle.\n\nLieu : Médiathèque de l’Agglo, 18 avenue des Pyrénées, 09120 Varilhes\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-20",
+      "id": "b6900fca-22d4-4bf5-a17b-6b7dcb435db1",
       "registration": false,
-      "venue": "Médiathèque de l’Agglo, 18 avenue des Pyrénées, 09120 Varilhes",
-      "time": "19:00"
+      "time": "19:00",
+      "title": "Rencontre Marie-Claire Lacombe — Rafael et ses guerres",
+      "town": "Varilhes",
+      "type": "Autre",
+      "venue": "Médiathèque de l’Agglo, 18 avenue des Pyrénées, 09120 Varilhes"
     },
     {
-      "id": "c18f1132-6b46-4929-9587-266f8af9e739",
-      "title": "Café littéraire avec Floriane Joseph",
-      "type": "Autre",
       "area": "Hauts-de-France",
       "country": "FR",
-      "town": "Barlin",
       "date": "2027-01-20",
-      "end": "2027-01-20",
       "description": "Rencontre tout public avec la poétesse et romancière Floriane Joseph, dans le cycle Escales des lettres. Réservation auprès de l’organisateur. Fin, tarif et dédicace non annoncés.\n\nLieu : Médiathèque, rue Victor Hugo, 62620 Barlin\n\nHoraire annoncé : 18:30",
+      "end": "2027-01-20",
+      "id": "c18f1132-6b46-4929-9587-266f8af9e739",
       "registration": false,
-      "venue": "Médiathèque, rue Victor Hugo, 62620 Barlin",
-      "time": "18:30"
+      "time": "18:30",
+      "title": "Café littéraire avec Floriane Joseph",
+      "town": "Barlin",
+      "type": "Autre",
+      "venue": "Médiathèque, rue Victor Hugo, 62620 Barlin"
     },
     {
       "area": "Île-de-France",
@@ -2967,18 +2967,18 @@
       "venue": "Pôle culturel Lorge, 9 rue Neuve Bourg l’Abbé, 14000 Caen"
     },
     {
-      "id": "3ab9c4fc-c97a-4918-b0b3-21d9671779e6",
-      "title": "Rencontre-dédicace Vinciane Despret",
-      "type": "Dédicace",
       "area": "Provence-Alpes-Côte d'Azur",
       "country": "FR",
-      "town": "Marseille",
       "date": "2027-01-21",
-      "end": "2027-01-21",
       "description": "Rencontre à 18 h autour du dernier ouvrage de l’auteure, suivie d’une dédicace, fin annoncée 21 h 30. Tarif et modalités non précisés.\n\nLieu : Bibliothèque de l’Alcazar, 58 cours Belsunce, 13001 Marseille\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-21",
+      "id": "3ab9c4fc-c97a-4918-b0b3-21d9671779e6",
       "registration": false,
-      "venue": "Bibliothèque de l’Alcazar, 58 cours Belsunce, 13001 Marseille",
-      "time": "18:00"
+      "time": "18:00",
+      "title": "Rencontre-dédicace Vinciane Despret",
+      "town": "Marseille",
+      "type": "Dédicace",
+      "venue": "Bibliothèque de l’Alcazar, 58 cours Belsunce, 13001 Marseille"
     },
     {
       "area": "Normandie",
@@ -3014,18 +3014,18 @@
       "venue": "Librairie Le Genre urbain, 60 rue de Belleville, 75020 Paris"
     },
     {
-      "id": "5b57f209-10f6-48a3-a483-0e196fff2058",
-      "title": "Rencontre Françoise Vergès — L’économie de la mort",
-      "type": "Autre",
       "area": "Auvergne-Rhône-Alpes",
       "country": "FR",
-      "town": "Grenoble",
       "date": "2027-01-21",
-      "end": "2027-01-21",
       "description": "Rencontre autour de l’ouvrage L’économie de la mort (La Fabrique). Début 19h00. Fin, conditions d’accès et séance de signature non précisées.\n\nLieu : Librairie Les Modernes, 6 rue Lakanal, 38000 Grenoble\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-21",
+      "id": "5b57f209-10f6-48a3-a483-0e196fff2058",
       "registration": false,
-      "venue": "Librairie Les Modernes, 6 rue Lakanal, 38000 Grenoble",
-      "time": "19:00"
+      "time": "19:00",
+      "title": "Rencontre Françoise Vergès — L’économie de la mort",
+      "town": "Grenoble",
+      "type": "Autre",
+      "venue": "Librairie Les Modernes, 6 rue Lakanal, 38000 Grenoble"
     },
     {
       "area": "Île-de-France",
@@ -3070,18 +3070,18 @@
       "venue": "Plusieurs lieux : Miramar, médiathèques Noailles et Ranguin, Carlton, Majestic, Martinez, cinémas"
     },
     {
-      "id": "8641b4f8-3c7d-414d-8892-6bf5eea2ba83",
-      "title": "Conférence et dédicace — Ceci n’est pas une Histoire de Bretagne. Un cabinet de curiosités — Daniel Le Couédic et Yvon Tranvouez",
-      "type": "Dédicace",
       "area": "Bretagne",
       "country": "FR",
-      "town": "Brest",
       "date": "2027-01-21",
-      "end": "2027-01-21",
       "description": "Séance de dédicace annoncée. De 18 h 00 à 19 h 15. Conférence suivie de dédicaces, entrée gratuite.\n\nLieu : Faculté Victor-Segalen, salle Yves-Moraud B001, 20 rue Duquesne, 29200 Brest\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-21",
+      "id": "8641b4f8-3c7d-414d-8892-6bf5eea2ba83",
       "registration": false,
-      "venue": "Faculté Victor-Segalen, salle Yves-Moraud B001, 20 rue Duquesne, 29200 Brest",
-      "time": "18:00"
+      "time": "18:00",
+      "title": "Conférence et dédicace — Ceci n’est pas une Histoire de Bretagne. Un cabinet de curiosités — Daniel Le Couédic et Yvon Tranvouez",
+      "town": "Brest",
+      "type": "Dédicace",
+      "venue": "Faculté Victor-Segalen, salle Yves-Moraud B001, 20 rue Duquesne, 29200 Brest"
     },
     {
       "area": "Auvergne-Rhône-Alpes",
@@ -3122,46 +3122,46 @@
       "venue": "L’Estive, salle Isabelle Sandy, 20 avenue du Général de Gaulle, 09000 Foix"
     },
     {
-      "id": "a67ac501-79d8-47ab-a5c6-d6675e7ab167",
-      "title": "Dédicace Jason Muscillo — Transfuge de la colère",
-      "type": "Dédicace",
       "area": "Île-de-France",
       "country": "FR",
-      "town": "Paris",
       "date": "2027-01-21",
-      "end": "2027-01-21",
       "description": "Entrée libre et gratuite ; discussion suivie d’une dédicace, au rez-de-chaussée. Horaire de fin non annoncé.\n\nLieu : Les Mots à la Bouche, 37 rue Saint-Ambroise, 75011 Paris\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-21",
+      "id": "a67ac501-79d8-47ab-a5c6-d6675e7ab167",
       "registration": false,
-      "venue": "Les Mots à la Bouche, 37 rue Saint-Ambroise, 75011 Paris",
-      "time": "19:00"
+      "time": "19:00",
+      "title": "Dédicace Jason Muscillo — Transfuge de la colère",
+      "town": "Paris",
+      "type": "Dédicace",
+      "venue": "Les Mots à la Bouche, 37 rue Saint-Ambroise, 75011 Paris"
     },
     {
-      "id": "a9c49222-1d06-43cb-b5ae-47a73ab34a60",
-      "title": "Rencontre Christophe Gerrer — Itinéraire vagabond d’un éducateur nature",
-      "type": "Autre",
       "area": "Provence-Alpes-Côte d'Azur",
       "country": "FR",
-      "town": "Guillestre",
       "date": "2027-01-21",
-      "end": "2027-01-21",
       "description": "Rencontre avec l’auteur autour de son ouvrage sur l’éducation à la nature (L’Harmattan). De 18h à 20h. Inscription possible sur le site de la librairie ; tarif non précisé. Dédicace mentionnée par l’office de tourisme mais non explicitement confirmée par la librairie.\n\nLieu : Librairie La Page Queyras, 8 place Général Albert, 05600 Guillestre\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-21",
+      "id": "a9c49222-1d06-43cb-b5ae-47a73ab34a60",
       "registration": false,
-      "venue": "Librairie La Page Queyras, 8 place Général Albert, 05600 Guillestre",
-      "time": "18:00"
+      "time": "18:00",
+      "title": "Rencontre Christophe Gerrer — Itinéraire vagabond d’un éducateur nature",
+      "town": "Guillestre",
+      "type": "Autre",
+      "venue": "Librairie La Page Queyras, 8 place Général Albert, 05600 Guillestre"
     },
     {
-      "id": "bb723a30-5951-489e-b7ac-6e99bb1ffb5e",
-      "title": "Rencontre Rima Hassan — Palestine errante",
-      "type": "Autre",
       "area": "Île-de-France",
       "country": "FR",
-      "town": "Paris",
       "date": "2027-01-21",
-      "end": "2027-01-21",
       "description": "Rencontre autour de l’ouvrage Palestine errante (La Fabrique). Début 19h30. Fin, conditions d’accès et séance de signature non précisées.\n\nLieu : Librairie Le Pied à Terre, 9 rue Custine, 75018 Paris\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-21",
+      "id": "bb723a30-5951-489e-b7ac-6e99bb1ffb5e",
       "registration": false,
-      "venue": "Librairie Le Pied à Terre, 9 rue Custine, 75018 Paris",
-      "time": "19:30"
+      "time": "19:30",
+      "title": "Rencontre Rima Hassan — Palestine errante",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie Le Pied à Terre, 9 rue Custine, 75018 Paris"
     },
     {
       "area": "Auvergne-Rhône-Alpes",
@@ -3182,18 +3182,18 @@
       "venue": "Librairie du Centre, 9 bis Grand’ Rue, 01210 Ferney-Voltaire"
     },
     {
-      "id": "edd3c065-7cf8-412f-8d8b-f8592bdf0df5",
-      "title": "Dédicace Mélody L. Janvoie — Jeu de vilains",
-      "type": "Dédicace",
       "area": "Auvergne-Rhône-Alpes",
       "country": "FR",
-      "town": "Valence",
       "date": "2027-01-21",
-      "end": "2027-01-21",
       "description": "Dédicace annoncée de 17 h 00 à 18 h 30. Réservation proposée, disponibilité et tarif à vérifier.\n\nLieu : Romance Librairie Café, 4 rue Saunière, 26000 Valence\n\nHoraire annoncé : 17:00",
+      "end": "2027-01-21",
+      "id": "edd3c065-7cf8-412f-8d8b-f8592bdf0df5",
       "registration": false,
-      "venue": "Romance Librairie Café, 4 rue Saunière, 26000 Valence",
-      "time": "17:00"
+      "time": "17:00",
+      "title": "Dédicace Mélody L. Janvoie — Jeu de vilains",
+      "town": "Valence",
+      "type": "Dédicace",
+      "venue": "Romance Librairie Café, 4 rue Saunière, 26000 Valence"
     },
     {
       "area": "Bretagne",
@@ -3229,46 +3229,46 @@
       "venue": "Bibliothèque Václav Havel, 26 esplanade Nathalie Sarraute, 75018 Paris"
     },
     {
-      "id": "4584c50c-2fba-4ba0-8d4b-88c1807721b8",
-      "title": "Sortie de résidence d’écriture MAAD — Maxime Ahouèmadjèhouégni Tchibozo et Frank Lemaire",
-      "type": "Autre",
       "area": "Luxembourg",
       "country": "LU",
-      "town": "Esch-sur-Alzette",
       "date": "2027-01-22",
-      "end": "2027-01-22",
       "description": "À 17 h, présentation publique de textes développés dans le cadre de la Maison des Auteurs et Autrices Dramatiques. Une sortie de résidence ouverte au public ; fin, tarif et réservation non annoncés.\n\nLieu : Ratelach, Kulturfabrik, 116 rue de Luxembourg, L-4221 Esch-sur-Alzette\n\nHoraire annoncé : 17:00",
+      "end": "2027-01-22",
+      "id": "4584c50c-2fba-4ba0-8d4b-88c1807721b8",
       "registration": false,
-      "venue": "Ratelach, Kulturfabrik, 116 rue de Luxembourg, L-4221 Esch-sur-Alzette",
-      "time": "17:00"
+      "time": "17:00",
+      "title": "Sortie de résidence d’écriture MAAD — Maxime Ahouèmadjèhouégni Tchibozo et Frank Lemaire",
+      "town": "Esch-sur-Alzette",
+      "type": "Autre",
+      "venue": "Ratelach, Kulturfabrik, 116 rue de Luxembourg, L-4221 Esch-sur-Alzette"
     },
     {
-      "id": "475784b0-1aab-49bd-87ca-3c47c7e36faa",
-      "title": "Reading Party et dédicace Joël Dicker — Crash",
-      "type": "Dédicace",
       "area": "Île-de-France",
       "country": "FR",
-      "town": "Paris",
       "date": "2027-01-22",
-      "end": "2027-01-22",
       "description": "Lecture, rencontre et dédicace de 20 h 30 à 22 h 30. Ouverture des inscriptions le 7 janvier à 18 h. Accès gratuit selon places disponibles.\n\nLieu : Fnac Ternes, entrée 13-17 rue Bayen, 75017 Paris\n\nHoraire annoncé : 20:30",
+      "end": "2027-01-22",
+      "id": "475784b0-1aab-49bd-87ca-3c47c7e36faa",
       "registration": false,
-      "venue": "Fnac Ternes, entrée 13-17 rue Bayen, 75017 Paris",
-      "time": "20:30"
+      "time": "20:30",
+      "title": "Reading Party et dédicace Joël Dicker — Crash",
+      "town": "Paris",
+      "type": "Dédicace",
+      "venue": "Fnac Ternes, entrée 13-17 rue Bayen, 75017 Paris"
     },
     {
-      "id": "63e89ecf-4f7c-4257-ac83-52a51216a4d4",
-      "title": "Dédicace Azra Reed — Ghost",
-      "type": "Dédicace",
       "area": "Auvergne-Rhône-Alpes",
       "country": "FR",
-      "town": "Lyon",
       "date": "2027-01-22",
-      "end": "2027-01-22",
       "description": "Dédicace annoncée de 16 h 00 à 18 h 30. Réserver et respecter le créneau. Deux livres maximum dont Ghost ; accompagnement limité aux besoins particuliers (personne mineure ou à mobilité réduite, accompagnant majeur). Tarif non précisé.\n\nLieu : Aux Grimoires Romantiques, 5 rue du Plat, 69002 Lyon\n\nHoraire annoncé : 16:00",
+      "end": "2027-01-22",
+      "id": "63e89ecf-4f7c-4257-ac83-52a51216a4d4",
       "registration": false,
-      "venue": "Aux Grimoires Romantiques, 5 rue du Plat, 69002 Lyon",
-      "time": "16:00"
+      "time": "16:00",
+      "title": "Dédicace Azra Reed — Ghost",
+      "town": "Lyon",
+      "type": "Dédicace",
+      "venue": "Aux Grimoires Romantiques, 5 rue du Plat, 69002 Lyon"
     },
     {
       "area": "Wallonie",
@@ -3303,18 +3303,18 @@
       "venue": "Librairie Expérience, 5 place Antonin Poncet, 69002 Lyon"
     },
     {
-      "id": "af811119-4e76-430e-bb9b-ab16831d079e",
-      "title": "Rencontre et dédicace Éric Pfaff — Le bataillon des enfants perdus",
-      "type": "Dédicace",
       "area": "Nouvelle-Aquitaine",
       "country": "FR",
-      "town": "Les Ormes",
       "date": "2027-01-22",
-      "end": "2027-01-22",
       "description": "Rencontre avec l’auteur de polar, lectures d’extraits sous forme de jeu de rôle et séance de dédicaces. De 18 h à 19 h 30 selon le relais de l’annonce ; gratuit, sur réservation auprès de la médiathèque.\n\nLieu : Médiathèque des Ormes, 4 rue de la Chevretterie, 86220 Les Ormes\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-22",
+      "id": "af811119-4e76-430e-bb9b-ab16831d079e",
       "registration": false,
-      "venue": "Médiathèque des Ormes, 4 rue de la Chevretterie, 86220 Les Ormes",
-      "time": "18:00"
+      "time": "18:00",
+      "title": "Rencontre et dédicace Éric Pfaff — Le bataillon des enfants perdus",
+      "town": "Les Ormes",
+      "type": "Dédicace",
+      "venue": "Médiathèque des Ormes, 4 rue de la Chevretterie, 86220 Les Ormes"
     },
     {
       "area": "Provence-Alpes-Côte d’Azur",
@@ -3371,18 +3371,18 @@
       "venue": "Librairie L’Instant, 118 rue de Lourmel, 75015 Paris"
     },
     {
-      "id": "e625a91b-a74f-467f-976a-e49f03b6160d",
-      "title": "Dédicace Marcus Malte — Le garçon",
-      "type": "Dédicace",
       "area": "Auvergne-Rhône-Alpes",
       "country": "FR",
-      "town": "Eybens",
       "date": "2027-01-22",
-      "end": "2027-01-22",
       "description": "Dédicace dès 18 h, rencontre de 18 h 30 à 19 h 30 ; à partir de 14 ans, entrée libre dans la limite des places disponibles. Lecture musicale distincte à 20 h à l’Odyssée.\n\nLieu : Médiathèque, Espace culturel Odyssée, 89 avenue Jean Jaurès, 38320 Eybens\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-22",
+      "id": "e625a91b-a74f-467f-976a-e49f03b6160d",
       "registration": false,
-      "venue": "Médiathèque, Espace culturel Odyssée, 89 avenue Jean Jaurès, 38320 Eybens",
-      "time": "18:00"
+      "time": "18:00",
+      "title": "Dédicace Marcus Malte — Le garçon",
+      "town": "Eybens",
+      "type": "Dédicace",
+      "venue": "Médiathèque, Espace culturel Odyssée, 89 avenue Jean Jaurès, 38320 Eybens"
     },
     {
       "area": "Île-de-France",
@@ -3404,18 +3404,18 @@
       "venue": "Librairie Atout Livre, 203 bis avenue Daumesnil, 75012 Paris"
     },
     {
-      "id": "f6722e23-dbc5-48b6-9e23-4f9107cde205",
-      "title": "Dédicace Georges Arpin — De l’Oyonnaxienne à la Maison du Peuple",
-      "type": "Dédicace",
       "area": "Auvergne-Rhône-Alpes",
       "country": "FR",
-      "town": "Nantua",
       "date": "2027-01-22",
-      "end": "2027-01-22",
       "description": "Rencontre à 20 h autour de l’histoire d’Oyonnax, suivie d’une dédicace. Gratuit sur réservation auprès de la médiathèque ; fin non annoncée.\n\nLieu : Médiathèque DuBouillon, 32 rue du Docteur Grézel, 01130 Nantua\n\nHoraire annoncé : 20:00",
+      "end": "2027-01-22",
+      "id": "f6722e23-dbc5-48b6-9e23-4f9107cde205",
       "registration": false,
-      "venue": "Médiathèque DuBouillon, 32 rue du Docteur Grézel, 01130 Nantua",
-      "time": "20:00"
+      "time": "20:00",
+      "title": "Dédicace Georges Arpin — De l’Oyonnaxienne à la Maison du Peuple",
+      "town": "Nantua",
+      "type": "Dédicace",
+      "venue": "Médiathèque DuBouillon, 32 rue du Docteur Grézel, 01130 Nantua"
     },
     {
       "area": "Bruxelles-Capitale",
@@ -3433,46 +3433,46 @@
       "venue": "Maison CFC, 14 place des Martyrs, 1000 Bruxelles"
     },
     {
-      "id": "04cafa48-b4d5-4789-8a1f-1f706132a4be",
-      "title": "Dédicace Bruno Salomon — Mon PSG",
-      "type": "Dédicace",
       "area": "Île-de-France",
       "country": "FR",
-      "town": "Boulogne-Billancourt",
       "date": "2027-01-23",
-      "end": "2027-01-23",
       "description": "Dédicace du livre Mon PSG (Hugo Sport) à 15h, gratuite dans la limite des places disponibles ; fin non annoncée.\n\nLieu : Fnac Boulogne, CC Les Passages, 5 rue Tony Garnier, 92100 Boulogne-Billancourt\n\nHoraire annoncé : 15:00",
+      "end": "2027-01-23",
+      "id": "04cafa48-b4d5-4789-8a1f-1f706132a4be",
       "registration": false,
-      "venue": "Fnac Boulogne, CC Les Passages, 5 rue Tony Garnier, 92100 Boulogne-Billancourt",
-      "time": "15:00"
+      "time": "15:00",
+      "title": "Dédicace Bruno Salomon — Mon PSG",
+      "town": "Boulogne-Billancourt",
+      "type": "Dédicace",
+      "venue": "Fnac Boulogne, CC Les Passages, 5 rue Tony Garnier, 92100 Boulogne-Billancourt"
     },
     {
-      "id": "0c699df8-e975-4be1-b997-c0174bec6de7",
-      "title": "Rencontre et dédicace Danielle Pénicaud — Chemins de terre, de mer et de ciel",
-      "type": "Dédicace",
       "area": "Provence-Alpes-Côte d'Azur",
       "country": "FR",
-      "town": "Sanary-sur-Mer",
       "date": "2027-01-23",
-      "end": "2027-01-23",
       "description": "Café littéraire autour d’un récit de voyages et de création musicale, puis signature. Dès 15h30, gratuit, lien de réservation proposé ; fin non annoncée.\n\nLieu : Médiathèque Jacques Duhamel, rue Robert Schuman, 83110 Sanary-sur-Mer\n\nHoraire annoncé : 15:30",
+      "end": "2027-01-23",
+      "id": "0c699df8-e975-4be1-b997-c0174bec6de7",
       "registration": false,
-      "venue": "Médiathèque Jacques Duhamel, rue Robert Schuman, 83110 Sanary-sur-Mer",
-      "time": "15:30"
+      "time": "15:30",
+      "title": "Rencontre et dédicace Danielle Pénicaud — Chemins de terre, de mer et de ciel",
+      "town": "Sanary-sur-Mer",
+      "type": "Dédicace",
+      "venue": "Médiathèque Jacques Duhamel, rue Robert Schuman, 83110 Sanary-sur-Mer"
     },
     {
-      "id": "12c54ac4-db0b-4eb6-b8dc-3f3a54b76767",
-      "title": "Dédicace Thomas Marty — Les aventures de Bikoubi",
-      "type": "Dédicace",
       "area": "Nouvelle-Aquitaine",
       "country": "FR",
-      "town": "Bordeaux",
       "date": "2027-01-23",
-      "end": "2027-01-23",
       "description": "Séance de dédicace annoncée. De 15 h 00 à 18 h 00.\n\nLieu : Librairie Mollat, 15 rue Vital-Carles, Bordeaux\n\nHoraire annoncé : 15:00",
+      "end": "2027-01-23",
+      "id": "12c54ac4-db0b-4eb6-b8dc-3f3a54b76767",
       "registration": false,
-      "venue": "Librairie Mollat, 15 rue Vital-Carles, Bordeaux",
-      "time": "15:00"
+      "time": "15:00",
+      "title": "Dédicace Thomas Marty — Les aventures de Bikoubi",
+      "town": "Bordeaux",
+      "type": "Dédicace",
+      "venue": "Librairie Mollat, 15 rue Vital-Carles, Bordeaux"
     },
     {
       "area": "Centre-Val de Loire",
@@ -3490,32 +3490,32 @@
       "venue": "Espace Florian, 11 avenue Albert Viger, 45110 Châteauneuf-sur-Loire"
     },
     {
-      "id": "15b12113-bc25-4513-a65d-4893c9e3eec7",
-      "title": "Lecture musicale et dédicace Franck Bouysse — Né d’aucune femme",
-      "type": "Dédicace",
       "area": "Nouvelle-Aquitaine",
       "country": "FR",
-      "town": "Tarnos",
       "date": "2027-01-23",
-      "end": "2027-01-23",
       "description": "Lecture musicale de la compagnie 7EME SOL suivie d’une rencontre avec l’auteur et d’une séance de signature avec la librairie des Colettes. De 18 h à 20 h ; adultes, entrée libre, réservation conseillée.\n\nLieu : Médiathèque Les Temps Modernes, 1 allée du Fils, 40220 Tarnos\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-23",
+      "id": "15b12113-bc25-4513-a65d-4893c9e3eec7",
       "registration": false,
-      "venue": "Médiathèque Les Temps Modernes, 1 allée du Fils, 40220 Tarnos",
-      "time": "18:00"
+      "time": "18:00",
+      "title": "Lecture musicale et dédicace Franck Bouysse — Né d’aucune femme",
+      "town": "Tarnos",
+      "type": "Dédicace",
+      "venue": "Médiathèque Les Temps Modernes, 1 allée du Fils, 40220 Tarnos"
     },
     {
-      "id": "1fb82ad0-c0aa-4372-9938-02752c5e70b1",
-      "title": "Dédicace Violette Babocsay — Le Grand Guide de la nutrition et de la perte de poids",
-      "type": "Dédicace",
       "area": "Provence-Alpes-Côte d'Azur",
       "country": "FR",
-      "town": "Aix-en-Provence",
       "date": "2027-01-23",
-      "end": "2027-01-23",
       "description": "Séance de signature de 14 h à 16 h. Tarif et réservation non annoncés.\n\nLieu : Fnac Aix-en-Provence, 160 avenue Giuseppe Verdi, 13100 Aix-en-Provence\n\nHoraire annoncé : 14:00",
+      "end": "2027-01-23",
+      "id": "1fb82ad0-c0aa-4372-9938-02752c5e70b1",
       "registration": false,
-      "venue": "Fnac Aix-en-Provence, 160 avenue Giuseppe Verdi, 13100 Aix-en-Provence",
-      "time": "14:00"
+      "time": "14:00",
+      "title": "Dédicace Violette Babocsay — Le Grand Guide de la nutrition et de la perte de poids",
+      "town": "Aix-en-Provence",
+      "type": "Dédicace",
+      "venue": "Fnac Aix-en-Provence, 160 avenue Giuseppe Verdi, 13100 Aix-en-Provence"
     },
     {
       "area": "Normandie",
@@ -3546,18 +3546,18 @@
       "venue": "Les Modernes · 6 rue Lakanal"
     },
     {
-      "id": "732e2fab-6ce9-4a4c-b6c1-dc90b46de822",
-      "title": "Dédicace M. A. Graff",
-      "type": "Dédicace",
       "area": "Île-de-France",
       "country": "FR",
-      "town": "Villennes-sur-Seine",
       "date": "2027-01-23",
-      "end": "2027-01-24",
       "description": "Dédicaces et échanges avec l’auteur les 23 et 24 janvier, créneau annoncé 10 h à 19 h. Modalités d’accès non précisées.\n\nLieu : Cultura Villennes-sur-Seine / Orgeval, centre commercial White Parc, 3 chemin aux Bœufs, 78670 Villennes-sur-Seine\n\nHoraire annoncé : 10:00",
+      "end": "2027-01-24",
+      "id": "732e2fab-6ce9-4a4c-b6c1-dc90b46de822",
       "registration": false,
-      "venue": "Cultura Villennes-sur-Seine / Orgeval, centre commercial White Parc, 3 chemin aux Bœufs, 78670 Villennes-sur-Seine",
-      "time": "10:00"
+      "time": "10:00",
+      "title": "Dédicace M. A. Graff",
+      "town": "Villennes-sur-Seine",
+      "type": "Dédicace",
+      "venue": "Cultura Villennes-sur-Seine / Orgeval, centre commercial White Parc, 3 chemin aux Bœufs, 78670 Villennes-sur-Seine"
     },
     {
       "area": "Genève",
@@ -3578,18 +3578,18 @@
       "venue": "Librairie Culture & saveurs, rue de Lausanne 55, 1202 Genève"
     },
     {
-      "id": "824db795-4b56-4385-92dc-34a79d78a2c3",
-      "title": "Rencontre et dédicace Sylvain Nacio-Casalies — Le son des souvenirs",
-      "type": "Dédicace",
       "area": "Provence-Alpes-Côte d'Azur",
       "country": "FR",
-      "town": "La Roque-d'Anthéron",
       "date": "2027-01-23",
-      "end": "2027-01-23",
       "description": "Rencontre d’auteur aux Nuits de la lecture, 15h, durée 1h30, suivie d’une dédicace avec Malolivres. Sur réservation ; tarif non annoncé.\n\nLieu : Auditorium de la médiathèque Anne-Sylvestre, place Voltaire, 13640 La Roque-d'Anthéron\n\nHoraire annoncé : 15:00",
+      "end": "2027-01-23",
+      "id": "824db795-4b56-4385-92dc-34a79d78a2c3",
       "registration": false,
-      "venue": "Auditorium de la médiathèque Anne-Sylvestre, place Voltaire, 13640 La Roque-d'Anthéron",
-      "time": "15:00"
+      "time": "15:00",
+      "title": "Rencontre et dédicace Sylvain Nacio-Casalies — Le son des souvenirs",
+      "town": "La Roque-d'Anthéron",
+      "type": "Dédicace",
+      "venue": "Auditorium de la médiathèque Anne-Sylvestre, place Voltaire, 13640 La Roque-d'Anthéron"
     },
     {
       "area": "Pays de la Loire",
@@ -3625,32 +3625,32 @@
       "venue": "Librairie Dialogues, parvis Marie-Paul Kermarec, rue de Siam, 29200 Brest"
     },
     {
-      "id": "b3dea40f-07b3-44c3-8539-5115519f4cec",
-      "title": "Dédicace Azra Reed",
-      "type": "Dédicace",
       "area": "Occitanie",
       "country": "FR",
-      "town": "Montpellier",
       "date": "2027-01-23",
-      "end": "2027-01-23",
       "description": "Dédicace annoncée de 15 h 00 à 17 h 30. Réservation proposée, livre concerné, tarif et disponibilité non précisés.\n\nLieu : Ici Tout Romance, 94 avenue du Pont Juvénal, 34000 Montpellier\n\nHoraire annoncé : 15:00",
+      "end": "2027-01-23",
+      "id": "b3dea40f-07b3-44c3-8539-5115519f4cec",
       "registration": false,
-      "venue": "Ici Tout Romance, 94 avenue du Pont Juvénal, 34000 Montpellier",
-      "time": "15:00"
+      "time": "15:00",
+      "title": "Dédicace Azra Reed",
+      "town": "Montpellier",
+      "type": "Dédicace",
+      "venue": "Ici Tout Romance, 94 avenue du Pont Juvénal, 34000 Montpellier"
     },
     {
-      "id": "c55c9802-59c3-4dbe-baaa-8e93a08b0ae4",
-      "title": "Dédicace Loïc Lobut — trois nouvelles",
-      "type": "Dédicace",
       "area": "Bourgogne-Franche-Comté",
       "country": "FR",
-      "town": "Saint-Gengoux-le-National",
       "date": "2027-01-23",
-      "end": "2027-01-23",
       "description": "Rencontre et signatures autour des trois nouvelles DesVies, Un mur trop blanc et Juste un hasard ? ; 10h30–13h, gratuit.\n\nLieu : Le Baron Perché, 2 route de Joncy, 71460 Saint-Gengoux-le-National\n\nHoraire annoncé : 10:30",
+      "end": "2027-01-23",
+      "id": "c55c9802-59c3-4dbe-baaa-8e93a08b0ae4",
       "registration": false,
-      "venue": "Le Baron Perché, 2 route de Joncy, 71460 Saint-Gengoux-le-National",
-      "time": "10:30"
+      "time": "10:30",
+      "title": "Dédicace Loïc Lobut — trois nouvelles",
+      "town": "Saint-Gengoux-le-National",
+      "type": "Dédicace",
+      "venue": "Le Baron Perché, 2 route de Joncy, 71460 Saint-Gengoux-le-National"
     },
     {
       "area": "Hauts-de-France",
@@ -3749,18 +3749,18 @@
       "venue": "Salle du Faubourg du Sers, 8 route du Faubourg du Sers, 31450 Montgiscard"
     },
     {
-      "id": "7af7090a-d924-4b0a-8cb3-c03e50e992b6",
-      "title": "Salon du livre de Bousse — 5e édition",
-      "type": "Salon",
       "area": "Grand Est",
       "country": "FR",
-      "town": "Bousse",
       "date": "2027-01-24",
-      "end": "2027-01-24",
       "description": "Salon du livre, annoncé de 10 h à 17 h par la médiathèque, avec quatorze auteurs locaux et des animations pour tous les publics. Entrée gratuite. Pauline Oltmanns annonce sa participation.\n\nLieu : Médiathèque La Boussole, 2 place des Fêtes, 57310 Bousse\n\nHoraire annoncé : 10:00",
+      "end": "2027-01-24",
+      "id": "7af7090a-d924-4b0a-8cb3-c03e50e992b6",
       "registration": false,
-      "venue": "Médiathèque La Boussole, 2 place des Fêtes, 57310 Bousse",
-      "time": "10:00"
+      "time": "10:00",
+      "title": "Salon du livre de Bousse — 5e édition",
+      "town": "Bousse",
+      "type": "Salon",
+      "venue": "Médiathèque La Boussole, 2 place des Fêtes, 57310 Bousse"
     },
     {
       "area": "Île-de-France",
@@ -3796,18 +3796,18 @@
       "venue": "Espace Ouest-France, 38 rue du Pré Botté"
     },
     {
-      "id": "4329810c-c08d-4a26-a5c4-404ea41d85d5",
-      "title": "Rencontre avec Sofia Andrukhovych — Amadoca",
-      "type": "Autre",
       "area": "Normandie",
       "country": "FR",
-      "town": "Rouen",
       "date": "2027-01-25",
-      "end": "2027-01-25",
       "description": "Rencontre littéraire annoncée. De 18 h 00 à 19 h 00.\n\nLieu : L’Armitière, 66 rue Jeanne d’Arc 76000 Rouen\n\nHoraire annoncé : 18:00",
+      "end": "2027-01-25",
+      "id": "4329810c-c08d-4a26-a5c4-404ea41d85d5",
       "registration": false,
-      "venue": "L’Armitière, 66 rue Jeanne d’Arc 76000 Rouen",
-      "time": "18:00"
+      "time": "18:00",
+      "title": "Rencontre avec Sofia Andrukhovych — Amadoca",
+      "town": "Rouen",
+      "type": "Autre",
+      "venue": "L’Armitière, 66 rue Jeanne d’Arc 76000 Rouen"
     },
     {
       "area": "Île-de-France",
@@ -3885,18 +3885,18 @@
       "venue": "Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris"
     },
     {
-      "id": "19b651cf-745c-4b7a-9125-29553f992247",
-      "title": "Rencontre Elsa Marcel — « État de droit », ordre bourgeois",
-      "type": "Autre",
       "area": "Occitanie",
       "country": "FR",
-      "town": "Rabastens",
       "date": "2027-01-26",
-      "end": "2027-01-26",
       "description": "Rencontre autour de l’ouvrage « État de droit », ordre bourgeois (La Fabrique). Début 18h30. Fin, conditions d’accès et séance de signature non précisées.\n\nLieu : Librairie La Confiserie, 12 rue du Pont del Pa, 81800 Rabastens\n\nHoraire annoncé : 18:30",
+      "end": "2027-01-26",
+      "id": "19b651cf-745c-4b7a-9125-29553f992247",
       "registration": false,
-      "venue": "Librairie La Confiserie, 12 rue du Pont del Pa, 81800 Rabastens",
-      "time": "18:30"
+      "time": "18:30",
+      "title": "Rencontre Elsa Marcel — « État de droit », ordre bourgeois",
+      "town": "Rabastens",
+      "type": "Autre",
+      "venue": "Librairie La Confiserie, 12 rue du Pont del Pa, 81800 Rabastens"
     },
     {
       "area": "Bruxelles-Capitale",
@@ -3913,18 +3913,18 @@
       "venue": "Espace Magh, 17 rue du Poinçon, 1000 Bruxelles"
     },
     {
-      "id": "403c90d5-b2e7-4d95-a8a1-5904fa79fec4",
-      "title": "Rencontre Ananda Devi — Chronique d’un royaume perdu",
-      "type": "Autre",
       "area": "Genève",
       "country": "CH",
-      "town": "Genève",
       "date": "2027-01-26",
-      "end": "2027-01-26",
       "description": "L’auteure présente son roman situé à Maurice, animé par Typhaine Marc. Rencontre en français. 12h30–14h ; buffet dès 12h. Réservation : membres dès maintenant ; non-membres à partir du 4 janvier 2027, 8 h. Tarifs : 30 CHF membre, 45 CHF non-membre, 10 CHF étudiant. Dédicace non annoncée.\n\nLieu : Société de Lecture, 11 Grand’Rue, 1204 Genève\n\nHoraire annoncé : 12:30",
+      "end": "2027-01-26",
+      "id": "403c90d5-b2e7-4d95-a8a1-5904fa79fec4",
       "registration": false,
-      "venue": "Société de Lecture, 11 Grand’Rue, 1204 Genève",
-      "time": "12:30"
+      "time": "12:30",
+      "title": "Rencontre Ananda Devi — Chronique d’un royaume perdu",
+      "town": "Genève",
+      "type": "Autre",
+      "venue": "Société de Lecture, 11 Grand’Rue, 1204 Genève"
     },
     {
       "area": "Île-de-France",
@@ -3992,32 +3992,32 @@
       "venue": "Maison Rousseau et Littérature, 40 Grand-Rue, 1204 Genève"
     },
     {
-      "id": "7df85996-a79c-4971-940c-24158ac88107",
-      "title": "Dédicace Lucie Brunellière",
-      "type": "Dédicace",
       "area": "Occitanie",
       "country": "FR",
-      "town": "Fonbeauzard",
       "date": "2027-01-26",
-      "end": "2027-01-26",
       "description": "Séance de dédicace annoncée. Début annoncé à 16 h 30. Séance de dédicaces ouverte à toutes et tous, après la rencontre scolaire ; accès par le groupe scolaire.\n\nLieu : Gymnase du groupe scolaire Buissonnière, rue Buissonnière, 31140 Fonbeauzard\n\nHoraire annoncé : 16:30",
+      "end": "2027-01-26",
+      "id": "7df85996-a79c-4971-940c-24158ac88107",
       "registration": false,
-      "venue": "Gymnase du groupe scolaire Buissonnière, rue Buissonnière, 31140 Fonbeauzard",
-      "time": "16:30"
+      "time": "16:30",
+      "title": "Dédicace Lucie Brunellière",
+      "town": "Fonbeauzard",
+      "type": "Dédicace",
+      "venue": "Gymnase du groupe scolaire Buissonnière, rue Buissonnière, 31140 Fonbeauzard"
     },
     {
-      "id": "7ee66910-5cb7-4fa6-a33f-681761b67e4b",
-      "title": "Rencontre Françoise Vergès — L’économie de la mort",
-      "type": "Autre",
       "area": "Nouvelle-Aquitaine",
       "country": "FR",
-      "town": "Bordeaux",
       "date": "2027-01-26",
-      "end": "2027-01-26",
       "description": "Rencontre autour de l’ouvrage L’économie de la mort (La Fabrique). Début 19h00. Fin, conditions d’accès et séance de signature non précisées.\n\nLieu : Librairie Les 400 coups, 36 rue du Maréchal Joffre, 33000 Bordeaux\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-26",
+      "id": "7ee66910-5cb7-4fa6-a33f-681761b67e4b",
       "registration": false,
-      "venue": "Librairie Les 400 coups, 36 rue du Maréchal Joffre, 33000 Bordeaux",
-      "time": "19:00"
+      "time": "19:00",
+      "title": "Rencontre Françoise Vergès — L’économie de la mort",
+      "town": "Bordeaux",
+      "type": "Autre",
+      "venue": "Librairie Les 400 coups, 36 rue du Maréchal Joffre, 33000 Bordeaux"
     },
     {
       "area": "Bretagne",
@@ -4065,18 +4065,18 @@
       "venue": "Librairie Dialogues, parvis Marie-Paul Kermarec, rue de Siam, 29200 Brest ; billetterie : square Monseigneur Roull"
     },
     {
-      "id": "fee28351-33d0-4f9a-b8f9-cf1be7a25b3f",
-      "title": "Dédicace Tim Cheng — La Librairie céleste",
-      "type": "Dédicace",
       "area": "Nouvelle-Aquitaine",
       "country": "FR",
-      "town": "Bordeaux",
       "date": "2027-01-26",
-      "end": "2027-01-26",
       "description": "Séance de dédicace annoncée. De 16 h 00 à 19 h 00.\n\nLieu : Librairie Mollat, 15 rue Vital-Carles, Bordeaux\n\nHoraire annoncé : 16:00",
+      "end": "2027-01-26",
+      "id": "fee28351-33d0-4f9a-b8f9-cf1be7a25b3f",
       "registration": false,
-      "venue": "Librairie Mollat, 15 rue Vital-Carles, Bordeaux",
-      "time": "16:00"
+      "time": "16:00",
+      "title": "Dédicace Tim Cheng — La Librairie céleste",
+      "town": "Bordeaux",
+      "type": "Dédicace",
+      "venue": "Librairie Mollat, 15 rue Vital-Carles, Bordeaux"
     },
     {
       "area": "Bruxelles-Capitale",
@@ -4151,32 +4151,32 @@
       "venue": "Fnac Bordeaux, 50 rue Sainte-Catherine, 33000 Bordeaux"
     },
     {
-      "id": "782c130f-468c-47d4-9cdd-17991d87cac1",
-      "title": "Rencontre Ilan Pappé — La chute d’Israël",
-      "type": "Autre",
       "area": "Île-de-France",
       "country": "FR",
-      "town": "Paris",
       "date": "2027-01-27",
-      "end": "2027-01-27",
       "description": "Rencontre autour de l’ouvrage La chute d’Israël (La Fabrique). Début 19h30. Fin, conditions d’accès et séance de signature non précisées.\n\nLieu : Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris\n\nHoraire annoncé : 19:30",
+      "end": "2027-01-27",
+      "id": "782c130f-468c-47d4-9cdd-17991d87cac1",
       "registration": false,
-      "venue": "Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris",
-      "time": "19:30"
+      "time": "19:30",
+      "title": "Rencontre Ilan Pappé — La chute d’Israël",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie L’Atelier, 2 bis rue du Jourdain, 75020 Paris"
     },
     {
-      "id": "8a05d761-7ea9-4576-9d6d-6068002f04bc",
-      "title": "Rencontre Jérôme Leroy — L’Étrangère",
-      "type": "Autre",
       "area": "Île-de-France",
       "country": "FR",
-      "town": "Paris",
       "date": "2027-01-27",
-      "end": "2027-01-27",
       "description": "Rencontre de Jérôme Leroy autour de la parution de son roman L’Étrangère, dès 18 h 30. Fin, conditions d’accès et éventuelle dédicace non annoncées.\n\nLieu : Librairie La Montée du Soir, 6 rue de Lourmel, 75015 Paris\n\nHoraire annoncé : 18:30",
+      "end": "2027-01-27",
+      "id": "8a05d761-7ea9-4576-9d6d-6068002f04bc",
       "registration": false,
-      "venue": "Librairie La Montée du Soir, 6 rue de Lourmel, 75015 Paris",
-      "time": "18:30"
+      "time": "18:30",
+      "title": "Rencontre Jérôme Leroy — L’Étrangère",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie La Montée du Soir, 6 rue de Lourmel, 75015 Paris"
     },
     {
       "area": "Provence-Alpes-Côte d’Azur",
@@ -4196,18 +4196,18 @@
       "venue": "Librairie Autour d’un Livre, 17 rue Jean Jaurès, 06400 Cannes"
     },
     {
-      "id": "90f1166f-42ab-4f48-8e81-654311cf654f",
-      "title": "Vernissage et dédicace Vincent Pianina — Les règles du jeu",
-      "type": "Dédicace",
       "area": "Occitanie",
       "country": "FR",
-      "town": "Toulouse",
       "date": "2027-01-27",
-      "end": "2027-01-27",
       "description": "Séance de dédicace annoncée. Début annoncé à 17 h 00. Vernissage et dédicace, gratuit sans réservation dans la limite des places disponibles.\n\nLieu : Centre culturel Bonnefoy, 4 rue du Faubourg Bonnefoy, 31500 Toulouse\n\nHoraire annoncé : 17:00",
+      "end": "2027-01-27",
+      "id": "90f1166f-42ab-4f48-8e81-654311cf654f",
       "registration": false,
-      "venue": "Centre culturel Bonnefoy, 4 rue du Faubourg Bonnefoy, 31500 Toulouse",
-      "time": "17:00"
+      "time": "17:00",
+      "title": "Vernissage et dédicace Vincent Pianina — Les règles du jeu",
+      "town": "Toulouse",
+      "type": "Dédicace",
+      "venue": "Centre culturel Bonnefoy, 4 rue du Faubourg Bonnefoy, 31500 Toulouse"
     },
     {
       "area": "Occitanie",
@@ -4242,18 +4242,18 @@
       "venue": "Espace Ouest-France, 38 rue du Pré Botté"
     },
     {
-      "id": "b76134c8-2207-4a22-a643-09d6016ab485",
-      "title": "Rencontre Françoise Vergès — L’économie de la mort",
-      "type": "Autre",
       "area": "Île-de-France",
       "country": "FR",
-      "town": "Paris",
       "date": "2027-01-27",
-      "end": "2027-01-27",
       "description": "Rencontre autour de l’ouvrage L’économie de la mort (La Fabrique). Début 19h00. Fin, conditions d’accès et séance de signature non précisées.\n\nLieu : Librairie L’Usage du Monde, 32 rue de la Jonquière, 75017 Paris\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-27",
+      "id": "b76134c8-2207-4a22-a643-09d6016ab485",
       "registration": false,
-      "venue": "Librairie L’Usage du Monde, 32 rue de la Jonquière, 75017 Paris",
-      "time": "19:00"
+      "time": "19:00",
+      "title": "Rencontre Françoise Vergès — L’économie de la mort",
+      "town": "Paris",
+      "type": "Autre",
+      "venue": "Librairie L’Usage du Monde, 32 rue de la Jonquière, 75017 Paris"
     },
     {
       "area": "Auvergne-Rhône-Alpes",
@@ -4305,18 +4305,18 @@
       "venue": "Librairie Bifurcations"
     },
     {
-      "id": "2bf45aa7-40ae-42d9-b64d-f85e4fe56fd7",
-      "title": "Rencontre Florent Brayard — Historiciser le mal, une édition critique de Mein Kampf",
-      "type": "Autre",
       "area": "Genève",
       "country": "CH",
-      "town": "Genève",
       "date": "2027-01-28",
-      "end": "2027-01-28",
       "description": "Le chercheur présente le travail scientifique de contextualisation et de déconstruction historique du texte nazi dans l’édition critique publiée chez Fayard. Conférence en français dans le cycle sur le livre. 12h30–14h ; buffet dès 12h. Réservation : membres dès maintenant ; non-membres à partir du 4 janvier 2027, 8 h. Tarifs : 30 CHF membre, 45 CHF non-membre, 10 CHF étudiant. Dédicace non annoncée.\n\nLieu : Société de Lecture, 11 Grand’Rue, 1204 Genève\n\nHoraire annoncé : 12:30",
+      "end": "2027-01-28",
+      "id": "2bf45aa7-40ae-42d9-b64d-f85e4fe56fd7",
       "registration": false,
-      "venue": "Société de Lecture, 11 Grand’Rue, 1204 Genève",
-      "time": "12:30"
+      "time": "12:30",
+      "title": "Rencontre Florent Brayard — Historiciser le mal, une édition critique de Mein Kampf",
+      "town": "Genève",
+      "type": "Autre",
+      "venue": "Société de Lecture, 11 Grand’Rue, 1204 Genève"
     },
     {
       "area": "Auvergne-Rhône-Alpes",
@@ -4351,18 +4351,18 @@
       "venue": "Médiathèque Virginia Woolf, 4 rue Germaine Krull, 75013 Paris"
     },
     {
-      "id": "5c06c35b-6d1f-4e4d-85a6-5ff68bb99869",
-      "title": "Rencontre et dédicace Marie-Aude Murail et Constance Robert-Murail",
-      "type": "Dédicace",
       "area": "Occitanie",
       "country": "FR",
-      "town": "Saint-Jean",
       "date": "2027-01-28",
-      "end": "2027-01-28",
       "description": "Séance de dédicace annoncée. Début annoncé à 17 h 30. Gratuit sans réservation dans la limite des places disponibles.\n\nLieu : Médiathèque Les Granges, 33 ter route d’Albi, 31240 Saint-Jean\n\nHoraire annoncé : 17:30",
+      "end": "2027-01-28",
+      "id": "5c06c35b-6d1f-4e4d-85a6-5ff68bb99869",
       "registration": false,
-      "venue": "Médiathèque Les Granges, 33 ter route d’Albi, 31240 Saint-Jean",
-      "time": "17:30"
+      "time": "17:30",
+      "title": "Rencontre et dédicace Marie-Aude Murail et Constance Robert-Murail",
+      "town": "Saint-Jean",
+      "type": "Dédicace",
+      "venue": "Médiathèque Les Granges, 33 ter route d’Albi, 31240 Saint-Jean"
     },
     {
       "area": "Provence-Alpes-Côte d’Azur",
@@ -4481,18 +4481,18 @@
       "venue": "Librairie Le Point Virgule, 1 rue Lelièvre, 5000 Namur"
     },
     {
-      "id": "a81e26fc-6c3a-424c-ab7b-0dde6b817043",
-      "title": "Rencontre créative et dédicace Fanny Dreyer et Carole Saturno",
-      "type": "Dédicace",
       "area": "Occitanie",
       "country": "FR",
-      "town": "Colomiers",
       "date": "2027-01-28",
-      "end": "2027-01-28",
       "description": "Séance de dédicace annoncée. Début annoncé à 17 h 30. Gratuit sans réservation dans la limite des places disponibles.\n\nLieu : Pavillon Blanc Henri-Molina, 4 place Alex-Raymond, 31770 Colomiers\n\nHoraire annoncé : 17:30",
+      "end": "2027-01-28",
+      "id": "a81e26fc-6c3a-424c-ab7b-0dde6b817043",
       "registration": false,
-      "venue": "Pavillon Blanc Henri-Molina, 4 place Alex-Raymond, 31770 Colomiers",
-      "time": "17:30"
+      "time": "17:30",
+      "title": "Rencontre créative et dédicace Fanny Dreyer et Carole Saturno",
+      "town": "Colomiers",
+      "type": "Dédicace",
+      "venue": "Pavillon Blanc Henri-Molina, 4 place Alex-Raymond, 31770 Colomiers"
     },
     {
       "area": "Nouvelle-Aquitaine",
@@ -4563,18 +4563,18 @@
       "venue": "Librairie La Compagnie des livres, 76 rue d’Albuféra, 27200 Vernon"
     },
     {
-      "id": "f0a71065-a1eb-420a-b9a9-89c71874bb7d",
-      "title": "Rencontre et dédicace Marie Caudry",
-      "type": "Dédicace",
       "area": "Occitanie",
       "country": "FR",
-      "town": "Samatan",
       "date": "2027-01-28",
-      "end": "2027-01-28",
       "description": "Séance de dédicace annoncée. Début annoncé à 17 h 00. Gratuit sans réservation dans la limite des places disponibles.\n\nLieu : Médiathèque de Samatan, place des Cordeliers, 32130 Samatan\n\nHoraire annoncé : 17:00",
+      "end": "2027-01-28",
+      "id": "f0a71065-a1eb-420a-b9a9-89c71874bb7d",
       "registration": false,
-      "venue": "Médiathèque de Samatan, place des Cordeliers, 32130 Samatan",
-      "time": "17:00"
+      "time": "17:00",
+      "title": "Rencontre et dédicace Marie Caudry",
+      "town": "Samatan",
+      "type": "Dédicace",
+      "venue": "Médiathèque de Samatan, place des Cordeliers, 32130 Samatan"
     },
     {
       "area": "Bretagne",
@@ -4596,18 +4596,18 @@
       "venue": "Café de la librairie Dialogues, parvis Marie-Paul Kermarec, square Monseigneur Roull, 29200 Brest"
     },
     {
-      "id": "466b7a1a-8188-4840-ace1-e6e25c899113",
-      "title": "Rencontre et dédicace H. Lenoir",
-      "type": "Dédicace",
       "area": "Occitanie",
       "country": "FR",
-      "town": "Toulouse",
       "date": "2027-01-29",
-      "end": "2027-01-29",
       "description": "Séance de dédicace annoncée. Début annoncé à 19 h 00. Gratuit sans réservation dans la limite des places disponibles.\n\nLieu : Librairie L’Autre Rive (Saint-Cyprien), 24 avenue Étienne-Billières, 31300 Toulouse\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-29",
+      "id": "466b7a1a-8188-4840-ace1-e6e25c899113",
       "registration": false,
-      "venue": "Librairie L’Autre Rive (Saint-Cyprien), 24 avenue Étienne-Billières, 31300 Toulouse",
-      "time": "19:00"
+      "time": "19:00",
+      "title": "Rencontre et dédicace H. Lenoir",
+      "town": "Toulouse",
+      "type": "Dédicace",
+      "venue": "Librairie L’Autre Rive (Saint-Cyprien), 24 avenue Étienne-Billières, 31300 Toulouse"
     },
     {
       "area": "Bretagne",
@@ -4659,18 +4659,18 @@
       "venue": "Librairie Le A, 88 avenue Charles de Gaulle, 92350 Le Plessis-Robinson"
     },
     {
-      "id": "9dbe5aa3-1e21-4cf2-aed7-2138c2d626e1",
-      "title": "Rencontre Rima Hassan — Palestine errante",
-      "type": "Autre",
       "area": "Nouvelle-Aquitaine",
       "country": "FR",
-      "town": "Bayonne",
       "date": "2027-01-29",
-      "end": "2027-01-29",
       "description": "Rencontre autour de l’ouvrage Palestine errante (La Fabrique). Début 19h00. Fin, conditions d’accès et séance de signature non précisées.\n\nLieu : Librairie Chez Simone, 12 boulevard Alsace Lorraine, 64100 Bayonne\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-29",
+      "id": "9dbe5aa3-1e21-4cf2-aed7-2138c2d626e1",
       "registration": false,
-      "venue": "Librairie Chez Simone, 12 boulevard Alsace Lorraine, 64100 Bayonne",
-      "time": "19:00"
+      "time": "19:00",
+      "title": "Rencontre Rima Hassan — Palestine errante",
+      "town": "Bayonne",
+      "type": "Autre",
+      "venue": "Librairie Chez Simone, 12 boulevard Alsace Lorraine, 64100 Bayonne"
     },
     {
       "area": "Occitanie",
@@ -4709,60 +4709,60 @@
       "venue": "Médiathèque municipale, 46 avenue du Léman, 74890 Bons-en-Chablais"
     },
     {
-      "id": "d9ed56b9-ac4c-444c-a399-8aef19bdbc01",
-      "title": "Rencontre et dédicace Maria Jalibert",
-      "type": "Dédicace",
       "area": "Occitanie",
       "country": "FR",
-      "town": "Saint-Orens-de-Gameville",
       "date": "2027-01-29",
-      "end": "2027-01-29",
       "description": "Séance de dédicace annoncée. Début annoncé à 17 h 00. Gratuit sans réservation dans la limite des places disponibles.\n\nLieu : Librairie Des livres et vous, 48 avenue de Gameville, 31650 Saint-Orens-de-Gameville\n\nHoraire annoncé : 17:00",
+      "end": "2027-01-29",
+      "id": "d9ed56b9-ac4c-444c-a399-8aef19bdbc01",
       "registration": false,
-      "venue": "Librairie Des livres et vous, 48 avenue de Gameville, 31650 Saint-Orens-de-Gameville",
-      "time": "17:00"
+      "time": "17:00",
+      "title": "Rencontre et dédicace Maria Jalibert",
+      "town": "Saint-Orens-de-Gameville",
+      "type": "Dédicace",
+      "venue": "Librairie Des livres et vous, 48 avenue de Gameville, 31650 Saint-Orens-de-Gameville"
     },
     {
-      "id": "020c2e91-5c25-4fb0-baa0-fc57d54b70de",
-      "title": "Dédicace du Grand Livre des Sarthois — Ida Lespagnol et Gérard Ligaud",
-      "type": "Dédicace",
       "area": "Pays de la Loire",
       "country": "FR",
-      "town": "Allonnes",
       "date": "2027-01-30",
-      "end": "2027-01-30",
       "description": "Ida Lespagnol et Gérard Ligaud dédicacent Le Grand Livre des Sarthois de 10 h à 17 h. Rencontre tout public ; prix de l’ouvrage 35 € (pas un tarif d’entrée).\n\nLieu : Espace culturel E.Leclerc, route de la Suze, 72700 Allonnes\n\nHoraire annoncé : 10:00",
+      "end": "2027-01-30",
+      "id": "020c2e91-5c25-4fb0-baa0-fc57d54b70de",
       "registration": false,
-      "venue": "Espace culturel E.Leclerc, route de la Suze, 72700 Allonnes",
-      "time": "10:00"
+      "time": "10:00",
+      "title": "Dédicace du Grand Livre des Sarthois — Ida Lespagnol et Gérard Ligaud",
+      "town": "Allonnes",
+      "type": "Dédicace",
+      "venue": "Espace culturel E.Leclerc, route de la Suze, 72700 Allonnes"
     },
     {
-      "id": "0f29313b-08fc-4e74-91c1-34365af4fd7e",
-      "title": "Dédicace Pauline Oltmanns — Les 3 Mousquechats",
-      "type": "Dédicace",
       "area": "Grand Est",
       "country": "FR",
-      "town": "Thionville",
       "date": "2027-01-30",
-      "end": "2027-01-30",
       "description": "Séance de signature de 14 h à 18 h. Titres disponibles, prix et conditions d’accès non annoncés.\n\nLieu : Librairie Hisler Tome 5, 46 rue de Paris, 57100 Thionville\n\nHoraire annoncé : 14:00",
+      "end": "2027-01-30",
+      "id": "0f29313b-08fc-4e74-91c1-34365af4fd7e",
       "registration": false,
-      "venue": "Librairie Hisler Tome 5, 46 rue de Paris, 57100 Thionville",
-      "time": "14:00"
+      "time": "14:00",
+      "title": "Dédicace Pauline Oltmanns — Les 3 Mousquechats",
+      "town": "Thionville",
+      "type": "Dédicace",
+      "venue": "Librairie Hisler Tome 5, 46 rue de Paris, 57100 Thionville"
     },
     {
-      "id": "14669828-8ae5-40b9-8f55-df7f8d57bccb",
-      "title": "Dédicace Gaya Wisniewski et Caroline Solé — En vacances, Chnourka ! et Bienvenue demain",
-      "type": "Dédicace",
       "area": "Nouvelle-Aquitaine",
       "country": "FR",
-      "town": "Bordeaux",
       "date": "2027-01-30",
-      "end": "2027-01-30",
       "description": "Séance de dédicace annoncée. De 15 h 00 à 18 h 00.\n\nLieu : Librairie Mollat, 15 rue Vital-Carles, Bordeaux\n\nHoraire annoncé : 15:00",
+      "end": "2027-01-30",
+      "id": "14669828-8ae5-40b9-8f55-df7f8d57bccb",
       "registration": false,
-      "venue": "Librairie Mollat, 15 rue Vital-Carles, Bordeaux",
-      "time": "15:00"
+      "time": "15:00",
+      "title": "Dédicace Gaya Wisniewski et Caroline Solé — En vacances, Chnourka ! et Bienvenue demain",
+      "town": "Bordeaux",
+      "type": "Dédicace",
+      "venue": "Librairie Mollat, 15 rue Vital-Carles, Bordeaux"
     },
     {
       "area": "Occitanie",
@@ -4802,46 +4802,46 @@
       "venue": "Librairie Studio Livres, 33 place Max Lejeune, 80100 Abbeville"
     },
     {
-      "id": "44ff72ef-c195-4642-a866-3beac8fcfdab",
-      "title": "Dédicace Pascal Chabaud — L’Ombre de Jean Moulin",
-      "type": "Dédicace",
       "area": "Auvergne-Rhône-Alpes",
       "country": "FR",
-      "town": "Clermont-Ferrand",
       "date": "2027-01-30",
-      "end": "2027-01-30",
       "description": "Séance de signature à partir de 10 h autour de ses livres, dont L’Ombre de Jean Moulin. Fin, tarif et réservation non précisés.\n\nLieu : Espace Culturel La Pardieu, 175 boulevard Gustave Flaubert, 63000 Clermont-Ferrand\n\nHoraire annoncé : 10:00",
+      "end": "2027-01-30",
+      "id": "44ff72ef-c195-4642-a866-3beac8fcfdab",
       "registration": false,
-      "venue": "Espace Culturel La Pardieu, 175 boulevard Gustave Flaubert, 63000 Clermont-Ferrand",
-      "time": "10:00"
+      "time": "10:00",
+      "title": "Dédicace Pascal Chabaud — L’Ombre de Jean Moulin",
+      "town": "Clermont-Ferrand",
+      "type": "Dédicace",
+      "venue": "Espace Culturel La Pardieu, 175 boulevard Gustave Flaubert, 63000 Clermont-Ferrand"
     },
     {
-      "id": "467c3c90-d029-47a2-85b9-24db0f5a06a9",
-      "title": "Dédicace Hugo Blanchet — Les mots pour dire le quotidien",
-      "type": "Dédicace",
       "area": "Nouvelle-Aquitaine",
       "country": "FR",
-      "town": "Limoges",
       "date": "2027-01-30",
-      "end": "2027-01-30",
       "description": "Séance de dédicace de 10 h à 18 h, entrée libre et gratuite.\n\nLieu : Librairie Page et Plume, 4 place de la Motte, 87000 Limoges\n\nHoraire annoncé : 10:00",
+      "end": "2027-01-30",
+      "id": "467c3c90-d029-47a2-85b9-24db0f5a06a9",
       "registration": false,
-      "venue": "Librairie Page et Plume, 4 place de la Motte, 87000 Limoges",
-      "time": "10:00"
+      "time": "10:00",
+      "title": "Dédicace Hugo Blanchet — Les mots pour dire le quotidien",
+      "town": "Limoges",
+      "type": "Dédicace",
+      "venue": "Librairie Page et Plume, 4 place de la Motte, 87000 Limoges"
     },
     {
-      "id": "46d8d8ab-7178-4786-8363-57160caa6712",
-      "title": "Dédicace Pierre Jovanovic",
-      "type": "Dédicace",
       "area": "Normandie",
       "country": "FR",
-      "town": "Rouen",
       "date": "2027-01-30",
-      "end": "2027-01-30",
       "description": "Séance de dédicace de 14 h à 18 h, entrée libre.\n\nLieu : Librairie Le Lotus, 49 rue d’Amiens, 76000 Rouen\n\nHoraire annoncé : 14:00",
+      "end": "2027-01-30",
+      "id": "46d8d8ab-7178-4786-8363-57160caa6712",
       "registration": false,
-      "venue": "Librairie Le Lotus, 49 rue d’Amiens, 76000 Rouen",
-      "time": "14:00"
+      "time": "14:00",
+      "title": "Dédicace Pierre Jovanovic",
+      "town": "Rouen",
+      "type": "Dédicace",
+      "venue": "Librairie Le Lotus, 49 rue d’Amiens, 76000 Rouen"
     },
     {
       "area": "Hauts-de-France",
@@ -5000,18 +5000,18 @@
       "venue": "Espace Culturel E.Leclerc, boulevard Jean Jaurès, ZI du Virolet, 27200 Vernon"
     },
     {
-      "id": "8edb6386-5ce9-4126-90fb-d665c8b22e44",
-      "title": "Rencontre Rima Hassan — Palestine errante",
-      "type": "Autre",
       "area": "Nouvelle-Aquitaine",
       "country": "FR",
-      "town": "Bordeaux",
       "date": "2027-01-30",
-      "end": "2027-01-30",
       "description": "Rencontre autour de l’ouvrage Palestine errante (La Fabrique). Début 19h00. Fin, conditions d’accès et séance de signature non précisées.\n\nLieu : Librairie Les 400 coups, 36 rue du Maréchal Joffre, 33000 Bordeaux\n\nHoraire annoncé : 19:00",
+      "end": "2027-01-30",
+      "id": "8edb6386-5ce9-4126-90fb-d665c8b22e44",
       "registration": false,
-      "venue": "Librairie Les 400 coups, 36 rue du Maréchal Joffre, 33000 Bordeaux",
-      "time": "19:00"
+      "time": "19:00",
+      "title": "Rencontre Rima Hassan — Palestine errante",
+      "town": "Bordeaux",
+      "type": "Autre",
+      "venue": "Librairie Les 400 coups, 36 rue du Maréchal Joffre, 33000 Bordeaux"
     },
     {
       "area": "Île-de-France",
@@ -5264,32 +5264,32 @@
       "venue": "Librairie Dialogues, 9 rue d’Aiguillon, 29600 Morlaix"
     },
     {
-      "id": "9ea725f6-b854-4696-b09e-a3d6b5e5fb5b",
-      "title": "Rencontre Anne Godard — Nous aussi",
-      "type": "Autre",
       "area": "Genève",
       "country": "CH",
-      "town": "Genève",
       "date": "2027-02-02",
-      "end": "2027-02-02",
       "description": "Échange autour de Nous aussi, roman d’Anne Godard (Actes Sud), animé par Manuela Salvi. Rencontre en français. 19h–20h30 ; apéritif dès 18h30. Réservation : membres dès maintenant ; non-membres à partir du 4 janvier 2027, 8 h. Tarifs : 30 CHF membre, 45 CHF non-membre, 10 CHF étudiant. Dédicace non annoncée.\n\nLieu : Société de Lecture, 11 Grand’Rue, 1204 Genève\n\nHoraire annoncé : 19:00",
+      "end": "2027-02-02",
+      "id": "9ea725f6-b854-4696-b09e-a3d6b5e5fb5b",
       "registration": false,
-      "venue": "Société de Lecture, 11 Grand’Rue, 1204 Genève",
-      "time": "19:00"
+      "time": "19:00",
+      "title": "Rencontre Anne Godard — Nous aussi",
+      "town": "Genève",
+      "type": "Autre",
+      "venue": "Société de Lecture, 11 Grand’Rue, 1204 Genève"
     },
     {
-      "id": "a04e4523-1dcb-4d2c-b181-d21968cf1861",
-      "title": "Rencontre et dédicace Vincent Message — La Folie Océan",
-      "type": "Dédicace",
       "area": "Bretagne",
       "country": "FR",
-      "town": "Bruz",
       "date": "2027-02-02",
-      "end": "2027-02-02",
       "description": "Rencontre autour du roman La Folie Océan (Seuil), suivie d’une dédicace avec la librairie Page 5, en partenariat avec Les Champs Libres et Jardins d’hiver. Début 20h ; fin annoncée à 21h ou 21h30 selon les informations municipales. Gratuit, réservation conseillée.\n\nLieu : Bar du Grand Logis (médiathèque), 10 avenue du Général de Gaulle, 35170 Bruz\n\nHoraire annoncé : 20:00",
+      "end": "2027-02-02",
+      "id": "a04e4523-1dcb-4d2c-b181-d21968cf1861",
       "registration": false,
-      "venue": "Bar du Grand Logis (médiathèque), 10 avenue du Général de Gaulle, 35170 Bruz",
-      "time": "20:00"
+      "time": "20:00",
+      "title": "Rencontre et dédicace Vincent Message — La Folie Océan",
+      "town": "Bruz",
+      "type": "Dédicace",
+      "venue": "Bar du Grand Logis (médiathèque), 10 avenue du Général de Gaulle, 35170 Bruz"
     },
     {
       "area": "Île-de-France",
@@ -5751,18 +5751,18 @@
       "venue": "Cultura, 65 rue de l’Île Bouffau, ZAC du Clos aux Antes, 76410 Tourville-la-Rivière"
     },
     {
-      "id": "a3556e1e-f775-408a-875a-2c4c3641168a",
-      "title": "Dédicace Mathilde Gonnet — Cours particuliers de druidesse débutante",
-      "type": "Dédicace",
       "area": "Auvergne-Rhône-Alpes",
       "country": "FR",
-      "town": "Valence",
       "date": "2027-02-06",
-      "end": "2027-02-06",
       "description": "Dédicace annoncée de 14 h 30 à 16 h 30. Réservation proposée, disponibilité et tarif à vérifier.\n\nLieu : Romance Librairie Café, 4 rue Saunière, 26000 Valence\n\nHoraire annoncé : 14:30",
+      "end": "2027-02-06",
+      "id": "a3556e1e-f775-408a-875a-2c4c3641168a",
       "registration": false,
-      "venue": "Romance Librairie Café, 4 rue Saunière, 26000 Valence",
-      "time": "14:30"
+      "time": "14:30",
+      "title": "Dédicace Mathilde Gonnet — Cours particuliers de druidesse débutante",
+      "town": "Valence",
+      "type": "Dédicace",
+      "venue": "Romance Librairie Café, 4 rue Saunière, 26000 Valence"
     },
     {
       "area": "Wallonie",
@@ -5899,18 +5899,18 @@
       "venue": "Salle Saint-Ives, 1 rue du Loc’h, 29570 Camaret-sur-Mer"
     },
     {
-      "id": "41110bbc-743f-48db-8729-631a7fc6ac02",
-      "title": "Rencontre Vanessa de Senarclens — La bibliothèque retrouvée",
-      "type": "Autre",
       "area": "Genève",
       "country": "CH",
-      "town": "Genève",
       "date": "2027-02-08",
-      "end": "2027-02-08",
       "description": "L’auteure présente son enquête littéraire et historique sur une bibliothèque dispersée. Rencontre en français. Date modifiée par l’organisateur : lundi 8 février, et non jeudi 11 février. 19h–20h30 ; apéritif dès 18h30. Réservation : membres dès maintenant ; non-membres à partir du 4 janvier 2027, 8 h. Tarifs : 30 CHF membre, 45 CHF non-membre, 10 CHF étudiant. Dédicace non annoncée.\n\nLieu : Société de Lecture, 11 Grand’Rue, 1204 Genève\n\nHoraire annoncé : 19:00",
+      "end": "2027-02-08",
+      "id": "41110bbc-743f-48db-8729-631a7fc6ac02",
       "registration": false,
-      "venue": "Société de Lecture, 11 Grand’Rue, 1204 Genève",
-      "time": "19:00"
+      "time": "19:00",
+      "title": "Rencontre Vanessa de Senarclens — La bibliothèque retrouvée",
+      "town": "Genève",
+      "type": "Autre",
+      "venue": "Société de Lecture, 11 Grand’Rue, 1204 Genève"
     },
     {
       "area": "Occitanie",
@@ -5973,18 +5973,18 @@
       "venue": "Librairie Autour du Monde, 44 rue de la Chèvre, 57000 Metz"
     },
     {
-      "id": "7641a0e5-a1d7-4cc2-a4ed-fc3e109e7419",
-      "title": "Rencontre Andreï Kourkov — Le Chant souterrain des oiseaux",
-      "type": "Autre",
       "area": "Normandie",
       "country": "FR",
-      "town": "Le Havre",
       "date": "2027-02-09",
-      "end": "2027-02-09",
       "description": "Rencontre littéraire annoncée. De 18 h 00 à 19 h 00. Présentation du roman, entrée gratuite selon le programme.\n\nLieu : La Galerne, 148 rue Victor Hugo, 76600 Le Havre\n\nHoraire annoncé : 18:00",
+      "end": "2027-02-09",
+      "id": "7641a0e5-a1d7-4cc2-a4ed-fc3e109e7419",
       "registration": false,
-      "venue": "La Galerne, 148 rue Victor Hugo, 76600 Le Havre",
-      "time": "18:00"
+      "time": "18:00",
+      "title": "Rencontre Andreï Kourkov — Le Chant souterrain des oiseaux",
+      "town": "Le Havre",
+      "type": "Autre",
+      "venue": "La Galerne, 148 rue Victor Hugo, 76600 Le Havre"
     },
     {
       "area": "Genève",
@@ -6127,18 +6127,18 @@
       "venue": "Librairie La Procure"
     },
     {
-      "id": "ec5109b0-97c2-4b87-b44a-de3850b75e44",
-      "title": "Rencontre Carole Christen — La fin d’un monde, Mémoires de Constantinople (1908–1914)",
-      "type": "Autre",
       "area": "Normandie",
       "country": "FR",
-      "town": "Le Havre",
       "date": "2027-02-11",
-      "end": "2027-02-11",
       "description": "Rencontre littéraire annoncée. De 18 h 00 à 19 h 00. Présentation de l’ouvrage annoté par Carole Christen, entrée gratuite selon le programme.\n\nLieu : La Galerne, 148 rue Victor Hugo, 76600 Le Havre\n\nHoraire annoncé : 18:00",
+      "end": "2027-02-11",
+      "id": "ec5109b0-97c2-4b87-b44a-de3850b75e44",
       "registration": false,
-      "venue": "La Galerne, 148 rue Victor Hugo, 76600 Le Havre",
-      "time": "18:00"
+      "time": "18:00",
+      "title": "Rencontre Carole Christen — La fin d’un monde, Mémoires de Constantinople (1908–1914)",
+      "town": "Le Havre",
+      "type": "Autre",
+      "venue": "La Galerne, 148 rue Victor Hugo, 76600 Le Havre"
     },
     {
       "area": "Île-de-France",
@@ -6209,18 +6209,18 @@
       "venue": "Sanzot 14, 87 rue Daguerre, 75014 Paris"
     },
     {
-      "id": "6d6135bf-ac8f-475c-8344-8fe979e65c1a",
-      "title": "Rencontre Pascal Rabaté — L’enfance des ruines",
-      "type": "Autre",
       "area": "Hauts-de-France",
       "country": "FR",
-      "town": "Amiens",
       "date": "2027-02-12",
-      "end": "2027-02-12",
       "description": "Rencontre littéraire annoncée. De 16 h 00 à 19 h 00. Créneau à réserver le jour même dès 10 h.\n\nLieu : Bulle en Stock, 4 rue du Marché Lanselles, 80000 Amiens\n\nHoraire annoncé : 16:00",
+      "end": "2027-02-12",
+      "id": "6d6135bf-ac8f-475c-8344-8fe979e65c1a",
       "registration": false,
-      "venue": "Bulle en Stock, 4 rue du Marché Lanselles, 80000 Amiens",
-      "time": "16:00"
+      "time": "16:00",
+      "title": "Rencontre Pascal Rabaté — L’enfance des ruines",
+      "town": "Amiens",
+      "type": "Autre",
+      "venue": "Bulle en Stock, 4 rue du Marché Lanselles, 80000 Amiens"
     },
     {
       "area": "Île-de-France",
@@ -6308,20 +6308,20 @@
       "venue": "Espace Pierre Lanson, 165 rue du Bourgneuf"
     },
     {
-      "id": "73c27ef8-765a-4400-a3cb-db7099b792dd",
-      "title": "Séance de dédicaces",
-      "type": "Dédicace",
       "area": "Île-de-France",
       "country": "FR",
-      "town": "Meaux",
       "date": "2027-02-13",
-      "end": "2027-02-13",
       "description": "Café culturel à Meaux, au pied de la cathédrale. \nJe ferais une séance de dédicaces de 15h à 19h . J'offrirais à chaque personne une sculpture sur ballons  (sans obligation d'achat).",
-      "registration": false,
+      "end": "2027-02-13",
+      "id": "73c27ef8-765a-4400-a3cb-db7099b792dd",
       "point": [
         48.9573,
         2.9035
-      ]
+      ],
+      "registration": false,
+      "title": "Séance de dédicaces",
+      "town": "Meaux",
+      "type": "Dédicace"
     },
     {
       "area": "Occitanie",
@@ -6384,18 +6384,18 @@
       "venue": "Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris"
     },
     {
-      "id": "725bbb28-748a-4ec1-9a7e-bd87d613742d",
-      "title": "Rencontre Amélie Nothomb — L’adolescence du perroquet",
-      "type": "Autre",
       "area": "Genève",
       "country": "CH",
-      "town": "Genève",
       "date": "2027-02-17",
-      "end": "2027-02-17",
       "description": "L’auteure présente son roman, autour du langage et de l’amour ; échange en français animé par Pascal Schouwey. 12h30–14h ; buffet dès 12h. Réservation : membres dès maintenant ; non-membres à partir du 4 janvier 2027, 8 h. Tarifs : 30 CHF membre, 45 CHF non-membre, 10 CHF étudiant. Dédicace non annoncée.\n\nLieu : Société de Lecture, 11 Grand’Rue, 1204 Genève\n\nHoraire annoncé : 12:30",
+      "end": "2027-02-17",
+      "id": "725bbb28-748a-4ec1-9a7e-bd87d613742d",
       "registration": false,
-      "venue": "Société de Lecture, 11 Grand’Rue, 1204 Genève",
-      "time": "12:30"
+      "time": "12:30",
+      "title": "Rencontre Amélie Nothomb — L’adolescence du perroquet",
+      "town": "Genève",
+      "type": "Autre",
+      "venue": "Société de Lecture, 11 Grand’Rue, 1204 Genève"
     },
     {
       "area": "Auvergne-Rhône-Alpes",
@@ -6649,18 +6649,18 @@
       "venue": "Foyer du Théâtre Vidy-Lausanne, avenue Émile-Henri Jaques-Dalcroze 5, 1007 Lausanne"
     },
     {
-      "id": "06df8e4b-7705-4bd8-a156-ad418530783b",
-      "title": "Dédicace Émilie Chani",
-      "type": "Dédicace",
       "area": "Île-de-France",
       "country": "FR",
-      "town": "Égly",
       "date": "2027-02-20",
-      "end": "2027-02-20",
       "description": "Séance de dédicaces de 10 h à 18 h. Livre et modalités d’accès non annoncés.\n\nLieu : Librairie Espace-Temps, 24 rue Molière, 91520 Égly\n\nHoraire annoncé : 10:00",
+      "end": "2027-02-20",
+      "id": "06df8e4b-7705-4bd8-a156-ad418530783b",
       "registration": false,
-      "venue": "Librairie Espace-Temps, 24 rue Molière, 91520 Égly",
-      "time": "10:00"
+      "time": "10:00",
+      "title": "Dédicace Émilie Chani",
+      "town": "Égly",
+      "type": "Dédicace",
+      "venue": "Librairie Espace-Temps, 24 rue Molière, 91520 Égly"
     },
     {
       "area": "Wallonie",
@@ -6820,18 +6820,18 @@
       "venue": "Librairie Nouvel Équipage, 104 rue Alexandre Dumas, 75020 Paris"
     },
     {
-      "id": "20f3cd7e-c39e-42fc-88f5-ceba79526be1",
-      "title": "Rencontre avec Camille de Peretti",
-      "type": "Autre",
       "area": "Normandie",
       "country": "FR",
-      "town": "Rouen",
       "date": "2027-02-23",
-      "end": "2027-02-23",
       "description": "Rencontre littéraire annoncée. De 18 h 00 à 19 h 00.\n\nLieu : L’Armitière, 66 rue Jeanne d’Arc 76000 Rouen\n\nHoraire annoncé : 18:00",
+      "end": "2027-02-23",
+      "id": "20f3cd7e-c39e-42fc-88f5-ceba79526be1",
       "registration": false,
-      "venue": "L’Armitière, 66 rue Jeanne d’Arc 76000 Rouen",
-      "time": "18:00"
+      "time": "18:00",
+      "title": "Rencontre avec Camille de Peretti",
+      "town": "Rouen",
+      "type": "Autre",
+      "venue": "L’Armitière, 66 rue Jeanne d’Arc 76000 Rouen"
     },
     {
       "area": "Île-de-France",
@@ -7040,18 +7040,18 @@
       "venue": "Médiathèque André Malraux, 1 place du 14 juillet, 34500 Béziers"
     },
     {
-      "id": "ab68cb91-128c-4b3f-a7de-f8960f20d943",
-      "title": "Bistrot littéraire et signatures — Aïko Solovkine et Alexis Alvarez",
-      "type": "Dédicace",
       "area": "Île-de-France",
       "country": "FR",
-      "town": "Paris",
       "date": "2027-02-26",
-      "end": "2027-02-26",
       "description": "Séance de dédicace annoncée. Début annoncé à 12 h 30. Bistrot littéraire suivi de signatures dans la librairie. Entrée libre dans la limite des places disponibles, réservation recommandée.\n\nLieu : Centre Wallonie-Bruxelles, théâtre, 46 rue Quincampoix, 75004 Paris ; signatures Librairie Wallonie-Bruxelles\n\nHoraire annoncé : 12:30",
+      "end": "2027-02-26",
+      "id": "ab68cb91-128c-4b3f-a7de-f8960f20d943",
       "registration": false,
-      "venue": "Centre Wallonie-Bruxelles, théâtre, 46 rue Quincampoix, 75004 Paris ; signatures Librairie Wallonie-Bruxelles",
-      "time": "12:30"
+      "time": "12:30",
+      "title": "Bistrot littéraire et signatures — Aïko Solovkine et Alexis Alvarez",
+      "town": "Paris",
+      "type": "Dédicace",
+      "venue": "Centre Wallonie-Bruxelles, théâtre, 46 rue Quincampoix, 75004 Paris ; signatures Librairie Wallonie-Bruxelles"
     },
     {
       "area": "Île-de-France",
@@ -7423,18 +7423,18 @@
       "venue": "Abbaye de Saint-Jacut-de-la-Mer, 3 rue de l’Abbaye, 22750 Saint-Jacut-de-la-Mer"
     },
     {
-      "id": "78956241-3250-4a5f-b389-d9147e9b8cc6",
-      "title": "Sortie de résidence d’écriture MAAD — Guy-Régis Junior et Aude-Laurence Biwer",
-      "type": "Autre",
       "area": "Luxembourg",
       "country": "LU",
-      "town": "Esch-sur-Alzette",
       "date": "2027-03-05",
-      "end": "2027-03-05",
       "description": "À 17 h, présentation publique de textes développés dans le cadre de la Maison des Auteurs et Autrices Dramatiques. Une sortie de résidence ouverte au public ; fin, tarif et réservation non annoncés.\n\nLieu : Ratelach, Kulturfabrik, 116 rue de Luxembourg, L-4221 Esch-sur-Alzette\n\nHoraire annoncé : 17:00",
+      "end": "2027-03-05",
+      "id": "78956241-3250-4a5f-b389-d9147e9b8cc6",
       "registration": false,
-      "venue": "Ratelach, Kulturfabrik, 116 rue de Luxembourg, L-4221 Esch-sur-Alzette",
-      "time": "17:00"
+      "time": "17:00",
+      "title": "Sortie de résidence d’écriture MAAD — Guy-Régis Junior et Aude-Laurence Biwer",
+      "town": "Esch-sur-Alzette",
+      "type": "Autre",
+      "venue": "Ratelach, Kulturfabrik, 116 rue de Luxembourg, L-4221 Esch-sur-Alzette"
     },
     {
       "area": "Bretagne",
@@ -7653,18 +7653,18 @@
       "type": "Salon"
     },
     {
-      "id": "25f23204-d971-4a34-b483-7fc78792c77b",
-      "title": "Rencontre Tanguy Viel — Sabotage",
-      "type": "Autre",
       "area": "Normandie",
       "country": "FR",
-      "town": "Le Havre",
       "date": "2027-03-11",
-      "end": "2027-03-11",
       "description": "Rencontre littéraire annoncée. De 18 h 00 à 19 h 00. Présentation du roman, entrée gratuite selon le programme.\n\nLieu : La Galerne, 148 rue Victor Hugo, 76600 Le Havre\n\nHoraire annoncé : 18:00",
+      "end": "2027-03-11",
+      "id": "25f23204-d971-4a34-b483-7fc78792c77b",
       "registration": false,
-      "venue": "La Galerne, 148 rue Victor Hugo, 76600 Le Havre",
-      "time": "18:00"
+      "time": "18:00",
+      "title": "Rencontre Tanguy Viel — Sabotage",
+      "town": "Le Havre",
+      "type": "Autre",
+      "venue": "La Galerne, 148 rue Victor Hugo, 76600 Le Havre"
     },
     {
       "area": "Île-de-France",
@@ -8123,18 +8123,18 @@
       "venue": "Tour & Taxis, halls 1 et 2, halls bis et Gare Maritime, Bruxelles ; accès rue Picard et avenue du Port."
     },
     {
-      "id": "826ba1b2-6641-4cb8-ae00-7d36117e562a",
-      "title": "Sortie de résidence d’écriture MAAD — Gloria Bonheur et Paul Mathieu",
-      "type": "Autre",
       "area": "Luxembourg",
       "country": "LU",
-      "town": "Esch-sur-Alzette",
       "date": "2027-03-19",
-      "end": "2027-03-19",
       "description": "À 17 h, présentation publique de textes développés dans le cadre de la Maison des Auteurs et Autrices Dramatiques. Une sortie de résidence ouverte au public ; fin, tarif et réservation non annoncés.\n\nLieu : Ratelach, Kulturfabrik, 116 rue de Luxembourg, L-4221 Esch-sur-Alzette\n\nHoraire annoncé : 17:00",
+      "end": "2027-03-19",
+      "id": "826ba1b2-6641-4cb8-ae00-7d36117e562a",
       "registration": false,
-      "venue": "Ratelach, Kulturfabrik, 116 rue de Luxembourg, L-4221 Esch-sur-Alzette",
-      "time": "17:00"
+      "time": "17:00",
+      "title": "Sortie de résidence d’écriture MAAD — Gloria Bonheur et Paul Mathieu",
+      "town": "Esch-sur-Alzette",
+      "type": "Autre",
+      "venue": "Ratelach, Kulturfabrik, 116 rue de Luxembourg, L-4221 Esch-sur-Alzette"
     },
     {
       "area": "Auvergne-Rhône-Alpes",
@@ -8311,18 +8311,18 @@
       "venue": "Espace Fernand Léger, 15 chemin des Regains, 78460 Chevreuse"
     },
     {
-      "id": "63eeae20-f78d-4810-b36a-7135caa4e2be",
-      "title": "Salon du livre Pile à lire",
-      "type": "Salon",
       "area": "Normandie",
       "country": "FR",
-      "town": "Rouen",
       "date": "2027-03-20",
-      "end": "2027-03-21",
       "description": "Deuxième édition du salon Pile à lire, à la Halle aux Toiles, place de la Haute-Vieille-Tour, 76000 Rouen. Rencontres avec des auteurs et des acteurs du livre, dédicaces, animations et buvette. Entrée libre. Samedi 20 mars : 10 h–18 h ; dimanche 21 mars : 10 h–17 h, selon le site de l’organisateur. Accès PMR. Les préinscriptions exposants sont closes ; une liste d’attente reste proposée sur la page Inscriptions du salon, sans garantie de place.\n\nLieu : Halle aux Toiles\n\nHoraire annoncé : 10:00",
+      "end": "2027-03-21",
+      "id": "63eeae20-f78d-4810-b36a-7135caa4e2be",
       "registration": false,
-      "venue": "Halle aux Toiles",
-      "time": "10:00"
+      "time": "10:00",
+      "title": "Salon du livre Pile à lire",
+      "town": "Rouen",
+      "type": "Salon",
+      "venue": "Halle aux Toiles"
     },
     {
       "area": "Auvergne-Rhône-Alpes",
@@ -9212,18 +9212,18 @@
       "venue": "Hôtel de Ville, place du Général de Gaulle, 13420 Gémenos (lieu annoncé)"
     },
     {
-      "id": "08f9c0ec-6913-48c7-951a-6fa79b29a318",
-      "title": "Dédicace Max contre-attaque — Mémoires d’une personne en relation exclusive avec le placard",
-      "type": "Dédicace",
       "area": "Hauts-de-France",
       "country": "FR",
-      "town": "Lille",
       "date": "2027-04-10",
-      "end": "2027-04-10",
       "description": "Séance de dédicace annoncée. De 13 h 00 à 16 h 00. Entrée libre.\n\nLieu : Librairie CROÂfunding, 90 rue Pierre Mauroy, 59000 Lille\n\nHoraire annoncé : 13:00",
+      "end": "2027-04-10",
+      "id": "08f9c0ec-6913-48c7-951a-6fa79b29a318",
       "registration": false,
-      "venue": "Librairie CROÂfunding, 90 rue Pierre Mauroy, 59000 Lille",
-      "time": "13:00"
+      "time": "13:00",
+      "title": "Dédicace Max contre-attaque — Mémoires d’une personne en relation exclusive avec le placard",
+      "town": "Lille",
+      "type": "Dédicace",
+      "venue": "Librairie CROÂfunding, 90 rue Pierre Mauroy, 59000 Lille"
     },
     {
       "area": "Auvergne-Rhône-Alpes",
@@ -9297,18 +9297,18 @@
       "venue": "Salle des fêtes, 28 avenue du Général de Gaulle, Les Andelys"
     },
     {
-      "id": "27ca32b5-5a8c-48da-bab8-91f25bd81d07",
-      "title": "Rencontre Gaëlle Josse — Tout est désordre, sauf ton nom",
-      "type": "Autre",
       "area": "Normandie",
       "country": "FR",
-      "town": "Le Havre",
       "date": "2027-04-13",
-      "end": "2027-04-13",
       "description": "Rencontre littéraire annoncée. De 18 h 00 à 19 h 00. Présentation du roman, entrée gratuite selon le programme.\n\nLieu : La Galerne, 148 rue Victor Hugo, 76600 Le Havre\n\nHoraire annoncé : 18:00",
+      "end": "2027-04-13",
+      "id": "27ca32b5-5a8c-48da-bab8-91f25bd81d07",
       "registration": false,
-      "venue": "La Galerne, 148 rue Victor Hugo, 76600 Le Havre",
-      "time": "18:00"
+      "time": "18:00",
+      "title": "Rencontre Gaëlle Josse — Tout est désordre, sauf ton nom",
+      "town": "Le Havre",
+      "type": "Autre",
+      "venue": "La Galerne, 148 rue Victor Hugo, 76600 Le Havre"
     },
     {
       "area": "Pays de la Loire",
@@ -9520,18 +9520,18 @@
       "venue": "Salle Émilien Ventre, boulevard de la Cairanne, Rousset"
     },
     {
-      "id": "7fe81c77-5de5-44b9-9cb8-ca57ac9f9734",
-      "title": "Dédicace Nina Cataldo (Nina Story) — Fabio",
-      "type": "Dédicace",
       "area": "Genève",
       "country": "CH",
-      "town": "Vernier",
       "date": "2027-05-08",
-      "end": "2027-05-08",
       "description": "Séance de signature de 14 h à 17 h autour de Fabio, sur inscription et dans la limite des places disponibles. Lien d’inscription annoncé à venir ; tarif non précisé.\n\nLieu : Fnac Genève-Balexert, avenue Louis-Casaï 27, 1214 Vernier (adresse postale 1211 Genève)\n\nHoraire annoncé : 14:00",
+      "end": "2027-05-08",
+      "id": "7fe81c77-5de5-44b9-9cb8-ca57ac9f9734",
       "registration": false,
-      "venue": "Fnac Genève-Balexert, avenue Louis-Casaï 27, 1214 Vernier (adresse postale 1211 Genève)",
-      "time": "14:00"
+      "time": "14:00",
+      "title": "Dédicace Nina Cataldo (Nina Story) — Fabio",
+      "town": "Vernier",
+      "type": "Dédicace",
+      "venue": "Fnac Genève-Balexert, avenue Louis-Casaï 27, 1214 Vernier (adresse postale 1211 Genève)"
     },
     {
       "area": "Hauts-de-France",
@@ -10193,21 +10193,21 @@
       "venue": "Salle des fêtes, salle polyvalente de la mairie, Saint-Beauzire (Puy-de-Dôme)"
     },
     {
-      "id": "1c2268ba-6897-40a8-96d6-c3cc5387a094",
-      "title": "Salon du livre de Bénodet",
-      "type": "Salon",
       "area": "Bretagne",
       "country": "FR",
-      "town": "Bénodet",
       "date": "2027-05-30",
-      "end": "2027-05-30",
       "description": "Salon du livre organisé par l’association littéraire À Demi-Mots.\n\nDimanche 30 mai 2027, de 10 h 30 à 19 h.\nSalle L’Albatros, 31 route de Poulpry, 29950 Bénodet.\nEntrée libre.\n\nPréinscriptions : contacter l’association À Demi-Mots à ademimots.asso29@gmail.com. Droit de table : 15 € après validation de la participation. Priorité aux autrices et auteurs autoédités. Genres de fiction : roman, romance, polar, thriller, BD, jeunesse, fantastique ; biographies et autobiographies exclues. Artistes liés à l’écriture avec démonstration sur place. Il reste peu de places. Candidatures jusqu’à fin mars 2027, sous réserve d’une clôture anticipée par l’organisatrice selon le nombre de candidatures. Places sous réserve de confirmation.\n\nInformations et liste des participants à compléter lors des prochaines annonces.",
-      "registration": true,
-      "registrationEnd": "2027-03-31",
+      "end": "2027-05-30",
+      "id": "1c2268ba-6897-40a8-96d6-c3cc5387a094",
       "point": [
         47.8762,
         -4.0743
-      ]
+      ],
+      "registration": true,
+      "registrationEnd": "2027-03-31",
+      "title": "Salon du livre de Bénodet",
+      "town": "Bénodet",
+      "type": "Salon"
     },
     {
       "area": "Pays de la Loire",
@@ -11155,7 +11155,7 @@
     }
   ],
   "excluded": 0,
-  "from": "2027-01-01",
+  "from": "2027-01-02",
   "schema": "dedi27.live/1",
-  "today": "2027-01-01"
+  "today": "2027-01-02"
 }
