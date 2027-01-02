@@ -101,6 +101,14 @@ class DeliveryTests(unittest.TestCase):
                          'evenement','docs/territoires/catalogue-public.json',
                          'docs/territoires/event-canonical-map.json','sitemap-evenements.xml',
                          'event-canonical.js')
+            # Restore the historical URL exception map consistently with the
+            # historical Event tree; this map did not exist in that snapshot.
+            historical_map='docs/territoires/event-canonical-historical.json'
+            listed=temporal.run(root,'git','ls-tree',historical,'--',historical_map).strip()
+            if listed:
+                temporal.run(root,'git','restore','--source='+historical,'--worktree','--',historical_map)
+            elif (root/historical_map).exists():
+                (root/historical_map).unlink()
             snapshot,mapping=temporal.corpus(root)
             self.assertIn(event_id,{e['id'] for e in snapshot['events']})
             self.assertEqual(mapping[event_id],target)

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "events": {
+    "a282deec-b5c4-4098-a125-021e83ca1f88": {
+      "status": "EventCancelled",
+      "title": "Annulé : Salon du livre de Sigean",
+      "date_start": "2027-02-20",
+      "date_end": "2027-02-20",
+      "city": "Sigean",
+      "canonical": "evenement/annule-salon-du-livre-de-sigean-sigean-a282deec-b5c4-4098-a125-021e83ca1f88.html",
+      "description_evidence": [
+        "n’aura pas lieu",
+        "Voyages et Loisirs pour Tous",
+        "communiqué de l’équipe organisatrice relayé par OpaleBD"
+      ],
+      "source": "https://opalebd.com/festivals/details/3365"
+    }
+  }
+}

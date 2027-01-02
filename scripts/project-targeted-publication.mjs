@@ -431,7 +431,7 @@ export function assertNewFranceArchives(oldPages, freshPages, before, after, pub
       const canonicals = [...html.matchAll(/<link rel="canonical" href="([^"]+)"/g)].map(match => match[1]);
       const pagination = field(html, /<nav aria-label="Pagination des archives">([\s\S]*?)<\/nav>/);
       const links = [...pagination.matchAll(/href="([^"]+)"/g)].map(match => match[1]);
-      const expectedLinks = [...(number > 1 ? [archiveFile(number - 1)] : []), france,
+      const expectedLinks = [...(number > 1 ? [archiveFile(number - 1)] : []), '/evenements-litteraires-france',
         ...(number < count ? [archiveFile(number + 1)] : [])];
       if (JSON.stringify(canonicals) !== JSON.stringify([canonical])
           || field(html, /data-archive-page="(\d+)"/) !== String(number)

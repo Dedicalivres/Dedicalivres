@@ -54,7 +54,7 @@ function evidence(){
 }
 function baseline(commit){
   const paths=['dedi27',...homes,catalog,canonical,sourceHashes,'docs/territoires/event-canonical-historical.json',
-    'scripts/event-publisher/legacy-enriched-events.json','auteurs'];
+    'scripts/event-publisher/legacy-enriched-events.json','scripts/event-publisher/verified-event-status.json','auteurs'];
   const files=git('ls-tree','-rz',commit,'--',...paths).split('\0').filter(Boolean).map(line=>{
     const m=line.match(/^100644 blob [a-f0-9]{40}\t([^\t\n]+)$/);
     check(m,'mode Git inattendu');

@@ -415,10 +415,37 @@ def published_organizer(event_id, event=None):
     except (OSError, ValueError, TypeError, AttributeError) as exc:
         raise GenerationSeoError(f'organisateur publié non préservable : {event_id}: {exc}') from exc
 
+def verified_event_status(ev, url):
+    """Preserve explicit, reviewed status proof; never infer cancellation from registration."""
+    root = Path(__file__).resolve().parents[2]
+    proof_path = root / 'scripts/event-publisher/verified-event-status.json'
+    if not proof_path.is_file():
+        return 'EventScheduled'
+    data = json.loads(proof_path.read_text(encoding='utf-8'))
+    if data.get('version') != 1 or not isinstance(data.get('events'), dict):
+        raise GenerationSeoError('manifeste statut événement invalide')
+    proof = data['events'].get(str(ev['id']))
+    if proof is None:
+        return 'EventScheduled'
+    if (proof.get('status') != 'EventCancelled'
+            or url != 'https://dedicalivres.fr/' + proof['canonical']
+            or ev['titre'] != proof['title']
+            or not ev['titre'].startswith('Annulé :')
+            or ev['ville'] != proof['city']
+            or iso_date(ev['date_debut']) != proof['date_start']
+            or (iso_date(ev['date_fin']) or iso_date(ev['date_debut'])) != proof['date_end']
+            or not proof.get('description_evidence')
+            or not all(isinstance(text, str) and text in ev['description'] for text in proof['description_evidence'])
+            or not isinstance(proof.get('source'), str)
+            or not proof['source'].startswith('https://')):
+        raise GenerationSeoError('preuve statut différente de la source : ' + str(ev['id']))
+    return proof['status']
+
+
 def jsonld_event(ev, url):
     debut = iso_date(ev['date_debut'])
     fin = iso_date(ev['date_fin']) or debut
-    data = {'@context': 'https://schema.org', '@type': 'Event', 'name': ev['titre'], 'eventStatus': 'https://schema.org/EventScheduled', 'eventAttendanceMode': 'https://schema.org/OfflineEventAttendanceMode', 'url': url}
+    data = {'@context': 'https://schema.org', '@type': 'Event', 'name': ev['titre'], 'eventStatus': 'https://schema.org/' + verified_event_status(ev, url), 'eventAttendanceMode': 'https://schema.org/OfflineEventAttendanceMode', 'url': url}
     if debut:
         data['startDate'] = debut
     if fin:

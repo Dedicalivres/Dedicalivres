@@ -34,7 +34,31 @@ export async function supplement(proof,readOne) {
   return {isolation:hash(proof),rows};
 }
 
-function project(row,old) {
+export function statusManifest(doc={version:1,events:{}}) {
+  check(doc?.version===1&&doc.events&&typeof doc.events==='object'&&!Array.isArray(doc.events),'manifeste statut invalide');
+  return doc.events;
+}
+export function applyVerifiedStatus(event,old,proofs,canonical) {
+  const p=proofs[event.id];
+  if(p!==undefined){
+    check(p&&p.status==='EventCancelled'&&p.title===event.title&&event.title.startsWith('Annulé :')&&
+      p.city===event.town&&p.date_start===event.date&&p.date_end===event.end&&p.canonical===canonical&&
+      /^evenement\/[a-z0-9-]+\.html$/.test(canonical)&&Array.isArray(p.description_evidence)&&p.description_evidence.length>0&&
+      p.description_evidence.every(t=>typeof t==='string'&&t.length>0&&(event.description||'').includes(t))&&
+      typeof p.source==='string'&&p.source.startsWith('https://'),'preuve statut à requalifier '+event.id);
+    event.eventStatus='cancelled';
+  } else if(old&&Object.hasOwn(old,'eventStatus')){
+    check(['scheduled','rescheduled','postponed'].includes(old.eventStatus)&&
+      ['title','town','date','end','description'].every(k=>old[k]===event[k]),'statut à requalifier '+event.id);
+    event.eventStatus=old.eventStatus;
+  }
+  if(['cancelled','postponed'].includes(event.eventStatus)){
+    event.registration=false;delete event.registrationOpen;delete event.registrationEnd;
+  }
+  return event;
+}
+
+export function project(row,old,proofs={},canonical) {
   const {id,title,type,city,region,country_code:country,start_date:date,description,lat,lng}=row;
   const end=row.end_date??date;
   check(validDate(date)&&validDate(end)&&end>=date&&[title,type,country,city].every(s=>typeof s==='string'&&s.trim())
@@ -52,6 +76,7 @@ function project(row,old) {
     check(Number.isFinite(lat)&&Number.isFinite(lng)&&Math.abs(lat)<=90&&Math.abs(lng)<=180&&(lat||lng),'coordonnées invalides');
     event.point=[lat,lng];
   }
+  applyVerifiedStatus(event,old,proofs,canonical);
   if(old){
     check(!old.description||description,'description perdue');
     check(!old.point||event.point,'position perdue');
@@ -78,6 +103,7 @@ export function plan({base,snapshot,mapping,proof,details,pages,day}) {
   check(allowed.size===rows.length&&rows.every(j=>['edit','validation'].includes(j.reason)),'lot hors périmètre');
   const before=read('docs/territoires/catalogue-public.json');
   const previous=read('docs/territoires/event-canonical-map.json');
+  const statusProofs=statusManifest(base.has('scripts/event-publisher/verified-event-status.json')?read('scripts/event-publisher/verified-event-status.json'):undefined);
   const historical=read('docs/territoires/event-canonical-historical.json');
   const legacy=new Set(Object.keys(read('scripts/event-publisher/legacy-enriched-events.json').events));
   const {after}=assertCatalog(before,snapshot,allowed);
@@ -107,7 +133,7 @@ export function plan({base,snapshot,mapping,proof,details,pages,day}) {
     const r=selected[0];
     check([...fields,...extra].every(k=>Object.hasOwn(r,k)),'complément incomplet');
     check(r.validated===true&&r.rejected===false&&same(pick(r,fields),source[0])&&same(pick(r,PUBLIC_EVENT_FIELDS.split(',')),after.get(id)),'source et snapshot divergent');
-    const e=project(r,events.get(id)), verified=registry.verifiedEvents[id];
+    const e=project(r,events.get(id),statusProofs,mapping[id]), verified=registry.verifiedEvents[id];
     if(verified)check(e.end>=day&&['country','area','town','date','venue','description'].every(k=>(e[k]??'')===(verified[k]??''))&&(!e.point||same(e.point,verified.point)),'position vérifiée à requalifier');
     check(verified||registry.localities[JSON.stringify([e.country,e.area,e.town])],'localité sans preuve communale ni lieu vérifié exact, point brut insuffisant');
     events.set(id,e);
@@ -182,7 +208,7 @@ export function verify(input,actual){
 // Bind every consumed baseline byte to the commit validated by readIsolation.
 export function assertBase(base,commit){
   const paths=['index.html','docs/territoires/catalogue-public.json','docs/territoires/event-canonical-map.json',
-    'docs/territoires/event-canonical-historical.json','scripts/event-publisher/legacy-enriched-events.json',
+    'docs/territoires/event-canonical-historical.json','scripts/event-publisher/legacy-enriched-events.json','scripts/event-publisher/verified-event-status.json',
     'dedi27/donnees',geo,full,index,address,'auteurs'];
   const records=execFileSync('git',['ls-tree','-r','-z',commit,'--',...paths],{encoding:'utf8'}).split('\0').filter(Boolean);
   const seen=new Set();

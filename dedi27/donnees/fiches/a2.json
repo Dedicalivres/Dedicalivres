@@ -52,6 +52,7 @@
       "date": "2027-02-20",
       "description": "Le Salon du livre de Sigean annoncé pour le samedi 20 février 2027 n’aura pas lieu. L’association organisatrice Voyages et Loisirs pour Tous a annoncé l’arrêt du Salon du Livre en Fête après douze éditions. La date reste affichée pour identifier l’annonce initiale. Source : communiqué de l’équipe organisatrice relayé par OpaleBD.",
       "end": "2027-02-20",
+      "eventStatus": "cancelled",
       "id": "a282deec-b5c4-4098-a125-021e83ca1f88",
       "point": [
         43.0344,

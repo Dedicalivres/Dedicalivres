@@ -55,6 +55,28 @@ class TemporalTests(unittest.TestCase):
                     self.assertEqual(report['deleted'], [])
                     self.assertFalse(report['publication'])
 
+    def test_cancelled_event_with_trimmed_public_snapshot_requires_matching_canonical(self):
+        spec = importlib.util.spec_from_file_location('rotation_status', ROOT/'scripts/refresh-dedi27-temporal.py')
+        rotation = importlib.util.module_from_spec(spec); spec.loader.exec_module(rotation)
+        status = ROOT/'scripts/event-publisher/verified-event-status.json'
+        proofs = json.loads(status.read_text())['events']
+        iid, proof = next(iter(proofs.items()))
+        canonical = proof['canonical']
+        row = next(e for e in json.loads((ROOT/'docs/territoires/catalogue-public.json').read_text())['events'] if e['id']==iid)
+        event = json.loads((ROOT/'dedi27/donnees/fiches'/f'{iid[:2]}.json').read_text())['events'][iid]
+        self.assertNotIn('description', row)
+        self.assertEqual(rotation.verified_description(ROOT,row,event,canonical,proof),event['description'])
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp); path=root/canonical; path.parent.mkdir()
+            orig=(ROOT/canonical).read_text()
+            path.write_text(orig)
+            self.assertEqual(rotation.verified_description(root,row,event,canonical,proof),event['description'])
+            for damaged in (orig.replace('EventCancelled','EventScheduled'),orig.replace(proof['description_evidence'][0],'texte différent'),orig.replace('https://dedicalivres.fr/'+canonical,'https://dedicalivres.fr/other.html')):
+                path.write_text(damaged)
+                with self.assertRaises(ValueError): rotation.verified_description(root,row,event,canonical,proof)
+            path.unlink()
+            with self.assertRaises(ValueError): rotation.verified_description(root,row,event,canonical,proof)
+
     def test_past_projection_remains_forbidden(self):
         with tempfile.TemporaryDirectory() as temp:
             with self.assertRaisesRegex(ValueError, 'retour temporel interdit'):

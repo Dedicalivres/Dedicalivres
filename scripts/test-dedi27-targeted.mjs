@@ -10,7 +10,7 @@ import {hash} from './targeted-source-isolation.mjs';
 const catalog='docs/territoires/catalogue-public.json', canonical='docs/territoires/event-canonical-map.json';
 const geo='dedi27/cartographie/localities.json', live='dedi27/catalogue-public.json';
 const paths=['index.html',catalog,canonical,'docs/territoires/event-canonical-historical.json',
-  'scripts/event-publisher/legacy-enriched-events.json','dedi27/donnees',geo,live,
+  'scripts/event-publisher/legacy-enriched-events.json','scripts/event-publisher/verified-event-status.json','dedi27/donnees',geo,live,
   'dedi27/catalogue-index.json','dedi27/adresses-publiques.json','auteurs/*/index.html'];
 const git=(...args)=>execFileSync('git',args,{encoding:'utf8'});
 assert.equal(git('status','--porcelain','--',...paths),'','Données de départ modifiées');
@@ -23,7 +23,8 @@ assertBase(base,'HEAD');
 const tampered=new Map(base);tampered.set(geo,Buffer.from('{}'));
 assert.throws(()=>assertBase(tampered,'HEAD'),/base altérée/);
 const original=shards(base);
-assert.equal(original.size,1541);
+assert.equal(original.size,Object.keys(json(base,canonical)).length);
+assert.deepEqual([...original.keys()].sort(),Object.keys(json(base,canonical)).sort());
 const day=json(base,live).today;
 const stamp=(delta)=>new Date(Date.parse(json(base,live).asOf)+delta*1000).toISOString();
 const relativeDay=(delta)=>new Date(Date.parse(day+'T00:00:00Z')+delta*86400000).toISOString().slice(0,10);
@@ -69,7 +70,7 @@ function run(input){
   next.set(catalog,Buffer.from(JSON.stringify(input.snapshot)));
   next.set(canonical,Buffer.from(JSON.stringify(input.mapping)));
   const result=shards(next);
-  assert.equal(result.size,1542);
+  assert.equal(result.size,original.size+1);
   for(const [key,e] of original)assert.deepEqual(result.get(key),e);
   assert.equal(result.get(id).title,input.snapshot.events.at(-1).title);
   assert.equal(result.get(id).time,'16:00');
@@ -78,9 +79,9 @@ function run(input){
   assert.equal(json(next,'dedi27/adresses-publiques.json').events[id],'/'+map[id]);
   const archived=[...next.keys()].filter(p=>p.startsWith('dedi27/donnees/archives/')).flatMap(p=>json(next,p).events);
   const all=[...json(next,live).events,...archived];
-  assert.equal(all.length,1542);
+  assert.equal(all.length,original.size+1);
   assert.deepEqual(new Map(all.map(e=>[e.id,e])),result);
-  console.log(input.proof.selected[0].reason,all.length,'dont 1541 objets identiques',Object.keys(manifest));
+  console.log(input.proof.selected[0].reason,all.length,`dont ${original.size} objets identiques`,Object.keys(manifest));
   return {next,changes};
 }
 const add=await fixture(base,'validation',row,stamp(1));
@@ -149,7 +150,7 @@ if(process.argv.includes('--isolation')||process.argv.includes('--cli')){
       exercise(add,sealed,changes);
       const target='cfb9e58d-3d7e-470b-83f8-9d57868650df';
       const snapshot=json(base,catalog),existing=original.get(target);
-      snapshot.capturedAt='2026-12-29T13:00:00Z';
+      snapshot.capturedAt=stamp(2);
       const event=snapshot.events.find(e=>e.id===target);
       event.title='Correction FICTIVE hors ligne';
       const row={...event,description:existing.description,image_url:null};
@@ -164,6 +165,6 @@ if(process.argv.includes('--isolation')||process.argv.includes('--cli')){
       for(const [key,value] of original)if(key!==target)assert.deepEqual(edited.get(key),value);
       exercise(input,proof,projected);
     }
-    console.log('PASS readIsolation sur HEAD, 1541 tiers différés, un seul ID relu');
+    console.log(`PASS readIsolation sur HEAD, ${original.size} tiers différés, un seul ID relu`);
   }finally{fs.rmSync(tmp,{recursive:true,force:true});}
 }

@@ -7,6 +7,8 @@ export function projectCatalogue(doc){
  const ids=new Set();
  const events=doc.events.map(row=>{
   assert(typeof row.id==='string'&&!ids.has(row.id));ids.add(row.id);
+  assert(row.eventStatus===undefined||['scheduled','cancelled','rescheduled','postponed'].includes(row.eventStatus),'statut invalide');
+  if(['cancelled','postponed'].includes(row.eventStatus))assert(row.registration===false&&!Object.hasOwn(row,'registrationOpen')&&!Object.hasOwn(row,'registrationEnd'),'inscription incohérente');
   const {description,practical,...summary}=row;
   return summary;
  });

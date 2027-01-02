@@ -5,10 +5,38 @@ import argparse, datetime as dt, json, pathlib, re, subprocess
 from collections import defaultdict
 def read(p): return json.loads(p.read_text())
 def encode(v): return (json.dumps(v,ensure_ascii=False,sort_keys=True,indent=2)+'\n').encode()
+def verified_description(root,row,event,canonical,proof):
+    # The territorial snapshot deliberately omits description. Rotation is not a
+    # publication: only an already published, exact canonical event can qualify.
+    if 'description' in row:
+        return row.get('description') or ''
+    if not isinstance(canonical,str) or not re.fullmatch(r'evenement/[a-z0-9-]+\.html',canonical):
+        raise ValueError('canonical statut invalide')
+    path=root/canonical
+    if not path.is_file() or path.is_symlink() or path.resolve().parent!=(root/'evenement').resolve():
+        raise ValueError('fiche statut absente')
+    blocks=re.findall(r'<script\s+type=["\']application/ld\+json["\']\s*>(.*?)</script>',path.read_text(encoding='utf-8'),re.S)
+    docs=[json.loads(b) for b in blocks]
+    candidates=[d for d in docs if isinstance(d,dict) and d.get('@type')=='Event']
+    if len(candidates)!=1:
+        raise ValueError('JSON-LD statut non unique')
+    published=candidates[0]
+    if not (published.get('eventStatus')=='https://schema.org/EventCancelled'
+            and published.get('url')=='https://dedicalivres.fr/'+canonical
+            and published.get('name')==event['title']
+            and published.get('startDate')==event['date'] and published.get('endDate')==event['end']
+            and published.get('description')==event.get('description')
+            and published.get('location',{}).get('address',{}).get('addressLocality')==event['town']):
+        raise ValueError('fiche statut divergente : '+event['id'])
+    return published['description']
 def load(root):
     d=root/'dedi27'
     snap=read(root/'docs/territoires/catalogue-public.json')
     mapping=read(root/'docs/territoires/event-canonical-map.json')
+    status_path=root/'scripts/event-publisher/verified-event-status.json'
+    status_doc=read(status_path) if status_path.is_file() else {'version':1,'events':{}}
+    if status_doc.get('version')!=1 or not isinstance(status_doc.get('events'),dict):raise ValueError('manifeste statut invalide')
+    proofs=status_doc['events']
     source={e['id']:e for e in snap['events']}
     if len(source)!=len(snap['events']) or set(source)!=set(mapping): raise ValueError('snapshot public incomplet')
     shards={}
@@ -22,6 +50,19 @@ def load(root):
         expected=(r['title'],r['type'],r['country_code'],r['region'] or '',r['city'] or '',r['start_date'],r['end_date'] or r['start_date'])
         if tuple(e[k] for k in ('title','type','country','area','town','date','end'))!=expected:
             raise ValueError('divergence métier : '+i)
+        status=e.get('eventStatus','scheduled')
+        if status not in ('scheduled','cancelled','rescheduled','postponed') or (status in ('cancelled','postponed') and (e.get('registration') is not False or 'registrationOpen' in e or 'registrationEnd' in e)):
+            raise ValueError('état de rencontre invalide : '+i)
+        p=proofs.get(i)
+        if p is not None:
+            if not (status=='cancelled' and p.get('status')=='EventCancelled' and p.get('title')==e['title'] and e['title'].startswith('Annulé :')
+                    and p.get('city')==e['town'] and p.get('date_start')==e['date'] and p.get('date_end')==e['end'] and p.get('canonical')==mapping[i]
+                    and isinstance(p.get('description_evidence'),list) and p['description_evidence']
+                    and all(isinstance(t,str) and t and t in verified_description(root,r,e,mapping[i],p) and t in e.get('description','') for t in p['description_evidence'])
+                    and isinstance(p.get('source'),str) and p['source'].startswith('https://')):
+                raise ValueError('preuve statut divergente : '+i)
+        elif status=='cancelled':
+            raise ValueError('annulation sans preuve : '+i)
     return d,snap,mapping,shards
 def plan(root,day):
     d,snapshot,mapping,all_events=load(root)

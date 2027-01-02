@@ -76,6 +76,10 @@ stop('ordre des événements', value => edit(value, archiveFile(11), html => {
 stop('compteur de pages', value => edit(value, archiveFile(11), html => html.replace('Page 11 sur 11.', 'Page 11 sur 12.')), /pagination/);
 stop('lien suivant incorrect', value => edit(value, archiveFile(10), html =>
   html.replace('href="'+archiveFile(11)+'"', 'href="'+archiveFile(12)+'"')), /pagination/);
+stop('retour France via ancien alias', value => edit(value, archiveFile(11), html =>
+  html.replace(/<nav aria-label="Pagination des archives">[\s\S]*?<\/nav>/, nav => nav.replace('href="/evenements-litteraires-france"', 'href="evenements-litteraires-france.html"'))), /pagination/);
+stop('retour France externe', value => edit(value, archiveFile(11), html =>
+  html.replace(/<nav aria-label="Pagination des archives">[\s\S]*?<\/nav>/, nav => nav.replace('href="/evenements-litteraires-france"', 'href="https://example.invalid/evenements-litteraires-france"'))), /pagination/);
 stop('canonical archive erroné', value => edit(value, archiveFile(11), html =>
   html.replace(`https://dedicalivres.fr/${archiveFile(11)}`, `https://dedicalivres.fr/${archiveFile(12)}`)), /canonical/);
 stop('doublon dans une archive', value => edit(value, archiveFile(11), html => html.replace('</ul>', html.match(item)[0]+'</ul>')), /dupliqué/);

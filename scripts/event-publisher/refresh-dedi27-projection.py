@@ -24,7 +24,35 @@ def public_rows():
             seen.add(r['id']);out.append(r)
         cursor=rows[-1]['id']
     raise RuntimeError('pagination incomplete')
-def project(r,old,day):
+def status_manifest(root):
+    p=root/'scripts/event-publisher/verified-event-status.json'
+    if not p.is_file():return {}
+    d=read(p)
+    if d.get('version')!=1 or not isinstance(d.get('events'),dict):raise ValueError('manifeste statut invalide')
+    return d['events']
+def apply_verified_status(x,old,proofs,canonical):
+    i=x['id']
+    if i in proofs:
+        p=proofs[i]
+        if not (isinstance(p,dict) and p.get('status')=='EventCancelled' and p.get('title')==x['title']
+            and x['title'].startswith('Annulé :') and p.get('city')==x['town']
+            and p.get('date_start')==x['date'] and p.get('date_end')==x['end']
+            and p.get('canonical')==canonical and isinstance(canonical,str) and re.fullmatch(r'evenement/[a-z0-9-]+\.html',canonical)
+            and isinstance(p.get('description_evidence'),list) and p['description_evidence']
+            and all(isinstance(t,str) and t and t in x.get('description','') for t in p['description_evidence'])
+            and isinstance(p.get('source'),str) and p['source'].startswith('https://')):
+            raise ValueError('preuve statut à requalifier '+i)
+        x['eventStatus']='cancelled'
+    elif 'eventStatus' in old:
+        if old['eventStatus'] not in ('scheduled','rescheduled','postponed') or not all(old.get(k)==x.get(k) for k in ('title','town','date','end','description')):
+            raise ValueError('statut à requalifier '+i)
+        x['eventStatus']=old['eventStatus']
+    if x.get('eventStatus') in ('cancelled','postponed'):
+        x['registration']=False
+        x.pop('registrationOpen',None);x.pop('registrationEnd',None)
+    return x
+
+def project(r,old,day,proofs=None,canonical=None):
     i=r['id']
     x={'id':i,'title':r['title'],'type':r['type'],'area':r['region'] or '','country':r['country_code'],'town':r['city'] or '','date':r['start_date'],'end':r['end_date'] or r['start_date'],'registration':r['registration_enabled'] is True and r['registration_force_status'] not in ('annule','cloture','complet','closed','cancelled')}
     if r['description']:x['description']=r['description']
@@ -41,19 +69,20 @@ def project(r,old,day):
         if not x.get('venue') and len(places)==1:x['venue']=places[0]
         times=list(dict.fromkeys(re.findall(r'(?im)^Horaire annoncé\s*:\s*([0-2]\d:[0-5]\d)\s*$',d)))
         if not x.get('time') and len(times)==1 and int(times[0][:2])<24:x['time']=times[0]
-    return x
+    return apply_verified_status(x,old,proofs or {},canonical)
 def fingerprint(rows):return hashlib.sha256(json.dumps(rows,ensure_ascii=False,sort_keys=True,separators=(",",":")).encode()).hexdigest()
 def main():
     day=dt.datetime.now(ZoneInfo('Europe/Paris')).date().isoformat()
     raw=public_rows();snapshot=read(ROOT/'docs/territoires/catalogue-public.json')
     mapping=read(ROOT/'docs/territoires/event-canonical-map.json')
+    status_proofs=status_manifest(ROOT)
     by={r['id']:r for r in raw}; sr={r['id']:r for r in snapshot['events']}
     assert set(by)==set(mapping)==set(sr)
     for i,r in by.items():
         assert all(r[k]==sr[i][k] for k in sr[i] if k in r)
     d=ROOT/'dedi27';old={}
     for p in (d/'donnees/fiches').glob('*.json'):old.update(read(p)['events'])
-    projected={i:project(r,old.get(i,{}),day) for i,r in by.items()}
+    projected={i:project(r,old.get(i,{}),day,status_proofs,mapping[i]) for i,r in by.items()}
     future=sorted((r for r in projected.values() if r['end']>=day),key=lambda r:(r['date'],r['id']))
     past=sorted((r for r in projected.values() if r['end']<day),key=lambda r:(r['date'],r['id']),reverse=True)
     cat=read(d/'catalogue-public.json');cat.update(asOf=snapshot['capturedAt'],today=day,**{'from':day},events=future);dump(d/'catalogue-public.json',cat)

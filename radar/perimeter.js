@@ -55,13 +55,14 @@ function eventEnd(e){return e.end??e.endISO??eventDate(e)}
 function eventTime(e){return String(e.time??'').replace(/\s*h\s*/i,':')}
 function eventCompare(a,b){return eventDate(a).localeCompare(eventDate(b))||eventTime(a).localeCompare(eventTime(b))||String(a.title??'').localeCompare(String(b.title??''),'fr')||String(a.id).localeCompare(String(b.id));}
 const goodDate=x=>typeof x==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x)&&Number.isFinite(Date.parse(x+'T00:00:00Z'))&&new Date(x+'T00:00:00Z').toISOString().slice(0,10)===x;
+function activeEvent(e){return !!e&&(e.eventStatus===undefined||e.eventStatus==='scheduled'||e.eventStatus==='rescheduled');}
 function select(events,prefs,{towns=[],position=null,today='',points=null,precisions=null}={}){
  const p=normalize(prefs),distances=new Map(),precision=new Map();
  if(!p||!Array.isArray(events)||today&&!goodDate(today)||(position!==null&&!isPoint(position)))return {rows:[],distances,precision,missing:0,approximate:0,mode:'invalid',reason:'invalid-preference',center:null};
  const city=p.mode==='city'?findTown(towns,p.town):null;
  if(!position&&p.mode==='city'&&!city)return {rows:[],distances,precision,missing:0,approximate:0,mode:'invalid',reason:'unknown-town',center:null};
  const center=position??city?.point??null,mode=position?'position':p.mode;
- const subset=events.filter(e=>e&&typeof e.id==='string'&&p.types.includes(e.type)&&(!today||goodDate(eventEnd(e))&&eventEnd(e)>=today));
+ const subset=events.filter(e=>activeEvent(e)&&typeof e.id==='string'&&p.types.includes(e.type)&&(!today||goodDate(eventEnd(e))&&eventEnd(e)>=today));
  let missing=0,approximate=0;
  const rows=subset.filter(e=>{
   if(!center)return regionKey(e)===p.region;
@@ -74,5 +75,5 @@ function select(events,prefs,{towns=[],position=null,today='',points=null,precis
  // Position réelle n'est volontairement pas retournée (pas de centre GPS transmissible).
  return {rows,distances,precision,missing,approximate,mode,reason:null,center:city?city.id:null};
 }
-return Object.freeze({VERSION,TYPES,RADII,COUNTRIES,STORAGE_KEY,normalize,readURL,writeURL,regionKey,regionParts,townId,townParts,isPoint,distance,goodPoint,precisionKey,registryPoint,townsFromRegistry,findTown,nearestTown,eventCompare,select});
+return Object.freeze({VERSION,TYPES,RADII,COUNTRIES,STORAGE_KEY,normalize,readURL,writeURL,regionKey,regionParts,townId,townParts,isPoint,distance,goodPoint,precisionKey,registryPoint,townsFromRegistry,findTown,nearestTown,eventCompare,activeEvent,select});
 });
