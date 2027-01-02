@@ -1,3 +1,4 @@
+import { territories } from './territorial-directory.mjs';
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import vm from "node:vm";
@@ -103,7 +104,7 @@ assert.deepEqual(existing.writes.map((entry) => entry.table), ["site_visits"]);
 assert.equal(existing.writes[0].payload[0].path, "/index.html?country=FR");
 
 const audit = JSON.parse(fs.readFileSync("docs/territoires/audit.json", "utf8"));
-assert.equal(audit.territorialPages.length, 21);
+assert.deepEqual(audit.territorialPages.map(p=>p.file).sort(), territories.map(p=>p.file).sort());
 for (const territory of audit.territorialPages) {
   const html = fs.readFileSync(territory.file, "utf8");
   assert.equal((html.match(/src="tracking-v4\.js/g) || []).length, 1, territory.file);
@@ -122,4 +123,4 @@ assert.ok(eventPages > 0);
 
 const changed = execFileSync("git", ["diff", "--name-only", "HEAD"], { encoding: "utf8" });
 assert.doesNotMatch(changed, /^supabase\//m);
-console.log(`PASS tracking P1 : 21 territoires, ${eventPages} fiches statiques, normalisation, tables et déduplication`);
+console.log(`PASS tracking P1 : ${audit.territorialPages.length} territoires, ${eventPages} fiches statiques, normalisation, tables et déduplication`);

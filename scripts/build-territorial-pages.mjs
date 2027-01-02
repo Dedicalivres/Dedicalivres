@@ -1,11 +1,13 @@
 import {territories,renderTerritory,countryLinks} from './territorial-render.mjs';
 import {analyzeQuality} from './territorial-quality.mjs';
 import {readPulse,pulseIds} from './territorial-pulse.mjs';
+import {canonicalGeoMap,normalizeTerritorialAnchors} from './territorial-canonical-links.mjs';
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {qualify,duplicateGroups,territoryFor} from './territorial-catalog.mjs';
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
 const snapshot=read('docs/territoires/catalogue-public.json');
+const canonicalLinks=canonicalGeoMap(fs.readFileSync('sitemap.xml','utf8'));
 const registry=read('docs/territoires/referentiel.json');
 const observations=read('docs/territoires/signalements.json');
 const verified=read('docs/territoires/verifications-organisateurs.json');
@@ -53,7 +55,7 @@ for(const p of selected){
  // Live pilot pages have their own bounded, public-only refresh; never overwrite
  // them with an older Git snapshot during an unrelated event publication.
  if(pulseState) liveRegionalFiles.add(p.file);
- else fs.writeFileSync(p.file,html);
+ else fs.writeFileSync(p.file,normalizeTerritorialAnchors(html,canonicalLinks,p.file).html);
  for(const archive of archivePages){
   const canonical=`https://dedicalivres.fr/${archive.file}`;
   const title=`Archives des événements littéraires en France — page ${archive.file.match(/\d+(?=\.html$)/)[0]} | Dédicalivres`;
@@ -68,7 +70,7 @@ for(const p of selected){
    .replace(/<meta property="og:url"[^>]*>/,`<meta property="og:url" content="${canonical}" />`)
    .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/,`<script type="application/ld+json">${JSON.stringify(structured)}</script>`)
    .replace(/<script[^>]*src="territorial-pages\.js"[^>]*><\/script>\n?/g,'');
-  fs.writeFileSync(archive.file,archiveHtml);
+  fs.writeFileSync(archive.file,normalizeTerritorialAnchors(archiveHtml,canonicalLinks,archive.file).html);
   archiveFiles.set(archive.file,canonical);
  }
  results.push({...p,...stats,ids:rows.map(e=>e.id)});

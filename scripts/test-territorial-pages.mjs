@@ -1,6 +1,7 @@
 import {readPulse,pulseIds,parisDay} from './territorial-pulse.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import {canonicalGeoMap} from './territorial-canonical-links.mjs';
 import {classify,qualify,territoryFor,validDate,duplicateGroups,fetchPublicEvents,normalize} from './territorial-catalog.mjs';
 import {territories} from './territorial-directory.mjs';
 
@@ -28,6 +29,9 @@ assert.equal(qualify([{...base,rejected:true}],registry,{},'2026-09-22').accepte
 assert.equal(normalize('Événement'),normalize('Evenement'));
 const snapshot=JSON.parse(fs.readFileSync('docs/territoires/catalogue-public.json'));
 const sitemap=fs.readFileSync('sitemap.xml','utf8');
+const geoMapForTests=canonicalGeoMap(sitemap);
+const expectedCountryHref=p=>new URL(territories.find(t=>t.kind==='country'&&t.code===p.code).canonical).pathname;
+const localTarget=href=>{ const target=href.split(/[?#]/)[0]; return geoMapForTests.has(target+'.html')?target.slice(1)+'.html':target.startsWith('/')?target.slice(1):target; };
 const sitemapEntries=[...sitemap.matchAll(/<url>\s*<loc>([^<]+)<\/loc>\s*(?:<lastmod>([^<]+)<\/lastmod>\s*)?(?:<priority>([^<]+)<\/priority>\s*)?<\/url>/g)].map(match=>({loc:match[1],lastmod:match[2],priority:match[3]}));
 const sitemapLocs=sitemapEntries.map(entry=>entry.loc);
 const audit=JSON.parse(fs.readFileSync('docs/territoires/audit.json'));
@@ -94,14 +98,14 @@ for(const p of audit.territorialPages){
   assert(!breadcrumbs[0].item.endsWith('.html'));
   assert.equal(breadcrumbs[1].item,p.canonical);
  }
- if(p.kind==='region')assert(html.includes(`href="${p.countryUrl}"`));
+ if(p.kind==='region')assert(html.includes(`href="${expectedCountryHref(p)}"`));
  assert(html.includes('href="index.html#agenda"'));
  const intro=html.match(/<section class="territory-hero">[\s\S]*?<h1>[^<]+<\/h1><p>([^<]+)<\/p>/)[1];
  intros.add(intro);
  if(p.total===0){assert.equal(ids.length,0);assert(html.includes('Aucun événement dans cette catégorie'));}
  for(const m of html.matchAll(/href="([^"#]+)(?:#[^"]*)?"/g)){
   if(/^(https?:|mailto:)/.test(m[1]))continue;
-  assert(fs.existsSync(m[1].split(/[?#]/)[0]),`${p.label}: ${m[1]}`);
+  assert(fs.existsSync(localTarget(m[1])),`${p.label}: ${m[1]}`);
  }
 }
 for(const [name,set] of Object.entries({titles,descriptions,canonicals,intros}))assert.equal(set.size,audit.territorialPages.length,`${name} uniques`);
@@ -127,7 +131,7 @@ for(const p of audit.pilots){
  assert.equal(structured.isPartOf?.name,'Dédicalivres');
  assert.equal(structured.about?.name,p.label);
  assert.equal(structured.about?.containedInPlace?.name,p.country);
- assert(html.includes(`href="${p.countryUrl}"`));
+ assert(html.includes(`href="${expectedCountryHref(p)}"`));
  assert(html.includes('href="index.html#agenda"'));
  pilotIntros.push(html.match(/<section class="territory-hero">[\s\S]*?<h1>[^<]+<\/h1><p>([^<]+)<\/p>/)[1]);
  assert(!html.includes('src="seo-pages.js'));
@@ -151,7 +155,7 @@ for(const p of audit.pilots){
 }
  for(const m of html.matchAll(/href="([^"#]+)(?:#[^"]*)?"/g)){
   if(/^(https?:|mailto:)/.test(m[1]))continue;
-  assert(fs.existsSync(m[1].split(/[?#]/)[0]),m[1]);
+  assert(fs.existsSync(localTarget(m[1])),m[1]);
  }
 }
 assert.equal(new Set(pilotIntros).size,audit.pilots.length);

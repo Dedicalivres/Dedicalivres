@@ -7,7 +7,7 @@ for(const p of territories){
  const html=fs.readFileSync(p.file,'utf8');
  assert(html.includes(`href="${p.canonical}"`));assert(html.includes('href="index.html#agenda"'));
  assert.equal((html.match(/<h1>/g)||[]).length,1);
- if(p.kind==='region'){assert(fs.readFileSync(p.countryUrl,'utf8').includes(`href="${p.file}"`));assert(html.includes(`href="${p.countryUrl}"`));}
+ if(p.kind==='region'){const country=territories.find(x=>x.kind==='country'&&x.code===p.code);assert(country);assert(fs.readFileSync(country.file,'utf8').includes(`href="${new URL(p.canonical).pathname}"`));assert(html.includes(`href="${new URL(country.canonical).pathname}"`));}
  if(p.editorial && !(pulseIds.has(p.id)&&readPulse(html)))assert(html.includes(p.editorial));
  if(p.image)assert(images.some(i=>i.url===p.image&&i.verified));
  else assert(!html.includes('class="territory-banner"'));
