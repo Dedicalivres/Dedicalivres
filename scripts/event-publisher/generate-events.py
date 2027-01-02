@@ -47,6 +47,7 @@ from pathlib import Path
 from retired_test_policy import excluded_ids, guard_jobs
 from publisher_compat import fusionner, normaliser, normaliser_titre_dedup
 from publisher_compat import SUBMITTED_STATUSES
+from territorial_return import generator_nav
 PAYS_ISO = {'France': 'FR', 'Belgique': 'BE', 'Suisse': 'CH', 'Luxembourg': 'LU', 'Monaco': 'MC'}
 TYPES = [('Dédicace', ('dedicace', 'dédicace', 'signature', 'rencontre avec')), ('Festival', ('festival',)), ('Salon', ('salon', 'foire du livre', 'fete du livre', 'fête du livre', 'marche du livre', 'marché du livre'))]
 MARQUE = 'Dédicalivres'
@@ -534,6 +535,9 @@ def page_event(ev, base_url, *, progressive=False):
     parts.append(f'<header class="site"><a href="{esc(base_url)}/">{MARQUE}</a></header>')
     parts.append('<div class="wrap">')
     parts.append(f'''<nav class="crumb"><a href="{esc(base_url)}/">Accueil</a> › <a href="index.html">Agenda</a> › {esc(ev['titre'])}</nav>''')
+    territory_nav = generator_nav(ev, Path(__file__).resolve().parents[2])
+    if territory_nav:
+        parts.append(territory_nav)
     detail_version = ' data-detail-version="progressive-1"' if progressive else ''
     parts.append(f'''<article id="event-detail" class="event-detail" data-event-id="{esc(ev['id'])}"{detail_version}>''')
     if progressive:
