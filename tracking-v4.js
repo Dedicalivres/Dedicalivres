@@ -174,6 +174,12 @@
 
   function getTrackedPath() {
     const path = normalizePath(location.pathname);
+    // Préserver uniquement la provenance Radar fermée, jamais les autres paramètres de périmètre.
+    const sources = new URLSearchParams(location.search).getAll("utm_source");
+    const radarSource = sources.length === 1 && ["radar","radar_push","radar_app","radar_web"].includes(sources[0]) ? sources[0] : "";
+    const opposed = navigator.globalPrivacyControl === true || navigator.doNotTrack === "1" || window.doNotTrack === "1";
+    const sourceSuffix = radarSource && !opposed ? "utm_source="+radarSource : "";
+    const addRadarSource = pathname => pathname+(sourceSuffix?(pathname.includes("?")?"&":"?")+sourceSuffix:"");
     const isTerritorial = Boolean(document.body?.matches?.(".territorial-page[data-country-code]"));
     const isStaticEvent = /^\/evenement\/(?!index(?:\.html)?$)[^/]+(?:\.html)?$/.test(path);
     const eventId = getEventId();
@@ -182,12 +188,13 @@
       try {
         const canonical = document.querySelector('link[rel="canonical"]')?.href;
         const url = new URL(canonical, location.origin);
-        if (url.origin === location.origin) return normalizePath(url.pathname);
+        if (url.origin === location.origin) return addRadarSource(normalizePath(url.pathname));
       } catch (_) {}
-      return path;
+      return addRadarSource(path);
     }
 
-    if (eventId) return `${path}?id=${encodeURIComponent(eventId)}`;
+    if (eventId) return addRadarSource(`${path}?id=${encodeURIComponent(eventId)}`);
+    if (radarSource) return addRadarSource(path);
     return path + location.search;
   }
 

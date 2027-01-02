@@ -1,5 +1,5 @@
 'use strict';
-const CACHE='radar-public-candidat-v4',ASSETS=['./','./index.html','./style.css','./site-mode.css','./perimeter.js','./radar.js','./push-client.js','./logo.webp','./icone-192.png','./icone-512.png','./icone-180.png','./manifest.webmanifest','./catalogue-recette.json'];
+const CACHE='radar-public-candidat-v5',ASSETS=['./','./index.html','./style.css','./site-mode.css','./perimeter.js','./radar.js','./push-client.js','./logo.webp','./icone-192.png','./icone-512.png','./icone-180.png','./manifest.webmanifest','./catalogue-recette.json'];
 const SHARED_SHELL=["/dedi27/visuels/canva/menu-vignette.css?v=menu-unifie-01","/dedi27/visuels/canva/texture-5ec22ca853e1.svg","/dedi27/visuels/canva/texture-d13123d5243e.png","/assets/brand/logo-3d-clair.webp","/dedi27/identite/polices/EBGaramond.woff","/dedi27/identite/polices/Atkinson-Regular.woff","/dedi27/identite/polices/Atkinson-Bold.woff"];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll([...ASSETS,...SHARED_SHELL].map(asset=>new Request(new URL(asset,self.registration.scope),{cache:'reload'}))))));
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));

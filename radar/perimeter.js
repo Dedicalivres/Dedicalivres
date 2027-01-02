@@ -26,7 +26,7 @@ function writeURL(target,prefs,base){
  const u=new URL(target,base||undefined);if(!['http:','https:'].includes(u.protocol)||u.username||u.password)throw Error('URL invalide');
  const install=u.searchParams.get('installer')==='1', filter=u.searchParams.get('filtres')==='1', source=u.searchParams.get('utm_source');
  u.search='';u.hash=u.hash==='#agenda'?'#agenda':'';
- if(install)u.searchParams.set('installer','1');if(filter)u.searchParams.set('filtres','1');if(['radar','radar_push'].includes(source))u.searchParams.set('utm_source',source);
+ if(install)u.searchParams.set('installer','1');if(filter)u.searchParams.set('filtres','1');if(['radar','radar_push','radar_app','radar_web'].includes(source))u.searchParams.set('utm_source',source);
  u.searchParams.set('radar','1');u.searchParams.set('rmode',p.mode);u.searchParams.set(p.mode==='region'?'rregion':'rtown',p.mode==='region'?p.region:p.town);
  u.searchParams.set('rradius',String(p.radius));u.searchParams.set('rtypes',p.types.join(','));
  return u.href;
