@@ -80,5 +80,5 @@ html.dedi27-event body>.wrap #author-presence-form .legal-consent a{color:var(--
 
 /* Retour territorial : uniquement les fiches recevant un lien statique. */
 html.dedi27-event body>.wrap .seo-territory-return{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 16px;margin:0 0 14px;padding:10px 14px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--muted);font-size:.95rem}
-html.dedi27-event body>.wrap .seo-territory-return a{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:700;color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}
+html.dedi27-event body>.wrap .seo-territory-return a{display:inline-flex;align-items:center;gap:6px;min-height:44px;max-width:100%;padding:7px 12px;border-radius:8px;background:var(--button)!important;color:var(--button-text)!important;font:700 1rem/1.35 var(--sans);text-decoration:none;overflow-wrap:anywhere}
 html.dedi27-event body>.wrap .seo-territory-return a:focus-visible{outline:2px solid var(--focus);outline-offset:3px;border-radius:4px}
